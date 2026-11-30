@@ -1,0 +1,250 @@
+/* FAQs · Preguntas frecuentes — Figma FAQs 1131:30881 (página 1440×4784, sin frames de sección):
+   cabecera 1131:30908 (título + bajada + filtros), buscador 1131:31339 y lista 1131:31154 (46 × 73, cerradas), y 139–3939.
+   Los ítems son el componente de las FAQ de la Home: el pattern usa las clases fs-faq (faq-home.css) y acá solo se
+   pisan el padding de la sección, la lista y lo propio de esta página. faq-home.css carga ANTES (orden alfabético)
+   pero las reglas de WordPress (D19) también compiten: selectores con .fs-faq.fs-faqs-preguntas. */
+
+/* Sección: el header termina en 139; la línea del título (54) arranca en 191 (caja 38 centrada en y=199).
+   Lista hasta 3839, footer en 3939 → 100 abajo, de los que 99.67 ya son el margin-top del footer (footer.css). */
+.fs-section.fs-faq.fs-faqs-preguntas { padding: 52px 16px 0.33px; }
+
+/* Título 1131:30912: Montserrat 700 50/54, tracking -2.28, verde, centrado en caja 770 (x 335) */
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__title {
+  max-width: 770px;
+  margin: 0 auto;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 54px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #57a232;
+}
+
+/* Bajada 1131:30911: 400 20/24 #706F6F centrada, caja 667 (x 387) en y=257 alto 47 → 2 líneas desde 256.5 (11.5 bajo el título) */
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__intro {
+  max-width: 667px;
+  margin: 11.5px auto 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Buscador: píldora igual a la de Noticias (ISE-042, diseño final del cliente; en Figma 1131:31339 era una línea con la
+   lupa a la izquierda): 400×48, borde 1 #57A232, "Buscar" 400 16/22 #706F6F a 22 del borde, lupa de trazo 18 a 20 del
+   borde derecho; 22.5 bajo la bajada. Es el bloque de búsqueda nativo: se le sacan borde, padding y botón. */
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__buscar {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  width: 400px;
+  max-width: 100%;
+  height: 48px;
+  margin: 22.5px auto 0;
+  padding: 0 20px 0 22px;
+  border: 1px solid #57a232;
+  border-radius: 100px;
+}
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__buscar .wp-block-search__inside-wrapper { flex: 1 1 auto; }
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__buscar .wp-block-search__inside-wrapper { padding: 0; border: 0; }
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__buscar .wp-block-search__input {
+  box-sizing: border-box;
+  height: 22px;
+  min-width: 0;
+  margin: 0;
+  padding: 0 30px 0 0;
+  border: 0;
+  border-radius: 0;
+  background: url('../../icons/faqs-lupa-mobile.svg') right center / 18px 18px no-repeat;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  color: #706f6f;
+  outline-offset: 4px;
+}
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__buscar .wp-block-search__input::placeholder { color: #706f6f; opacity: 1; }
+
+/* Filtros 1131:31013: fila centrada (292–1148) en y=412 (53.54 bajo el buscador); 400 20/24 #706F6F, ancho natural,
+   10 entre cajas. Activo 1131:31019: 700 verde + barra 3px #57A232 2px debajo de la línea (y 438), ancho del texto,
+   corrida 1px. La fila mide 29 (24 + 2 + 3). Sin JS se ve activo el primero (Todas).
+   Cada texto es una caja de ancho fijo algo más ancha que el texto (B23): Todas 109 (+1 hasta la siguiente),
+   Tecnología 152, Aplicaciones 160, Proyectos 140, Servicios 127, General 117, texto centrado. Como mínimo: si el
+   cliente alarga un nombre, la caja crece. */
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtros {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 53.54px 0 0;
+}
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro {
+  position: relative;
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0 0 5px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  white-space: nowrap;
+  text-align: center;
+  color: #706f6f;
+  cursor: pointer;
+}
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:nth-child(1) { min-width: 109px; margin-right: 1px; }
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:nth-child(2) { min-width: 152px; }
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:nth-child(3) { min-width: 160px; }
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:nth-child(4) { min-width: 140px; }
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:nth-child(5) { min-width: 127px; }
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:nth-child(6) { min-width: 117px; }
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro.is-activo,
+.fs-faq.fs-faqs-preguntas:not(.is-js) .fs-faqs-preguntas__filtro:first-child { font-weight: 700; color: #57a232; }
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro.is-activo::after,
+.fs-faq.fs-faqs-preguntas:not(.is-js) .fs-faqs-preguntas__filtro:first-child::after {
+  content: '';
+  position: absolute;
+  left: 1px;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: #57a232;
+}
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:focus-visible { outline: 2px solid #57a232; outline-offset: 4px; }
+
+/* Lista 1131:31154: 846 (x 297) en y=481, 40 bajo la fila de filtros. Ítems = Home (73 cerrados: padding 22,
+   pregunta 700 16/20 en 794, círculo 28, línea inferior 1px). */
+.fs-faq.fs-faqs-preguntas .fs-faq__lista { max-width: 846px; margin: 40px auto 0; }
+
+/* Categorías de cada pregunta: las lee el script de los filtros; en el sitio no se ven (sí en el editor, abajo).
+   Como van entre la pregunta y la respuesta, el 14 de la Home (summary + respuesta) se repite acá. */
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__cats { display: none; }
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__cats + .fs-faq__answer { margin-top: 14px; }
+
+/* Filtrado */
+.fs-faq.fs-faqs-preguntas .fs-faq__item.is-oculta { display: none; }
+
+/* Sin resultados (GAP: no está en Figma): texto 16/22 gris centrado, 40 debajo de la lista */
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__vacio {
+  display: none;
+  margin: 40px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-faq.fs-faqs-preguntas.is-vacia .fs-faqs-preguntas__vacio { display: block; }
+
+/* Editor: se ven y se editan las categorías de cada pregunta y el mensaje sin resultados */
+.editor-styles-wrapper .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__cats {
+  display: block;
+  width: fit-content;
+  margin: 12px 0 0;
+  padding: 3px 10px;
+  border: 1px dashed #57a232;
+  border-radius: 100px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #57a232;
+}
+.editor-styles-wrapper .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__cats::before { content: 'Categorías: '; }
+.editor-styles-wrapper .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__vacio { display: block; }
+
+/* ===== Mobile — Figma FAQs Mobile 1131:45033 (390×4046): padding 40/20 (+0.3: el header de Figma mide 124.3),
+   gap 20. Título 700 32/36 ls -1.46 (2 líneas); bajada 17/23 (3 líneas); buscador píldora 350×44 radio 100,
+   borde 1 verde, padding 0/16/0/20, "Buscar" 16/22 y lupa de trazo 15×15 a la derecha; filtros en fila que
+   desliza (gap 20, sale hasta el borde, padding derecho 20), 400 15/21, activo 700 verde + barra 3 a 6 del texto
+   (alto 30); lista 350 con los ítems de la Home mobile (62/83/104). ===== */
+@media screen and (max-width: 749px) {
+  .fs-section.fs-faq.fs-faqs-preguntas { padding: 40.3px 20px 40px; }
+
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__title { max-width: none; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__intro { max-width: none; margin-top: 20px; font-size: 17px; line-height: 23px; }
+
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__buscar {
+    width: 100%;
+    height: 44px;
+    margin-top: 20px;
+    padding: 0 16px 0 20px;
+    border: 1px solid #57a232;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+  }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__buscar .wp-block-search__inside-wrapper { flex: 1 1 auto; }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__buscar .wp-block-search__input {
+    height: 22px;
+    padding: 0 24px 0 0;
+    background: url('../../icons/faqs-lupa-mobile.svg') right -1px center / 17px 17px no-repeat;
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtros {
+    justify-content: flex-start;
+    gap: 20px;
+    margin: 20px -20px 0 0;
+    padding: 0 20px 0 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtros::-webkit-scrollbar { display: none; }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro { padding-bottom: 9px; font-size: 15px; line-height: 21px; text-align: left; }
+  /* Cajas de Figma mobile (ancho del texto): 81 / 114 / 120 / 105 / 95 / 88 */
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:nth-child(1) { min-width: 81px; margin-right: 0; }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:nth-child(2) { min-width: 114px; }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:nth-child(3) { min-width: 120px; }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:nth-child(4) { min-width: 105px; }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:nth-child(5) { min-width: 95px; }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:nth-child(6) { min-width: 88px; }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro.is-activo::after,
+  .fs-faq.fs-faqs-preguntas:not(.is-js) .fs-faqs-preguntas__filtro:first-child::after { left: 0; }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro:focus-visible { outline-offset: -2px; }
+
+  .fs-faq.fs-faqs-preguntas .fs-faq__lista { max-width: none; margin: 20px 0 0; }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__cats + .fs-faq__answer { margin-top: 12px; }
+  .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__vacio { font-size: 15px; line-height: 21px; }
+}
+
+/* ===== Animación e interacción (capa común: assets/css/motion.css + motion.js; marcas: assets/js/faqs/anim.js) =====
+   Solo opacity / translate / scale / color / sombra: no cambia ninguna medida. Con "reducir movimiento" motion.css
+   apaga todo. Título, bajada y buscador (zoom) suben escalonados con la capa común; la fila de filtros entra entera. */
+
+/* Barra del filtro activo: al entrar la fila se dibuja de izquierda a derecha, después de que la fila llegó */
+html.fs-anim .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtros.fs-reveal .fs-faqs-preguntas__filtro.is-activo::after {
+  scale: 0 1;
+  transform-origin: left;
+  transition: scale .6s var(--fs-ease) calc(var(--fs-i, 0) * 110ms + .45s);
+}
+html.fs-anim .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtros.fs-reveal.in .fs-faqs-preguntas__filtro.is-activo::after { scale: none; }
+/* Al elegir otra categoría (anim.js pone .fs-faqs-cambio): la barra del nuevo activo se dibuja */
+@keyframes fs-faqs-barra { from { scale: 0 1; } }
+html.fs-anim .fs-faq.fs-faqs-preguntas.fs-faqs-cambio .fs-faqs-preguntas__filtros.in .fs-faqs-preguntas__filtro.is-activo::after {
+  transform-origin: left;
+  animation: fs-faqs-barra .45s var(--fs-ease) both;
+}
+/* Filtros: color al pasar el mouse (el activo queda como está) */
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__filtro { transition: color .25s; }
+.fs-faq.fs-faqs-preguntas.is-js .fs-faqs-preguntas__filtro:not(.is-activo):hover { color: #57a232; }
+
+/* Buscador píldora (.fs-field-fx): en vez de la línea animada, un halo verde suave alrededor al enfocar */
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__buscar.fs-field-fx { transition: box-shadow .35s var(--fs-ease); }
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__buscar.fs-field-fx::after { display: none; }
+.fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__buscar.fs-field-fx:focus-within { box-shadow: 0 0 0 3px var(--fs-verde-suave); }
+
+/* Preguntas (anim.js): suben escalonadas por tanda (--fs-i = orden dentro de la tanda que entra junta). Al filtrar se
+   reinician sin transición y vuelven a entrar (window.fsReveal de motion.js). */
+html.fs-anim .fs-faq.fs-faqs-preguntas .fs-faqs-preguntas__lista > .fs-faq__item.fs-reveal { transition-delay: calc(var(--fs-i, 0) * 70ms); }
+
+/* Sin resultados: aparece con un fundido (solo animación de entrada: en reposo se ve completo) */
+@keyframes fs-faqs-vacio { from { opacity: 0; translate: 0 12px; } }
+html.fs-anim .fs-faq.fs-faqs-preguntas.is-vacia .fs-faqs-preguntas__vacio { animation: fs-faqs-vacio .5s var(--fs-ease) both; }
+
+

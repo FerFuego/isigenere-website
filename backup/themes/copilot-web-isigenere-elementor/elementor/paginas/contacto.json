@@ -1,0 +1,108 @@
+{
+  "version": "0.4",
+  "title": "Contacto",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_theme"
+  },
+  "content": [
+    {
+      "id": "5c10001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "5c10002",
+          "elType": "widget",
+          "widgetType": "fs-cto-contacto",
+          "isInner": false,
+          "settings": {
+            "clientes_titulo": "¿Tienes un proyecto en mente?<br><strong>Te ayudamos.</strong>",
+            "clientes_texto": "Envíanos tus datos de contacto y uno de nuestros ingenieros expertos se pondrá en contacto contigo antes de 48 horas para analizar la viabilidad y la solución más adecuada, sin coste ni compromiso.\nTanto si tienes una idea clara de la energía solar flotante como si estás en fase de exploración, te daremos el soporte que necesites.",
+            "proveedores_titulo": "¿Quieres que trabajemos juntos?<br><strong>Te contactamos.</strong>",
+            "proveedores_texto": "Envíanos tus datos de contacto y cuéntanos qué ofreces. Nos pondremos en contacto contigo antes de 48 horas.",
+            "candidatos_titulo": "¿Quieres sumarte al equipo de Isigenere?<br><strong>Queremos conocerte.</strong>",
+            "candidatos_texto": "Buscamos talento para diferentes áreas. Envíanos tus datos de contacto, el área en la que estás interesado por tu perfil y sube tu CV.\nPuedes contarnos algo más sobre ti en el mensaje.",
+            "telefono": "+34 865 610 910",
+            "telefono_enlace": {
+              "url": "tel:+34865610910",
+              "is_external": "",
+              "nofollow": "",
+              "custom_attributes": ""
+            },
+            "email": "isifloating@isigenere.com",
+            "email_enlace": {
+              "url": "mailto:isifloating@isigenere.com",
+              "is_external": "",
+              "nofollow": "",
+              "custom_attributes": ""
+            },
+            "linkedin": {
+              "url": "https://www.linkedin.com/company/isigenere/?originalSubdomain=es",
+              "is_external": "on",
+              "nofollow": "",
+              "custom_attributes": ""
+            },
+            "youtube": {
+              "url": "https://www.youtube.com/user/ISIGENERE",
+              "is_external": "on",
+              "nofollow": "",
+              "custom_attributes": ""
+            }
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "5c10003",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "5c10004",
+          "elType": "widget",
+          "widgetType": "fs-cto-oficinas",
+          "isInner": false,
+          "settings": {
+            "titulo": "Nuestras oficinas",
+            "oficinas": [
+              {
+                "_id": "5c20001",
+                "nombre": "Beneixama",
+                "mapa": {
+                  "url": "tema:assets/images/contacto/mapa-pendiente.png",
+                  "id": ""
+                },
+                "mapa_alt": "Mapa de la oficina de Beneixama",
+                "etiqueta": "Dirección",
+                "direccion": "C/ Chapaprieta Nave 5. P.I. La Casilla<br>03460 Beneixama, Alicante (España)"
+              },
+              {
+                "_id": "5c20002",
+                "nombre": "Madrid",
+                "mapa_busqueda": "Calle Segundo Mata 1, 28224 Pozuelo de Alarcón, Madrid, España",
+                "mapa": {
+                  "url": "tema:assets/images/contacto/mapa-pendiente.png",
+                  "id": ""
+                },
+                "mapa_alt": "Mapa de la oficina de Madrid",
+                "etiqueta": "Dirección",
+                "direccion": "C/ Segundo Mata, 1, Planta Baja. Puerta 9<br>28224 Pozuelo de Alarcón, Madrid (España)"
+              }
+            ]
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

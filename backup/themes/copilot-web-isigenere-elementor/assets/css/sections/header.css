@@ -1,0 +1,310 @@
+/* Header — Figma Home 1131:31801, franjas 01 (barra 1131:31816/31817) y 02 (nav 1131:32510, 32218, 32358, 32360, 32370).
+   Valores exactos a 1440. Duplicados superpuestos en Figma (1131:32337, 1131:32368) no se implementan. */
+
+/* Barra de contacto: 1440×42, #57A232; texto Montserrat 400 14/24 blanco centrado */
+.fs-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 16px;
+  background: #57a232;
+}
+.fs-topbar__text {
+  margin: 0 0 0 42px; /* la caja de texto de Figma (x 317–1165) está centrada en 741, no en 720 */
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  color: #fff;
+  text-align: center;
+}
+.fs-topbar__text a { color: inherit; text-decoration: none; }
+
+/* Nav: de y=42 a y=139 (97px). Logo 169×64 en x=80 (y=59), CTA termina en x=1358 */
+.fs-nav {
+  display: flex;
+  align-items: center;
+  height: 97px;
+  padding: 17px 82px 16px 80px;
+  background: #fff;
+}
+.fs-nav__logo { flex-shrink: 0; line-height: 0; }
+.fs-nav__logo img { display: block; width: 169px; height: 64px; }
+
+/* Menú: centrado en el espacio libre entre el logo y las acciones (pedido del cliente; en Figma arrancaba en x=355),
+   con 24px mínimos a cada lado; Montserrat 500 14/16 #706F6F.
+   Cada ítem es una caja de ancho fijo de Figma (--w, más ancha que el texto) separada 10px;
+   Contacto y Conocimiento centrados en su caja. La flecha de Conocimiento va 5px después del texto (ISE-042; en Figma,
+   0.87 después de la caja: quedaba pegada). */
+.fs-nav { column-gap: 24px; }
+/* Texto del menú sobre la línea base de las letras del logo (ISE-043, pedido del cliente): la base de "isigenere" está al
+   71.1 % del alto del logo (91/128 en el PNG). Con el logo de 64 el menú baja 10.5; con el header achicado (logo de 53,
+   motion.css) baja 6.6. */
+.fs-nav__menu { margin-inline: auto; translate: 0 8.9px; }
+.fs-nav__menu ul { display: flex; margin: 0; padding: 0; list-style: none; }
+.fs-nav__menu > ul { gap: clamp(12px, 1.25vw, 18px); }
+.fs-nav__menu li { position: relative; flex: 0 0 auto; }
+.fs-nav__menu a {
+  display: block;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+  color: #706f6f;
+  text-align: left;
+  text-decoration: none;
+  white-space: nowrap;
+}
+/* li en flex (no un inline-flex dentro de una línea de texto): así "Conocimiento" queda a la misma altura que los demás */
+.fs-nav__menu .fs-nav__has-sub { display: flex; align-items: center; justify-content: center; gap: 5px; }
+/* La flecha es un botón aparte del link (ISE-043): tocarla abre/cierra el desplegable (submenu.js) sin ir a la página */
+.fs-nav__sub-toggle { display: flex; align-items: center; justify-content: center; width: 15px; height: 16px; margin: 0 -4px; padding: 0; border: 0; background: none; cursor: pointer; }
+.fs-nav__sub-toggle img { display: block; width: 7px; height: 4px; }
+/* Submenú de Conocimiento (Figma 1131:30408): caja blanca 153×73.8, radio 10, 25px debajo del texto del ítem;
+   links 400 14/16 #706F6F en (15, 10) y (16, 47). Se abre con hover o foco; el chevron gira. */
+.fs-nav__menu .fs-nav__sub { /* .fs-nav__menu ul es flex: hace falta la misma especificidad */
+  position: absolute;
+  z-index: 20;
+  top: calc(50% + 16.7px); /* texto centrado (16.6 de alto) + 25 */
+  left: -3.5px; /* la caja del texto en Figma mide 109 (el ítem, 102) */
+  display: block;
+  box-sizing: border-box;
+  min-width: 153px;
+  width: max-content;
+  height: auto;
+  margin: 0;
+  padding: 10px 16px 10px 0;
+  border: 1px solid #ccd1c9; /* ISE-045: sobre secciones blancas no se distinguía (mismo borde que el mobile) */
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  list-style: none;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.15s, visibility 0.15s;
+}
+/* Puente para el hover: solo el hueco entre el texto y la caja (~9px). Más alto tapaba el link y no se podía hacer clic
+   en "Conocimiento" (ISE-042) */
+.fs-nav__sub::before { content: ''; position: absolute; right: 0; bottom: 100%; left: 0; height: 9px; }
+.fs-nav__has-sub:hover .fs-nav__sub,
+.fs-nav__has-sub:focus-within .fs-nav__sub,
+.fs-nav__has-sub.is-open .fs-nav__sub { visibility: visible; opacity: 1; }
+.fs-nav__sub-toggle img { transition: transform 0.15s; }
+.fs-nav__has-sub:hover .fs-nav__sub-toggle img,
+.fs-nav__has-sub:focus-within .fs-nav__sub-toggle img,
+.fs-nav__has-sub.is-open .fs-nav__sub-toggle img { transform: rotate(180deg); }
+.fs-nav__menu .fs-nav__sub li { flex: none; }
+.fs-nav__menu .fs-nav__sub li + li { margin-top: 20.4px; } /* Noticias en +47 */
+.fs-nav__menu .fs-nav__sub a { display: block; padding-left: 15px; font-weight: 400; font-size: 14px; line-height: 16.6px; text-align: left; color: #706f6f; }
+.fs-nav__menu .fs-nav__sub a:hover { color: #57a232; }
+
+/* Acciones: ES (x=1042) · iconos 28.33 (x=1084 y 1122.33) · CTA 194×45 (x=1164) */
+.fs-nav__actions { display: flex; align-items: center; align-self: stretch; flex-shrink: 0; }
+/* También sobre la línea base del logo (ISE-043): el grupo baja junto para que la base de "ES" coincida con la de
+   "isigenere"; íconos y botón conservan su posición respecto de "ES" (motion.css: 6px con el header achicado) */
+.fs-nav__actions { translate: 0 8.3px; }
+.fs-nav__lang { position: relative; }
+.fs-nav__lang > button {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: Arial, Helvetica, sans-serif; /* Figma: Arial Bold en este texto */
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.68px;
+  color: #706f6f;
+  cursor: pointer;
+}
+.fs-nav__lang span { width: 23px; text-align: center; } /* caja de Figma x 1042–1065 */
+.fs-nav__lang img { display: block; width: 7px; height: 4px; margin-left: 4px; transition: transform 0.15s; }
+/* Desplegable de idioma (ISE-042): mismo diseño que el submenú de Conocimiento — caja blanca, radio 10, 25px debajo
+   del texto, link 400 14/16 #706F6F con 15px a la izquierda; se abre con hover o foco y el chevron gira. */
+.fs-nav__lang-sub {
+  position: absolute;
+  z-index: 20;
+  top: calc(50% + 16.7px);
+  left: -15px; /* "EN" en la misma caja de 23 que "ES" (padding 15) */
+  box-sizing: border-box;
+  min-width: 70px;
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid #ccd1c9; /* ISE-045: sobre secciones blancas no se distinguía (mismo borde que el mobile) */
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  list-style: none;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.15s, visibility 0.15s;
+}
+.fs-nav__lang-sub::before { content: ''; position: absolute; right: 0; bottom: 100%; left: 0; height: 9px; } /* puente para el hover (sin tapar "ES") */
+.fs-nav__lang:hover .fs-nav__lang-sub,
+.fs-nav__lang:focus-within .fs-nav__lang-sub { visibility: visible; opacity: 1; }
+.fs-nav__lang:hover img,
+.fs-nav__lang:focus-within img { transform: rotate(180deg); }
+.fs-nav__lang-sub a {
+  display: block;
+  font-family: Arial, Helvetica, sans-serif; /* igual que "ES" (Arial Bold de Figma), no como el submenú de Conocimiento */
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.68px;
+  width: 23px;
+  text-align: center;
+  color: #706f6f;
+  text-decoration: none;
+}
+.fs-nav__lang-sub a:hover { color: #57a232; }
+.fs-nav__lang-sub li + li { margin-top: 8px; }
+.fs-nav__social { display: block; margin-left: 10px; line-height: 0; }
+.fs-nav__social img { display: block; width: 28.333px; height: 28.333px; }
+.fs-nav__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 194px;
+  height: 45px;
+  align-self: flex-start;
+  margin-top: 7px; /* Figma: y=66, no centrado con la fila (logo en y=59) */
+  margin-left: 13.333px;
+  padding: 0 8.5px; /* texto en caja de 175px: "OBTENER UN ESTUDIO / GRATIS" en 2 líneas */
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 14px;
+  letter-spacing: 0.26px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Hamburguesa y panel mobile: ocultos en escritorio */
+.fs-nav__burger { display: none; }
+.fs-mnav[hidden] { display: none; }
+
+/* ---------- Mobile — Figma Home · Mobile (390) 1131:29574: Top bar 1131:29575, Header 1131:29577; menú 1131:29959.
+   El header pasa a mobile por debajo de 1200 (el menú de escritorio no entra); la barra cambia por debajo de 750. */
+@media screen and (max-width: 1199px) {
+  /* Header: padding 14/20, logo 116×44.315 + hamburguesa 28 (alto 72) */
+  .fs-nav { justify-content: space-between; height: 72px; padding: 14px 20px; }
+  .fs-nav__menu, .fs-nav__actions { display: none; }
+  .fs-nav__logo img { width: 116px; height: 44.315px; }
+  .fs-nav__burger {
+    position: relative;
+    display: block;
+    flex: 0 0 28px;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+  }
+  .fs-nav__burger span { position: absolute; left: 2px; width: 24px; height: 2px; border-radius: 1px; background: #57a232; }
+  .fs-nav__burger span:nth-child(1) { top: 7px; }
+  .fs-nav__burger span:nth-child(2) { top: 13px; }
+  .fs-nav__burger span:nth-child(3) { top: 19px; }
+
+  /* Panel: pantalla completa blanca, replica barra + header (con X), línea #CCD1C9, navegación y pie */
+  .fs-mnav { position: fixed; z-index: 1000; inset: 0; overflow-y: auto; background: #fff; }
+  .fs-mnav-open, .fs-mnav-open body { overflow: hidden; }
+  .fs-mnav__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    height: 73px; /* 72 + línea de 1px */
+    border-bottom: 1px solid #ccd1c9;
+  }
+  .fs-mnav__logo img { display: block; width: 116px; height: 44.315px; }
+  .fs-mnav__close { width: 28px; height: 28px; padding: 0; border: 0; background: none; cursor: pointer; }
+  .fs-mnav__close img { display: block; width: 28px; height: 28px; }
+  /* Navegación: padding 8/20; ítems 16 arriba/abajo, borde inferior #CCD1C9; Montserrat 500 18/22, tracking -0.42 */
+  .fs-mnav__menu { padding: 8px 20px 0; }
+  .fs-mnav__menu ul { margin: 0; padding: 0; list-style: none; }
+  .fs-mnav__menu a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 0;
+    border-bottom: 1px solid #ccd1c9;
+    font-family: var(--wp--preset--font-family--montserrat);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 22px;
+    letter-spacing: -0.42px;
+    color: #706f6f;
+    text-decoration: none;
+  }
+  .fs-mnav__menu a img { display: block; width: 11.06px; height: 6.59px; margin-right: 0; }
+  /* Conocimiento desplegable (ISE-043, Figma mobile): fila = link + flecha (botón de 44); abierta: texto y flecha verdes,
+     flecha hacia arriba, sin la línea de la fila; Documentos y Noticias 400 16/22 gris, 16 a la izquierda, filas de 45,
+     y la línea debajo de Noticias */
+  .fs-mnav__acc { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #ccd1c9; }
+  .fs-mnav__menu .fs-mnav__acc a { flex: 1 1 auto; border-bottom: 0; }
+  .fs-mnav__toggle { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: -16px; padding: 0; border: 0; background: none; color: #706f6f; cursor: pointer; }
+  .fs-mnav__toggle svg { display: block; width: 11.06px; height: 6.59px; transition: transform .25s; }
+  .fs-mnav__has-sub.is-open .fs-mnav__acc { border-bottom-color: transparent; }
+  .fs-mnav__has-sub.is-open .fs-mnav__acc a,
+  .fs-mnav__has-sub.is-open .fs-mnav__toggle { color: #57a232; }
+  .fs-mnav__has-sub.is-open .fs-mnav__toggle svg { transform: rotate(180deg); }
+  .fs-mnav__menu .fs-mnav__sub { margin-top: -2px; padding: 0 0 11px; border-bottom: 1px solid #ccd1c9; }
+  .fs-mnav__menu .fs-mnav__sub a { padding: 11.5px 16px; border-bottom: 0; font-weight: 400; font-size: 16px; line-height: 22px; letter-spacing: 0; }
+  /* Pie: padding-top 28, gap 20; ES Bold 13/19 + flecha (gap 6); redes 34 (gap 10, padding-top 4); botón a todo el ancho */
+  .fs-mnav__pie { display: flex; flex-direction: column; gap: 20px; padding: 28px 20px 0; }
+  .fs-mnav__row { display: flex; align-items: center; justify-content: space-between; }
+  .fs-mnav__lang { display: inline-flex; align-items: center; gap: 6px; font-family: var(--wp--preset--font-family--montserrat); font-weight: 700; font-size: 13px; line-height: 19px; color: #706f6f; }
+  .fs-mnav__lang img { display: block; width: 7px; height: 4px; transition: transform .2s; }
+  /* Desplegable de idioma (ISE-044): botón sin estilo de botón; la caja con "EN" debajo, blanca con borde #CCD1C9
+     (el menú es blanco), radio 10, mismo texto que "ES"; la flecha gira al abrir */
+  .fs-mnav__idioma { position: relative; }
+  .fs-mnav__lang { padding: 0; border: 0; background: none; cursor: pointer; }
+  .fs-mnav__idioma.is-open .fs-mnav__lang img { transform: rotate(180deg); }
+  .fs-mnav__lang-sub { position: absolute; z-index: 2; top: calc(100% + 8px); left: -12px; min-width: 60px; margin: 0; padding: 8px 12px; border: 1px solid #ccd1c9; border-radius: 10px; background: #fff; list-style: none; }
+  .fs-mnav__lang-sub[hidden] { display: none; }
+  .fs-mnav__lang-sub a { display: block; font-family: var(--wp--preset--font-family--montserrat); font-weight: 700; font-size: 13px; line-height: 19px; color: #706f6f; text-decoration: none; }
+  .fs-mnav__lang-sub li + li { margin-top: 8px; }
+  .fs-mnav__redes { display: flex; gap: 10px; padding-top: 4px; }
+  .fs-mnav__redes a { display: block; line-height: 0; }
+  .fs-mnav__redes img { display: block; width: 34px; height: 34px; }
+  .fs-mnav__cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    height: 54px;
+    padding: 0 16px;
+    border: 1px solid #57a232;
+    border-radius: 100px;
+    background: #57a232;
+    font-family: var(--wp--preset--font-family--montserrat);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.28px;
+    text-transform: uppercase;
+    text-align: center;
+    color: #fff;
+    text-decoration: none;
+  }
+}
+
+/* Barra de contacto mobile: padding 10/20, texto 12/16 en 2 líneas (alto 52) */
+@media screen and (max-width: 749px) {
+  .fs-topbar { height: auto; padding: 10px 20px; }
+  .fs-topbar__text { margin: 0; font-size: min(12px, 3.15vw); line-height: 16px; } /* la 1.ª frase en una línea también en teléfonos de 360-380 (ISE-044) */
+  .fs-topbar__datos { display: block; white-space: nowrap; } /* teléfono y mail juntos en la 2.ª línea (ISE-044) */
+}
+
+/* Ítem de la página actual (inc/nav-actual.php): Bold verde, como en Figma (Aplicaciones, Proyectos, Tecnología) */
+.fs-nav__menu a[aria-current="page"],
+.fs-mnav__menu a[aria-current="page"] { font-weight: 700; color: #57a232; }

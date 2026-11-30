@@ -1,0 +1,1266 @@
+[
+ {
+  "frame": "1058:9409",
+  "titulo": "C.R Campo de Cartagena",
+  "potencia": "1,56 MW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "C.R Campo de Cartagena",
+   "Potencia": "1,56 MW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Cartagena, Murcia",
+   "País": "España",
+   "Año": "2026"
+  },
+  "cliente": "C.R Campo de Cartagena",
+  "ubicacion": "Cartagena, Murcia",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "La planta solar flotante genera el 85% de las necesidades energéticas para el bombeo",
+    "bloques": [
+     {
+      "p": "El proyecto, instalado en el embalse Cola, duplica la potencia de energía solar flotante de la Comunidad de Regantes Campo de Cartagena, al sumarse al proyecto existente."
+     },
+     {
+      "p": "La planta solar flotante, promovida por la Comunidad de Regantes del Campo de Cartagena contando con Isigenere, incorpora <strong>2.600 paneles fotovoltaicos de 600 Wp</strong> sobre tecnología flotante Isifloating, con una producción estimada de 2.161 MWh al año. Esto supone cubrir el <strong>85% del consumo del bombeo</strong> que alimenta a unas 5.000 hectáreas."
+     },
+     {
+      "p": "Este proyecto beneficia a más de 9.500 agricultores a través de un riego más eficiente de sus cultivos, según el Ayuntamiento de Cartagena, que cuantifica el ahorro energético en un 22%, aproximadamente 350.000 euros anuales."
+     }
+    ]
+   },
+   {
+    "etiqueta": "Ingeniería del sistema",
+    "titulo": "Una plataforma estructuralmente integrada",
+    "bloques": [
+     {
+      "p": "Isigenere asume en este proyecto el diseño estructural, la optimización eléctrica, las especificaciones de la plataforma de lanzamiento y la solución de anclaje y amarre, además de suministrar los componentes que integran el sistema flotante con tecnología Isifloating."
+     },
+     {
+      "p": "Lleva a cabo un desarrollo a medida que responde a las condiciones de la balsa, garantizando que cada elemento es específico y está validado como parte de una solución integrada."
+     },
+     {
+      "p": "Planteado como una plataforma estructuralmente integrada con tecnología Isifloating, el sistema flotante se compone de:"
+     },
+     {
+      "ul": [
+       "Flotadores primarios de HDPE que soportan los paneles solares.",
+       "Flotadores secundarios que conforman las pasarelas de acceso.",
+       "Conexiones de poliamida de alta resistencia.",
+       "Diseño e instalación de anclajes al exterior para asegurar la integridad de la lámina de impermeabilización de la balsa y el buen funcionamiento del sistema ante las condiciones de operación y las posibles fluctuaciones de nivel del cuerpo de agua por causas climatológicas."
+      ]
+     },
+     {
+      "p": "El tipo de anclaje aplicado es un perfil HEA, cimentado con hormigón HA25 con armaduras verticales y transversales, o hincado, y fijación a cartela."
+     },
+     {
+      "p": "En esta planta se integra un sistema híbrido de lastrado, utilizando grava o agua según los requerimientos específicos."
+     }
+    ]
+   },
+   {
+    "etiqueta": "Resultados",
+    "titulo": "Beneficios para C.R. Campo de Cartagena",
+    "bloques": [
+     {
+      "checks": [
+       "85% de la energía necesaria para el bombeo atendida con energía solar flotante, cubriendo 5.000 ha.",
+       "350.000 € de ahorro anual estimado (22%), gracias a la generación de energía limpia y renovable.",
+       "Conserva el agua, clave en su actividad, al evitar su evaporación cubriendo parcialmente la balsa de riego.",
+       "Mayor disponibilidad de suelo productivo al instalarse sobre el agua.",
+       "Moderniza y tecnifica la agricultura del Campo de Cartagena.",
+       "Reduce hasta 600 t al año sus emisiones de CO₂."
+      ]
+     }
+    ]
+   }
+  ],
+  "coordenadas": "37.811718, -0.924128"
+ },
+ {
+  "frame": "1058:10619",
+  "titulo": "EDF - Cheylas",
+  "potencia": "42,9 MW",
+  "sector": "Hidroeléctrica",
+  "ficha": {
+   "Cliente": "EDF",
+   "Potencia": "42,9 MW",
+   "Cuerpo de agua": "Embalse",
+   "Uso de energía": "Conectada a red",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Commune Cheylas-Flumet",
+   "País": "Francia",
+   "Año": "2026"
+  },
+  "cliente": "EDF",
+  "ubicacion": "Commune Cheylas-Flumet",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Central de Transferencia de Energía por Bombeo en Francia",
+    "bloques": [
+     {
+      "p": "Presa hidroeléctrica (Central de Transferencia de Energía por Bombeo) con variación del nivel del agua. Diseño de las islas fotovoltaicas flotantes dentro de un sistema especial de anclaje construido con estructuras de vigas."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "45.383734, 5.987833"
+ },
+ {
+  "frame": "1058:11793",
+  "titulo": "White Pine - Pleasanton",
+  "potencia": "11,9 MW",
+  "sector": "Industrial",
+  "ficha": {
+   "Cliente": "White Pine",
+   "Potencia": "11,9 MW",
+   "Cuerpo de agua": "Cantera",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Pleasanton, CA",
+   "País": "EEUU",
+   "Año": "2026"
+  },
+  "cliente": "White Pine",
+  "ubicacion": "Pleasanton, CA",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "La mayor instalación solar flotante desplegada en América",
+    "bloques": [
+     {
+      "p": "Proyecto solar flotante a gran escala, diseñado a medida para su integración sobre <strong>dos balsas de cantera inactivas de 20 acres</strong>, transformándolas en una fuente de energía limpia y fiable."
+     },
+     {
+      "p": "Este proyecto se ha construido con tecnología Isifloating en dos fases, una para cada balsa de cantera, comenzando por la de mayor tamaño."
+     }
+    ]
+   },
+   {
+    "etiqueta": "Ingeniería del sistema",
+    "titulo": "Un sistema de anclaje híbrido a medida",
+    "bloques": [
+     {
+      "p": "Isigenere desarrolla una solución integrada del diseño de la estructura flotante, el sistema de anclaje y amarre, la optimización eléctrica y la plataforma de lanzamiento, adaptada a las condiciones específicas de cada balsa."
+     },
+     {
+      "p": "Las balsas presentan geometrías irregulares, taludes variables y elementos flotantes preexistentes, lo que hace inviable un anclaje estándar. Para garantizar la estabilidad, Isigenere desarrolla un sistema híbrido que combina:"
+     },
+     {
+      "ul": [
+       "Seaflex elastic mooring lines.",
+       "Concrete counterweights.",
+       "Platipus anchors.",
+       "Helical anchors."
+      ]
+     },
+     {
+      "p": "La complejidad del entorno requirió una coordinación estrecha entre Isigenere, White Pine Renewables y el instalador, Collins Electric, para lograr una solución estable y plenamente integrada."
+     }
+    ]
+   },
+   {
+    "etiqueta": "Resultados",
+    "titulo": "Beneficios para White Pine",
+    "bloques": [
+     {
+      "checks": [
+       "~18,8 GWh/año de energía renovable donde se consume.",
+       "Resiliencia energética por suministro propio y estable.",
+       "~75 millones de litros de agua ahorrados al año.",
+       "Transformación de recursos inactivos.",
+       "Logro de objetivos de sostenibilidad."
+      ]
+     }
+    ]
+   }
+  ],
+  "coordenadas": "37.683811, -121.820731"
+ },
+ {
+  "frame": "1058:13022",
+  "titulo": "EDIA - Beja",
+  "potencia": "24,0 MW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "EDIA",
+   "Potencia": "24,0 MW",
+   "Cuerpo de agua": "Embalse",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Beja",
+   "País": "Portugal",
+   "Año": "2025"
+  },
+  "cliente": "EDIA",
+  "ubicacion": "Beja",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Grandes plantas de autoconsumo para riego en Portugal",
+    "bloques": [
+     {
+      "p": "Plantas solares flotantes de autoconsumo instaladas en grandes presas en Portugal. Suministra energía en las estaciones de bombeo San Pedro, San Matías y Amoreira."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "38.096977, -7.560219"
+ },
+ {
+  "frame": "1058:14198",
+  "titulo": "QAIR - Mahé",
+  "potencia": "5,8 MWp",
+  "sector": "Otros usos",
+  "ficha": {
+   "Cliente": "QAIR",
+   "Potencia": "5,8 MWp",
+   "Cuerpo de agua": "NearShore",
+   "Uso de energía": "Conectada a red",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Mahé",
+   "País": "Seychelles",
+   "Año": "2025"
+  },
+  "cliente": "QAIR",
+  "ubicacion": "Mahé",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Central Solar Flotante en Seychelles",
+    "bloques": [
+     {
+      "p": "Conectado a la red. Instalación de FPV en Sea Lagoon. Diseño de las islas fotovoltaicas flotantes dentro de un sistema especial de anclaje y amarre. La primera planta solar flotante en las islas."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "-4.653747, 55.480343"
+ },
+ {
+  "frame": "1058:15375",
+  "titulo": "Perpignan",
+  "potencia": "500 kW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "Perpignan",
+   "Potencia": "500 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Perpignan",
+   "País": "Francia",
+   "Año": "2024"
+  },
+  "cliente": "Perpignan",
+  "ubicacion": "Perpignan",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Agricultura: Estanque de riego - Autoconsumo",
+    "bloques": [
+     {
+      "p": "Sistema de riego. Sistema de generador fotovoltaico aislado para estación de bombeo de suministro de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "42.568786, 2.952722"
+ },
+ {
+  "frame": "1058:16549",
+  "titulo": "Herdade dos Mourinhos - Ladoeiro",
+  "potencia": "450 kW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "Herdade dos Mourinhos",
+   "Potencia": "450 kW",
+   "Cuerpo de agua": "Lago",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Ladoeiro",
+   "País": "Portugal",
+   "Año": "2023"
+  },
+  "cliente": "Herdade dos Mourinhos",
+  "ubicacion": "Ladoeiro",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Agricultura - Bombeo solar directo",
+    "bloques": [
+     {
+      "p": "Sistema de riego por goteo para el riego de cultivo intensivo de almendros. Sistema de generador fotovoltaico aislado para estación de bombeo de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "39.845418, -7.280545"
+ },
+ {
+  "frame": "1058:17725",
+  "titulo": "C.R. del Zújar - Villagonzalo",
+  "potencia": "2,0 MW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "C.R. del Zújar",
+   "Potencia": "2,0 MW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Villagonzalo, Badajoz",
+   "País": "España",
+   "Año": "2023"
+  },
+  "cliente": "C.R. del Zújar",
+  "ubicacion": "Villagonzalo, Badajoz",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Embalse – Bombeo solar directo",
+    "bloques": [
+     {
+      "p": "Sistema de riego. Sistema de generador fotovoltaico aislado para estación de bombeo de suministro de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "38.836106, -6.189911"
+ },
+ {
+  "frame": "1058:18896",
+  "titulo": "Don Simón’s Juice Factory",
+  "potencia": "540 kW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "Don Simón’s Juice Factory",
+   "Potencia": "540 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Villanueva de los Castillejos",
+   "País": "España",
+   "Año": "2023"
+  },
+  "cliente": "Don Simón’s Juice Factory",
+  "ubicacion": "Villanueva de los Castillejos",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Sistema de riego",
+    "bloques": [
+     {
+      "p": "Sistema de generador fotovoltaico aislado para estación de bombeo de suministro de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "37.458497, -7.277303"
+ },
+ {
+  "frame": "1058:20067",
+  "titulo": "Exportcambrit - Guayaquil",
+  "potencia": "300 kW",
+  "sector": "Acuicultura",
+  "ficha": {
+   "Cliente": "Exportcambrit",
+   "Potencia": "300 kW",
+   "Cuerpo de agua": "Acuicultura",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Guayaquil",
+   "País": "Ecuador",
+   "Año": "2023"
+  },
+  "cliente": "Exportcambrit",
+  "ubicacion": "Guayaquil",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Pesca interior de camarón",
+    "bloques": [
+     {
+      "p": "Pesca de gambas en el interior. Sistema de generador fotovoltaico para el sistema de bombeo."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "-2.523951, -79.632603"
+ },
+ {
+  "frame": "1058:21242",
+  "titulo": "EDP - Alqueva",
+  "potencia": "5,0 MW",
+  "sector": "Hidroeléctrica",
+  "ficha": {
+   "Cliente": "EDP",
+   "Potencia": "5,0 MW",
+   "Cuerpo de agua": "Embalse",
+   "Uso de energía": "Conectada a red",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Alqueva",
+   "País": "Portugal",
+   "Año": "2022"
+  },
+  "cliente": "EDP",
+  "ubicacion": "Alqueva",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "La mayor planta flotante en hibridación con una hidroeléctrica en Europa",
+    "bloques": [
+     {
+      "p": "El proyecto destaca por la innovadora tecnología solar flotante aplicada e integrada con la central hidroeléctrica de la presa de Alqueva y su sistema de almacenaje energético."
+     },
+     {
+      "p": "El reto planteado por EDP queda resuelto gracias a la capacidad de innovación de Isigenere aplicada a su tecnología Isifloating, desarrollando un material que logra un sistema flotante más ligero y eficiente."
+     },
+     {
+      "p": "La nueva fórmula combina <strong>plástico reciclado con compuestos de corcho</strong> para la producción de los flotadores. Desarrollada por Isigenere en colaboración con <strong>Corticeira Amorim</strong>, contribuye a:"
+     },
+     {
+      "ul": [
+       "Reducir el peso de la plataforma en un 15%.",
+       "Disminuir la huella de CO₂ del proyecto en un ~30%."
+      ]
+     },
+     {
+      "p": "Este avance, considerado un hito en la expansión de la energía renovable y del proceso de descarbonización, consolida a Isigenere como el socio tecnológico idóneo para proyectos solares flotantes con soluciones a medida, vanguardistas, sostenibles y eficientes en rendimiento."
+     }
+    ]
+   },
+   {
+    "etiqueta": "Ingeniería del sistema",
+    "titulo": "Integración con la hidroeléctrica y el almacenamiento",
+    "bloques": [
+     {
+      "p": "Isigenere desarrolla una solución innovadora con el diseño de la estructura flotante, perfectamente integrada en la operativa de la hidroeléctrica del embalse de Alqueva y su sistema de almacenamiento."
+     },
+     {
+      "p": "La tecnología Isifloating aplicada en el parque solar flotante de Alqueva, diseñada para proporcionar una operación segura y estable, ha probado sus excelentes resultados en condiciones reales durante el primer trimestre, que combinó fenómenos meteorológicos adversos extremos y operación de desembalse simultánea."
+     },
+     {
+      "p": "Principales métricas de la planta solar flotante de Alqueva:"
+     },
+     {
+      "ul": [
+       "~12.000 paneles fotovoltaicos.",
+       "4 hectáreas de superficie.",
+       "0,016% de la superficie del embalse de Alqueva ocupada.",
+       "5 MW de potencia instalada.",
+       "~7,5 GWh/año de producción energética.",
+       "30% de la demanda energética de la zona de Portel y Moura abastecida."
+      ]
+     },
+     {
+      "p": "Este proyecto abastece de energía limpia a miles de hogares y es referente europeo de innovación en energía flotante."
+     }
+    ]
+   },
+   {
+    "etiqueta": "Resultados",
+    "titulo": "Beneficios para EDP",
+    "bloques": [
+     {
+      "checks": [
+       "~7,5 GWh/año de producción de energía limpia y renovable, consumida a nivel local.",
+       "Resiliencia energética al integrar la operación hidroeléctrica, solar y de almacenaje.",
+       "Optimiza recursos inactivos sin pérdida de coste de oportunidad, al transformar la superficie hídrica del embalse en un espacio capaz de albergar una planta solar.",
+       "Libera suelo productivo al instalarse sobre el agua.",
+       "Maximiza el rendimiento de los paneles solares gracias al efecto refrigerante del agua.",
+       "Logra sus objetivos de sostenibilidad."
+      ]
+     }
+    ]
+   }
+  ],
+  "coordenadas": "38.200187, -7.495985"
+ },
+ {
+  "frame": "1058:22457",
+  "titulo": "BillyBird Park Drakenrijk - Limburg",
+  "potencia": "7,0 MW",
+  "sector": "Otros usos",
+  "ficha": {
+   "Cliente": "BillyBird Park Drakenrijk",
+   "Potencia": "7,0 MW",
+   "Cuerpo de agua": "Lago",
+   "Uso de energía": "Conectada a red",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Limburg",
+   "País": "Holanda",
+   "Año": "2022"
+  },
+  "cliente": "BillyBird Park Drakenrijk",
+  "ubicacion": "Limburg",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Cobertura parcial de lago recreativo en Países Bajos",
+    "bloques": [
+     {
+      "p": "Lago recreativo. Conexión a la red. Generación esperada de 6,4 GWh equivalente al consumo de 2.200 hogares."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "51.269667, 6.081688"
+ },
+ {
+  "frame": "1058:23631",
+  "titulo": "Urra Utility - Montería",
+  "potencia": "1,4 MW",
+  "sector": "Hidroeléctrica",
+  "ficha": {
+   "Cliente": "Urra Utility",
+   "Potencia": "1,4 MW",
+   "Cuerpo de agua": "Embalse",
+   "Uso de energía": "Conectada a red",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Urra, Montería",
+   "País": "Colombia",
+   "Año": "2022"
+  },
+  "cliente": "Urra Utility",
+  "ubicacion": "Urra, Montería",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Planta solar flotante en operación híbrida con hidroeléctrica",
+    "bloques": [
+     {
+      "p": "Presa hidroeléctrica con variación del nivel del agua. Sistema de generador fotovoltaico para conexión a la infraestructura hidroeléctrica. Sistema de amarre elástico Seaflex utilizado."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "8.007465, -76.204514"
+ },
+ {
+  "frame": "1058:24805",
+  "titulo": "Dehesa de Yeguas",
+  "potencia": "1,6 MW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "Dehesa de Yeguas",
+   "Potencia": "1,6 MW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Huelva",
+   "País": "España",
+   "Año": "2022"
+  },
+  "cliente": "Dehesa de Yeguas",
+  "ubicacion": "Huelva",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Agricultura - Bombeo solar directo",
+    "bloques": [
+     {
+      "p": "Sistema de riego. Sistema de generador fotovoltaico aislado para estación de bombeo de suministro de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "37.297411, -7.124481"
+ },
+ {
+  "frame": "1058:25976",
+  "titulo": "C.R. Surandevalo - Huelva",
+  "potencia": "1,1 MW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "C.R. Surandevalo",
+   "Potencia": "1,1 MW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Huelva",
+   "País": "España",
+   "Año": "2022"
+  },
+  "cliente": "C.R. Surandevalo",
+  "ubicacion": "Huelva",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Agricultura: Estanque de riego - Autoconsumo",
+    "bloques": [
+     {
+      "p": "Sistema de riego. Sistema de generador fotovoltaico aislado para estación de bombeo de suministro de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "37.391819, -7.134257"
+ },
+ {
+  "frame": "1058:27147",
+  "titulo": "C.R. Aguilas - Murcia",
+  "potencia": "786 kW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "C.R. Aguilas",
+   "Potencia": "786 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Murcia",
+   "País": "España",
+   "Año": "2022"
+  },
+  "cliente": "C.R. Aguilas",
+  "ubicacion": "Murcia",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Agricultura: Estanque de riego - Autoconsumo",
+    "bloques": [
+     {
+      "p": "Sistema de riego. Sistema de generador fotovoltaico aislado para estación de bombeo de suministro de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "37.418036, -1.591085"
+ },
+ {
+  "frame": "1058:28318",
+  "titulo": "Barrax - Albacete",
+  "potencia": "628 kW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "Barrax",
+   "Potencia": "628 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Albacete",
+   "País": "España",
+   "Año": "2022"
+  },
+  "cliente": "Barrax",
+  "ubicacion": "Albacete",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Agricultura: Estanque de riego - Autoconsumo",
+    "bloques": [
+     {
+      "p": "Sistema de riego. Sistema de generador fotovoltaico aislado para estación de bombeo de suministro de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "38.991684, -2.177262"
+ },
+ {
+  "frame": "1058:29489",
+  "titulo": "Atens - Tarragona",
+  "potencia": "106 kW",
+  "sector": "Industrial",
+  "ficha": {
+   "Cliente": "Atens",
+   "Potencia": "106 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Riera de Gaià, Tarragona",
+   "País": "España",
+   "Año": "2022"
+  },
+  "cliente": "Atens",
+  "ubicacion": "Riera de Gaià, Tarragona",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Industrial - Autoconsumo",
+    "bloques": [
+     {
+      "p": "Balsa de aprovechamiento de pluviales. Autoconsumo eléctrico destinado a la producción de microorganismos para la agricultura (Micorrizas y Trichodermas)."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "41.164160, 1.374470"
+ },
+ {
+  "frame": "1058:30660",
+  "titulo": "C.R. Lliria",
+  "potencia": "870 kW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "C.R. Lliria",
+   "Potencia": "870 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Lliria",
+   "País": "España",
+   "Año": "2021"
+  },
+  "cliente": "C.R. Lliria",
+  "ubicacion": "Lliria",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Agricultura - Bombeo solar directo",
+    "bloques": [
+     {
+      "p": "Sistema de riego con vida acuática. Sistema solar aislado de generador fotovoltaico para estación de bombeo de suministro de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "39.718297, -0.666664"
+ },
+ {
+  "frame": "1058:31831",
+  "titulo": "Flower Farm - Naivasha",
+  "potencia": "69 kW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "Flower Farm",
+   "Potencia": "69 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Naivasha",
+   "País": "Kenia",
+   "Año": "2021"
+  },
+  "cliente": "Flower Farm",
+  "ubicacion": "Naivasha",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Agricultura - Bombeo solar directo",
+    "bloques": [
+     {
+      "p": "Sistema de riego con vida acuática. Sistema aislado de generador fotovoltaico para estación de bombeo de suministro de agua de una granja de flores."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "-0.657538, 36.472718"
+ },
+ {
+  "frame": "1058:33014",
+  "titulo": "C.R. Mérida",
+  "potencia": "2,5 MW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "C.R. Mérida",
+   "Potencia": "2,5 MW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Mérida",
+   "País": "España",
+   "Año": "2020"
+  },
+  "cliente": "C.R. Mérida",
+  "ubicacion": "Mérida",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Planta solar flotante para bombeo de agua de riego",
+    "bloques": [
+     {
+      "p": "Sistema de riego con vida acuática. Sistema solar aislado de generador fotovoltaico para estación de bombeo de suministro de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "38.873516, -6.453302"
+ },
+ {
+  "frame": "1058:34185",
+  "titulo": "C.R. Guadiana",
+  "potencia": "1,7 MW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "C.R. Guadiana",
+   "Potencia": "1,7 MW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Guadiana del Caudillo",
+   "País": "España",
+   "Año": "2020"
+  },
+  "cliente": "C.R. Guadiana",
+  "ubicacion": "Guadiana del Caudillo",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Agricultura - Bombeo solar directo",
+    "bloques": [
+     {
+      "p": "Sistema de riego con vida acuática. Sistema solar aislado de generador fotovoltaico para estación de bombeo de suministro de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "38.935604, -6.675397"
+ },
+ {
+  "frame": "1058:35356",
+  "titulo": "Heidelberger - Dettelbach",
+  "potencia": "739 kW",
+  "sector": "Industrial",
+  "ficha": {
+   "Cliente": "Heidelberger - Dettelbach",
+   "Potencia": "739 kW",
+   "Cuerpo de agua": "Cantera",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Dettelbach",
+   "País": "Alemania",
+   "Año": "2020"
+  },
+  "cliente": "Heidelberger - Dettelbach",
+  "ubicacion": "Dettelbach",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Generación de energía conectada a red en cantera activa",
+    "bloques": [
+     {
+      "p": "Cantera activa de extracción de arena. Sistema de generador fotovoltaico. Sistema de amarre elástico Seaflex utilizado."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "49.800268, 10.182895"
+ },
+ {
+  "frame": "1058:36530",
+  "titulo": "Acciona - Sierra Brava",
+  "potencia": "446 kW",
+  "sector": "Hidroeléctrica",
+  "ficha": {
+   "Cliente": "Sierra Brava - Acciona",
+   "Potencia": "446 kW",
+   "Cuerpo de agua": "Embalse",
+   "Uso de energía": "Conectada a red",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Sierra Brava",
+   "País": "España",
+   "Año": "2020"
+  },
+  "cliente": "Sierra Brava - Acciona",
+  "ubicacion": "Sierra Brava",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Presa hidroeléctrica - Conectada a la red",
+    "bloques": [
+     {
+      "p": "Presa con variación significativa del nivel del agua. Sistema de generador fotovoltaico para conexión a la red. Sistema de amarre elástico Seaflex utilizado."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "39.191974, -5.666292"
+ },
+ {
+  "frame": "1058:37701",
+  "titulo": "Rilland",
+  "potencia": "338 kW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "Rilland",
+   "Potencia": "338 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Conectada a red",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Rilland",
+   "País": "Holanda",
+   "Año": "2020"
+  },
+  "cliente": "Rilland",
+  "ubicacion": "Rilland",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Sistema híbrido solar flotante y solar en tejados",
+    "bloques": [
+     {
+      "p": "Uso de solares en tejados y flotantes para atender las necesidades de los clientes finales en Limagrain Nederland. 75% de cobertura superficial para reducir la evaporación del agua en riego y depósitos contra incendios."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "51.401537, 4.134638"
+ },
+ {
+  "frame": "1058:38875",
+  "titulo": "Hefer Magae",
+  "potencia": "234 kW",
+  "sector": "Gestión del agua",
+  "ficha": {
+   "Cliente": "Hefer Magae",
+   "Potencia": "234 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Conectada a red",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Hefer Magae",
+   "País": "Israel",
+   "Año": "2020"
+  },
+  "cliente": "Hefer Magae",
+  "ubicacion": "Hefer Magae",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Gestión del agua - Conectada a la red",
+    "bloques": [
+     {
+      "p": "Primera instalación remota debido a las restricciones por el COVID. Sistema de generador fotovoltaico para conexión a la red. Variaciones significativas en el nivel del agua diarias."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "32.370728, 34.963231"
+ },
+ {
+  "frame": "1058:40051",
+  "titulo": "Large Winery - San Felipe",
+  "potencia": "230 kW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "Large Winery",
+   "Potencia": "230 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "San Felipe",
+   "País": "Chile",
+   "Año": "2019"
+  },
+  "cliente": "Large Winery",
+  "ubicacion": "San Felipe",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Bodega - Autoconsumo de bombeo (PPA)",
+    "bloques": [
+     {
+      "p": "Evaporación significativa del nivel del agua cada año. Sistema de generador fotovoltaico para estación de bombeo de suministro de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "-32.716612, -70.618299"
+ },
+ {
+  "frame": "1058:41226",
+  "titulo": "Concha y Toro - Leyda",
+  "potencia": "115 kW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "Concha y Toro",
+   "Potencia": "115 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Leyda",
+   "País": "Chile",
+   "Año": "2019"
+  },
+  "cliente": "Concha y Toro",
+  "ubicacion": "Leyda",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Autoconsumo de extracción (PPA)",
+    "bloques": [
+     {
+      "p": "Sistema de generador fotovoltaico para estación de bombeo de suministro de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "-33.570464, -71.372093"
+ },
+ {
+  "frame": "1058:42401",
+  "titulo": "C.R. Lorca - Huerto Chico",
+  "potencia": "400 kW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "C.R. Lorca",
+   "Potencia": "400 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "La Hoya, Murcia",
+   "País": "España",
+   "Año": "2016"
+  },
+  "cliente": "C.R. Lorca",
+  "ubicacion": "La Hoya, Murcia",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Agricultura - Bombeo solar directo",
+    "bloques": [
+     {
+      "p": "Modernización del sistema de riego. Gran cobertura para reducir la evaporación del agua. Sistema aislado de generador fotovoltaico para estación de bombeo de abastecimiento de agua."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "37.718055, -1.576844"
+ },
+ {
+  "frame": "1058:43572",
+  "titulo": "C.R. Virgen de la Paz - Agost",
+  "potencia": "320 kW",
+  "sector": "Riego",
+  "ficha": {
+   "Cliente": "C.R. Virgen de la Paz",
+   "Potencia": "320 kW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Conectada a red",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Agost, Alicante",
+   "País": "España",
+   "Año": "2009"
+  },
+  "cliente": "C.R. Virgen de la Paz",
+  "ubicacion": "Agost, Alicante",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Planta solar flotante más antigua - Conectada a la red",
+    "bloques": [
+     {
+      "p": "La planta solar flotante más antigua instalada en 2009. Producción de energía a la venta Versión Isifloating 1.0 utilizada."
+     }
+    ]
+   }
+  ],
+  "coordenadas": "38.420042, -0.641295"
+ },
+ {
+  "frame": "1058:44743",
+  "titulo": "Canal de Isabel II - Torrelaguna",
+  "potencia": "1,7 MW",
+  "sector": "Gestión del agua",
+  "ficha": {
+   "Cliente": "Canal de Isabel II",
+   "Potencia": "1,7 MW",
+   "Cuerpo de agua": "Balsa de riego",
+   "Uso de energía": "Autoconsumo",
+   "Tecnología flotante": "Isifloating",
+   "Ubicación": "Torrelaguna",
+   "País": "España",
+   "Año": "2023"
+  },
+  "cliente": "Canal de Isabel II",
+  "ubicacion": "Torrelaguna",
+  "tecnologia": "Isifloating",
+  "fotos": 6,
+  "mapa": true,
+  "contacto": "¿Quieres desarrollar un proyecto similar?\nTe ayudamos.",
+  "secciones": [
+   {
+    "etiqueta": "Sobre el proyecto",
+    "titulo": "Un referente español en innovación energética flotante",
+    "bloques": [
+     {
+      "p": "Proyecto solar flotante híbrido en operación con hidroeléctrica sobre una balsa de agua potable, planteado por el Canal de Isabel II como piloto para implementarlo de forma global en sus embalses."
+     },
+     {
+      "p": "Este proyecto, <strong>desarrollado por Isigenere y construido con tecnología Isifloating</strong> sobre un depósito de agua potable de 12.000 m², es un referente español de innovación en energía flotante."
+     },
+     {
+      "p": "La Central de Torrelaguna es una infraestructura histórica de más de un siglo, destinada a generar energía hidroeléctrica aprovechando el desnivel del canal transversal. La instalación original está en desuso, pero sigue produciendo energía limpia mediante tecnología renovada."
+     },
+     {
+      "p": "Forma parte del Plan Solar del Canal de Isabel II, con el objetivo de generar energía limpia y renovable para cubrir el consumo total de la entidad, reducir el consumo eléctrico de red y minimizar las emisiones de CO₂."
+     },
+     {
+      "p": "Esta instalación piloto permite analizar el rendimiento, la durabilidad y el comportamiento de la tecnología flotante para su posterior implementación en embalses de mayor tamaño."
+     }
+    ]
+   },
+   {
+    "etiqueta": "Ingeniería del sistema",
+    "titulo": "Sistema híbrido: solar + hidroeléctrica",
+    "bloques": [
+     {
+      "p": "Isigenere ha diseñado y suministrado el sistema flotante con tecnología Isifloating, albergando <strong>3.770 paneles solares</strong> instalados sobre 12.000 m², integrados con la generación hidroeléctrica ya existente. El resultado es un <strong>sistema híbrido renovable (hidro + solar)</strong> que utiliza la lámina de agua para generar energía limpia, liberando suelo productivo."
+     },
+     {
+      "p": "La plataforma se basa en una estructura de flotadores Isifloating anclados a los muros del depósito, con un diseño optimizado para adaptarse a los cambios del entorno, permitiendo un movimiento controlado."
+     },
+     {
+      "p": "Los anclajes y amarres han sido seleccionados y probados para facilitar su operatividad y garantizar:"
+     },
+     {
+      "ul": [
+       "Su resistencia ante el viento y los cambios en el nivel del agua.",
+       "El mantenimiento del sistema sin afectar al entorno acuático."
+      ]
+     },
+     {
+      "p": "La plataforma solar flotante se construyó sobre el vaso del depósito vacío, donde se extendieron los flotadores Isifloating, que soportan tanto la exposición solar como el contacto continuo con el agua. Una vez ensamblados, se instalaron sobre ellos los paneles solares y el sistema de anclaje, asegurando su estabilidad ante condiciones ambientales y climáticas adversas."
+     },
+     {
+      "p": "La instalación ha supuesto una inversión de 2,1 millones de euros, financiados con fondos de la Unión Europea a través del programa REACT-EU en el marco del Plan Solar del Canal de Isabel II."
+     },
+     {
+      "p": "Esta entidad pública busca impulsar la generación de energía renovable dentro de sus propias infraestructuras, alineándose con sus objetivos de sostenibilidad y eficiencia energética."
+     }
+    ]
+   },
+   {
+    "etiqueta": "Resultados",
+    "titulo": "Beneficios para Canal de Isabel II",
+    "bloques": [
+     {
+      "checks": [
+       "Produce energía para atender ~1.400 hogares/año: ahorro energético y menor dependencia de la red convencional.",
+       "Optimiza sus recursos sin pérdida de coste de oportunidad.",
+       "+15% de eficiencia de los paneles por el efecto refrigerante del agua, respecto a sistemas sobre suelo.",
+       "Conserva el agua al evitar su evaporación y la proliferación de algas por la cobertura parcial de la superficie.",
+       "Reduce las emisiones de CO₂.",
+       "Impulsa el uso de energía renovable y limpia.",
+       "Evalúa la viabilidad técnica y operativa para futuras instalaciones a gran escala."
+      ]
+     }
+    ]
+   }
+  ],
+  "coordenadas": "40.821211, -3.565169"
+ }
+]

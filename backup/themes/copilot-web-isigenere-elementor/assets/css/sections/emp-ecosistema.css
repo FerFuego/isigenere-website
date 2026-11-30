@@ -1,0 +1,190 @@
+/* Compañía — Ecosistema. Figma Empresa 1131:33994, franjas 03 + 04 (y 1191–2386): encabezado 1131:34216 (y=1291),
+   triángulo 1131:34646 (1253×433 en x=94, y=1501), roles 1131:34680 (y=1990). Después de los roles, 56 hasta el
+   cierre (emp-modelo). */
+
+.fs-emp-ecosistema { padding: 100px 0 56px; }
+
+/* Título 1131:34219: caja 720, 2 líneas; 38/46 (estilo 40/48 con todo el texto pisado a 38), tracking -0.8, centrado;
+   "Un ecosistema que alinea intereses" 700 #57A232 */
+.fs-emp-ecosistema__title {
+  max-width: 720px;
+  margin: 0 auto;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 46px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-emp-ecosistema__title strong { font-weight: 700; color: #57a232; }
+
+/* Intro 1131:34220: 600 de ancho, 400 18/27 centrado, 24 debajo del título */
+.fs-emp-ecosistema__intro {
+  max-width: 600px;
+  margin: 24px auto 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 27px;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Triángulo 1131:34646 (40 debajo de la intro): escenario 1253×433 con las 4 partes (vectores con radio 14, exportados
+   a SVG y ubicados en su absoluteRenderBounds) y las 4 etiquetas (ícono 34 + gap 6 + texto 700 16/20). */
+.fs-emp-ecosistema__tri { margin-top: 40px; }
+.fs-emp-ecosistema__stage {
+  position: relative;
+  width: 1253px;
+  height: 433px;
+  margin: 0 auto;
+  /* la primera capa es la de arriba: "Cliente final" (verde) tapa las puntas de las otras tres */
+  background:
+    url('../../icons/empresa/tri-cliente.svg') 519.85px 222.2px / 214px 189px no-repeat,
+    url('../../icons/empresa/tri-banca.svg') 644.35px 240.39px / 215px 190px no-repeat,
+    url('../../icons/empresa/tri-epc.svg') 394.35px 240.39px / 215px 190px no-repeat,
+    url('../../icons/empresa/tri-isigenere.svg') 519.35px 22.88px / 215px 190px no-repeat;
+}
+.fs-emp-ecosistema__tag {
+  position: absolute;
+  width: 140px;
+  margin: 0;
+  padding-top: 40px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: #57a232;
+}
+.fs-emp-ecosistema__tag::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 53px;
+  width: 34px;
+  height: 34px;
+  background: center / 34px 34px no-repeat;
+}
+.fs-emp-ecosistema__tag--isigenere { top: 128.84px; left: 556.5px; }
+.fs-emp-ecosistema__tag--isigenere::before { background-image: url('../../icons/empresa/tri-ico-solar.svg'); }
+.fs-emp-ecosistema__tag--epc { top: 317.84px; left: 416.5px; width: 170px; font-size: 14.5px; line-height: 17px; }
+.fs-emp-ecosistema__tag--epc::before { left: 68px; background-image: url('../../icons/empresa/tri-ico-bolt.svg'); }
+.fs-emp-ecosistema__tag--banca { top: 317.84px; left: 666.5px; width: 170px; font-size: 14.5px; line-height: 17px; }
+.fs-emp-ecosistema__tag--banca::before { left: 68px; background-image: url('../../icons/empresa/tri-ico-bank.svg'); }
+.fs-emp-ecosistema__tag--cliente { top: 248.18px; left: 556.5px; color: #fff; }
+.fs-emp-ecosistema__tag--cliente::before { background-image: url('../../icons/empresa/tri-ico-user.svg'); }
+
+/* Roles 1131:34680 (56 debajo del triángulo): 3 tarjetas 401.67×340 con gap 24, blancas, radio 20, sombra
+   0 8 24 negro 6% (en Figma el frame la recorta; acá se ve entera: ISE-042). Padding 28; la del medio con
+   borde 1 #57A232 (incluido en el layout: el contenido arranca a 29). */
+.fs-emp-ecosistema__roles {
+  display: flex;
+  gap: 24px;
+  width: 1253px;
+  max-width: 100%;
+  height: 340px;
+  margin: 56px auto 0;
+}
+.fs-emp-ecosistema__rol {
+  flex: 0 0 calc((100% - 48px) / 3);
+  box-sizing: border-box;
+  padding: 28px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+.fs-emp-ecosistema__rol--isigenere { border: 1px solid #57a232; }
+
+/* Cabecera: círculo 44 (borde 1 #57A232, ícono 24) + gap 14 + título 700 18/22 #57A232 centrado en vertical */
+.fs-emp-ecosistema__rol-title {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 0;
+  padding-left: 58px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  color: #57a232;
+}
+.fs-emp-ecosistema__rol-title::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #57a232;
+  border-radius: 50%;
+  background: center / 24px 24px no-repeat;
+}
+.fs-emp-ecosistema__rol--epc .fs-emp-ecosistema__rol-title::before { background-image: url('../../icons/empresa/rol-bolt.svg'); }
+.fs-emp-ecosistema__rol--isigenere .fs-emp-ecosistema__rol-title::before { background-image: url('../../icons/empresa/rol-solar.svg'); }
+.fs-emp-ecosistema__rol--banca .fs-emp-ecosistema__rol-title::before { background-image: url('../../icons/empresa/rol-bank.svg'); background-size: 18px 15.4px; }
+
+/* Texto (Banca 1131:34745) y puntos: 400 14/20 #706F6F, 18 debajo de la cabecera; viñeta 6 #57A232 en una caja
+   de 6×20 (y=7) + gap 10; puntos separados 10 */
+.fs-emp-ecosistema__rol-text,
+.fs-emp-ecosistema__rol-list li {
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #706f6f;
+}
+.fs-emp-ecosistema__rol-text { margin: 18px 0 0; }
+.fs-emp-ecosistema__rol-list { margin: 18px 0 0; padding: 0; list-style: none; }
+.fs-emp-ecosistema__rol-list li { position: relative; margin: 0; padding-left: 16px; }
+.fs-emp-ecosistema__rol-list li + li { margin-top: 10px; }
+.fs-emp-ecosistema__rol-list li::before {
+  content: '';
+  position: absolute;
+  top: 7px;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #57a232;
+}
+
+/* Mobile — Figma Empresa Mobile 1131:43717 (390×1466): columna con padding 40/20, gap 20.
+   Título 26/30 tracking -1.56 (3 líneas) · intro 15/21 · triángulo = el de desktop escalado 0.72351 (350×303.8, frame
+   interno en x=-278.3, y=-6.8) · tarjetas 350 con borde 1 (#E0E0E0; la del medio #57A232), radio 20, sin sombra,
+   padding 20 (+ borde), gap 12; título 18/22 tracking -0.4 (250 de ancho); puntos 13/19 separados 12, viñeta centrada. */
+@media screen and (max-width: 749px) {
+  .fs-emp-ecosistema { padding: 40px 20px; }
+  .fs-emp-ecosistema__title { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-emp-ecosistema__intro { margin-top: 20px; font-size: 15px; line-height: 21px; }
+  .fs-emp-ecosistema__tri { position: relative; height: 303.8px; margin-top: 20px; overflow: hidden; }
+  .fs-emp-ecosistema__stage { position: absolute; top: -6.8px; left: -278.3px; margin: 0; transform: scale(0.72351); transform-origin: 0 0; }
+  .fs-emp-ecosistema__roles { flex-direction: column; gap: 20px; width: auto; height: auto; margin-top: 20px; overflow: visible; }
+  .fs-emp-ecosistema__rol { flex: none; padding: 20px; border: 1px solid #e0e0e0; box-shadow: none; }
+  .fs-emp-ecosistema__rol--isigenere { border-color: #57a232; }
+  .fs-emp-ecosistema__rol-title { letter-spacing: -0.4px; }
+  .fs-emp-ecosistema__rol-text,
+  .fs-emp-ecosistema__rol-list li { font-size: 13px; line-height: 19px; }
+  .fs-emp-ecosistema__rol-text { margin-top: 12px; }
+  .fs-emp-ecosistema__rol-list { margin-top: 12px; }
+  .fs-emp-ecosistema__rol-list li { min-height: 20px; }
+  .fs-emp-ecosistema__rol-list li + li { margin-top: 12px; }
+  .fs-emp-ecosistema__rol-list li::before { top: calc(50% - 3px); }
+}
+
+/* ---------- Animación (capa común: motion.css; marcas: assets/js/emp/anim.js) ----------
+   El triángulo entra entero con zoom y sus etiquetas aparecen con rebote, una tras otra (Isigenere, EPC, Banca y al
+   final Cliente). Las tres tarjetas de roles, con zoom escalonado. */
+html.fs-anim .fs-emp-ecosistema__tri.fs-reveal .fs-emp-ecosistema__tag {
+  opacity: 0;
+  scale: .4;
+  transition: opacity .45s var(--fs-ease), scale .7s cubic-bezier(.34, 1.56, .64, 1);
+  transition-delay: .35s;
+}
+html.fs-anim .fs-emp-ecosistema__tri.fs-reveal .fs-emp-ecosistema__tag--epc { transition-delay: .5s; }
+html.fs-anim .fs-emp-ecosistema__tri.fs-reveal .fs-emp-ecosistema__tag--banca { transition-delay: .65s; }
+html.fs-anim .fs-emp-ecosistema__tri.fs-reveal .fs-emp-ecosistema__tag--cliente { transition-delay: .85s; }
+html.fs-anim .fs-emp-ecosistema__tri.in .fs-emp-ecosistema__tag { opacity: 1; scale: none; }

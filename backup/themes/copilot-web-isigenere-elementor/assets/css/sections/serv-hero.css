@@ -1,0 +1,124 @@
+/* Servicios · Hero — Figma Servicios 1131:33268, franja 01 (grupo 1131:33275).
+   Foto 1131:33278 "image 5": 1440×687 FILL desde y=5, radio 50, tapada arriba por un rectángulo blanco hasta y=142
+   → se ve 1440×550 (y 142–692) con los radios inferiores. La sección arranca bajo el header (139): 3px blancos + 550 de foto.
+   Velo 1131:33281 + 33282: 2 degradados iguales (negro 60% a la izquierda → transparente), 841.8×550, radio inferior izquierdo 50.
+   Textos con alineación vertical CENTER en su caja: línea = caja + (alto caja − alto líneas) / 2. */
+
+.fs-serv-hero {
+  position: relative;
+  --fs-hero-h: clamp(500px, 38.1944vw, 733.3px); /* ISE-043: 550 a 1440; el alto acompaña al ancho (mismo encuadre de la foto), entre 500 (lugar para el texto) y el de 1920 */
+  height: calc(var(--fs-hero-h) + 3px);
+  overflow: hidden;
+}
+
+/* Foto visible 1440×550 en y=3 (142 − 139). El FILL de 687 de alto tiene 274 px por arriba fuera de lo visible
+   (137 de recorte del cover + 137 tapados por el blanco): object-position Y = 274 / (961 − 550) = 66.67 %. */
+/* El radio va también en la figura (con overflow): la foto entra con zoom (motion.css, .fs-hero-bg) y sin esto se ve
+   rectangular hasta que termina (ISE-042) */
+.fs-serv-hero__bg { position: absolute; top: 3px; left: 0; width: 100%; height: var(--fs-hero-h); margin: 0; overflow: hidden; border-radius: 0 0 50px 50px; }
+.fs-serv-hero__bg img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 0 0 50px 50px;
+  object-fit: cover;
+  object-position: 50% 66.67%;
+}
+
+.fs-serv-hero::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  top: 3px;
+  left: 0;
+  width: 841.8px;
+  max-width: 100%;
+  height: var(--fs-hero-h);
+  background:
+    linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6)),
+    linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+  border-bottom-left-radius: 50px;
+  pointer-events: none;
+}
+
+/* Contenido en x=80. Título 1131:33289 (caja 598×105 en y=282, 2 líneas de 54 = 108) → primera línea en 280.5 (141.5 en la sección) */
+.fs-serv-hero__content {
+  position: relative;
+  z-index: 2;
+  padding: 0 0 0 clamp(16px, 5.5556vw, 80px); /* x=80 en todos los héroes con foto (ISE-042) */
+}
+
+/* Título: Montserrat 400 50/54, tracking -2.28, blanco; "suministrar flotadores." en Bold */
+.fs-serv-hero__title {
+  max-width: 598px;
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 54px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  color: #fff;
+}
+.fs-serv-hero__title strong { font-weight: 700; }
+
+/* Bajada 1131:33285: 400 20/24 blanco, caja 565×71 en y=407 (3 líneas = 72) → 406.5; 249.5 → 267.5 = 18 */
+.fs-serv-hero__text {
+  max-width: 565px;
+  margin: 18px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  color: #fff;
+}
+
+/* Botón 1131:33287 360×54 en y=498 (359 en la sección; texto termina en 339.5 → 19.5): #57A232, borde 1 blanco, radio 100;
+   texto 1131:33288 400 16/20 mayúsculas, tracking 0.28 */
+.fs-serv-hero__ctas { margin: 19.5px 0 0; }
+.fs-serv-hero__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 360px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* Mobile — Figma Servicios Mobile 1131:43416 (390×434): foto a sangre sin radio (FILL centrado) + velo vertical
+   negro .6 → .3 (1131:43417); columna con padding 40/20, gap 20, contenido centrado en vertical.
+   Título 32/36 tracking -1.4592 (2 líneas) · bajada 17/23 (5 líneas) · botón 350×54, texto 14/20 tracking 0.28. */
+
+/* Desktop (ISE-043): el bloque de texto centrado en el alto de la foto; el margen izquierdo es el mismo en todos (x=80) */
+@media screen and (min-width: 750px) {
+  .fs-serv-hero { display: flex; flex-direction: column; justify-content: center; padding-top: 3px; /* la foto empieza 3 más abajo */ }
+}
+
+@media screen and (max-width: 749px) {
+  .fs-serv-hero { display: flex; align-items: center; height: 434px; } /* centrado en el alto de la foto (Figma mobile) */
+  .fs-serv-hero__bg { top: 0; height: 100%; border-radius: 0; }
+  .fs-serv-hero__bg img { border-radius: 0; object-position: 62% 50%; } /* encuadre mobile de la foto oficial (ISE-044): la planta a la vista */
+  .fs-serv-hero::before {
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3));
+    border-radius: 0;
+  }
+  .fs-serv-hero__content { box-sizing: border-box; width: 100%; padding: 40px 20px; }
+  .fs-serv-hero__title { max-width: none; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-serv-hero__text { max-width: none; margin-top: 20px; font-size: 17px; line-height: 23px; }
+  .fs-serv-hero__ctas { margin-top: 20px; }
+  .fs-serv-hero__cta { width: 100%; }
+  .fs-serv-hero__cta .wp-block-button__link { width: 100%; font-size: 14px; }
+}

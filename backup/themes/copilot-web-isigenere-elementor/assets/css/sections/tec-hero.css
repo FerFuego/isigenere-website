@@ -1,0 +1,109 @@
+/* Tecnología · Hero — Figma 1131:35942 (y 139–689, 1440×550). Foto 1131:35945 (FILL, radio abajo 50),
+   velo 1131:35949 + 35950 (dos degradados negro 60% → transparente, 841.8px, radio 0/50/50/50),
+   logo 1131:35970 (167×50), título 1131:35969, bajada 1131:35965, botón 1131:35966. Coordenadas relativas a y=139. */
+
+.fs-section.fs-tec-hero {
+  position: relative;
+  --fs-hero-h: clamp(500px, 38.1944vw, 733.3px); /* ISE-043: 550 a 1440; el alto acompaña al ancho (mismo encuadre de la foto), entre 500 (lugar para el texto) y el de 1920 */
+  height: var(--fs-hero-h);
+  overflow: hidden;
+  border-radius: 0 0 50px 50px;
+}
+.fs-tec-hero .fs-tec-hero__bg { position: absolute; inset: 0; margin: 0; }
+.fs-tec-hero__bg img { width: 100%; height: 100%; object-fit: cover; }
+.fs-tec-hero::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 841.8px;
+  height: 100%;
+  border-radius: 0 50px 50px 50px;
+  background:
+    linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6)),
+    linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+  pointer-events: none;
+}
+
+/* Contenido: logo arriba, en (80, 90) desde ISE-042 (Figma: 158, 86) */
+.fs-tec-hero .fs-tec-hero__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 16px 0 clamp(16px, 5.5556vw, 80px); /* x=80 en todos los héroes con foto (ISE-042); en Figma x=158 */
+}
+.fs-tec-hero .fs-tec-hero__logo { width: 167px; height: 50px; }
+.fs-tec-hero__logo img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Título 400 50/54 tracking -2.3 blanco, caja 565 (3 líneas) a 9px del logo */
+.fs-tec-hero .fs-tec-hero__title {
+  max-width: 565px;
+  margin-top: 9px;
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 54px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  color: #fff;
+}
+.fs-tec-hero__title strong { font-weight: 700; }
+
+/* Bajada 400 20/24 blanca, caja 514, a 12px */
+.fs-tec-hero .fs-tec-hero__text {
+  max-width: 514px;
+  margin-top: 12px;
+  font-size: 20px;
+  line-height: 24px;
+  color: #fff;
+}
+
+/* Botón 360×54 #57A232, borde 1 blanco, radio 100; 400 16/20 tracking 0.3 mayúsculas; a 19px de la bajada */
+.fs-tec-hero .fs-tec-hero__ctas { margin-top: 19px; }
+.fs-tec-hero .fs-tec-hero__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 360px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #fff;
+}
+
+/* Mobile — Figma 1131:41573 (390×434): columna padding 40/20, gap 20; foto a sangre sin radio;
+   velo vertical negro .6 → .3 (1131:41574); logo 133.6×40; título 32/36 tracking -1.5; bajada 17/23;
+   botón 350×54 con texto 14/20. */
+
+/* Desktop (ISE-043): el bloque de texto centrado en el alto de la foto; el margen izquierdo es el mismo en todos (x=80) */
+@media screen and (min-width: 750px) {
+  .fs-section.fs-tec-hero { display: flex; flex-direction: column; justify-content: center; }
+}
+
+@media screen and (max-width: 749px) {
+  .fs-tec-hero__bg img { object-position: 62% 50%; } /* encuadre mobile de la foto oficial (ISE-044): la planta a la vista */
+  .fs-section.fs-tec-hero { height: auto; border-radius: 0; }
+  .fs-tec-hero::before {
+    width: 100%;
+    border-radius: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3));
+  }
+  .fs-tec-hero .fs-tec-hero__content { gap: 20px; padding: 40px 20px; }
+  .fs-tec-hero .fs-tec-hero__logo { width: 133.6px; height: 40px; }
+  .fs-tec-hero .fs-tec-hero__title { max-width: none; margin-top: 0; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-tec-hero .fs-tec-hero__text { max-width: none; margin-top: 0; font-size: 17px; line-height: 23px; }
+  .fs-tec-hero .fs-tec-hero__ctas { width: 100%; margin-top: 0; }
+  .fs-tec-hero .fs-tec-hero__cta { width: 100%; }
+  .fs-tec-hero .fs-tec-hero__cta .wp-block-button__link { width: 100%; font-size: 14px; }
+}

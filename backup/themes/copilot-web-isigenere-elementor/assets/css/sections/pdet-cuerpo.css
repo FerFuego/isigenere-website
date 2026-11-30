@@ -1,0 +1,344 @@
+/* Proyecto (ficha) — cuerpo: plantilla templates/single-proyecto.html, grupo .fs-pdet-cuerpo. Figma 1131:38907 desde y=980:
+   columna izquierda x 188 (630; textos de 573) = contenido del proyecto (core/post-content, bloques nativos), columna
+   derecha x 838 (413) = "Ficha técnica" (bloque pdet-ficha, 980–1391.1) y, 40 debajo, "¿Quieres desarrollar un proyecto
+   similar?" (bloque pdet-contacto, 1431.1–2103.1). Mobile 1131:43121: ficha (dentro de la cabecera) → contenido → contacto,
+   gap 40. Las reglas del contenido cuelgan de sus propias clases (fs-pdet-sec, fs-pdet-etiqueta, fs-pdet-checks, fs-pdet-mapa)
+   para que el editor del proyecto se vea igual. */
+
+.fs-pdet-cuerpo {
+  display: grid;
+  grid-template-columns: minmax(0, 630px) minmax(0, 413px); /* a 1440: 630 | 413; entre 750 y 1439 (sin diseño) se achican */
+  align-items: start;
+  column-gap: 20px;
+  row-gap: 40px;
+  width: 1064px;
+  max-width: calc(100% - 32px);
+  margin: 100px auto 0;
+}
+.fs-pdet .fs-pdet-cuerpo > *,
+.fs-pdet .fs-pdet-lado > * { margin: 0; }
+.fs-pdet-cuerpo > .fs-pdet-texto { grid-column: 1; grid-row: 1; min-width: 0; }
+/* Columna derecha (ficha técnica + contacto, 40 entre ellos): acompaña al bajar (ISE-042). Queda 20 debajo del header o,
+   si no entra en la pantalla, con el borde inferior a 20 del borde de la ventana (--fs-pdet-lado-top: pdet/lado.js). */
+.fs-pdet-cuerpo > .fs-pdet-lado {
+  position: sticky;
+  top: var(--fs-pdet-lado-top, 104px);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  grid-column: 2;
+  grid-row: 1;
+}
+
+/* ---------- Etiqueta (píldora) — 1131:39836, 1131:39051…: alto 29, borde 1 verde, radio total, 400 12/12 en mayúsculas,
+   verde, fondo blanco. Ancho = texto + padding (Sobre el proyecto 168.8 · Ficha técnica 128 · Resultados 114.6). ---------- */
+.fs-pdet-etiqueta,
+p.fs-pdet-etiqueta {
+  box-sizing: border-box;
+  width: fit-content;
+  height: 29px;
+  margin: 0;
+  padding: 7.5px 16px;
+  border: 1px solid #57a232;
+  border-radius: 100px;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 12px;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #57a232;
+}
+
+/* ---------- Ficha técnica (bloque pdet-ficha) 1131:39044 ----------
+   Caja 413×411.1, borde 1 verde, radio 20, fondo blanco. Etiqueta en (+30, +31); filas desde +80, 16/20 cada 40 (gap 20):
+   nombre 400 en x +30, valor 700 alineado a la derecha en x +384 (29 del borde). */
+.fs-pdet-ficha {
+  box-sizing: border-box;
+  width: auto;
+  padding: 30px 28px 30.1px 29px;
+  border: 1px solid #57a232;
+  border-radius: 20px;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  color: #706f6f;
+}
+.fs-pdet-ficha__rows { display: flex; flex-direction: column; gap: 20px; margin: 20px 0 0; }
+.fs-pdet-ficha__row { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.fs-pdet-ficha__row dt,
+.fs-pdet-ficha__row dd { margin: 0; font-size: 16px; line-height: 20px; }
+.fs-pdet-ficha__row dt { flex: 0 0 auto; font-weight: 400; }
+.fs-pdet-ficha__row dd { font-weight: 700; text-align: right; }
+
+/* ---------- Contenido del proyecto (core/post-content) ----------
+   Sección (grupo .fs-pdet-sec, 573 de ancho): etiqueta → 20 → título 700 20/21.84 tracking −0.42 verde → 20 → párrafos
+   400 16/20 gris separados por una línea vacía (20); listas con viñeta (sangría 24). En la primera sección la etiqueta va a
+   15 del título (Figma: 980 → 1024). Entre secciones: 64 (90 después de la primera, 56 después de una lista de checks). */
+.fs-pdet-texto { width: 630px; max-width: 100%; }
+.wp-block-group.fs-pdet-sec {
+  max-width: 573px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+.wp-block-group.fs-pdet-sec > * { margin-top: 0; margin-bottom: 0; }
+.wp-block-group.fs-pdet-sec > * + * { margin-top: 20px; }
+.wp-block-group.fs-pdet-sec:first-child > .fs-pdet-etiqueta + .fs-pdet-titulo { margin-top: 15px; }
+.wp-block-group.fs-pdet-sec p:not(.fs-pdet-etiqueta),
+.wp-block-group.fs-pdet-sec li { font-size: 16px; line-height: 20px; color: #706f6f; }
+.wp-block-group.fs-pdet-sec strong { font-weight: 700; }
+.wp-block-group.fs-pdet-sec a { color: #57a232; }
+.wp-block-group.fs-pdet-sec .fs-pdet-titulo,
+.wp-block-group.fs-pdet-sec h2,
+.wp-block-group.fs-pdet-sec h3 {
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 21.84px;
+  letter-spacing: -0.42px;
+  color: #57a232;
+}
+/* Caja del título en Figma: 417 de ancho (1131:39833: "Un referente español en innovación / energética flotante") */
+.wp-block-group.fs-pdet-sec .fs-pdet-titulo { max-width: 417px; }
+.wp-block-group.fs-pdet-sec ul:not(.fs-pdet-checks) { padding-left: 24px; list-style: disc; }
+.wp-block-group.fs-pdet-sec ol { padding-left: 24px; }
+
+.wp-block-group.fs-pdet-sec + .wp-block-group.fs-pdet-sec,
+.wp-block-group.fs-pdet-sec + .wp-block-group.fs-pdet-mapa { margin-top: 64px; }
+.wp-block-group.fs-pdet-sec:first-child + .wp-block-group.fs-pdet-sec { margin-top: 90px; }
+
+/* Lista de beneficios 1131:39751 (clase fs-pdet-checks): ítems con tic 20 (1131:39839, círculo + tic verdes) y texto a 32,
+   gap 14. Después de la lista la sección siguiente va a 56 (margen −8 que se suma a los 64). */
+.wp-block-group.fs-pdet-sec .fs-pdet-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 0;
+  list-style: none;
+}
+.wp-block-group.fs-pdet-sec .fs-pdet-checks:last-child { margin-bottom: -8px; }
+.wp-block-group.fs-pdet-sec .fs-pdet-checks > li { position: relative; margin: 0; padding-left: 32px; }
+.wp-block-group.fs-pdet-sec .fs-pdet-checks > li::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  background: #57a232;
+  -webkit-mask: url('../../icons/tic.svg') center / 20px 20px no-repeat;
+  mask: url('../../icons/tic.svg') center / 20px 20px no-repeat;
+}
+
+/* Mapa 1131:39699 (grupo .fs-pdet-mapa): imagen 630×415 radio 20 + etiqueta "UBICACIÓN" en (+530, +19) (a 14 del borde
+   derecho). En Figma es un hueco "Mapa (pendiente)" con la nota "insertar mapa de ubicación". */
+.wp-block-group.fs-pdet-mapa { position: relative; width: 630px; max-width: 100%; }
+.wp-block-group.fs-pdet-mapa > * { margin: 0; }
+.fs-pdet-mapa figure.wp-block-image:not(#fs-pdet) { margin: 0; }
+.fs-pdet-mapa figure.wp-block-image img {
+  display: block;
+  width: 100%;
+  height: 415px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+.wp-block-group.fs-pdet-mapa > .fs-pdet-etiqueta { position: absolute; top: 19px; right: 14px; margin: 0; }
+/* ISE-045: mapa de Google con la ubicación (inc/pdet.php) en lugar de la imagen fija, mismo tamaño y radio */
+.fs-pdet-mapa__map { overflow: hidden; height: 415px; border-radius: 20px; background: #e9ece7; }
+.fs-pdet-mapa__map iframe { display: block; width: 100%; height: 100%; border: 0; }
+/* En Figma esta píldora mide 86 (padding ~6.5): las de las secciones, ~16 */
+.wp-block-group.fs-pdet-mapa > p.fs-pdet-etiqueta { padding-right: 6.5px; padding-left: 6.5px; }
+
+/* ---------- "¿Quieres desarrollar un proyecto similar?" (bloque pdet-contacto) 1131:39709 ----------
+   Caja 413×672 verde, borde 1 blanco, radio 20; contenido en x +52 (308 de ancho), desde y +29. Título 700 24/31 (3 líneas),
+   10 → texto 400 16/20 (2 líneas), 15.5 → campos: texto 16/20 blanco + línea 1 blanca a 7.5, cada 38 (ancho 300);
+   "Mensaje*" con línea a 106.5. 7 → "* Campos obligatorios" 12/20, 7 → casilla 17 (radio 4) + texto 12/17 (296) a 12,
+   20 → botón 340×54 (x +36) blanco, borde verde, "CONTACTAR" 400 16/20 tracking 0.28 verde. 28 abajo. */
+.fs-pdet-ct {
+  box-sizing: border-box;
+  width: auto;
+  padding: 28px 51px;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  color: #fff;
+}
+.fs-pdet-ct p { margin: 0; }
+.fs-pdet-ct__title { width: 308px; font-weight: 700; font-size: 24px; line-height: 31px; }
+/* Caja de 308 en Figma, pero Figma corta "…antes de / 48 horas.": en el navegador "…de 48" mide 286.5 → 280 */
+.fs-pdet-ct__text { width: 280px; margin-top: 10px !important; font-weight: 400; font-size: 16px; line-height: 20px; }
+.fs-pdet-ct__form { margin: 15.5px 0 0; }
+.fs-pdet-ct__field { display: block; width: 300px; }
+.fs-pdet-ct__field + .fs-pdet-ct__field { margin-top: 9.5px; }
+.fs-pdet-ct__field input,
+.fs-pdet-ct__field textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 28.5px;
+  margin: 0;
+  padding: 0 0 7.5px;
+  border: 0;
+  border-bottom: 1px solid #fff;
+  border-radius: 0;
+  background: transparent;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #fff;
+  resize: none;
+}
+.fs-pdet-ct__field textarea { height: 106.5px; }
+.fs-pdet-ct__field input::placeholder,
+.fs-pdet-ct__field textarea::placeholder { color: #fff; opacity: 1; }
+/* Al enfocar: línea blanca de 2 que crece de izquierda a derecha (.fs-field-fx de motion.css, en blanco sobre el verde) */
+.fs-pdet-ct__field input:focus,
+.fs-pdet-ct__field textarea:focus { outline: none; }
+.fs-pdet-ct__field.fs-field-fx::after { background: #fff; }
+/* ISE-045 (pedido de la clienta): el Mensaje en caja, como el del formulario de estudio; borde blanco sobre el verde */
+.fs-pdet-ct .fs-pdet-ct__field.fs-pdet-ct__mensaje { margin-top: 16px; }
+.fs-pdet-ct .fs-pdet-ct__field.fs-pdet-ct__mensaje textarea {
+  height: 110px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  line-height: 20px;
+  transition: border-color .25s;
+}
+.fs-pdet-ct .fs-pdet-ct__field.fs-pdet-ct__mensaje textarea:focus { border-color: #fff; }
+.fs-pdet-ct .fs-pdet-ct__field.fs-pdet-ct__mensaje::after { display: none; }
+.fs-pdet-ct__obligatorios { margin-top: 7px !important; font-size: 12px; line-height: 20px; }
+.fs-pdet-ct__info-legal { margin-top: 7px !important; color: #fff; } /* ISE-043: en lugar de "* Campos obligatorios" */
+.fs-pdet-ct__legal {
+  display: flex;
+  width: 325px; /* casilla 17 + 12 + texto 296 (la caja del texto llega a x 1215, más allá de los 308 del contenido) */
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 7px;
+  font-size: 12px;
+  line-height: 17px;
+  cursor: pointer;
+}
+.fs-pdet-ct__legal input {
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  background: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+.fs-pdet-ct__legal input:checked { background: #fff; box-shadow: inset 0 0 0 3px #57a232; }
+.fs-pdet-ct__legal span { flex: 0 0 296px; }
+.fs-pdet-ct__legal a { color: #fff; text-decoration: underline; }
+.fs-pdet-ct__submit {
+  display: block;
+  box-sizing: border-box;
+  width: 340px;
+  height: 54px;
+  margin: 20px 0 0 -16px;
+  padding: 0;
+  border: 1px solid #57a232;
+  border-radius: 100px;
+  background: #fff;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #57a232;
+  cursor: pointer;
+}
+
+/* Mobile — Figma 1131:43121. Cabecera (ficha incluida) padding inferior 40; "Contenido proyecto" 1131:43180: gap 40.
+   Ficha 1131:43152: 350, padding 20/20/12/20 + borde 1, etiqueta (sin mayúsculas, 12/17 p5/10), 12, filas 37 (p8/0,
+   15/21). Sección: gap 16, título 700 18/22, texto 15/21 (línea vacía 21), sin viñetas en la lista (así en Figma);
+   checks gap 16. Mapa 350×230 (etiqueta a 12/12). Contacto 1131:43219: 350, padding 28/20, gap 16, sin borde; título
+   700 18/22, texto 15/21, campos 39 (p8 + 16/22 + 8 + línea), casilla 20, botón 310×54 14/20. */
+@media screen and (max-width: 749px) {
+  .fs-pdet-cuerpo { display: flex; flex-direction: column; align-items: stretch; gap: 40px; width: auto; max-width: none; margin: 20px 20px 0; }
+  /* Una sola columna: ficha → contenido → contacto (la columna derecha se desarma) */
+  .fs-pdet-cuerpo > .fs-pdet-lado { display: contents; }
+  .fs-pdet-ficha { order: 1; }
+  .fs-pdet-cuerpo > .fs-pdet-texto { order: 2; }
+  .fs-pdet-ct { order: 3; }
+  .fs-pdet-etiqueta,
+  p.fs-pdet-etiqueta { height: auto; padding: 5px 10px; line-height: 17px; } /* ISE-045: etiquetas en mayúsculas también en mobile (pedido de la clienta) */
+
+  .fs-pdet-ficha { width: auto; padding: 20px 20px 12px; }
+  .fs-pdet-ficha__rows { gap: 0; margin-top: 12px; }
+  .fs-pdet-ficha__row { gap: 12px; padding: 8px 0; }
+  .fs-pdet-ficha__row dt,
+  .fs-pdet-ficha__row dd { font-size: 15px; line-height: 21px; }
+
+  .fs-pdet-texto { width: auto; }
+  .wp-block-group.fs-pdet-sec { max-width: none; font-size: 15px; line-height: 21px; }
+  .wp-block-group.fs-pdet-sec > * + * { margin-top: 21px; }
+  .wp-block-group.fs-pdet-sec > .fs-pdet-etiqueta + *,
+  .wp-block-group.fs-pdet-sec > .fs-pdet-titulo + *,
+  .wp-block-group.fs-pdet-sec:first-child > .fs-pdet-etiqueta + .fs-pdet-titulo { margin-top: 16px; }
+  .wp-block-group.fs-pdet-sec p:not(.fs-pdet-etiqueta),
+  .wp-block-group.fs-pdet-sec li { font-size: 15px; line-height: 21px; }
+  .wp-block-group.fs-pdet-sec .fs-pdet-titulo,
+  .wp-block-group.fs-pdet-sec h2,
+  .wp-block-group.fs-pdet-sec h3 { font-size: 18px; line-height: 22px; letter-spacing: -0.42px; }
+  .wp-block-group.fs-pdet-sec ul:not(.fs-pdet-checks) { padding-left: 0; list-style: none; }
+  .wp-block-group.fs-pdet-sec + .wp-block-group.fs-pdet-sec,
+  .wp-block-group.fs-pdet-sec + .wp-block-group.fs-pdet-mapa,
+  .wp-block-group.fs-pdet-sec:first-child + .wp-block-group.fs-pdet-sec { margin-top: 40px; }
+  .wp-block-group.fs-pdet-sec .fs-pdet-checks { gap: 16px; }
+  .wp-block-group.fs-pdet-sec .fs-pdet-checks:last-child { margin-bottom: 0; }
+  .fs-pdet-mapa figure.wp-block-image img, .fs-pdet-mapa__map { height: 230px; }
+  .wp-block-group.fs-pdet-mapa > .fs-pdet-etiqueta { top: 12px; right: 12px; }
+
+  .fs-pdet-ct { width: auto; padding: 28px 20px; border: 0; }
+  .fs-pdet-ct__title { width: auto; font-size: 18px; line-height: 22px; letter-spacing: -0.42px; }
+  .fs-pdet-ct__text { width: auto; margin-top: 16px !important; font-size: 15px; line-height: 21px; }
+  .fs-pdet-ct__form { margin-top: 16px; }
+  .fs-pdet-ct__field { width: auto; }
+  .fs-pdet-ct__field + .fs-pdet-ct__field { margin-top: 16px; }
+  .fs-pdet-ct__field input,
+  .fs-pdet-ct__field textarea { height: 39px; padding: 8px 0; line-height: 22px; }
+  .fs-pdet-ct__field textarea { height: 39px; }
+  .fs-pdet-ct__obligatorios { margin-top: 16px !important; line-height: 17px; }
+  .fs-pdet-ct__legal { margin-top: 16px; }
+  .fs-pdet-ct__legal input { flex-basis: 20px; width: 20px; height: 20px; }
+  .fs-pdet-ct__legal { width: auto; }
+  .fs-pdet-ct__legal span { flex: 1 1 auto; }
+  .wp-block-group.fs-pdet-sec .fs-pdet-titulo { max-width: none; }
+  .wp-block-group.fs-pdet-mapa > p.fs-pdet-etiqueta { padding-right: 10px; padding-left: 10px; }
+  .fs-pdet-ct__submit { width: 100%; margin: 16px 0 0; border-color: #fff; font-size: 14px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   assets/js/pdet/anim.js marca y observa (motion.js no entra en el <article> de la ficha): ficha técnica desde la derecha
+   (columna derecha) con las filas escalonadas; cada elemento del contenido hacia arriba; tics de la lista de beneficios
+   con rebote (como los números del formulario Estudio de Viabilidad); mapa y formulario de contacto con zoom. */
+html.fs-anim .fs-pdet-ficha.fs-reveal .fs-pdet-ficha__row {
+  opacity: 0;
+  translate: 0 10px;
+  transition: opacity .6s var(--fs-ease), translate .7s var(--fs-ease);
+  transition-delay: calc(var(--fs-r, 0) * 70ms + .25s);
+}
+html.fs-anim .fs-pdet-ficha.in .fs-pdet-ficha__row { opacity: 1; translate: none; }
+html.fs-anim .fs-pdet-checks.fs-reveal > li::before {
+  scale: 0;
+  rotate: -90deg;
+  transition: scale .7s cubic-bezier(.34, 1.56, .64, 1), rotate .7s cubic-bezier(.34, 1.56, .64, 1);
+  transition-delay: calc(var(--fs-li, 0) * 110ms + .3s);
+}
+html.fs-anim .fs-pdet-checks.in > li::before { scale: none; rotate: none; }
+@media screen and (max-width: 749px) {
+  /* En mobile la ficha va en la columna única: entra hacia arriba como el resto */
+  html.fs-anim .fs-pdet-ficha.fs-reveal--der:not(.in) { translate: 0 28px; }
+}

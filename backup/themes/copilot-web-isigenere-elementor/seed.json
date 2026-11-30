@@ -1,0 +1,22 @@
+{
+  "_comentario": "Páginas que crea docker/seed-content.php (solo si no existen). plantilla = JSON de Elementor en elementor/paginas/. La portada (inicio) es la Home; la prueba de concepto de ISE-001 se borró (migración 000).",
+  "paginas": [
+    { "slug": "inicio", "titulo": "Inicio", "plantilla": "home.json", "portada": true },
+    { "slug": "apoyo-institucional", "titulo": "Apoyo Institucional", "plantilla": "apoyo-institucional.json" },
+    { "slug": "conocimiento", "titulo": "Conocimiento", "plantilla": "conocimiento.json" },
+    { "slug": "documentacion-tecnica", "titulo": "Documentación técnica", "plantilla": "documentacion-tecnica.json", "padre": "conocimiento" },
+    { "slug": "noticias", "titulo": "Noticias", "plantilla": "noticias.json", "padre": "conocimiento" },
+    { "slug": "faqs", "titulo": "Preguntas frecuentes", "plantilla": "faqs.json" },
+    { "slug": "politica-de-privacidad", "titulo": "Política de privacidad", "plantilla": "leg-politica-de-privacidad.json" },
+    { "slug": "aviso-legal", "titulo": "Aviso legal", "plantilla": "leg-aviso-legal.json" },
+    { "slug": "politica-de-cookies", "titulo": "Política de cookies", "plantilla": "leg-politica-de-cookies.json" },
+    { "slug": "condiciones-de-descarga", "titulo": "Condiciones de descarga de documentos", "plantilla": "leg-condiciones-de-descarga.json" },
+    { "slug": "condiciones-de-uso", "titulo": "Condiciones de uso", "plantilla": "leg-condiciones-de-uso.json" },
+    { "slug": "contacto", "titulo": "Contacto", "plantilla": "contacto.json" },
+    { "slug": "servicios", "titulo": "Servicios", "plantilla": "servicios.json" },
+    { "slug": "tecnologia", "titulo": "Tecnología", "plantilla": "tecnologia.json" },
+    { "slug": "aplicaciones", "titulo": "Aplicaciones", "plantilla": "aplicaciones.json" },
+    { "slug": "compania", "titulo": "Compañía", "plantilla": "compania.json" },
+    { "slug": "proyectos", "titulo": "Proyectos", "plantilla": "proyectos.json" }
+  ]
+}

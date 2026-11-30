@@ -1,0 +1,34 @@
+{
+  "version": "0.4",
+  "title": "Condiciones de descarga de documentos",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_theme"
+  },
+  "content": [
+    {
+      "id": "fc7b001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "fc7b002",
+          "elType": "widget",
+          "widgetType": "fs-leg",
+          "isInner": false,
+          "settings": {
+            "variante": "condiciones-de-descarga",
+            "titulo": "Condiciones de descarga de documentos",
+            "fecha": "Última actualización: 2026",
+            "cuerpo": "<p>Estas Condiciones de descarga de documentos regulan el uso de los documentos descargables (PDF, JPG u otros formatos) disponibles en el sitio web <a href=\"https://www.isifloating.com\">https://www.isifloating.com</a> (en adelante, Sitio Web) de Isigenere S.L. (en adelante, Nosotros) por toda persona física o jurídica (en adelante, Usuario o Usuarios) que acceda al Sitio Web y descargue documentos.</p>\n<h2 class=\"wp-block-heading\">1. Titularidad de los documentos</h2>\n<p>Todos los documentos disponibles en este Sitio Web, incluyendo fichas técnicas, infografías, imágenes, guías, presentaciones y cualquier otro material descargable, son propiedad de Isigenere S.L. o de terceros que nos han autorizado su uso. La totalidad de estos contenidos está protegida por la legislación vigente en materia de Propiedad Intelectual e Industrial.</p>\n<h2 class=\"wp-block-heading\">2. Uso permitido</h2>\n<p>Puedes descargar y utilizar los documentos únicamente para:</p>\n<ul class=\"wp-block-list\">\n<li>Consultarlos de forma personal o profesional.</li>\n<li>Informarte sobre nuestros servicios, soluciones y tecnología.</li>\n<li>Compartirlos internamente dentro de tu organización con fines informativos.</li>\n</ul>\n<p>Este uso es no exclusivo, no transferible y revocable.</p>\n<h2 class=\"wp-block-heading\">3. Usos no permitidos</h2>\n<p>Queda estrictamente prohibido:</p>\n<ul class=\"wp-block-list\">\n<li>Reproducir, distribuir o comunicar públicamente los documentos sin autorización previa y por escrito.</li>\n<li>Modificar, transformar o crear obras derivadas a partir de ellos.</li>\n<li>Utilizarlos con fines comerciales, promocionales o publicitarios sin nuestro consentimiento.</li>\n<li>Eliminar, ocultar o alterar marcas, logotipos, avisos de copyright o cualquier elemento identificativo.</li>\n<li>Publicarlos en otros sitios web, plataformas o redes sociales sin permiso expreso.</li>\n</ul>\n<p>Cualquier uso no autorizado podrá dar lugar a responsabilidades civiles o penales conforme a la legislación aplicable.</p>\n<h2 class=\"wp-block-heading\">4. Responsabilidad sobre la información contenida</h2>\n<p>Los documentos descargables pueden incluir información técnica, datos orientativos o especificaciones relacionadas con nuestras soluciones y servicios. Aunque trabajamos para mantenerlos actualizados, no podemos garantizar:</p>\n<ul class=\"wp-block-list\">\n<li>La ausencia total de errores.</li>\n<li>La vigencia permanente de los datos técnicos.</li>\n<li>La adecuación del contenido a necesidades específicas del Usuario.</li>\n</ul>\n<p>Nos reservamos el derecho a modificar, actualizar o retirar documentos sin previo aviso.</p>\n<h2 class=\"wp-block-heading\">5. Seguridad y disponibilidad</h2>\n<p>Intentamos garantizar que los documentos estén disponibles y libres de errores, pero no podemos asegurar:</p>\n<ul class=\"wp-block-list\">\n<li>La continuidad del servicio de descarga.</li>\n<li>La ausencia de fallos técnicos.</li>\n<li>La inexistencia de virus o elementos dañinos introducidos por terceros.</li>\n</ul>\n<p>Te recomendamos verificar los archivos con herramientas de seguridad antes de utilizarlos.</p>\n<h2 class=\"wp-block-heading\">6. Enlaces a documentos de terceros</h2>\n<p>Si algún documento enlaza a contenido externo, no somos responsables de:</p>\n<ul class=\"wp-block-list\">\n<li>Su disponibilidad.</li>\n<li>Su contenido.</li>\n<li>Sus políticas de privacidad o condiciones de uso.</li>\n</ul>\n<p>Te aconsejamos revisar las condiciones de dichos sitios antes de utilizarlos.</p>\n<h2 class=\"wp-block-heading\">7. Protección de datos personales</h2>\n<p>La descarga de documentos no requiere facilitar datos personales. Si en algún caso un documento incluye información que pueda identificar a personas (por ejemplo, fotografías de eventos), su uso queda limitado a lo permitido en estas Condiciones. El tratamiento de datos personales se regula en nuestra Política de Privacidad.</p>\n<h2 class=\"wp-block-heading\">8. Modificaciones de estas Condiciones</h2>\n<p>Podemos actualizar estas Condiciones de Descarga para adaptarlas a cambios normativos o mejoras en nuestros servicios. La versión vigente será siempre la publicada en esta página.</p>\n<h2 class=\"wp-block-heading\">9. Contacto</h2>\n<p>Si tienes dudas sobre el uso de los documentos descargables, puedes escribirnos a <a href=\"mailto:rrhh@isigenere.com\">rrhh@isigenere.com</a>.</p>"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

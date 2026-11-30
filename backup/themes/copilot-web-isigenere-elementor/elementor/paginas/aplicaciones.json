@@ -1,0 +1,450 @@
+{
+	"version": "0.4",
+	"title": "Aplicaciones",
+	"type": "page",
+	"page_settings": {
+		"template": "elementor_theme"
+	},
+	"content": [
+		{
+			"id": "c530001",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "c530000",
+					"elType": "widget",
+					"widgetType": "fs-apl-hero",
+					"isInner": false,
+					"settings": {
+						"hero_bg": {
+							"url": "tema:assets/images/heroes/aplicaciones-torrelaguna.webp",
+							"id": ""
+						},
+						"hero_bg_alt": "Planta solar flotante Isifloating sobre una balsa de riego",
+						"hero_title": "Tu cuerpo de agua.<br><strong>Tu activo energético.</strong>",
+						"hero_text": "Isifloating funciona en balsas de riego, embalses, canteras inundadas y balsas industriales, aportando fiabilidad y durabilidad a tu planta solar flotante.<br>Tecnología probada. Proyectos reales.",
+						"hero_cta_enlace": {
+							"url": "#estudio-viabilidad",
+							"is_external": "",
+							"nofollow": "",
+							"custom_attributes": ""
+						},
+						"hero_cta": "OBTENER ESTUDIO INICIAL"
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "c530007",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "c530006",
+					"elType": "widget",
+					"widgetType": "fs-apl-entornos",
+					"isInner": false,
+					"settings": {
+						"entornos_title": "Cada entorno,<br><strong>una respuesta técnica</strong>",
+						"entornos_intro": "El análisis previo determina nuestro diseño. Calculamos cada proyecto con los datos reales de viento, oleaje, batimetría que nos suministras para maximizar su vida útil.",
+						"entornos_row_filas": [
+							{
+								"_id": "c530002",
+								"entornos_row_atributos": " id=\"balsas\" class=\"wp-block-group fs-apl-entornos__row is-layout-flow wp-block-group-is-layout-flow\"",
+								"entornos_img": {
+									"url": "tema:assets/images/aplicaciones/balsas.jpg",
+									"id": ""
+								},
+								"entornos_img_alt": "Planta solar flotante: Balsas",
+								"entornos_num": "01",
+								"entornos_tab_text": "Poco oleaje, más superficie de agua.",
+								"entornos_tab_href": " href=\"#balsas\"",
+								"entornos_label": "Balsas",
+								"entornos_heading": "Poco oleaje. Instalaciones que abarcan más superficie de agua.",
+								"entornos_text": "Comunidades de regantes, cooperativas agrícolas, centros de datos, gestores de agua y desarrolladores que transforman sus balsas en activos valiosos:",
+								"entornos_list_li": "Anclajes exteriores para balsas con geomembrana.",
+								"entornos_list_li_2": "Amarres de gran recorrido para variación de nivel.",
+								"entornos_list_li_3": "Máxima ocupación de superficie gracias a la ausencia de oleaje fuerte.",
+								"entornos_list_li_4": "Posibilidad de posarse en el fondo de la balsa o en los taludes incluso de balsas irregulares.",
+								"entornos_cta_enlace": {
+									"url": "#estudio-viabilidad",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"entornos_cta": "OBTENER UN ESTUDIO INICIAL"
+							},
+							{
+								"_id": "c530003",
+								"entornos_row_atributos": " id=\"embalses-y-lagos\" class=\"wp-block-group fs-apl-entornos__row is-layout-flow wp-block-group-is-layout-flow\"",
+								"entornos_img": {
+									"url": "tema:assets/images/aplicaciones/embalses.jpg",
+									"id": ""
+								},
+								"entornos_img_alt": "Planta solar flotante: Embalses y lagos",
+								"entornos_num": "02",
+								"entornos_tab_text": "Gran variación de nivel, oleaje y viento.",
+								"entornos_tab_href": " href=\"#embalses-y-lagos\"",
+								"entornos_label": "Embalses y lagos",
+								"entornos_heading": "Gran variación de nivel, oleaje y viento. Operación estable",
+								"entornos_text": "Utilities y grandes eléctricas con hidroeléctricas, administraciones hidrográficas, gestores de presas y abastecimiento, IPPs y desarrolladores a gran escala que rentabilizan sus recursos.",
+								"entornos_list_li": "Amarre elástico para variaciones notables de nivel.",
+								"entornos_list_li_2": "Rompeolas perimetrales que reducen fatiga por fetch.",
+								"entornos_list_li_3": "Estructura de islas independientes, fácil de instalar por fases.",
+								"entornos_list_li_4": "Integración con infraestructura hidráulica existente.",
+								"entornos_cta_enlace": {
+									"url": "#estudio-viabilidad",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"entornos_cta": "OBTENER UN ESTUDIO INICIAL"
+							},
+							{
+								"_id": "c530004",
+								"entornos_row_atributos": " id=\"canteras-y-minas\" class=\"wp-block-group fs-apl-entornos__row is-layout-flow wp-block-group-is-layout-flow\"",
+								"entornos_img": {
+									"url": "tema:assets/images/aplicaciones/canteras.jpg",
+									"id": ""
+								},
+								"entornos_img_alt": "Planta solar flotante: Canteras y minas",
+								"entornos_num": "03",
+								"entornos_tab_text": "Fuente de energía limpia y estable.",
+								"entornos_tab_href": " href=\"#canteras-y-minas\"",
+								"entornos_label": "Canteras y minas",
+								"entornos_heading": "Canteras inactivas. Fuente de energía limpia y estable.",
+								"entornos_text": "Empresas de áridos, cemento y minería; gestores de canteras en explotación o restauración; industria pesada con autoconsumo elevado; desarrolladores que buscan suelo y agua antropizados.",
+								"entornos_list_li": "Anclaje a talud rocoso por su fondo irregular y profundidad.",
+								"entornos_list_li_2": "Amarres que absorben el desnivel de agua por vaciado o incremento.",
+								"entornos_list_li_3": "Batimetría y análisis geotécnico de taludes para ubicación segura.",
+								"entornos_list_li_4": "Convivencia con actividad minera.",
+								"entornos_cta_enlace": {
+									"url": "#estudio-viabilidad",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"entornos_cta": "OBTENER UN ESTUDIO INICIAL"
+							},
+							{
+								"_id": "c530005",
+								"entornos_row_atributos": " id=\"singulares\" class=\"wp-block-group fs-apl-entornos__row is-layout-flow wp-block-group-is-layout-flow\"",
+								"entornos_img": {
+									"url": "tema:assets/images/aplicaciones/singulares.jpg",
+									"id": ""
+								},
+								"entornos_img_alt": "Planta solar flotante: Singulares",
+								"entornos_num": "04",
+								"entornos_tab_text": "Soluciones para entornos diferentes.",
+								"entornos_tab_href": " href=\"#singulares\"",
+								"entornos_label": "Singulares",
+								"entornos_heading": "Soluciones específicas para entornos diferentes.",
+								"entornos_text": "Acuicultura y camaroneras, utilities e IPPs en proyectos nearshore, administraciones insulares y territorios con escasez de suelo, gestores de canales y balsas industriales con aguas de proceso.",
+								"entornos_list_li": "Estructuras y amarres verificados frente a ola, corriente y marea.",
+								"entornos_list_li_2": "Sombreo que mejora el cultivo y regula temperatura del agua.",
+								"entornos_list_li_3": "Compatibilidad con aguas salinas o residuales.",
+								"entornos_list_li_4": "Soluciones lineales para grandes canales.",
+								"entornos_cta_enlace": {
+									"url": "#estudio-viabilidad",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								},
+								"entornos_cta": "OBTENER UN ESTUDIO INICIAL"
+							}
+						]
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "c530012",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "c530011",
+					"elType": "widget",
+					"widgetType": "fs-apl-superficies",
+					"isInner": false,
+					"settings": {
+						"superficies_title": "Una tecnología <strong>diseñada para superficies de agua.</strong>",
+						"superficies_intro": "Cada cuerpo de agua es único. La solución técnica de Isigenere también. Nuestra tecnología Isifloating se adapta con soluciones específicas para cada uno.",
+						"superficies_img": {
+							"url": "tema:assets/images/aplicaciones/balsas.jpg",
+							"id": ""
+						},
+						"superficies_img_alt": "Balsas",
+						"superficies_card_title": "Balsas",
+						"superficies_text": "Cuerpos de agua artificiales de uso agrícola o industrial, con nivel variable y sin oleaje relevante.",
+						"superficies_tag_filas": [
+							{
+								"_id": "c530008",
+								"superficies_tag": "Ahorro energético"
+							},
+							{
+								"_id": "c530009",
+								"superficies_tag": "Menos evaporación"
+							},
+							{
+								"_id": "c53000a",
+								"superficies_tag": "Libera suelo productivo"
+							}
+						],
+						"superficies_img_2": {
+							"url": "tema:assets/images/aplicaciones/embalses.jpg",
+							"id": ""
+						},
+						"superficies_img_alt_2": "Embalses y lagos",
+						"superficies_card_title_2": "Embalses y lagos",
+						"superficies_text_2": "Grandes superficies naturales o reguladas por presas con profundidad elevada, oleaje por fetch o variaciones de nivel importantes.",
+						"superficies_tag_filas_2": [
+							{
+								"_id": "c53000b",
+								"superficies_tag": "Escalable"
+							},
+							{
+								"_id": "c53000c",
+								"superficies_tag": "Bancable"
+							},
+							{
+								"_id": "c53000d",
+								"superficies_tag": "Hibridación"
+							},
+							{
+								"_id": "c53000e",
+								"superficies_tag": "Objetivos ESG"
+							}
+						],
+						"superficies_card_filas": [
+							{
+								"_id": "c53000f",
+								"superficies_img": {
+									"url": "tema:assets/images/aplicaciones/singulares.jpg",
+									"id": ""
+								},
+								"superficies_img_alt": "Canteras y minas",
+								"superficies_card_title": "Canteras y minas",
+								"superficies_text": "Cavidades de gran profundidad con taludes rocosos y fondo irregular, con variaciones de nivel condicionadas por bombeo o llenado por lluvia.",
+								"superficies_tag": "Anclaje a roca",
+								"superficies_tag_2": "Optimiza activos",
+								"superficies_tag_3": "Crecimiento por fases"
+							},
+							{
+								"_id": "c530010",
+								"superficies_img": {
+									"url": "tema:assets/images/aplicaciones/canteras.jpg",
+									"id": ""
+								},
+								"superficies_img_alt": "Singulares",
+								"superficies_card_title": "Singulares",
+								"superficies_text": "Grandes canales para acuicultura, nearshore protegido o balsas con residuos de procesos industriales.",
+								"superficies_tag": "Entornos corrosivos",
+								"superficies_tag_2": "Marea y oleaje",
+								"superficies_tag_3": "Mejora de productividad"
+							}
+						]
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "c53001a",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "c530019",
+					"elType": "widget",
+					"widgetType": "fs-apl-usos",
+					"isInner": false,
+					"settings": {
+						"usos_title": "<strong>¿Para qué usas</strong> actualmente tu cuerpo de agua?",
+						"usos_item_filas": [
+							{
+								"_id": "c530013",
+								"usos_icon_atributos": " decoding=\"async\" src=\"{{tema:assets/icons/apl-riego.svg}}\" alt=\"\"",
+								"usos_item_title": "Riego",
+								"usos_text": "Balsas y canales destinados a proveer de agua a los campos para su explotación agrícola."
+							},
+							{
+								"_id": "c530014",
+								"usos_icon_atributos": " decoding=\"async\" src=\"{{tema:assets/icons/apl-hidroelectrica.svg}}\" alt=\"\"",
+								"usos_item_title": "Hidroeléctrica",
+								"usos_text": "Presas, embalses e instalaciones hidroeléctricas que producen energía directamente del agua."
+							},
+							{
+								"_id": "c530015",
+								"usos_icon_atributos": " decoding=\"async\" src=\"{{tema:assets/icons/apl-gestion-agua.svg}}\" alt=\"\"",
+								"usos_item_title": "Gestión de agua",
+								"usos_text": "Espacios de retención de agua para asegurar su suministro o tratamiento para su uso final."
+							},
+							{
+								"_id": "c530016",
+								"usos_icon_atributos": " decoding=\"async\" src=\"{{tema:assets/icons/apl-acuicultura.svg}}\" alt=\"\"",
+								"usos_item_title": "Acuicultura",
+								"usos_text": "Estanques, balsas y depósitos de cultivo de organismos acuáticos en agua dulce o salada."
+							},
+							{
+								"_id": "c530017",
+								"usos_icon_atributos": " decoding=\"async\" src=\"{{tema:assets/icons/apl-proceso-industrial.svg}}\" alt=\"\"",
+								"usos_item_title": "Proceso industrial",
+								"usos_text": "Balsas, depósitos, lagos, canteras, minas y reservorios utilizados para desarrollar una actividad industrial."
+							},
+							{
+								"_id": "c530018",
+								"usos_icon_atributos": " decoding=\"async\" src=\"{{tema:assets/icons/apl-otros-usos.svg}}\" alt=\"\"",
+								"usos_item_title": "Otros usos",
+								"usos_text": "Desde cuerpos de agua naturales para uso recreativo hasta lagos artificiales en zonas residenciales."
+							}
+						]
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "c53001f",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "c53001e",
+					"elType": "widget",
+					"widgetType": "fs-apl-fases",
+					"isInner": false,
+					"settings": {
+						"fases_title": "Del cuerpo de agua al activo, <strong>en tres fases</strong>",
+						"fases_step_filas": [
+							{
+								"_id": "c53001b",
+								"fases_num": "01",
+								"fases_step_title": "Ingeniería y diseño",
+								"fases_text": "Estudiamos el cuerpo de agua, la batimetría, el viento, el oleaje, la operación y la regulación para diseñar un sistema flotante específico con tecnología Isifloating."
+							},
+							{
+								"_id": "c53001c",
+								"fases_num": "02",
+								"fases_step_title": "Fabricación y suministro",
+								"fases_text": "Fabricamos los componentes del sistema flotante y gestionamos su envío, junto con el sistema de anclaje y amarre, al punto de instalación en el plazo acordado."
+							},
+							{
+								"_id": "c53001d",
+								"fases_num": "03",
+								"fases_step_title": "Soporte técnico y formación",
+								"fases_text": "Acompañamos la instalación y la vida útil del activo con soporte técnico especializado, formación a instaladores y documentación de buenas prácticas en O&M."
+							}
+						],
+						"fases_cta_enlace": {
+							"url": "#estudio-viabilidad",
+							"is_external": "",
+							"nofollow": "",
+							"custom_attributes": ""
+						},
+						"fases_cta": "OBTENER UN ESTUDIO INICIAL"
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "c530028",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "c530027",
+					"elType": "widget",
+					"widgetType": "fs-apl-faq",
+					"isInner": false,
+					"settings": {
+						"faq_title": "Lo que más nos preguntan",
+						"preguntas": [
+							{
+								"_id": "c530020",
+								"faq_id": "fc60006"
+							},
+							{
+								"_id": "c530021",
+								"faq_id": "fc60007"
+							},
+							{
+								"_id": "c530022",
+								"faq_id": "fc60008"
+							},
+							{
+								"_id": "c530024",
+								"faq_id": "fc60009"
+							},
+							{
+								"_id": "c530025",
+								"faq_id": "fc6000a"
+							},
+							{
+								"_id": "c530026",
+								"faq_id": "fc6000b"
+							}
+						],
+						"faq_cta_enlace": {
+							"url": "/preguntas-frecuentes/",
+							"is_external": "",
+							"nofollow": "",
+							"custom_attributes": ""
+						},
+						"faq_cta": "RESOLVER OTRAS DUDAS"
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "c53002a",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "c530029",
+					"elType": "widget",
+					"widgetType": "fs-form-estudio",
+					"isInner": false,
+					"settings": {
+						"variante": "pagina"
+					},
+					"elements": []
+				}
+			]
+		}
+	]
+}

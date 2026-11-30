@@ -1,0 +1,88 @@
+{
+  "version": "0.4",
+  "title": "Apoyo Institucional",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_theme"
+  },
+  "content": [
+    {
+      "id": "5a10001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "5a10002",
+          "elType": "widget",
+          "widgetType": "fs-apo-proyectos",
+          "isInner": false,
+          "settings": {
+            "titulo": "Innovación avalada por organismos públicos",
+            "texto": "El respaldo institucional impulsa nuestra capacidad para desarrollar sistemas solares flotantes fiables y eficientes.",
+            "proyectos": [
+              {
+                "_id": "5a20001",
+                "organismo": "gva-ivace-ue",
+                "logo": {
+                  "url": "",
+                  "id": ""
+                },
+                "texto": "Proyecto&nbsp;<strong>«Proyecto de consultoría estratégica de ISIGENERE para consolidar la Presencia Internacional en países clave y la consolidación de su Liderazgo en Energía Solar Flotante a nivel Mundial»&nbsp;</strong>Expediente: ITCOES/2024/161.<br>El proyecto tiene por objetivo la expansión a nivel internacional de la empresa para seguir siendo competitivos en el subsector de la solar fotovoltaica flotante:<br>Cofinanciado por Instituto Valenciano de Competitividad Empresarial (IVACE).<br>Importe concedido: 90% del presupuesto financiable que asciende a 40.000€."
+              },
+              {
+                "_id": "5a20002",
+                "organismo": "gva-conselleria",
+                "logo": {
+                  "url": "",
+                  "id": ""
+                },
+                "texto": "Proyecto <strong>«Innovaciones en la línea de fabricación del Sistema Solar flotante en consonancia con la estrategia sistema solar flotante para módulos de potencia superior 600 Wp» </strong>Expediente: INPYME/2024/932.<br>Cofinanciado por la «Conselleria de Industria, Turismo, Innovación y Comercio» de la Generalitat Valenciana. Convocatoria ejercicio 2024: subvenciones para apoyar las inversiones productivas realizadas por pymes de la Comunitat Valenciana. Resolución del 27 de noviembre de 2024, de la Directora General de Industria. Subvención: 15.987,29 €"
+              },
+              {
+                "_id": "5a20003",
+                "organismo": "ministerio-nextgeneu",
+                "logo": {
+                  "url": "",
+                  "id": ""
+                },
+                "texto": "Proyecto <strong>«Development of New Floating Solar Technologies for Agroindustrial and Livestock environments – SOLETAQUA» </strong>Referencia PLEC2022-009418.<br>Desarrollado en consorcio con la Universidad de Cantabria, la Universidad de Jaén y la Fundación Instituto de Hidráulica Ambiental de Cantabria con el objetivo de «desarrollar una metodología integrada para el diseño avanzado de FSPVP para masas de agua rurales, incluyendo un enfoque holístico para profundizar en el impacto de la dinámica de los FSPVP sobre la producción de energía y la importancia del rendimiento de los materiales para minimizar los riesgos de diseño a largo plazo»<br>Cofinanciado a través del Plan Estatal de Investigación Científica, Técnica y de Innovación 2021-2023, en el marco del Plan de Recuperación, Transformación y Resiliencia.<br>Convocatoria de ayudas «Proyectos I+D+i en líneas estratégicas ejercicio 2022» Presupuesto 1.226.859,83€"
+              },
+              {
+                "_id": "5a20004",
+                "organismo": "gva-ivace-ue",
+                "logo": {
+                  "url": "",
+                  "id": ""
+                },
+                "texto": "Proyecto<strong> «Desarrollo de un sistema de monitorización hidrodinámico y líneas de amarre inteligentes en instalaciones flotantes solares en balsas y embalses de riego» </strong>Expediente: IMIDTA/2023/89<br>El objetivo del proyecto es la investigación y desarrollo de nuevas tecnologías híbridas que permitan la adquisición, procesado y valorización de la información proporcionada por sensores específicos en el sector de las energías renovables, en concreto en el sector de la solar fotovoltaica flotante<br>Cofinanciado por Instituto Valenciano de Competitividad Empresarial (IVACE). Importe concedido: 45% del presupuesto financiable que asciende a 101.413,70€."
+              },
+              {
+                "_id": "5a20005",
+                "organismo": "gva-conselleria",
+                "logo": {
+                  "url": "",
+                  "id": ""
+                },
+                "texto": "Proyecto<strong> «Desarrollo de capacidades avanzadas en producción, calidad, ensayo y certificación de soluciones flotantes solares en ISIGENERE» </strong>Expediente: INPYME/2025/1158.<br>Cofinanciado por la «Conselleria de Innovación, Industria, Comercio y Turismo» de la Generalitat Valenciana<br>Convocatoria ejercicio 2025: subvenciones para apoyar inversiones de reindustrialización hechas por pymes de la Comunitat Valenciana. Resolución del 29 de Julio de 2025, del Director General de Industria. Subvención: 91.987,02 €. INPYME 2025."
+              },
+              {
+                "_id": "5a20006",
+                "organismo": "gva-ivace-ue",
+                "logo": {
+                  "url": "",
+                  "id": ""
+                },
+                "texto": "Proyecto <strong>«Desarrollo de nuevos productos para Plantas Solares Flotantes en función de las nuevas necesidades de mercado»</strong> Expediente IMINOA/2025/109<br>Desarrollado por Isigenere con el objetivo principal de adaptar el sistema Isifloating a las nuevas necesidades del mercado, aumentando la competitividad de la empresa y ampliando el abanico de proyectos a los que puede acceder<br>Dentro del ámbito del Programa Fondo Europeo de Desarrollo Regional (FEDER) Comunitat Valenciana 2021-2027, con un presupuesto total de 326.050,85€, el proyecto ha sido seleccionado como beneficiario de una subvención del Plan de I+D+i Empresarial Ayudas para Proyectos de Innovación de PYME – INNOVA CV, en su convocatoria de 2025."
+              }
+            ]
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+/* Compañía — Hero. Figma Empresa 1131:33994, franja 01: foto 1131:34141 · velo 1131:34143 · textos 1131:34623.
+   La foto se ve desde y=135 (en Figma la tapa el blanco del header 1131:34146) hasta y=685: 550 de alto, esquinas
+   inferiores 50. El header del sitio mide 139: la sección sube 4px y queda debajo (como Proyectos). Coordenadas desde y=135. */
+
+.fs-emp-hero {
+  position: relative;
+  z-index: 0;
+  --fs-hero-h: clamp(500px, 38.1944vw, 733.3px); /* ISE-043: 550 a 1440; el alto acompaña al ancho (mismo encuadre de la foto), entre 500 (lugar para el texto) y el de 1920 */
+  height: var(--fs-hero-h);
+  overflow: hidden;
+  border-radius: 0 0 50px 50px;
+}
+/* 3 clases: WordPress anula el margen del primer hijo del contenido con (0,2,0) — PROBLEMAS D19 */
+.fs-section.fs-emp-hero.alignfull { margin-top: -4px; }
+
+/* Foto 1440×643 desde y=42 (FILL = cover centrado): los 93px de arriba quedan bajo el header */
+.fs-emp-hero__bg { position: absolute; top: -93px; left: 0; width: 100%; height: calc(var(--fs-hero-h) + 93px); margin: 0; }
+.fs-emp-hero__bg img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+
+/* Velo 1131:34143: dos degradados iguales superpuestos, negro 60% (izquierda) → transparente, 841.79 de ancho,
+   radios 0/50/0/50 (el de arriba a la derecha no se ve) */
+.fs-emp-hero::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 841.794px;
+  max-width: 100%;
+  height: 100%;
+  background:
+    linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6)),
+    linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+  border-radius: 0 50px 0 50px;
+  pointer-events: none;
+}
+
+/* Textos en x=78. Cajas con textAlignVertical CENTER: título (caja 148, 3 líneas de 54 = 162) en y=232 → primera
+   línea en 225 (90 desde la foto); bajada (caja 71, 3 × 24) en 400 → 399.5; botón en 491. */
+.fs-emp-hero__content {
+  position: relative;
+  z-index: 2;
+  padding: 0 0 0 clamp(16px, 5.5556vw, 80px); /* x=80 en todos los héroes con foto (ISE-042); en Figma x=78 */
+}
+
+/* Título 1131:34631: 400 50/54, tracking -2.28, blanco; "Pioneros" y "desde 2008." en 700. En 598 el navegador junta
+   "Pioneros en solar flotante": los cortes de Figma van como <br> (con un espacio antes, para mobile, donde se ocultan) */
+.fs-emp-hero__title {
+  max-width: 598px;
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 54px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  color: #fff;
+}
+.fs-emp-hero__title strong { font-weight: 700; }
+
+/* Bajada 1131:34624: 400 20/24 blanco, caja 565 */
+.fs-emp-hero__text {
+  max-width: 565px;
+  margin: 12.5px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  color: #fff;
+}
+
+/* Botón 1131:34629: 360×54, #57A232, borde 1 blanco (INSIDE), radio 100; texto 400 16/20 mayúsculas, tracking 0.28 */
+.fs-emp-hero__ctas { margin: 19.5px 0 0; }
+.fs-emp-hero__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 360px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px; /* ISE-043: como los botones de los otros héroes (en Figma 20/24) */
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* Mobile — Figma Empresa Mobile 1131:43684 (390×434): foto FILL a sangre sin radio + velo vertical negro .6 → .3
+   (1131:43685); columna con padding 40/20, gap 20, centrada en vertical. Título 32/36 tracking -1.46 (2 líneas),
+   bajada 17/23 (5 líneas), botón 350×54 con texto 14/20 tracking 0.28. */
+
+/* Desktop (ISE-043): el bloque de texto centrado en el alto de la foto; el margen izquierdo es el mismo en todos (x=80) */
+@media screen and (min-width: 750px) {
+  .fs-emp-hero { display: flex; flex-direction: column; justify-content: center; padding-top: 4px; /* la sección sube 4 bajo el header */ }
+}
+
+@media screen and (max-width: 749px) {
+  .fs-emp-hero__bg img { object-position: 50% 50%; } /* encuadre mobile de la foto oficial (ISE-044): la planta a la vista */
+  .fs-emp-hero { display: flex; flex-direction: column; justify-content: center; height: 434px; border-radius: 0; } /* centrado en el alto de la foto (Figma mobile) */
+  .fs-section.fs-emp-hero.alignfull { margin-top: 0; }
+  .fs-emp-hero__bg { top: 0; height: 100%; }
+  .fs-emp-hero::before { width: 100%; background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3)); border-radius: 0; }
+  .fs-emp-hero__content { padding: 40px 20px; }
+  .fs-emp-hero__title { max-width: none; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-emp-hero__title br { display: none; }
+  .fs-emp-hero__text { max-width: none; margin-top: 20px; font-size: 17px; line-height: 23px; }
+  .fs-emp-hero__ctas { margin-top: 20px; }
+  .fs-emp-hero__cta { width: 100%; }
+  .fs-emp-hero__cta .wp-block-button__link { width: 100%; padding: 0 8px; font-size: 14px; line-height: 20px; }
+}

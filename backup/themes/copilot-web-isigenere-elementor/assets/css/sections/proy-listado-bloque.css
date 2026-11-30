@@ -1,0 +1,281 @@
+/* Todos los proyectos — Figma Proyectos 1131:37219 (grupo de 1062.8 en x=188): filtros 1131:37222 + grilla de cards.
+   En la página los filtros están vectorizados a escala 1.241 del frame de estados 1131:33852 (textos 10 → 12.41,
+   "Filtrar por:" 12 → 14.89): los valores de abajo son los de la página. */
+
+.fs-proy-lis [hidden] { display: none !important; }
+.fs-proy-lis button { font-family: var(--wp--preset--font-family--montserrat); cursor: pointer; }
+
+/* ---------- Filtros ---------- */
+.fs-proy-lis__filters { position: relative; z-index: 3; margin-top: 20px; } /* y=+65 (título de 45 + 20) */
+
+/* Fila 836.2×36: "Filtrar por:" en x=0, píldoras desde x=92.6 separadas 12.4 */
+.fs-proy-lis__bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12.4px; min-height: 36px; } /* wrap: solo por debajo de ~880 (sin diseño) */
+.fs-proy-lis__label {
+  flex: 0 0 80.2px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 14.89px;
+  line-height: 24.8px;
+  white-space: nowrap;
+  color: #706f6f;
+}
+
+/* Píldoras: 36 de alto, borde 1 #57A232, radio total, texto 400 12.41 mayúsculas verde, chevron 8.7×5 a 12.3 del borde */
+.fs-proy-lis__dd { position: relative; flex: 0 0 auto; }
+.fs-proy-lis__pill,
+.fs-proy-lis__head {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: 36px;
+  margin: 0;
+  padding: 0 28px 0 11.4px; /* con box-sizing border-box el borde de 1 va adentro: padding = Figma − 1 */
+  border: 1px solid #57a232;
+  border-radius: 100px;
+  background: #fff url(../../icons/proy-chevron.svg) right 11.3px center / 8.75px 5px no-repeat;
+  font-weight: 400;
+  font-size: 12.41px;
+  line-height: 12.41px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #57a232;
+}
+.fs-proy-lis__dd--pais .fs-proy-lis__pill { width: 115.4px; padding-left: 13.7px; }
+.fs-proy-lis__dd--tipo .fs-proy-lis__pill { width: 173.8px; padding-left: 10px; }
+.fs-proy-lis__dd--potencia .fs-proy-lis__pill { width: 173.8px; padding-left: 10.8px; }
+.fs-proy-lis__dd--anio .fs-proy-lis__pill { width: 115.4px; padding-left: 12.2px; }
+.fs-proy-lis__dd--uso .fs-proy-lis__pill { width: 115.4px; padding-left: 14px; }
+.fs-proy-lis__dd.is-open .fs-proy-lis__pill { background-image: url(../../icons/proy-chevron.svg); }
+
+/* Desplegable (1131:33888): 7.4 debajo de la píldora, mismo ancho, radio 12.4, borde 1 verde;
+   opciones 12.41/12.41 mayúsculas cada 24.8 (padding 12.4 16.1); la elegida en 700 */
+.fs-proy-lis__panel { position: absolute; top: calc(100% + 7.4px); left: 0; min-width: 100%; }
+.fs-proy-lis__head { display: none; }
+.fs-proy-lis__opts {
+  display: flex;
+  flex-direction: column;
+  gap: 12.4px;
+  box-sizing: border-box;
+  width: max-content;
+  min-width: 100%;
+  margin: 0;
+  padding: 11.4px 15.1px 12.6px;
+  border: 1px solid #57a232;
+  border-radius: 12.4px;
+  background: #fff;
+  list-style: none;
+}
+.fs-proy-lis__opt {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: 400;
+  font-size: 12.41px;
+  line-height: 12.41px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #57a232;
+}
+.fs-proy-lis__opt { color: #706f6f; transition: color .2s; } /* gris; la elegida en verde (ISE-043: igual en Noticias) */
+.fs-proy-lis__opt[aria-pressed='true'] { font-weight: 700; color: #57a232; }
+.fs-proy-lis__opt:hover,
+.fs-proy-lis__opt:focus-visible { color: #57a232; text-decoration: underline; }
+
+/* Filtros aplicados (1131:33939): 700 12.41 verde subrayado con ×, separados 12.4, 21 debajo de la fila;
+   "Limpiar filtros ×" al final de la fila de píldoras */
+.fs-proy-lis__applied { display: flex; flex-wrap: wrap; align-items: center; gap: 12.4px; margin-top: 21.1px; }
+.fs-proy-lis__chips { display: contents; }
+.fs-proy-lis__chip,
+.fs-proy-lis__clear {
+  margin: 0;
+  padding: 0 2.5px;
+  border: 0;
+  background: none;
+  font-weight: 700;
+  font-size: 12.41px;
+  line-height: 14.9px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+  color: #57a232;
+}
+.fs-proy-lis__clear--chips { display: none; }
+
+/* ---------- Grilla: 4 columnas de 250.7, gap 20 × 47.5, 40 debajo de los filtros ---------- */
+.fs-proy-lis__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250.7px, 1fr)); /* 4 × 250.7 en 1062.8; menos columnas si no entra (sin diseño) */
+  gap: 47.5px 20px;
+  margin-top: 40px;
+}
+
+/* Card 1131:37336: 250.7×326.5 blanca, radio 20, sombra 0 0 4 rgba(0,0,0,.25); elementos en coordenadas de Figma */
+.fs-proy-lis__card {
+  position: relative;
+  height: 326.5px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.25);
+}
+.fs-proy-lis__card > * { position: absolute; margin: 0; }
+
+/* Foto 250.7×182.2, radios superiores 20 (FILL = cover) */
+.fs-proy-lis__foto { top: 0; left: 0; width: 100%; height: 182.2px; overflow: hidden; border-radius: 20px 20px 0 0; }
+.fs-proy-lis__foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Bandera 21.4 + etiqueta (gap 6) alineadas a la derecha (a 10), y=+14. Etiqueta: alto 21.4, padding 0 9, radio 10.7,
+   borde 1 verde, 500 12/14.6 tracking 0.5 mayúsculas */
+.fs-proy-lis__tags { top: 14px; right: 10px; display: flex; align-items: center; gap: 6px; }
+.fs-proy-lis__flag { display: block; width: 21.4px; height: 21.4px; }
+.fs-proy-lis__tag {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: 21.4px;
+  padding: 0 8px;
+  border: 1px solid #57a232;
+  border-radius: 10.707px;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 14.6px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #57a232;
+}
+
+/* Nombre: 700 12/16 tracking -0.42 verde, caja 213×32 en (20, 197.5) centrada en vertical */
+.fs-proy-lis__title {
+  top: 197.5px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  width: 213px;
+  height: 32px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: -0.42px;
+  color: #57a232;
+}
+/* Año / cuerpo de agua / uso: 400 12/15 gris, caja 213×45 en (20, 235.5) */
+.fs-proy-lis__meta {
+  top: 235.5px;
+  left: 20px;
+  width: 140px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 15px;
+  color: #706f6f;
+}
+/* Potencia 1131:37358: 700 verde alineada a la derecha (borde en x=230): cifra 20/20 + unidad 14/22 */
+.fs-proy-lis__power {
+  top: 235.5px;
+  right: 20.7px;
+  height: 22px; /* cifra y unidad de distinto tamaño: sin alto fijo la línea mide 23-24 (caja de Figma: 22) */
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 22px;
+  text-align: right;
+  white-space: nowrap;
+  color: #57a232;
+}
+.fs-proy-lis__power span { font-size: 20px; line-height: 20px; }
+/* "Ver caso →": 600 12/19 tracking 1.65 mayúsculas subrayado, caja de 17 en (20.1, 289.5) */
+.fs-proy-lis__link {
+  top: 288.5px;
+  left: 20.1px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 19px;
+  letter-spacing: 1.65px;
+  text-transform: uppercase;
+  text-decoration: underline;
+  color: #57a232;
+}
+
+.fs-proy-lis__empty {
+  margin: 40px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-size: 16px;
+  line-height: 21px;
+  color: #706f6f;
+}
+
+/* Mobile — Figma Proyectos Mobile 1131:42637: filtros en una fila que se desliza (1131:42639: 370 de ancho hasta el borde,
+   gap 8, "Filtrar por:" 13/19; píldoras 36 de alto, padding 0 14 0 16, texto 12/17, chevron 8×4 a 24 del texto).
+   Desplegable abierto (1131:46334): la píldora pasa a 350 de ancho y las opciones van 8 debajo en una caja de radio 20,
+   padding 16, gap 14, 12/17. Filtros aplicados (1131:46344): 700 13/19 subrayado, gap 12 × 10, "Limpiar filtros ×" abajo.
+   Grilla 1131:42656: 2 columnas de 169, gap 12; card radio 16, foto 169×120, contenido padding 12/12/14/12 gap 8. */
+@media screen and (max-width: 749px) {
+  .fs-proy-lis__filters { margin-top: 20px; }
+  /* ISE-045 (pedido de la clienta): los filtros bajan de línea en vez de deslizarse — en una fila que se desliza, si un
+     filtro terminaba justo en el borde no había forma de saber que había más a la derecha */
+  .fs-proy-lis__bar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .fs-proy-lis__bar::-webkit-scrollbar { display: none; }
+  .fs-proy-lis__label { flex: 0 0 auto; font-size: 13px; line-height: 19px; }
+  .fs-proy-lis__dd { position: static; }
+  .fs-proy-lis__pill,
+  .fs-proy-lis__head {
+    padding: 0 45px 0 15px;
+    background: #fff url(../../icons/proy-chevron-mobile.svg) right 13px center / 9px 6px no-repeat;
+    font-size: 12px;
+    line-height: 17px;
+  }
+  .fs-proy-lis .fs-proy-lis__dd .fs-proy-lis__pill { width: auto; padding-left: 15px; }
+  .fs-proy-lis__panel { top: 0; right: 0; left: 0; z-index: 5; }
+  .fs-proy-lis__head { display: flex; width: 100%; }
+  .fs-proy-lis__head { background-image: none; position: relative; } 
+  /* Con un filtro abierto no asoman las otras píldoras ni «Filtrar por:» al costado (ISE-044) */
+  .fs-proy-lis__bar:has(.is-open) > :not(.is-open) { visibility: hidden; }
+  .fs-proy-lis__dd.is-open > .fs-proy-lis__pill { visibility: hidden; } /* la propia píldora queda detrás y asomaba a la derecha */
+  .fs-proy-lis__head::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: 13px;
+    width: 9px;
+    height: 6px;
+    margin-top: -3px;
+    background: url(../../icons/proy-chevron-mobile.svg) center / 9px 6px no-repeat;
+    transform: rotate(180deg);
+  }
+  .fs-proy-lis__opts { gap: 14px; width: 100%; margin-top: 8px; padding: 15px; border-radius: 20px; }
+  .fs-proy-lis__opt { font-size: 12px; line-height: 17px; white-space: normal; }
+  .fs-proy-lis__clear--bar { display: none; }
+  .fs-proy-lis__applied { gap: 10px 12px; margin-top: 20px; }
+  .fs-proy-lis__chip,
+  .fs-proy-lis__clear { padding: 0; font-size: 13px; line-height: 19px; text-underline-offset: 2px; }
+  .fs-proy-lis__chips { display: flex; flex-wrap: wrap; gap: 10px 12px; width: 100%; }
+  .fs-proy-lis__clear--chips { display: block; }
+
+  .fs-proy-lis__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
+  .fs-proy-lis__card { display: flex; flex-direction: column; height: auto; overflow: hidden; border-radius: 16px; }
+  .fs-proy-lis__card > * { position: static; }
+  .fs-proy-lis__foto { flex: 0 0 120px; height: 120px; border-radius: 0; }
+  /* Bandera 18.4 + etiqueta (gap 4) en (derecha 11, y=+8); etiqueta 25 de alto, padding 3 8, 500 12/17 sin mayúsculas */
+  .fs-proy-lis__card > .fs-proy-lis__tags { position: absolute; top: 8px; right: 11px; gap: 4px; }
+  .fs-proy-lis__flag { width: 18.4px; height: 18.4px; }
+  .fs-proy-lis__tag { height: 25px; padding: 0 7px; border-radius: 100px; line-height: 17px; letter-spacing: 0.5px; } /* ISE-045: etiquetas en mayúsculas también en mobile (pedido de la clienta) */
+  /* ISE-045 (pedido de la clienta): el nombre ocupa siempre 2 líneas (la 2.ª vacía si entra en una; si no entra, puntos
+     suspensivos al final de la 2.ª): todas las cards del mismo alto. El nombre completo, en la ficha. */
+  .fs-proy-lis__title { width: auto; margin: 12px 12px 0; font-size: 13px; line-height: 19px; letter-spacing: 0; height: 38px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+  .fs-proy-lis__meta { width: auto; margin: 8px 12px 0; font-size: 12px; line-height: 17px; }
+  /* Potencia 1131:42666: cifra 700 20/22 + unidad 13, tracking -0.42 */
+  .fs-proy-lis__power { margin: 8px 12px 0; letter-spacing: -0.42px; font-size: 13px; line-height: 22px; text-align: left; }
+  .fs-proy-lis__power span { font-size: 20px; line-height: 22px; }
+  .fs-proy-lis__link { align-self: flex-start; margin: 8px 12px 14px; }
+}

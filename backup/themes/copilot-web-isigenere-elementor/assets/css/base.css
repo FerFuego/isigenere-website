@@ -1,0 +1,259 @@
+/* Base del tema: reset mínimo, utilidades y lo global (equivale a base.css + estilos globales del theme.json del sitio de
+   referencia). El diseño de cada sección va en sections/<slug>.css, colgado de .fs-<slug>.
+   Hello Elementor no carga su reset ni su theme.css (functions.php): el punto de partida es el mismo que el block theme. */
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #706f6f; font-family: var(--wp--preset--font-family--montserrat); -webkit-font-smoothing: antialiased; }
+img, svg, video { max-width: 100%; height: auto; }
+.fs-section { position: relative; }
+
+/* Elementor: las secciones del diseño no usan los espaciados por defecto de contenedores y widgets (el kit los pone en 0;
+   esto cubre lo que el kit no alcanza) */
+.e-con.fs-section, .e-con.fs-sin-espacios { --padding-top: 0px; --padding-right: 0px; --padding-bottom: 0px; --padding-left: 0px; --gap: 0px 0px; --row-gap: 0px; --column-gap: 0px; }
+
+/* Visibilidad por breakpoint (RECETAS 14). El corte es 749/750 como el sitio de referencia, no el de Elementor (767). */
+@media screen and (max-width: 749px) { .fs-solo-desktop { display: none !important; } }
+@media screen and (min-width: 750px) { .fs-solo-mobile { display: none !important; } }
+
+/* Carrusel mobile (RECETAS 11). Cada sección define --carousel-gap, el padding lateral y el ancho de las cards. */
+.fs-carousel-dots { display: none; }
+@media screen and (max-width: 749px) {
+  .fs-carousel {
+    display: flex;
+    gap: var(--carousel-gap, 12px);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .fs-carousel::-webkit-scrollbar { display: none; }
+  .fs-carousel > * { flex-shrink: 0; scroll-snap-align: start; }
+  .fs-carousel::before, .fs-carousel::after { content: ''; flex: 1 0 0; }
+  .fs-carousel::before { margin-right: calc(-1 * var(--carousel-gap, 12px)); }
+  .fs-carousel::after { margin-left: calc(-1 * var(--carousel-gap, 12px)); }
+  .fs-carousel-dots { display: flex; justify-content: center; gap: 6px; }
+  .fs-carousel > [hidden] { display: none; }
+}
+
+/* Carrusel mobile con flechas (Home mobile: cuerpos, servicios, proyectos, testimonios).
+   .fs-mcarousel = track de cards de un pattern; carousel-arrows.js agrega .fs-arrows debajo.
+   Flecha: círculo 40 #57A232 con borde verde y flecha blanca, como desktop (ISE-045; en Figma 1382:2909 el borde era
+   blanco), gap 16, centradas. */
+.fs-arrows { display: none; }
+@media screen and (max-width: 749px) {
+  .fs-mcarousel {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .fs-mcarousel::-webkit-scrollbar { display: none; }
+  .fs-mcarousel > * { flex-shrink: 0; scroll-snap-align: start; }
+  .fs-arrows { display: flex; justify-content: center; gap: 16px; margin-top: 20px; }
+  .fs-arrow {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    background: url(../icons/flecha-mobile-izq.svg) center / 40px 40px no-repeat;
+    cursor: pointer;
+  }
+  .fs-arrow--next { background-image: url(../icons/flecha-mobile-der.svg); }
+  .fs-arrow[disabled] { cursor: default; }
+  /* Flecha inactiva (solo si no hay nada para desplazar: los carruseles son continuos): blanca con borde y flecha grises,
+     como en desktop (ISE-045, criterio de la clienta; antes era la verde al 40 %, se veía verde claro) */
+  .fs-arrow--prev[disabled],
+  [data-fs-carousel] [data-prev][disabled] { background-image: url(../icons/pdet-flecha-off-izq.svg); }
+  .fs-arrow--next[disabled],
+  [data-fs-carousel] [data-next][disabled] { background-image: url(../icons/pdet-flecha-off-der.svg); }
+  /* Sobre fondo verde (Servicios de la Home): círculo blanco con borde y flecha verdes (ISE-044, criterio de la clienta) */
+  .fs-servicios .fs-arrow--prev { background-image: url(../icons/flecha-mobile-izq-verde.svg); }
+  .fs-servicios .fs-arrow--next { background-image: url(../icons/flecha-mobile-der-verde.svg); }
+}
+
+/* Texto solo para lectores de pantalla */
+.screen-reader-text {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* "Saltar al contenido" (header.php): visible solo con el foco del teclado */
+.skip-link:focus { position: fixed !important; top: 8px; left: 8px; z-index: 100; width: auto; height: auto; margin: 0; padding: 8px 16px; clip: auto; background: #fff; color: #57a232; }
+
+/* Información legal de los formularios (ISE-043; markup: fs_info_legal() del plugin): 10.5/15, títulos en 600, link
+   subrayado; el color lo pone cada formulario (gris sobre blanco, blanco sobre verde) */
+.fs-info-legal { margin: 0; font-weight: 400; font-size: 10.5px; line-height: 15px; }
+.fs-info-legal strong { font-weight: 600; }
+.fs-info-legal a { color: inherit; text-decoration: underline; text-underline-position: from-font; }
+
+/* Buscadores (Noticias, FAQs): la × para borrar el texto en gris, no la azul del navegador (ISE-043) */
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-left: 8px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M3 3l8 8M11 3l-8 8' stroke='%23706F6F' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") center / 14px 14px no-repeat;
+  cursor: pointer;
+}
+
+/* Filas deslizables en mobile (filas-deslizables.js, ISE-044): el borde del lado donde hay más contenido se difumina.
+   Con un desplegable de filtro abierto, sin difuminar (si no, se difuminaría también el desplegable). */
+@media screen and (max-width: 749px) {
+  .fs-mas-der { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); }
+  .fs-mas-izq { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent); }
+  .fs-mas-der.fs-mas-izq { -webkit-mask-image: linear-gradient(to right, transparent, #000 40px, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(to right, transparent, #000 40px, #000 calc(100% - 56px), transparent); }
+  :is(.fs-mas-der, .fs-mas-izq):has(.is-open) { -webkit-mask-image: none; mask-image: none; }
+}
+
+
+/* ---------- Avisos de error de los formularios (ISE-045, formularios.js) ----------
+   Debajo del campo, colgado del envoltorio (no rompe las filas de 2 campos ni la línea de foco); el envoltorio deja
+   lugar con margin-bottom solo mientras hay aviso. Rojo sobre blanco; blanco sobre los fondos verdes. */
+form .fs-con-error { position: relative; margin-bottom: calc(var(--fs-error-h, 15px) + 10px) !important; } /* le gana a los márgenes de cada formulario */
+.fs-campo-error {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #c62828;
+  pointer-events: none;
+}
+form .fs-con-error :is(input:not([type="checkbox"]), select) { border-bottom-color: #c62828; }
+form .fs-con-error textarea, form .fs-ev__textarea.fs-con-error { border-color: #c62828; }
+form.fs-pdet-ct__form .fs-campo-error, form.fs-footer__form .fs-campo-error { color: #fff; font-weight: 600; }
+form.fs-pdet-ct__form .fs-con-error :is(input:not([type="checkbox"]), textarea),
+form.fs-footer__form .fs-con-error input:not([type="checkbox"]) { border-color: #fff; border-bottom-width: 2px; }
+/* Footer desktop: escenario de posiciones fijas (footer.css) — avisos más compactos para que, con los tres a la vez,
+   el botón no llegue a la línea divisoria */
+@media screen and (min-width: 750px) {
+  form.fs-footer__form .fs-campo-error { top: calc(100% + 2px); font-size: 11px; line-height: 13px; }
+  form.fs-footer__form .fs-con-error { margin-bottom: calc(var(--fs-error-h, 13px) + 4px) !important; }
+}
+
+/* ---------- Loader de envío y Banner de confirmación de formularios (formularios.js) ---------- */
+@keyframes fs-spin {
+  to { transform: rotate(360deg); }
+}
+
+form.is-sending :is(input, select, textarea) {
+  opacity: 0.6;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+button[type="submit"].is-loading,
+button[type="submit"].is-sent {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  cursor: wait !important;
+}
+button[type="submit"].is-sent {
+  cursor: default !important;
+}
+button[type="submit"].is-loading::after,
+button[type="submit"].is-sent::after {
+  display: none !important;
+}
+
+.fs-btn-spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2.2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: fs-spin 0.65s linear infinite;
+  flex-shrink: 0;
+}
+
+.fs-btn-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.fs-pdet-ct__submit .fs-btn-check,
+.fs-footer__submit .fs-btn-check {
+  background: rgba(87, 162, 50, 0.16);
+}
+
+.fs-form-respuesta {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-size: 13.5px;
+  line-height: 19px;
+  font-weight: 600;
+  opacity: 0;
+  translate: 0 6px;
+  transition: opacity 0.3s ease, translate 0.3s ease;
+}
+.fs-form-respuesta.is-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+.fs-form-respuesta__icon {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  margin-top: 0;
+}
+.fs-form-respuesta.is-ok {
+  background: #eef7e8;
+  border: 1px solid #57a232;
+  color: #2e6b12;
+}
+.fs-form-respuesta.is-error {
+  background: #fdeaea;
+  border: 1px solid #c62828;
+  color: #b71c1c;
+}
+
+/* Fondos verdes (Ficha de Proyecto y Footer Newsletter) */
+form.fs-pdet-ct__form .fs-form-respuesta.is-ok,
+form.fs-footer__form .fs-form-respuesta.is-ok {
+  background: rgba(255, 255, 255, 0.96);
+  border-color: #ffffff;
+  color: #2e6b12;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+form.fs-pdet-ct__form .fs-form-respuesta.is-error,
+form.fs-footer__form .fs-form-respuesta.is-error {
+  background: #fff3f3;
+  border-color: #ffcdd2;
+  color: #b71c1c;
+}
+@media screen and (min-width: 750px) {
+  form.fs-footer__form .fs-form-respuesta {
+    margin-top: 10px;
+    padding: 9px 12px;
+    font-size: 12px;
+    line-height: 16px;
+  }
+}

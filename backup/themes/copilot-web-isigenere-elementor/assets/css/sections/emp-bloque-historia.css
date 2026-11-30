@@ -1,0 +1,133 @@
+/* Línea de tiempo (Compañía) — Figma Empresa 1131:34331: viewport 1221×364 (x=110), track con hitos de 303 y gap 15,
+   línea 1 #57A232 a la altura del centro de los círculos (y=28), botón "siguiente" 40×40 #57A232 (radio 20) con chevron
+   blanco 20 en x=1181, y=8. Hito: círculo 56 (blanco, borde 1 #57A232, año 500 16/19.5) · 16 · títulos 600 18/22
+   tracking -0.42 #57A232 (gap 10) · 16 · descripción 400 16/20 #706F6F. 53.5 debajo de la intro. */
+
+.fs-emp-hcar {
+  position: relative;
+  width: 1221px;
+  max-width: calc(100% - 32px);
+}
+/* El margen con 2 clases: el layout "flow" de WordPress pone margin-block-start 0 a los hijos directos */
+.fs-section .fs-emp-hcar { margin: 53.5px auto 0; }
+
+.fs-emp-hcar__track {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-left: 52px; /* al avanzar, el primer hito queda a la derecha del botón "anterior" (40 + 12) */
+  scrollbar-width: none;
+}
+.fs-emp-hcar__track::-webkit-scrollbar { display: none; }
+
+.fs-emp-hcar__item { position: relative; flex: 0 0 303px; scroll-snap-align: start; }
+/* La línea pasa por debajo de los círculos y cruza el gap hasta el próximo hito (en Figma es una sola línea de 3801) */
+.fs-emp-hcar__item::before {
+  content: '';
+  position: absolute;
+  top: 28px;
+  left: 0;
+  width: calc(100% + 15px);
+  height: 1px;
+  background: #57a232;
+}
+.fs-emp-hcar__item:last-child::before { width: 100%; }
+
+.fs-emp-hcar__year {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 56px;
+  height: 56px;
+  margin: 0;
+  border: 1px solid #57a232;
+  border-radius: 50%;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 19.5px;
+  color: #57a232;
+}
+
+.fs-emp-hcar__titles { display: flex; flex-direction: column; gap: 10px; margin-top: 16px; }
+.fs-emp-hcar__title {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 22px;
+  letter-spacing: -0.42px;
+  color: #57a232;
+}
+.fs-emp-hcar__text {
+  margin: 16px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+
+/* Botones: el de Figma (siguiente) a la derecha sobre la línea; el anterior (no dibujado), espejado al principio de la
+   línea, también sobre ella (ISE-042: antes iba afuera, en el margen); el scroll-padding del track deja el primer hito
+   visible a su derecha */
+.fs-emp-hcar__btn {
+  position: absolute;
+  z-index: 2;
+  top: 8px;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: #57a232;
+  cursor: pointer;
+}
+.fs-emp-hcar__btn[hidden] { display: none; }
+.fs-emp-hcar__btn svg { display: block; width: 20px; height: 20px; }
+.fs-emp-hcar__btn--prev { right: auto; left: 0; }
+.fs-emp-hcar__btn--prev svg { transform: scaleX(-1); }
+/* Ya avanzada (.is-movido, historia.js), del hito anterior asoma la punta (37px) a la izquierda: se oculta todo lo que
+   está debajo de la franja de la línea en los primeros 52px (botón + 12). La franja de arriba (círculos y línea) queda
+   entera, así la línea sigue continua detrás del botón. */
+@media screen and (min-width: 750px) {
+  .fs-emp-hcar.is-movido .fs-emp-hcar__track {
+    -webkit-mask: linear-gradient(#000, #000) 0 0 / 100% 56px no-repeat, linear-gradient(to right, transparent 52px, #000 52px);
+    mask: linear-gradient(#000, #000) 0 0 / 100% 56px no-repeat, linear-gradient(to right, transparent 52px, #000 52px);
+  }
+}
+
+/* Mobile — Figma Empresa Mobile 1131:43860 ("Hitos · deslizar"): fila deslizable hasta el borde derecho (370, padding
+   derecho 20), hitos de 270 con gap 24, sin botones. Cada hito: fila de 56 (círculo + línea de 214 desde x=56, y=27.5),
+   año 500 15/21 · 12 · títulos 18/22 (gap 12) · 12 · descripción 15/21. En Figma el frame recorta a 229 de alto: acá se
+   ven los hitos completos (la fila mide lo que el más alto). */
+@media screen and (max-width: 749px) {
+  .fs-emp-hcar { width: auto; max-width: none; }
+  .fs-section .fs-emp-hcar { margin: 20px -20px 0 0; }
+  .fs-emp-hcar__track { gap: 24px; padding-right: 20px; scroll-padding-left: 0; } /* sin botones en mobile */
+  .fs-emp-hcar__item { flex-basis: 270px; }
+  /* La línea une cada círculo con el siguiente (cruza el gap de 24); en el último hito no sigue (ISE-044) */
+  .fs-emp-hcar__item::before { top: 27.5px; left: 56px; width: calc(100% - 56px + 24px); }
+  .fs-emp-hcar__item:last-child::before { display: none; }
+  .fs-emp-hcar__year { font-size: 15px; line-height: 21px; }
+  .fs-emp-hcar__titles { gap: 12px; margin-top: 12px; }
+  .fs-emp-hcar__text { margin-top: 12px; font-size: 15px; line-height: 21px; }
+  /* Flechas debajo, centradas (ISE-044, Figma mobile), 20 bajo los hitos; la fila mide lo que los hitos a la vista
+     (historia.js): sin el hueco del hito más largo. En los extremos la flecha queda apagada. */
+  .fs-emp-hcar { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 16px; padding-right: 20px; }
+  .fs-emp-hcar__track { flex: 0 0 calc(100% + 20px); margin-right: -20px; overflow-y: hidden; transition: height .3s; }
+  .fs-emp-hcar__btn { position: static; }
+  /* Inactiva (primer / último hito): blanca con borde y flecha grises, como en desktop (ISE-045, criterio de la clienta;
+     antes la verde al 40 %, se veía verde claro) */
+  .fs-emp-hcar__btn[hidden] { display: flex; border: 1px solid #ccc; background: #fff; pointer-events: none; }
+  .fs-emp-hcar__btn[hidden] path { stroke: #b3b3b3; }
+}

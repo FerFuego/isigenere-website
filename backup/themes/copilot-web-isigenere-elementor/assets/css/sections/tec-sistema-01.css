@@ -1,0 +1,85 @@
+/* Tecnología · Sistema 01 · Estructura flotante — Figma 1131:36109 (y 3724; 141px después de las pestañas).
+   Intro 1131:36110 (común: tec-comun.css) + "El reto que resuelve" 1131:36117 a 100: 1280×388, borde 1 #57A232, radio 20;
+   texto 430 en (56,70): 700 24/30 + 16/24 a 20; factores = grupo suelto 1131:36494 en (570,113): 3 columnas cada 230,
+   ícono 28 + 14 + 600 16/21, filas separadas 40. Las cajas blancas de los factores (36123…) no se ven: no se implementan. */
+
+.fs-section.fs-tec-sistema-01 { padding: 141px max(16px, calc(50% - 640px)) 0; }
+
+.fs-tec-sistema-01 .fs-tec-reto {
+  display: flex;
+  align-items: flex-start;
+  gap: 84px;
+  box-sizing: border-box;
+  min-height: 388px;
+  margin-top: 100px;
+  padding: 69px 55px;
+  border: 1px solid #57a232;
+  border-radius: 20px;
+  background: #fff;
+}
+.fs-tec-sistema-01 .fs-tec-reto__copy { flex: 0 0 430px; }
+.fs-tec-sistema-01 .fs-tec-reto__title { font-weight: 700; font-size: 24px; line-height: 30px; color: #57a232; }
+.fs-tec-sistema-01 .fs-tec-reto__text { margin-top: 20px; font-size: 16px; line-height: 24px; color: #706f6f; }
+
+.fs-tec-sistema-01 .fs-tec-reto__factores {
+  display: grid;
+  grid-template-columns: 230px 230px auto;
+  row-gap: 40px;
+  margin-top: 43px;
+}
+.fs-tec-sistema-01 .fs-tec-factor {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 21px;
+  white-space: nowrap;
+  color: #706f6f;
+}
+.fs-tec-factor::before {
+  content: '';
+  display: block;
+  width: 28px;
+  height: 28px;
+  margin-bottom: 14px;
+  background: var(--fs-icon) center / 28px 28px no-repeat;
+}
+.fs-tec-factor--nivel { --fs-icon: url('../../icons/tecnologia/nivel.svg'); }
+.fs-tec-factor--viento { --fs-icon: url('../../icons/tecnologia/viento.svg'); }
+.fs-tec-factor--oleaje { --fs-icon: url('../../icons/tecnologia/oleaje.svg'); }
+.fs-tec-factor--uv { --fs-icon: url('../../icons/tecnologia/uv.svg'); }
+.fs-tec-factor--temperatura { --fs-icon: url('../../icons/tecnologia/temperatura.svg'); }
+.fs-tec-factor--quimicas { --fs-icon: url('../../icons/tecnologia/quimicas.svg'); }
+
+/* Mobile — Figma 1131:41701 (390×884): padding 0/20/40, gap 20; etiqueta 29, título 26/30 (3 líneas), bajada 15/21;
+   reto 350×539 (padding 20, gap 16): 700 18/22 tracking -0.4, 15/21; factores 2 columnas de 143 (gap 12),
+   filas a 20, ícono 28 + 8 + 600 15/21. */
+@media screen and (max-width: 749px) {
+  .fs-section.fs-tec-sistema-01 { padding: 0 20px 40px; }
+  .fs-tec-sistema-01 .fs-tec-reto { flex-direction: column; gap: 16px; min-height: 0; margin-top: 20px; padding: 20px; }
+  .fs-tec-sistema-01 .fs-tec-reto__copy { flex: none; }
+  .fs-tec-sistema-01 .fs-tec-reto__title { font-size: 18px; line-height: 22px; letter-spacing: -0.4px; }
+  .fs-tec-sistema-01 .fs-tec-reto__text { margin-top: 16px; font-size: 15px; line-height: 21px; }
+  .fs-tec-sistema-01 .fs-tec-reto__factores { grid-template-columns: 143px 143px; gap: 20px 12px; margin-top: 0; }
+  .fs-tec-sistema-01 .fs-tec-factor { font-size: 15px; line-height: 21px; white-space: normal; }
+  .fs-tec-factor::before { margin-bottom: 8px; }
+}
+
+/* Animación (motion.css + assets/js/tec/anim.js): el panel del reto entra con zoom y después los factores, escalonados,
+   con el ícono que rebota. */
+.fs-tec-factor:nth-child(2) { --tec-d: 1; }
+.fs-tec-factor:nth-child(3) { --tec-d: 2; }
+.fs-tec-factor:nth-child(4) { --tec-d: 3; }
+.fs-tec-factor:nth-child(5) { --tec-d: 4; }
+.fs-tec-factor:nth-child(6) { --tec-d: 5; }
+html.fs-anim .fs-tec-reto.fs-reveal .fs-tec-factor {
+  opacity: 0;
+  translate: 0 12px;
+  transition: opacity 0.6s var(--fs-ease), translate 0.7s var(--fs-ease);
+  transition-delay: calc(var(--tec-d, 0) * 90ms + 0.3s);
+}
+html.fs-anim .fs-tec-reto.fs-reveal .fs-tec-factor::before {
+  scale: 0.4;
+  transition: scale 0.6s cubic-bezier(.34, 1.56, .64, 1);
+  transition-delay: calc(var(--tec-d, 0) * 90ms + 0.4s);
+}
+html.fs-anim .fs-tec-reto.in .fs-tec-factor { opacity: 1; translate: none; }
+html.fs-anim .fs-tec-reto.in .fs-tec-factor::before { scale: none; }

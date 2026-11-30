@@ -1,0 +1,39 @@
+{
+  "_comentario": "Ajustes globales del kit de Elementor (Site Settings). Los aplica docker/elementor-setup.php en cada arranque si cambiaron: el kit es diseño y vive acá, nunca se edita a mano en un ambiente. Valores del theme.json del sitio de referencia. Breakpoints de Elementor por defecto a propósito: el responsive vive en el CSS del tema a 749/750 (DECISIONS). Botones, links y títulos del kit vacíos A PROPÓSITO: los estilos de botón del kit se aplican a todo button/input[type=submit] de la página (burger del header, envío del newsletter) y los de link a todo <a>; el diseño de botones y links es el CSS de cada sección (DECISIONS: Globales).",
+  "settings": {
+    "system_colors": [
+      { "_id": "primary", "title": "Verde", "color": "#57A232" },
+      { "_id": "secondary", "title": "Gris", "color": "#706F6F" },
+      { "_id": "text", "title": "Texto", "color": "#706F6F" },
+      { "_id": "accent", "title": "Verde (acento)", "color": "#57A232" }
+    ],
+    "custom_colors": [
+      { "_id": "grisclaro", "title": "Gris claro", "color": "#CCD1C9" },
+      { "_id": "blanco", "title": "Blanco", "color": "#FFFFFF" }
+    ],
+    "system_typography": [
+      { "_id": "primary", "title": "Títulos", "typography_typography": "custom", "typography_font_family": "Montserrat", "typography_font_weight": "600" },
+      { "_id": "secondary", "title": "Subtítulos", "typography_typography": "custom", "typography_font_family": "Montserrat", "typography_font_weight": "500" },
+      { "_id": "text", "title": "Texto", "typography_typography": "custom", "typography_font_family": "Montserrat", "typography_font_weight": "400" },
+      { "_id": "accent", "title": "Botones", "typography_typography": "custom", "typography_font_family": "Montserrat", "typography_font_weight": "700" }
+    ],
+    "custom_typography": [],
+    "body_color": "#706F6F",
+    "body_typography_typography": "custom",
+    "body_typography_font_family": "Montserrat",
+    "body_typography_font_weight": "400",
+    "default_generic_fonts": "sans-serif",
+    "container_width": { "unit": "px", "size": 1266, "sizes": [] },
+    "container_padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+    "space_between_widgets": { "row": "0", "column": "0", "unit": "px", "isLinked": true },
+    "default_page_template": "elementor_theme",
+    "global_image_lightbox": "",
+    "hello_header_logo_display": "",
+    "hello_header_tagline_display": "",
+    "hello_header_menu_display": "",
+    "hello_footer_logo_display": "",
+    "hello_footer_tagline_display": "",
+    "hello_footer_menu_display": "",
+    "hello_footer_copyright_display": ""
+  }
+}

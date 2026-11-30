@@ -1,0 +1,23 @@
+/* Aplicaciones · Lo que más nos preguntan — Figma Aplicaciones 1131:32709, franja 09 (1131:32890 + lista 1131:33129, y 5123–5937).
+   Mismo componente que las FAQ de la Home: el pattern usa las clases fs-faq (faq-home.css) y acá solo cambian el título
+   (caja 676 centrada) y las posiciones. faq-home.css carga DESPUÉS que este archivo (orden alfabético): selectores con
+   .fs-faq.fs-apl-faq para ganarle. */
+
+.fs-faq.fs-apl-faq { padding-top: 97.5px; } /* título (caja 35, 1 línea de 40) en y=5123 → línea en 5120.5 */
+
+/* Título 38/40 gris, caja 676 centrada en 720 */
+.fs-faq.fs-apl-faq .fs-faq__title { max-width: 676px; margin: 0 auto; }
+
+/* Lista 846 centrada en y=5199 */
+.fs-faq.fs-apl-faq .fs-faq__lista { margin: 38.5px auto 0; }
+
+/* Botón 340×54 centrado en y=5883 (34 después de la lista) */
+.fs-faq.fs-apl-faq .fs-faq__actions { margin: 34px 0 0 max(0px, calc(50% - 170px)); }
+
+/* Mobile — Figma Aplicaciones Mobile 1131:42414 (390×1176): igual que la Home mobile (padding 40/20, gap 20) */
+@media screen and (max-width: 749px) {
+  .fs-faq.fs-apl-faq { padding-top: 40px; }
+  .fs-faq.fs-apl-faq .fs-faq__title { max-width: none; margin: 0; }
+  .fs-faq.fs-apl-faq .fs-faq__lista { margin: 20px 0 0; }
+  .fs-faq.fs-apl-faq .fs-faq__actions { margin: 20px 0 0; }
+}

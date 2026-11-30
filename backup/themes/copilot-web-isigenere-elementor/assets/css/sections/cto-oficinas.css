@@ -1,0 +1,164 @@
+/* Contacto — Nuestras oficinas. Figma Contacto 1131:35541: 1262×619 en (89, 1077), V gap 24, padding 40/48
+   (medido desde el borde exterior: el borde 1 #57A232 no suma), radio 20. Estado Madrid 1131:35844.
+   Cada oficina es un grupo con display: contents: su nombre es la pestaña (fila 2, una columna de 200 por
+   oficina) y su mapa + dirección ocupan las filas 3–5 (solo la activa; oficinas.js). 100 hasta el footer
+   (lo pone el margen del footer: 99.67). */
+
+.fs-section.fs-cto-oficinas { padding: 0; color: #706f6f; font-family: var(--wp--preset--font-family--montserrat); }
+
+.fs-cto-oficinas .fs-cto-oficinas__caja {
+  display: grid;
+  grid-template-columns: 200px 200px minmax(0, 1fr);
+  align-items: start;
+  max-width: 1262px;
+  margin: 0 auto;
+  padding: 39px 47px;
+  border: 1px solid #57a232;
+  border-radius: 20px;
+  background: #fff;
+}
+.fs-cto-oficinas__oficina { display: contents; }
+.fs-cto-oficinas .fs-cto-oficinas__caja > *,
+.fs-cto-oficinas .fs-cto-oficinas__oficina > * { margin: 0; }
+
+/* Encabezado 1131:35543: SemiBold 18/22 #57A232 */
+.fs-cto-oficinas .fs-cto-oficinas__title {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 22px;
+  letter-spacing: 0;
+  color: #57a232;
+}
+
+/* Pestañas 1131:35544: 200 c/u, texto 16/21.84 centrado, barra 8 debajo (activa 3 #57A232, inactiva 1 #706F6F al 30 %) */
+.fs-cto-oficinas .fs-cto-oficinas__oficina .fs-cto-oficinas__nombre {
+  display: flex;
+  grid-row: 2;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  white-space: nowrap;
+  color: #706f6f;
+  cursor: pointer;
+}
+.fs-cto-oficinas__nombre::after { content: ''; align-self: stretch; height: 1px; background: rgba(112, 111, 111, 0.3); }
+.fs-cto-oficinas__oficina:nth-of-type(1) .fs-cto-oficinas__nombre { grid-column: 1; }
+.fs-cto-oficinas__oficina:nth-of-type(2) .fs-cto-oficinas__nombre { grid-column: 2; }
+.fs-cto-oficinas__oficina:nth-of-type(3) .fs-cto-oficinas__nombre { grid-column: 3; justify-self: start; width: 200px; }
+.fs-cto-oficinas__nombre:focus-visible { outline: 2px solid #57a232; outline-offset: 2px; }
+
+.fs-cto-oficinas__caja:not(.is-js) .fs-cto-oficinas__oficina:first-of-type .fs-cto-oficinas__nombre,
+.fs-cto-oficinas__caja.is-js .fs-cto-oficinas__oficina.is-activa .fs-cto-oficinas__nombre { font-weight: 700; color: #57a232; }
+.fs-cto-oficinas__caja:not(.is-js) .fs-cto-oficinas__oficina:first-of-type .fs-cto-oficinas__nombre::after,
+.fs-cto-oficinas__caja.is-js .fs-cto-oficinas__oficina.is-activa .fs-cto-oficinas__nombre::after { height: 3px; background: #57a232; }
+
+/* Solo la oficina activa muestra mapa y dirección (sin JS, la primera) */
+.fs-cto-oficinas__caja:not(.is-js) .fs-cto-oficinas__oficina:not(:first-of-type) > :not(.fs-cto-oficinas__nombre),
+.fs-cto-oficinas__caja.is-js .fs-cto-oficinas__oficina:not(.is-activa) > :not(.fs-cto-oficinas__nombre) { display: none; }
+
+/* Mapa 1131:35551: 1166×340, radio 20, imagen FILL (cover). GAP: Figma no tiene el mapa: imagen de muestra */
+.fs-cto-oficinas .fs-cto-oficinas__oficina .fs-cto-oficinas__mapa { grid-column: 1 / -1; grid-row: 3; margin-top: 24px; }
+.fs-cto-oficinas__mapa img { display: block; width: 100%; height: 340px; border-radius: 20px; object-fit: cover; }
+/* Google Maps embebido (ISE-042): mismo tamaño y radio que la imagen */
+.fs-cto-oficinas__mapa iframe { display: block; width: 100%; height: 340px; border: 0; border-radius: 20px; }
+/* "Cómo llegar →": abre Google Maps con la dirección; SemiBold 14/20 verde, subrayado */
+.fs-cto-oficinas .fs-cto-oficinas__oficina .fs-cto-oficinas__como { grid-column: 1 / -1; grid-row: 6; margin-top: 12px; font-weight: 600; font-size: 14px; line-height: 20px; }
+.fs-cto-oficinas__como a { color: #57a232; text-decoration: underline; text-underline-position: from-font; }
+
+/* Dirección 1131:35553: rótulo SemiBold 12/18 #57A232 + gap 6 + dirección Regular 16/24 */
+.fs-cto-oficinas .fs-cto-oficinas__oficina .fs-cto-oficinas__etiqueta {
+  grid-column: 1 / -1;
+  grid-row: 4;
+  margin-top: 24px;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 18px;
+  color: #57a232;
+}
+.fs-cto-oficinas .fs-cto-oficinas__oficina .fs-cto-oficinas__direccion {
+  grid-column: 1 / -1;
+  grid-row: 5;
+  margin-top: 6px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* Editor: todas las oficinas a la vista, una debajo de la otra */
+.editor-styles-wrapper .fs-cto-oficinas .fs-cto-oficinas__caja { display: block; }
+.editor-styles-wrapper .fs-cto-oficinas__oficina { display: block; margin-top: 24px; }
+.editor-styles-wrapper .fs-cto-oficinas .fs-cto-oficinas__oficina > * { display: block !important; } /* !important: la regla que oculta la oficina inactiva usa :not() y pesa (0,5,0) — solo en el editor */
+.editor-styles-wrapper .fs-cto-oficinas .fs-cto-oficinas__nombre { width: 200px; }
+
+/* ===== Mobile — Figma 1131:44298 (390): padding 0/20/40/20; caja 1131:44299 350, padding 24/20 + borde 1
+   (suma al layout), gap 20 ===== */
+@media screen and (max-width: 749px) {
+  .fs-section.fs-cto-oficinas { padding: 0 20px 40px; }
+  .fs-cto-oficinas .fs-cto-oficinas__caja { grid-template-columns: 1fr 1fr; padding: 24px 20px; }
+  /* Encabezado 1131:44300: SemiBold 18/22, tracking −0.42 */
+  .fs-cto-oficinas .fs-cto-oficinas__title { letter-spacing: -0.42px; }
+  /* Pestañas 1131:44301: 2 × 154, alineadas abajo, texto 15/21, barra inactiva 1 #706F6F */
+  .fs-cto-oficinas .fs-cto-oficinas__oficina .fs-cto-oficinas__nombre {
+    align-self: end;
+    margin-top: 20px;
+    font-size: 15px;
+    line-height: 21px;
+    white-space: normal;
+  }
+  .fs-cto-oficinas__nombre::after { background: #706f6f; }
+  .fs-cto-oficinas__oficina:nth-of-type(3) .fs-cto-oficinas__nombre { width: auto; }
+  /* Mapa 1131:44308: 308×220, radio 20 */
+  .fs-cto-oficinas .fs-cto-oficinas__oficina .fs-cto-oficinas__mapa { margin-top: 20px; }
+  .fs-cto-oficinas__mapa img,
+  .fs-cto-oficinas__mapa iframe { height: 220px; }
+  /* Dirección 1131:44309: rótulo SemiBold 12/19, tracking 1.65, mayúsculas + gap 6 + 15/21 */
+  .fs-cto-oficinas .fs-cto-oficinas__oficina .fs-cto-oficinas__etiqueta {
+    margin-top: 20px;
+    line-height: 19px;
+    letter-spacing: 1.65px;
+    text-transform: uppercase;
+  }
+  .fs-cto-oficinas .fs-cto-oficinas__oficina .fs-cto-oficinas__direccion { font-size: 15px; line-height: 21px; }
+}
+
+/* ===== Animación e interacción (capa común: assets/css/motion.css + motion.js; marcas: assets/js/cto/anim.js) =====
+   Solo opacity / translate / scale / color: no cambia ninguna medida. Con "reducir movimiento" motion.css apaga todo. */
+
+/* Entrada: la caja entra entera con zoom (.fs-reveal--zoom); después el mapa hace su zoom y la dirección sube */
+html.fs-anim .fs-cto-oficinas__caja.fs-reveal .fs-cto-oficinas__mapa {
+  opacity: 0;
+  scale: .94;
+  transition: opacity .8s var(--fs-ease) .3s, scale .9s var(--fs-ease) .3s;
+}
+html.fs-anim .fs-cto-oficinas__caja.fs-reveal .fs-cto-oficinas__etiqueta,
+html.fs-anim .fs-cto-oficinas__caja.fs-reveal .fs-cto-oficinas__direccion {
+  opacity: 0;
+  translate: 0 16px;
+  transition: opacity .8s var(--fs-ease) .45s, translate .9s var(--fs-ease) .45s;
+}
+html.fs-anim .fs-cto-oficinas__caja.fs-reveal .fs-cto-oficinas__direccion { transition-delay: .55s; }
+html.fs-anim .fs-cto-oficinas__caja.fs-reveal.in .fs-cto-oficinas__mapa,
+html.fs-anim .fs-cto-oficinas__caja.fs-reveal.in .fs-cto-oficinas__etiqueta,
+html.fs-anim .fs-cto-oficinas__caja.fs-reveal.in .fs-cto-oficinas__direccion { opacity: 1; translate: none; scale: none; }
+
+/* Cambio de oficina (oficinas.js pone .fs-cto-cambio la primera vez que el usuario cambia): el mapa nuevo entra con
+   un zoom suave, la dirección con un fundido y la barra verde de la pestaña activa se dibuja de izquierda a derecha */
+@keyframes fs-cto-ofi-mapa { from { opacity: 0; scale: .97; } }
+@keyframes fs-cto-ofi-fundido { from { opacity: 0; translate: 0 10px; } }
+@keyframes fs-cto-ofi-barra { from { scale: 0 1; } }
+html.fs-anim .fs-cto-oficinas__caja.fs-cto-cambio .fs-cto-oficinas__oficina.is-activa > .fs-cto-oficinas__mapa { animation: fs-cto-ofi-mapa .6s var(--fs-ease) both; }
+html.fs-anim .fs-cto-oficinas__caja.fs-cto-cambio .fs-cto-oficinas__oficina.is-activa > .fs-cto-oficinas__etiqueta,
+html.fs-anim .fs-cto-oficinas__caja.fs-cto-cambio .fs-cto-oficinas__oficina.is-activa > .fs-cto-oficinas__direccion { animation: fs-cto-ofi-fundido .5s var(--fs-ease) .08s both; }
+html.fs-anim .fs-cto-oficinas__caja.fs-cto-cambio .fs-cto-oficinas__oficina.is-activa .fs-cto-oficinas__nombre::after { transform-origin: left; animation: fs-cto-ofi-barra .45s var(--fs-ease) both; }
+
+/* Pestañas: color al pasar el mouse (la activa queda como está) */
+.fs-cto-oficinas__nombre { transition: color .25s; }
+.fs-cto-oficinas__nombre::after { transition: background-color .35s var(--fs-ease); }
+.fs-cto-oficinas__caja.is-js .fs-cto-oficinas__oficina:not(.is-activa) .fs-cto-oficinas__nombre:hover { color: #57a232; }
+.fs-cto-oficinas__caja.is-js .fs-cto-oficinas__oficina:not(.is-activa) .fs-cto-oficinas__nombre:hover::after { background-color: rgba(87, 162, 50, 0.6); }

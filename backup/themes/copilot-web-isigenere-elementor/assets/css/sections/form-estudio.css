@@ -1,0 +1,50 @@
+/* Contenedor del formulario en las páginas: en la Home, 100px después de las FAQ (y=7449.67) */
+.fs-ev-wrap { padding: 100px 16px 0; }
+
+/* Mobile — Figma Home Mobile 1131:29836: el formulario va a sangre y la sección deja 40 abajo */
+@media screen and (max-width: 749px) { .fs-ev-wrap { padding: 0; } } /* el verde del formulario pegado al del footer (ISE-044) */
+
+/* Variante de cierre de página (patterns/form-estudio-pagina.php): en Figma el frame de la sección mide 694 y recorta la card
+   de 711, y el footer queda a 83px de la card en vez de 99.67 → se descuentan 16.67 (el margen negativo colapsa con el del
+   footer). Tres clases: le gana a :root :where(.is-layout-flow) > :last-child (PROBLEMAS D19). En mobile, igual que la Home. */
+.fs-ev-wrap.fs-ev-pagina.alignfull { margin-bottom: -16.67px; }
+@media screen and (max-width: 749px) { .fs-ev-wrap.fs-ev-pagina.alignfull { margin-bottom: 0; } }
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   El panel verde entra con zoom (.94 → 1) cuando aparece su primer elemento; la card blanca del formulario va con el
+   panel (no entra aparte) y los textos de la izquierda entran escalonados (números con rebote: motion.css). */
+html.fs-anim .fs-ev { transition: opacity .8s var(--fs-ease), scale .9s var(--fs-ease); }
+html.fs-anim .fs-ev:has(.fs-reveal):not(:has(.fs-reveal.in)) { opacity: 0; scale: .94; } /* sin elementos marcados, nunca se oculta */
+html.fs-anim .fs-ev .fs-ev__form.fs-reveal { opacity: 1; translate: none; scale: none; }
+
+/* Cierre de página (.fs-ev-pagina: Aplicaciones, Proyectos, Tecnología, Servicios). La Home, Compañía y el detalle de
+   proyecto (sin -pagina) quedan como arriba. Solo opacity / translate: no cambia ninguna medida.
+   - Desktop: columnas enfrentadas, los textos de la izquierda entran desde la izquierda (mismo escalonado de motion.js;
+     la línea divisoria sigue dibujándose de izquierda a derecha) y el link "¿Por qué…?" aparece después del último texto.
+   - La card blanca sigue entrando con el panel; lo de adentro (etiquetas, filas de campos, mensaje, legal y botón) sube
+     en cascada cuando el formulario entra (.in), 45 ms entre hijos. Es una animación con fill backwards (no transition):
+     al terminar no deja nada fijado ni retrasa el hover del botón (.fs-btn-fx) ni la línea de los campos. */
+@media screen and (min-width: 750px) {
+  html.fs-anim .fs-ev-pagina .fs-ev__copy > .fs-reveal:not(hr):not(.in) { translate: -36px 0; }
+}
+html.fs-anim .fs-ev-pagina .fs-ev__copy > .fs-ev__tip { transition: opacity .8s var(--fs-ease) .66s; }
+html.fs-anim .fs-ev-pagina .fs-ev__promesa.fs-reveal:not(.in) + .fs-ev__tip { opacity: 0; }
+
+@keyframes fs-ev-sube { from { opacity: 0; translate: 0 14px; } }
+html.fs-anim .fs-ev-pagina .fs-ev__form.fs-reveal:not(.in) > * { opacity: 0; }
+html.fs-anim .fs-ev-pagina .fs-ev__form.in > * { animation: fs-ev-sube .6s var(--fs-ease) calc(var(--fs-k, 0) * 45ms + .15s) backwards; }
+.fs-ev-pagina .fs-ev__form > :nth-child(2) { --fs-k: 1; }
+.fs-ev-pagina .fs-ev__form > :nth-child(3) { --fs-k: 2; }
+.fs-ev-pagina .fs-ev__form > :nth-child(4) { --fs-k: 3; }
+.fs-ev-pagina .fs-ev__form > :nth-child(5) { --fs-k: 4; }
+.fs-ev-pagina .fs-ev__form > :nth-child(6) { --fs-k: 5; }
+.fs-ev-pagina .fs-ev__form > :nth-child(7) { --fs-k: 6; }
+.fs-ev-pagina .fs-ev__form > :nth-child(8) { --fs-k: 7; }
+.fs-ev-pagina .fs-ev__form > :nth-child(9) { --fs-k: 8; }
+.fs-ev-pagina .fs-ev__form > :nth-child(10) { --fs-k: 9; }
+.fs-ev-pagina .fs-ev__form > :nth-child(11) { --fs-k: 10; }
+.fs-ev-pagina .fs-ev__form > :nth-child(12) { --fs-k: 11; }
+.fs-ev-pagina .fs-ev__form > :nth-child(13) { --fs-k: 12; }
+.fs-ev-pagina .fs-ev__form > :nth-child(14) { --fs-k: 13; }
+.fs-ev-pagina .fs-ev__form > :nth-child(15) { --fs-k: 14; }
+.fs-ev-pagina .fs-ev__form > :nth-child(n+16) { --fs-k: 15; }

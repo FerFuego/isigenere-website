@@ -1,0 +1,125 @@
+/* Testimonios y certificaciones — Figma Home 1131:31801, franja 10 (1131:32524, y 5021–5757). 120px después. */
+
+.fs-testimonios { padding: 120px 0 0; }
+
+/* Título 38/40, tracking -2.28, caja 707 centrada en x=716.5; gris + verde bold */
+.fs-testimonios__title {
+  max-width: 707px;
+  margin: 0 0 0 max(16px, calc(50% - 357px));
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-testimonios__title strong { font-weight: 700; color: #57a232; }
+
+/* Bajada 16/20, caja 471 centrada en 716.5, y=5120.58 */
+.fs-testimonios .fs-testimonios__intro {
+  max-width: 471px;
+  margin: 19.58px 0 0 max(16px, calc(50% - 239px));
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Carrusel: cards en y=5201 (40.42 después de la bajada) */
+.fs-testimonios .fs-tcar { margin-top: 40.42px; }
+
+/* Certificaciones: franja de 139px con bordes verdes arriba y abajo (en Figma es una caja de 1569px con
+   radio 20 que desborda la página: solo se ven los bordes horizontales), y=5618.08 */
+.fs-testimonios .fs-certificaciones {
+  position: relative;
+  box-sizing: border-box;
+  height: 139px;
+  margin-top: 96.08px;
+  border-top: 1px solid #57a232;
+  border-bottom: 1px solid #57a232;
+}
+.fs-certificaciones > * { position: absolute; margin: 0; }
+/* Título Bold 20/25, tracking -1, verde, caja 278 en (188, +37) */
+.fs-testimonios .fs-certificaciones__title {
+  top: 36px; /* +37 desde el borde exterior (1px de borde) */
+  left: calc(50% - 532px);
+  width: 278px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 25px;
+  letter-spacing: -1px;
+  color: #57a232;
+}
+.fs-certificaciones__logo img { display: block; width: 100%; height: 100%; }
+/* Logos en las posiciones de Figma (y relativo al borde exterior, menos 1px de borde) */
+.fs-certificaciones__logo--unef { top: 45.5px; left: calc(50% - 200px); width: 195.886px; height: 56px; }
+.fs-certificaciones__logo--spr { top: 42.5px; left: calc(50% + 48.62px); width: 128.571px; height: 62px; }
+.fs-certificaciones__logo--appa { top: 48.5px; left: calc(50% + 229.6px); width: 183.871px; height: 50px; }
+.fs-certificaciones__logo--sgs { top: 32.5px; left: calc(50% + 464.83px); width: 67.319px; height: 82px; }
+/* Logos en movimiento continuo (ISE-043, pedido del cliente): la cinta de Compañía (emp-bloque-logos.css) a la derecha del
+   título, de x = 50% − 230 a 50% + 552 (donde estaban los logos), a todo el alto de la franja. Logos 15 % más grandes
+   que en Figma y separados 80 para que no se vean los cuatro a la vez. */
+.fs-cert-marquee .fs-certificaciones__logo { margin: 0; } /* ya no son hijos directos de .fs-certificaciones */
+@media screen and (min-width: 750px) {
+  .fs-testimonios .fs-cert-marquee { top: 0; right: calc(50% - 552px); left: calc(50% - 230px); height: 100%; }
+  .fs-cert-marquee .fs-emp-marquee__half { gap: 80px; padding-right: 80px; }
+  .fs-cert-marquee .fs-certificaciones__logo { flex-shrink: 0; }
+  .fs-cert-marquee .fs-certificaciones__logo--unef { width: 225.27px; height: 64.4px; }
+  .fs-cert-marquee .fs-certificaciones__logo--spr { width: 147.86px; height: 71.3px; }
+  .fs-cert-marquee .fs-certificaciones__logo--appa { width: 211.45px; height: 57.5px; }
+  .fs-cert-marquee .fs-certificaciones__logo--sgs { width: 77.42px; height: 94.3px; }
+  .fs-cert-marquee .fs-certificaciones__logo--fotoplat { width: 243px; height: 60px; } /* ISE-047: logo 600×148 */
+}
+
+/* Mobile — Figma Home Mobile 1131:29755 (390×766.3): padding 0/20/40, gap 20; carrusel (blocks/testimonios-carrusel)
+   con flechas debajo; certificaciones en caja 350 con borde 1 verde y radio 20, padding 20, gap 20:
+   título 700 18/22 y logos repartidos en una fila de 39.3. */
+@media screen and (max-width: 749px) {
+  .fs-testimonios { padding: 0 20px 40px; }
+  .fs-testimonios__title { max-width: none; margin: 0; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-testimonios .fs-testimonios__intro { max-width: none; margin: 20px 0 0; font-size: 15px; line-height: 21px; }
+  .fs-testimonios .fs-tcar { margin-top: 20px; }
+  .fs-testimonios .fs-certificaciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px 12px;
+    height: auto;
+    margin: 40px -20px 0; /* ISE-045: 40 bajo las flechas del carrusel; como en desktop, dos líneas de lado a lado (la caja con radio quedaba tapada en las
+                             esquinas por los fundidos de la cinta) */
+    padding: 20px;
+    border: 0;
+    border-top: 1px solid #57a232;
+    border-bottom: 1px solid #57a232;
+    border-radius: 0;
+  }
+  .fs-testimonios .fs-certificaciones > * { position: static; }
+  /* Logos en movimiento también en mobile (ISE-044): la cinta a todo el ancho de la caja, debajo del título, 40 de alto,
+     logos con los tamaños de Figma mobile separados 28 y los fundidos de 14 de mobile (emp-bloque-logos.css) */
+  .fs-testimonios .fs-cert-marquee { flex: 0 0 100%; height: 58px; }
+  /* ISE-045: logos 45 % más grandes y separados 40: la tira (≈ 550) es más ancha que la pantalla, así el logo que sale
+     por la izquierda no se ve a la vez entrando por la derecha */
+  .fs-cert-marquee .fs-emp-marquee__half { gap: 40px; padding-right: 40px; }
+  .fs-cert-marquee .fs-certificaciones__logo { flex-shrink: 0; }
+  .fs-testimonios .fs-certificaciones__title { flex: 0 0 100%; width: auto; font-size: 18px; line-height: 22px; letter-spacing: 0; }
+  .fs-certificaciones__logo--unef { width: 134px; height: 38.3px; }
+  .fs-certificaciones__logo--spr { width: 88.3px; height: 42.6px; }
+  .fs-certificaciones__logo--appa { width: 125.3px; height: 34.1px; }
+  .fs-certificaciones__logo--sgs { width: 46.8px; height: 57px; }
+  .fs-certificaciones__logo--fotoplat { width: 146px; height: 36px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   Cards del carrusel con zoom (.94 → 1), escalonadas (las que arrancan fuera de la ventana, sin retardo);
+   el título de certificaciones entra desde la izquierda y los logos suben escalonados. */
+html.fs-anim .fs-testimonios .fs-tcar__card.fs-reveal:not(.in) { translate: none; scale: .94; }
+html.fs-anim .fs-testimonios .fs-tcar__card.fs-reveal:nth-child(n+4) { transition-delay: 0s; }
+@media screen and (max-width: 749px) {
+  html.fs-anim .fs-testimonios .fs-tcar__card.fs-reveal:nth-child(n+2) { transition-delay: 0s; }
+}
+html.fs-anim .fs-testimonios .fs-certificaciones__title.fs-reveal:not(.in) { translate: -36px 0; }

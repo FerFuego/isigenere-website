@@ -1,0 +1,61 @@
+{
+  "version": "0.4",
+  "title": "Conocimiento",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_theme"
+  },
+  "content": [
+    {
+      "id": "fc10001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "fc10002",
+          "elType": "widget",
+          "widgetType": "fs-con-hub",
+          "isInner": false,
+          "settings": {
+            "migas": "<a href=\"/\">Inicio</a> › <strong>Conocimiento</strong>",
+            "titulo": "+18 años de criterio técnico <strong>a tu disposición.</strong>",
+            "texto": "Documentación para descargar y artículos para entender.",
+            "tarjetas": [
+              {
+                "_id": "fc1b001",
+                "variante": "docs",
+                "titulo": "Fichas, informes y presentaciones",
+                "texto": "Sabes lo que buscas. Aquí están las fichas técnicas, documentos medioambientales y presentaciones de Isifloating listos para descargar y compartir con tu equipo o financiador.",
+                "boton_texto": "Ver documentos",
+                "boton_enlace": {
+                  "url": "/conocimiento/documentacion-tecnica/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                }
+              },
+              {
+                "_id": "fc1b002",
+                "variante": "blog",
+                "titulo": "Blog, prensa y noticias del sector",
+                "texto": "Estás construyendo criterio. Artículos técnicos sobre fotovoltaica flotante, notas de prensa, apariciones en medios y noticias del sector para entender mejor el mercado y la tecnología.",
+                "boton_texto": "Ver contenido",
+                "boton_enlace": {
+                  "url": "/conocimiento/noticias/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                }
+              }
+            ]
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

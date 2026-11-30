@@ -1,0 +1,125 @@
+/* Proyectos — Hero. Figma Proyectos 1131:36635, franja 01: foto 1131:36642 · velo 1131:36643 · textos 1131:36681.
+   La foto arranca en y=135 (el header mide 139 en el sitio: la sección sube 4px y queda debajo del header, como en Figma)
+   y termina en y=685: 550 de alto, esquinas inferiores 50. Coordenadas relativas a y=135. */
+
+.fs-proy-hero {
+  position: relative;
+  z-index: 0;
+  --fs-hero-h: clamp(500px, 38.1944vw, 733.3px); /* ISE-043: 550 a 1440; el alto acompaña al ancho (mismo encuadre de la foto), entre 500 (lugar para el texto) y el de 1920 */
+  height: var(--fs-hero-h);
+  overflow: hidden;
+  border-radius: 0 0 50px 50px;
+}
+/* 3 clases: WordPress anula el margen del primer hijo del contenido con (0,2,0) — PROBLEMAS D19 */
+.fs-section.fs-proy-hero.alignfull { margin-top: -4px; }
+
+/* Foto 1440×559 desde y=126 (los 9px de arriba los tapa el blanco del header en Figma). STRETCH con
+   imageTransform [1,0,0 / 0,0.6901,0.1463] sobre una foto 16:9 = cover con el recorte vertical en el 47.2% */
+.fs-proy-hero__bg { position: absolute; top: -9px; left: 0; width: 100%; height: calc(var(--fs-hero-h) + 9px); margin: 0; }
+.fs-proy-hero__bg img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 47.2%; }
+
+/* Velo 1131:36644: dos degradados iguales superpuestos, negro 60% (izquierda) → transparente, 841.79 de ancho */
+.fs-proy-hero::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 841.794px;
+  height: 100%;
+  background:
+    linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6)),
+    linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+  border-bottom-left-radius: 50px;
+  pointer-events: none;
+}
+
+/* Textos: x=80 (migas x=86). Todas las cajas de texto de Figma tienen textAlignVertical CENTER: la línea arranca en
+   top + (caja − líneas·lh)/2 → migas (caja 16, lh 24) en y=112, título (105 / 108) en 163.5, bajada (71 / 72) en 289.5 */
+.fs-proy-hero__content {
+  position: relative;
+  z-index: 2;
+  padding: 0 0 0 clamp(16px, 5.5556vw, 80px); /* x=80 en todos los héroes con foto (ISE-042) */
+}
+
+/* Migas 1131:36688: "Inicio" 400 16/24 · separador · "Proyectos" 700, blancos */
+.fs-proy-hero__crumbs {
+  margin: 0; /* en Figma x=86 (ISE-042: el bloque entero en x=80) */
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #fff;
+}
+.fs-proy-hero__crumbs a { color: inherit; text-decoration: none; }
+.fs-proy-hero__crumbs strong { font-weight: 700; }
+
+/* Título 1131:36687: 50/54, tracking -2.28, "ya generan energía" en 700; caja 598 en y=165 */
+.fs-proy-hero__title {
+  max-width: 598px;
+  margin: 27.5px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 54px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  color: #fff;
+}
+.fs-proy-hero__title strong { font-weight: 700; }
+
+/* Bajada 1131:36683: 20/24 blanco, caja 609 en y=290 */
+.fs-proy-hero__text {
+  max-width: 609px;
+  margin: 18px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  color: #fff;
+}
+
+/* Botón 1131:36685: 360×54 en y=381, #57A232, borde 1 blanco, radio 100; texto 16/20 mayúsculas tracking 0.28 */
+.fs-proy-hero__actions { margin: 19.5px 0 0; }
+.fs-proy-hero__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 360px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* Mobile — Figma Proyectos Mobile 1131:42576 (390×434): foto FILL a sangre sin radio, velo vertical negro .6 → .3;
+   columna con padding 40/20, gap 20, centrada en vertical. Migas 13/19 ("Inicio  ›  Proyectos"), título 32/36 tracking -1.5,
+   bajada 17/23, botón 350×54 con texto 14/20 tracking 0.3. */
+
+/* Desktop (ISE-043): el bloque de texto centrado en el alto de la foto; el margen izquierdo es el mismo en todos (x=80) */
+@media screen and (min-width: 750px) {
+  .fs-proy-hero { display: flex; flex-direction: column; justify-content: center; padding-top: 4px; /* la sección sube 4 bajo el header */ }
+}
+
+@media screen and (max-width: 749px) {
+  .fs-proy-hero { display: flex; flex-direction: column; justify-content: center; height: 434px; border-radius: 0; } /* centrado en el alto de la foto (Figma mobile) */
+  .fs-section.fs-proy-hero.alignfull { margin-top: 0; }
+  .fs-proy-hero__bg { top: 0; height: 100%; }
+  .fs-proy-hero__bg img { object-position: 50% 50%; } /* encuadre mobile de la foto oficial (ISE-044): la planta a la vista */
+  .fs-proy-hero::before { width: 100%; background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3)); border-radius: 0; }
+  .fs-proy-hero__content { padding: 40px 20px; }
+  .fs-proy-hero__crumbs { margin: 0; font-size: 13px; line-height: 19px; word-spacing: 3.6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fs-proy-hero__title { max-width: none; margin-top: 20px; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-proy-hero__text { max-width: none; margin-top: 20px; font-size: 17px; line-height: 23px; }
+  .fs-proy-hero__actions { margin-top: 20px; }
+  .fs-proy-hero__cta { width: 100%; }
+  .fs-proy-hero__cta .wp-block-button__link { width: 100%; padding: 0 8px; font-size: 14px; letter-spacing: 0.3px; }
+}

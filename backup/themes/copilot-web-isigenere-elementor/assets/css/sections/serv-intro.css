@@ -1,0 +1,40 @@
+/* Servicios · Todo lo que necesitas — Figma Servicios 1131:33505 (y 785–937). La sección arranca al final del hero (692)
+   y termina donde empieza el bloque fijo de las pestañas (973 = 977 − 4, ver serv-servicios.css). */
+
+/* Título 1131:33506: caja 604×77 en y=785, CENTER, 2 líneas de 40 = 80 → 783.5 (91.5 desde 692).
+   400 38/40 tracking -2.28, centrado; 1.ª línea #706F6F, 2.ª #57A232 Bold */
+.fs-serv-intro { padding: 91.5px 16px 33.5px; text-align: center; }
+.fs-serv-intro__title {
+  max-width: 604px;
+  margin: 0 auto;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  color: #706f6f;
+}
+.fs-serv-intro__title strong { font-weight: 700; color: #57a232; }
+
+/* Bajada 1131:33508: caja 704×55 en y=882 (3 líneas de 20 = 60) → 879.5; título termina en 863.5 → 16.
+   400 16/20 #706F6F centrado. Termina en 939.5 → 33.5 hasta 973. */
+.fs-serv-intro__text {
+  max-width: 704px;
+  margin: 16px auto 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+
+/* Mobile — Figma 1131:43422: columna con padding 40/20, gap 20. Título 26/30 tracking -1.56 (3 líneas, 350 de ancho);
+   bajada 15/21 (5 líneas). Las pestañas (serv-servicios) van 20 debajo de la bajada. */
+@media screen and (max-width: 749px) {
+  .fs-serv-intro { padding: 33px 20px 20px; } /* Figma mobile ISE-044: título 33 bajo el hero */
+  .fs-serv-intro__title { max-width: none; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  /* 2 líneas como en el Figma mobile ("…necesitas para / hacer realidad…"): sin el corte de desktop, con su espacio */
+  .fs-serv-intro__title br { display: none; }
+  .fs-serv-intro__title strong::before { content: ' '; }
+  .fs-serv-intro__text { max-width: none; margin-top: 20px; font-size: 15px; line-height: 21px; }
+}

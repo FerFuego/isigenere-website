@@ -1,0 +1,207 @@
+/* Proyecto (ficha) — plantilla templates/single-proyecto.html. Figma 1131:38907 (página libre de 1440, sin auto-layout) /
+   mobile 1131:43121. Columna de 1064 centrada (x 188–1252). El header termina en 139: migas 141, título + potencia 186,
+   galería 273 (1061×483), miniaturas 776 (6 × 166.8×103.9), cuerpo 980 (pdet-cuerpo.css), otros 3358.9 (pdet-otros.css).
+   Bloque pdet-cabecera. Las cajas de texto tienen textAlignVertical CENTER. */
+
+.fs-section.fs-pdet {
+  padding: 18px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  color: #706f6f;
+}
+
+.fs-pdet-cab {
+  width: 1064px;
+  max-width: calc(100% - 32px);
+  margin: 0 auto;
+}
+
+/* Migas 1131:38936: "Inicio" 400 16/24 (x 188) · chevron 4×7 (237) · "Proyectos" (246) · chevron (332) · título 700 (341).
+   Separación uniforme a cada lado del chevron tanto en ES como en EN (sin cajas de ancho fijo que encimen el texto). */
+.fs-pdet-cab__migas {
+  margin: 0;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #706f6f;
+}
+.fs-pdet-cab__migas a { color: inherit; text-decoration: none; }
+.fs-pdet-cab__migas a:hover { text-decoration: underline; }
+.fs-pdet-cab__migas strong { font-weight: 700; }
+.fs-pdet-cab__migas a:nth-of-type(1),
+.fs-pdet-cab__migas a:nth-of-type(2) { display: inline; width: auto; }
+.fs-pdet-cab__sep {
+  display: inline-block;
+  position: relative;
+  top: 8px;
+  width: 4px;
+  height: 7px;
+  margin: 0 8px;
+  vertical-align: top;
+  background: url(../../icons/pdet-miga.svg) center / 4px 7px no-repeat;
+}
+
+/* Título 1131:38935: Bold 32 verde, tracking −2.28, caja 718×40 (lh 58 centrada = línea en 186–226).
+   Potencia 1131:38933: Bold 50 gris, caja 266×47 alineada a la derecha en x 1249 (centrada: y 209.5). */
+.fs-pdet-cab__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  width: 1061px;
+  max-width: 100%;
+  margin-top: 21px;
+}
+.fs-pdet-cab__title {
+  max-width: 718px;
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  color: #57a232;
+}
+.fs-pdet-cab__power {
+  flex: 0 0 auto;
+  height: 47px;
+  margin: 0;
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 47px;
+  text-align: right;
+  white-space: nowrap;
+  color: #706f6f;
+}
+
+/* ---------- Galería 1131:38978 ---------- */
+
+/* Foto 1061×483, radio 20 (FILL = cover), 40 debajo del título */
+.fs-pdet-gal { margin-top: 40px; }
+.fs-pdet-gal__main {
+  position: relative;
+  width: 1061px;
+  max-width: 100%;
+  height: 483px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+.fs-pdet-gal__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Bandera 29 + etiqueta 1131:38982 (gap 3) arriba a la derecha: y +23, borde derecho a 15.
+   Etiqueta: caja 29 de alto, borde 1 verde, radio total, texto 400 12/12 en mayúsculas (padding por la caja de 141 de
+   "GESTIÓN DEL AGUA"). */
+.fs-pdet-gal__chips {
+  position: absolute;
+  top: 23px;
+  right: 15px;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.fs-pdet-gal__flag { display: block; width: 29px; height: 29px; }
+.fs-pdet-gal__tag {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: 29px;
+  padding: 0 9.5px;
+  border: 1px solid #57a232;
+  border-radius: 100px;
+  background: #fff;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 12px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #57a232;
+}
+
+/* Flechas 39.8×38.1 a 20 de cada borde, y +222.5 (centradas). Anterior inactiva (primera foto) = blanca con chevron gris
+   (1131:38988); activa = verde (1131:38991, mismo dibujo que flecha-der.svg). */
+.fs-pdet-gal__arrow {
+  position: absolute;
+  top: 222.5px;
+  width: 39.8px;
+  height: 38.1px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.fs-pdet-gal__prev { left: 20px; }
+.fs-pdet-gal__next { right: 20px; }
+.fs-pdet-gal__arrow img { display: block; width: 100%; height: 100%; }
+.fs-pdet-gal__arrow .fs-pdet-gal__off,
+.fs-pdet-gal__arrow[disabled] .fs-pdet-gal__on { display: none; }
+.fs-pdet-gal__arrow[disabled] .fs-pdet-gal__off { display: block; }
+.fs-pdet-gal__arrow[disabled] { cursor: default; }
+
+/* Miniaturas 1131:38994: 166.8×103.9, radio 10, cada 179.35 (gap 12.55), 20 debajo de la foto; la fila mide 1064 (3px más
+   que la foto). Con más de 6 fotos, la fila se desliza. */
+.fs-pdet-gal__thumbs {
+  position: relative;
+  display: flex;
+  gap: 12.55px;
+  width: 1064px;
+  max-width: 100%;
+  margin-top: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+.fs-pdet-gal__thumbs::-webkit-scrollbar { display: none; }
+.fs-pdet-gal__thumb {
+  flex: 0 0 166.8px;
+  height: 103.9px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 10px;
+  background: #eee;
+  cursor: pointer;
+}
+.fs-pdet-gal__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.fs-pdet-gal__thumb:focus-visible { outline: 2px solid #57a232; outline-offset: 2px; }
+/* Miniatura de la foto que se ve (ISE-042): borde verde por dentro; las demás un poco apagadas hasta pasar el mouse */
+.fs-pdet-gal__thumb { position: relative; }
+.fs-pdet-gal__thumb img { opacity: 0.6; transition: opacity 0.2s; }
+.fs-pdet-gal__thumb:hover img,
+.fs-pdet-gal__thumb[aria-current="true"] img { opacity: 1; }
+.fs-pdet-gal__thumb[aria-current="true"]::after { content: ''; position: absolute; inset: 0; border: 3px solid #57a232; border-radius: inherit; pointer-events: none; }
+
+/* Mobile — Figma 1131:43130 "Cabecera proyecto" (auto-layout vertical, padding 24/20/40/20, gap 20):
+   migas 1 texto 400 13/19 "Inicio  ›  Proyectos  ›  …" (título en Bold) · título 700 26/30 tracking −1.56 · potencia 700 44/44
+   tracking −0.42 · galería 350×240 radio 20 (etiqueta: bandera + píldora p5/10 12/17 sin mayúsculas, a 12 del borde;
+   flechas a 12, y +100) · miniaturas 104×65 radio 10, gap 10, fila deslizable hasta el borde derecho. */
+@media screen and (max-width: 749px) {
+  .fs-section.fs-pdet { padding-top: 24px; }
+  .fs-pdet-cab { width: auto; max-width: none; margin: 0 20px; }
+  .fs-pdet-cab__migas { font-size: 13px; line-height: 19px; }
+  .fs-pdet-cab__sep { position: static; width: auto; height: auto; margin: 0; vertical-align: baseline; background: none; }
+  .fs-pdet-cab__sep::before { content: "\00a0\00a0›\00a0\00a0"; }
+  .fs-pdet-cab__migas a:nth-of-type(1),
+  .fs-pdet-cab__migas a:nth-of-type(2) { display: inline; width: auto; }
+  .fs-pdet-cab__head { flex-direction: column; gap: 20px; width: auto; margin-top: 20px; }
+  .fs-pdet-cab__title { max-width: none; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-pdet-cab__power { height: auto; font-size: 44px; line-height: 44px; letter-spacing: -0.42px; text-align: left; }
+  .fs-pdet-gal { margin-top: 20px; }
+  .fs-pdet-gal__main { width: auto; height: 240px; }
+  .fs-pdet-gal__chips { top: 12px; right: 12px; gap: 6px; }
+  .fs-pdet-gal__tag { height: auto; padding: 5px 10px; line-height: 17px; } /* ISE-045: etiquetas en mayúsculas también en mobile (pedido de la clienta) */
+  .fs-pdet-gal__arrow { top: 100px; }
+  .fs-pdet-gal__prev { left: 12px; }
+  .fs-pdet-gal__next { right: 12px; }
+  .fs-pdet-gal__thumbs { gap: 10px; width: auto; max-width: none; margin-right: -20px; padding-right: 20px; }
+  .fs-pdet-gal__thumb { flex-basis: 104px; height: 65px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   La cabecera entra como un hero (.fs-hero-like, assets/js/pdet/anim.js: migas, título + potencia, foto y miniaturas
+   escalonadas, foto con zoom 1.08 → 1 por .fs-hero-bg) y la potencia cuenta 0 → valor (.fs-count). Cambio de foto con
+   fundido (view.js: la foto anterior queda encima y se desvanece). Flechas de la galería: crecen al pasar el mouse. */
+.fs-pdet-gal__capa { position: absolute; top: 0; left: 0; transition: opacity .5s var(--fs-ease, ease); pointer-events: none; }
+.fs-pdet-gal__capa.is-saliendo { opacity: 0; }
+.fs-pdet-gal__arrow { transition: scale .3s var(--fs-ease, ease); }
+.fs-pdet-gal__arrow:not([disabled]):hover,
+.fs-pdet-gal__arrow:not([disabled]):focus-visible { scale: 1.12; }
+.fs-pdet-gal__arrow:not([disabled]):active { scale: .94; }

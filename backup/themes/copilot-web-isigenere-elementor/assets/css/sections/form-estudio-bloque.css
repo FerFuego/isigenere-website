@@ -1,0 +1,310 @@
+/* Copiado de blocks/form-estudio/style.css del sitio de referencia (allá era el CSS del bloque); rutas de íconos ajustadas a esta carpeta. */
+/* Formulario Estudio de Viabilidad — componente Figma 908:2958 (auto-layout). En la Home: 1234×711 en (103, 7449.67). */
+
+.fs-ev {
+  display: flex;
+  align-items: center;
+  gap: 44px;
+  box-sizing: border-box;
+  max-width: 1234px;
+  margin: 0 auto; /* centrado: 103 + 1234 + 103 = 1440 */
+  padding: 32px 64px;
+  border-radius: 20px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+}
+
+/* Columna de texto: 410, gap 25 */
+.fs-ev__copy { display: flex; flex: 0 0 410px; flex-direction: column; gap: 25px; color: #fff; }
+.fs-ev__copy > * { margin: 0; }
+.fs-ev__title { font-weight: 700; font-size: 38px; line-height: 40px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; color: #fff; }
+.fs-ev__text { font-weight: 400; font-size: 15px; line-height: 22px; }
+.fs-ev__incluye-title { font-weight: 700; font-size: 16px; line-height: normal; }
+.fs-ev__incluye { display: flex; flex-direction: column; gap: 9px; padding: 0; list-style: none; }
+.fs-ev__incluye li { display: flex; align-items: center; gap: 12px; font-weight: 400; font-size: 15px; line-height: 21px; }
+.fs-ev__num {
+  display: flex;
+  flex: 0 0 26px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 26px;
+  border: 1px solid #fff;
+  border-radius: 13px;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: normal;
+}
+.fs-ev__divider { width: 100%; height: 1px; border: 0; background: #fff; opacity: 0.35; }
+.fs-ev__promesa { font-weight: 700; font-size: 14px; line-height: 20px; }
+.fs-ev__copy > .fs-ev__tip { display: flex; align-self: flex-start; } /* flex: mismo alto que el link que había */
+.fs-ev__porque {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  white-space: nowrap;
+  color: #fff;
+  opacity: 0.9;
+  text-decoration: underline;
+  text-underline-position: from-font;
+}
+
+/* Ventanas de ayuda (ISE-042): "¿Por qué solicitamos esta información?" y la "i" de las coordenadas GPS. Card blanca,
+   radio 20, sombra suave; título 600 15/20 #4A4A4A, texto 400 13.5/21 #706F6F. Aparecen encima del disparador con hover
+   o foco (y con un toque en mobile: form-estudio.js) y se puede entrar con el mouse para usar el link. */
+.fs-ev__tip { position: relative; }
+.fs-ev__tip:hover, .fs-ev__tip:focus-within, .fs-ev__tip.is-open { z-index: 30; } /* por encima de los textos que entran animados */
+.fs-ev__pop {
+  position: absolute;
+  z-index: 30;
+  bottom: calc(100% + 12px);
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-sizing: border-box;
+  width: 420px;
+  max-width: calc(100vw - 60px); /* mobile: el disparador más a la derecha arranca en x=40 */
+  padding: 24px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  font-family: var(--wp--preset--font-family--montserrat);
+  white-space: normal;
+  text-align: left;
+  text-transform: none;
+  letter-spacing: 0;
+  visibility: hidden;
+  opacity: 0;
+  translate: 0 6px;
+  transition: opacity 0.2s, visibility 0.2s, translate 0.2s;
+}
+.fs-ev__pop::after { content: ''; position: absolute; right: 0; top: 100%; left: 0; height: 14px; } /* puente para el hover */
+.fs-ev__tip:hover > .fs-ev__pop,
+.fs-ev__tip:focus-within > .fs-ev__pop,
+.fs-ev__tip.is-open > .fs-ev__pop { visibility: visible; opacity: 1; translate: 0 0; }
+.fs-ev__pop-title { font-weight: 600; font-size: 15px; line-height: 20px; color: #4a4a4a; }
+.fs-ev__pop-text { font-weight: 400; font-size: 13.5px; line-height: 21px; color: #706f6f; }
+.fs-ev__pop-text a { color: #57a232; text-decoration: underline; }
+
+/* Mobile (ISE-043, Figma mobile): las ventanas no se abren en el lugar; se muestran en un panel desde abajo (.fs-sheet,
+   form-estudio.js): blanco, radio 20 arriba, barra gris de 40×4, título 600 16/22 (tracking -0.42) verde con la X gris a la derecha,
+   texto 400 16/21 gris, padding 30/20/38; fondo negro .35 desenfocado. */
+.fs-sheet { position: fixed; z-index: 2000; inset: 0; }
+.fs-sheet[hidden] { display: none; }
+.fs-sheet__velo { position: absolute; inset: 0; background: rgba(0, 0, 0, 0.35); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); opacity: 0; transition: opacity .3s; }
+.fs-sheet__panel {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  max-height: 85vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 30px 20px 38px;
+  border-radius: 20px 20px 0 0;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  translate: 0 100%;
+  transition: translate .3s var(--fs-ease, ease);
+}
+.fs-sheet.is-open .fs-sheet__velo { opacity: 1; }
+.fs-sheet.is-open .fs-sheet__panel { translate: 0 0; }
+.fs-sheet__handle { position: absolute; top: 12px; left: 50%; width: 40px; height: 4px; border-radius: 2px; background: #ccd1c9; translate: -50% 0; }
+.fs-sheet__close {
+  position: absolute;
+  top: 18px;
+  right: 7px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M1 1l12 12M13 1L1 13' stroke='%23706F6F' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") center / 14px 14px no-repeat;
+  cursor: pointer;
+}
+.fs-sheet__body { display: flex; flex-direction: column; gap: 16px; }
+.fs-sheet__body .fs-ev__pop-title { padding-right: 22px; font-weight: 600; font-size: 16px; line-height: 22px; letter-spacing: -0.42px; color: #57a232; }
+.fs-sheet__body .fs-ev__pop-text { font-weight: 400; font-size: 16px; line-height: 21px; color: #706f6f; }
+.fs-sheet__body a { color: #57a232; text-decoration: underline; }
+.fs-sheet-abierto, .fs-sheet-abierto body { overflow: hidden; }
+@media screen and (max-width: 749px) {
+  .fs-ev__tip .fs-ev__pop { display: none; }
+}
+
+/* Formulario: blanco, radio 20, padding 24/40, gap 12 */
+.fs-ev__form {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  margin: 0;
+  padding: 24px 40px;
+  border-radius: 20px;
+  background: #fff; /* el borde blanco de Figma no suma al alto (stroke fuera del layout) y no se ve: se omite */
+}
+.fs-ev__form > p { margin: 0; }
+.fs-ev__label { font-weight: 600; font-size: 12px; line-height: normal; letter-spacing: 1.1px; text-transform: uppercase; color: #57a232; }
+.fs-ev__row { display: flex; gap: 24px; }
+.fs-ev__row > * { flex: 1 1 0; min-width: 0; }
+
+/* Campo: texto 14 #706F6F + línea 1px #CCD1C9 a 6px */
+.fs-ev__field { display: block; }
+.fs-ev__field input,
+.fs-ev__field select {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 24px; /* Figma: texto 17 + gap 6 + línea 1 */
+  margin: 0;
+  padding: 0 0 6px;
+  border: 0;
+  border-bottom: 1px solid #ccd1c9;
+  border-radius: 0;
+  background: transparent;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 17px;
+  color: #706f6f;
+  outline-offset: 2px;
+}
+.fs-ev__field input::placeholder { color: #706f6f; opacity: 1; }
+.fs-ev__select select {
+  appearance: none;
+  padding-right: 20px;
+  background-repeat: no-repeat;
+  background-position: right 0 top 6.5px; /* la flecha del menú (Conocimiento) 7×4, centrada con el texto (ISE-043) */
+  background-size: 7px 4px;
+  cursor: pointer;
+}
+.fs-ev__spacer { display: block; height: 2px; }
+.fs-ev__gps { display: flex; align-items: center; gap: 7px; height: 17px; font-weight: 500; font-size: 14px; line-height: 17px; color: #706f6f; }
+.fs-ev__info {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: #57a232;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 16px;
+  text-align: center;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Mensaje: caja blanca radio 12 con borde 1 #CCD1C9 como en mobile (ISE-043, pedido del cliente; en Figma desktop sin
+   borde), padding 10/16, texto 13/19 en 4 líneas con barra de scroll a la derecha (antes 5 líneas sin barra: deja lugar
+   al bloque legal). Al escribir, el borde pasa a verde. */
+.fs-ev__textarea { display: block; box-sizing: border-box; padding: 10px 8px 10px 16px; border: 1px solid #ccd1c9; border-radius: 12px; background: #fff; transition: border-color .25s; }
+.fs-ev__textarea:focus-within { border-color: #57a232; }
+.fs-ev__textarea textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 76px;
+  margin: 0;
+  padding: 0 8px 0 0;
+  border: 0;
+  resize: none;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #ccd1c9 transparent;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 19px;
+  color: #706f6f;
+}
+.fs-ev__obligatorios { font-weight: 400; font-size: 12px; line-height: normal; color: #706f6f; }
+/* Información legal básica (ISE-043, texto del cliente): más chica que el resto, 10.5/15 #706F6F, títulos en 600 */
+.fs-ev__info-legal { font-weight: 400; font-size: 10.5px; line-height: 15px; color: #706f6f; }
+.fs-ev__info-legal strong { font-weight: 600; }
+.fs-ev__info-legal a { color: #57a232; text-decoration: underline; text-underline-position: from-font; }
+
+/* Legal: checkbox 17 (borde 1px #706F6F, radio 4) + texto 12/17 con link verde subrayado */
+.fs-ev__legal { display: flex; align-items: flex-start; gap: 12px; font-weight: 400; font-size: 12px; line-height: 17px; color: #706f6f; }
+.fs-ev__legal input {
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  border: 1px solid #706f6f;
+  border-radius: 4px;
+  background: #fff;
+  appearance: none;
+  cursor: pointer;
+}
+.fs-ev__legal input:checked { background: #57a232 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M4.5 8.8l2.6 2.6 5.4-5.4' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 17px no-repeat; border-color: #57a232; }
+.fs-ev__legal a { color: #57a232; text-decoration: underline; text-underline-position: from-font; }
+
+/* Botón 340×54 verde */
+.fs-ev__submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 340px;
+  height: 54px;
+  padding: 17px 16px;
+  border: 0;
+  border-radius: 1000px;
+  background: #57a232;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #fff;
+  cursor: pointer;
+}
+
+
+/* Mobile — Figma Home Mobile 1131:29837 (390×1707, verde a sangre sin radio, padding 40/20, gap 20) y
+   1131:29857 (formulario 350×1149: padding 20, gap 16). Campos de a uno (39: padding 8, texto 16/22, gap 8,
+   línea 1), salvo latitud/longitud (2 × 145, gap 20). Sin los espaciadores de desktop. */
+@media screen and (max-width: 749px) {
+  .fs-ev { flex-direction: column; align-items: stretch; gap: 20px; max-width: none; padding: 40px 20px; border-radius: 0; }
+  .fs-ev__copy { flex: none; gap: 20px; }
+  .fs-ev__title { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-ev__text { font-size: 15px; line-height: 21px; }
+  .fs-ev__incluye-title { font-size: 15px; line-height: 21px; }
+  .fs-ev .fs-ev__copy > .fs-ev__incluye { gap: 12px; margin-top: -8px; } /* "¿Qué incluye?" → ítems: 12 */
+  .fs-ev__num { line-height: 19px; }
+  .fs-ev__divider { opacity: 1; }
+  .fs-ev__promesa { font-size: 13px; line-height: 19px; }
+  .fs-ev__porque { line-height: 19px; }
+
+  .fs-ev__form { flex: none; gap: 16px; padding: 20px; }
+  .fs-ev__label { line-height: 19px; letter-spacing: 1.6px; }
+  .fs-ev__row { flex-direction: column; gap: 16px; }
+  .fs-ev__row > * { flex: none; }
+  .fs-ev__gps + .fs-ev__row { flex-direction: row; gap: 20px; }
+  .fs-ev__gps + .fs-ev__row > * { flex: 1 1 0; }
+  .fs-ev__field { padding-top: 8px; }
+  .fs-ev__field input,
+  .fs-ev__field select { height: 31px; padding-bottom: 8px; font-size: 16px; line-height: 22px; }
+  .fs-ev__select select { background-position: right 0 top 9px; } /* flecha 7×4 centrada con el texto de 22 */
+  .fs-ev__spacer { display: none; }
+  .fs-ev__gps { align-items: flex-start; gap: 8px; height: auto; padding-top: 8px; font-size: 16px; line-height: 22px; }
+  .fs-ev__textarea { padding: 12px 16px; border: 1px solid #ccd1c9; }
+  .fs-ev__textarea textarea { height: 190px; padding: 0; resize: vertical; font-size: 16px; line-height: 22px; } /* ISE-045: 16 px (con menos, iOS hace zoom al tocar y no vuelve); el alto crece con el texto (formularios.js) */
+  .fs-ev__obligatorios { line-height: 17px; }
+  .fs-ev__legal input { flex: 0 0 20px; width: 20px; height: 20px; }
+  .fs-ev__submit { width: 100%; padding: 0 8px; font-size: 14px; letter-spacing: 0.3px; }
+}
+
+/* ISE-045: en pantallas táctiles (iPad incluido) el mensaje va a 16 px: con menos, iOS hace zoom al tocarlo y no vuelve */
+@media (pointer: coarse) {
+  .fs-ev__textarea textarea { font-size: 16px; line-height: 22px; }
+}

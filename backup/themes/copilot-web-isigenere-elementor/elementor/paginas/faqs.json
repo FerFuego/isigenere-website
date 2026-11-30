@@ -1,0 +1,339 @@
+{
+  "version": "0.4",
+  "title": "Preguntas frecuentes",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_theme"
+  },
+  "content": [
+    {
+      "id": "fc40001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "fc40002",
+          "elType": "widget",
+          "widgetType": "fs-faqs-preguntas",
+          "isInner": false,
+          "settings": {
+            "titulo": "¿Tienes alguna pregunta?",
+            "intro": "Respuestas directas sobre tecnología, aplicaciones, proyectos y servicios de Isigenere.",
+            "buscar_etiqueta": "Buscar en las preguntas frecuentes",
+            "buscar_placeholder": "Buscar",
+            "filtros": [
+              {
+                "_id": "fc50001",
+                "nombre": "Todas"
+              },
+              {
+                "_id": "fc50002",
+                "nombre": "Tecnología"
+              },
+              {
+                "_id": "fc50003",
+                "nombre": "Aplicaciones"
+              },
+              {
+                "_id": "fc50004",
+                "nombre": "Proyectos"
+              },
+              {
+                "_id": "fc50005",
+                "nombre": "Servicios"
+              },
+              {
+                "_id": "fc50006",
+                "nombre": "General"
+              }
+            ],
+            "preguntas": [
+              {
+                "_id": "fc60001",
+                "pregunta": "¿Cuál es la vida útil del sistema y qué garantía ofrecéis?",
+                "categorias": "Tecnología, Servicios",
+                "respuesta": "La vida útil estimada del sistema solar flotante Isifloating es superior a 25 años. La garantía estándar de producto es de 10 años y puede ampliarse. Para activarla, la instalación debe superar satisfactoriamente el proceso de control de calidad Isigenere. Para mantenerla vigente, el mantenimiento anual ha de realizarse y justificarse según nuestro Manual de Operación y Mantenimiento. El cumplimiento de estas condiciones contribuye a preservar las prestaciones del sistema y a favorecer que alcance su vida útil estimada, siempre que opere dentro de las condiciones previstas de diseño."
+              },
+              {
+                "_id": "fc60002",
+                "pregunta": "¿Cuándo tiene sentido una planta solar flotante frente a una planta en suelo?",
+                "categorias": "General, Aplicaciones, Proyectos",
+                "respuesta": "Elegir una planta solar flotante aporta más valor cuando el suelo disponible es escaso, no permite instalar solar o tiene un uso productivo que quieres conservar; cuando el agua es un activo clave que quieres proteger y conservar, limitando su evaporación (más del 80 % en la superficie cubierta) y la proliferación de algas; o cuando hay una conexión eléctrica próxima, como en una central hidroeléctrica.\nRespecto a los costes, si bien la solar flotante suele ser un 15-30 % más costosa en CAPEX, recomendamos incluir en la evaluación los beneficios durante la vida útil del activo, como el coste de oportunidad del terreno, el coste del agua que se evapora o la reducción del uso de químicos. Estas son ventajas cuantificables desde su puesta en marcha que incrementan la viabilidad del proyecto solar flotante."
+              },
+              {
+                "_id": "fc60003",
+                "pregunta": "¿Es bancable vuestra tecnología?",
+                "categorias": "General, Tecnología, Proyectos",
+                "respuesta": "Sí, nuestra tecnología es bancable. Acompañamos cada proyecto con la documentación que exigen ingenierías independientes, financiadores e inversores: memorias de cálculo, informes estructurales y análisis de vida útil del activo, con trazabilidad normativa (Eurocódigo, prácticas marítimas recomendadas y guías de DNV). Nuestra trayectoria desde 2008, con más de 100 proyectos y plantas en operación continua desde 2009, respalda la durabilidad del sistema."
+              },
+              {
+                "_id": "fc60004",
+                "pregunta": "¿Por qué elegir Isigenere frente a otros sistemas flotantes?",
+                "categorias": "General, Tecnología, Servicios",
+                "respuesta": "Porque en Isigenere combinamos tecnología propia y patentada desde 2008, dedicación exclusiva a solar flotante y experiencia real en más de 100 proyectos en 16 países.\nPorque diseñamos a medida cada sistema flotante, consolidando como un único conjunto: la estructura, el anclaje y amarre, y el soporte de componentes eléctricos. Calculado conforme a Eurocódigo, prácticas marítimas recomendadas y guías de DNV.\nPorque argumentamos cada solución planteada con documentación clara, para que tomes decisiones informadas y certeras.\nPorque colaboramos con tu equipo, tu ingeniería o tu EPC compartiendo un único objetivo: que el sistema opere tal como fue diseñado durante toda su vida útil. Sin competir, puesto que no somos instaladores ni promotores de proyectos.\nPorque Isifloating ha probado ser el sistema más seguro y fiable del mercado en los más de 100 proyectos desarrollados a nivel internacional."
+              },
+              {
+                "_id": "fc60005",
+                "pregunta": "¿Qué es Isigenere y con quién trabaja?",
+                "categorias": "General, Servicios",
+                "respuesta": "Somos una compañía española especializada en ingeniería, fabricación y suministro de sistemas solares flotantes, aplicando nuestra tecnología Isifloating, propia, patentada y pionera en el mundo desde 2008. Nos dedicamos en exclusiva a la solar flotante.\nEn Isigenere trabajamos con propietarios, usuarios y gestores de cuerpos de agua; compañías de generación y suministro eléctrico; empresas del sector agrícola, ganadero, minero, acuicultor, industrial y tecnológico; y desarrolladores integrales o parciales de proyectos de energía solar flotante."
+              },
+              {
+                "_id": "fc60006",
+                "pregunta": "¿Cómo diseñáis el sistema de anclaje y amarre?",
+                "categorias": "Tecnología, Proyectos, Servicios",
+                "respuesta": "En Isigenere diseñamos el sistema de anclaje y amarre a medida, junto con el de la estructura flotante, al ser decisiones interdependientes. Partimos de las condiciones reales del emplazamiento sacadas de los estudios (batimetría, geotecnia, hidrodinámico y variación del nivel del agua) y calculamos conforme a Eurocódigo (o normativa equivalente), prácticas marítimas recomendadas y guías de DNV.\nDefinimos en cada proyecto los anclajes necesarios en orilla (perfiles metálicos hincados, anclajes de tornillos, placas, químicos) y/o a fondo (pilotes, placas, muertos de hormigón…). Nuestra solución de referencia para emplazamientos con grandes variaciones del nivel y condiciones complejas es el amarre elástico SeaFlex. Este sistema facilita que la planta se adapte al nivel y el viento, y contribuye a amortiguar las cargas transmitidas a la estructura y a los puntos de anclaje."
+              },
+              {
+                "_id": "fc60007",
+                "pregunta": "¿Isigenere instala la planta solar flotante?",
+                "categorias": "Servicios, Proyectos",
+                "respuesta": "El montaje del sistema Isifloating lo realiza tu EPC o instalador. Nuestro enfoque es acompañarte como socio técnico durante todas las fases del proyecto, desde el diseño y durante toda la vida útil del activo. Diseñamos, fabricamos y suministramos el sistema flotante, formamos a los instaladores y te damos soporte durante la construcción, colaborando con tu ingeniería, EPC e instalador, sin asumir la dirección de obra ni el montaje. Al finalizar la construcción, revisamos la instalación y emitimos el informe que activa la garantía."
+              },
+              {
+                "_id": "fc60008",
+                "pregunta": "¿Puedo instalar una planta en mi balsa de riego sin afectar al riego?",
+                "categorias": "Aplicaciones, Tecnología",
+                "respuesta": "Sí. Instalar una planta FPV sobre tu balsa de riego la convierte en un activo energético conservando su función original, al generar electricidad para atender las necesidades del bombeo de agua para el riego. También aporta otros beneficios para conservar el agua, ya que reduce su evaporación y minimiza la proliferación de microorganismos.\nEn balsas impermeabilizadas utilizamos anclajes exteriores en coronación que preservan la geomembrana, y amarres de gran recorrido para las variaciones de nivel estacionales. Sirva como ejemplo nuestro proyecto para Campo de Cartagena que, con la energía generada, cubre el 85 % del consumo del bombeo que abastece unas 5.000 hectáreas."
+              },
+              {
+                "_id": "fc60009",
+                "pregunta": "¿Qué ocurre cuando baja el nivel del agua o el cuerpo de agua se vacía?",
+                "categorias": "Tecnología, Aplicaciones, Proyectos",
+                "respuesta": "Contemplamos la variación de nivel de agua en fase de ingeniería: calculamos en base a la superficie mínima de agua prevista durante la vida útil de la planta FPV, dimensionando los amarres para acompañar cada variación de nivel. Como ejemplo, en balsas definimos la estructura flotante para que se apoye en el fondo con seguridad si se vacía por sequía, limpieza o reparación de la impermeabilización. La cara inferior de los flotadores tiene esquinas redondeadas, sin cantos vivos, evitando que provoque roturas en la geomembrana. En nuestra primera planta sobre una balsa de riego, en operación desde 2009, los flotadores se han apoyado en los taludes durante los descensos de nivel sin dañar la impermeabilización."
+              },
+              {
+                "_id": "fc6000a",
+                "pregunta": "¿Vuestro sistema es compatible con la química específica del agua de mi balsa industrial?",
+                "categorias": "Aplicaciones, Tecnología",
+                "respuesta": "Sí, el material HDPE con el que fabricamos nuestros flotadores mantiene un buen comportamiento en un rango de pH de 1,5 a 14. En cada proyecto industrial analizamos una analítica del agua para verificar la compatibilidad de todos los componentes y definir, si procede, frecuencias de sustitución específicas para elementos como los amarres. Contamos con experiencia en aguas de proceso industrial, balsas de purines y agua salada. La compatibilidad de los equipos eléctricos debe ser validada por tu EPC con la misma analítica."
+              },
+              {
+                "_id": "fc6000b",
+                "pregunta": "¿Qué es la tecnología Isifloating?",
+                "categorias": "Tecnología, General",
+                "respuesta": "La tecnología Isifloating, desarrollada, probada y patentada en Isigenere, es la solución técnica más fiable para transformar cuerpos de agua en espacios aptos y seguros para plantas solares. Integra tres sistemas diseñados específicamente para el agua, que trabajan como un único elemento de ingeniería: la estructura flotante, el sistema de anclaje y amarre y el soporte de elementos eléctricos. Desde 2008 hemos evolucionado nuestra tecnología (I+D) hasta llegar a la versión actual (Isifloating 6.0), incorporando lo aprendido en proyectos reales y los avances desarrollados en nuestra área de I+D+i."
+              },
+              {
+                "_id": "fc6000c",
+                "pregunta": "¿Cuánto cuesta un proyecto con tecnología Isifloating?",
+                "categorias": "Proyectos, Servicios, General",
+                "respuesta": "Cada sistema solar flotante se diseña a medida, por lo que su coste depende de la potencia, del módulo fotovoltaico, de las condiciones del cuerpo de agua (viento, oleaje, variación de nivel, batimetría y geotecnia), del sistema de anclaje y amarre y de la logística hasta el emplazamiento. Para conocer una cifra concreta, solicita nuestro Estudio de Viabilidad Inicial gratuito: incluye un presupuesto aproximado."
+              },
+              {
+                "_id": "fc6000d",
+                "pregunta": "¿En qué tipos de cuerpos de agua se puede instalar una planta FPV?",
+                "categorias": "Aplicaciones",
+                "respuesta": "Nuestra tecnología Isifloating se adapta a cuatro grandes tipos de cuerpos de agua: balsas artificiales de uso agrícola o industrial, con nivel variable y sin oleaje relevante; embalses y lagos, con mayor profundidad, oleaje por fetch o variaciones de nivel importantes; canteras y explotaciones mineras, con taludes rocosos y fondo irregular; y cuerpos singulares, como canales de acuicultura, entornos nearshore protegidos o balsas con aguas de proceso industrial. Cada entorno requiere una respuesta técnica específica, que definimos en el análisis inicial."
+              },
+              {
+                "_id": "fc6000e",
+                "pregunta": "¿Qué fases tiene un proyecto con Isigenere?",
+                "categorias": "Proyectos, Servicios",
+                "respuesta": "En Isigenere te acompañamos desde el principio y durante la vida útil del activo, destacando cuatro fases en el desarrollo del proyecto solar flotante: Análisis, Diseño, Fabricación y suministro, y Formación con soporte técnico.\nComenzamos analizando el cuerpo de agua, los informes disponibles y tus objetivos para realizar el desarrollo de la configuración exacta del sistema solar flotante aplicando nuestra tecnología Isifloating. Una vez aprobado el diseño, lo fabricamos y suministramos en el plazo acordado y en la ubicación de la instalación. Terminamos el desarrollo del proyecto con la formación de los montadores y el soporte técnico durante la construcción de la planta, que continuamos facilitándote a lo largo de toda su vida útil."
+              },
+              {
+                "_id": "fc6000f",
+                "pregunta": "¿Qué incluye el Estudio de Viabilidad Inicial y qué coste tiene?",
+                "categorias": "Servicios, Proyectos",
+                "respuesta": "El Estudio de Viabilidad Inicial que realizamos en Isigenere es gratuito y sin compromiso. Lo realizan nuestros ingenieros expertos en solar flotante e incluye: la potencia recomendada para tu cuerpo de agua, el plano inicial del sistema solar flotante, el presupuesto aproximado y un análisis preliminar de caso de negocio indicando plazo de recuperación de la inversión (payback), con foco en autoconsumo. Te respondemos en menos de 48 horas. Solo necesitas indicarnos tus datos y las coordenadas GPS del cuerpo de agua. Tratamos tu información de forma confidencial y, si lo necesitas, firmamos un acuerdo de confidencialidad (NDA) antes de compartir información detallada."
+              },
+              {
+                "_id": "fc60010",
+                "pregunta": "¿Cuál es el mantenimiento durante los 25 años de vida útil del proyecto?",
+                "categorias": "Servicios, Proyectos, Tecnología",
+                "respuesta": "El mantenimiento de la planta FPV con tecnología Isifloating es reducido y sigue la misma lógica que una planta en cubierta: se accede caminando a cualquier punto a través de las pasarelas perimetrales e internas, muy estables por su capacidad de carga de 250 kg. Las tareas principales son revisar visualmente los componentes y comprobar la posición de los anclajes y la tensión de los amarres tras el primer año; los cabos pueden requerir sustitución una o dos veces a lo largo de toda la vida útil. En Isigenere te entregamos un Manual de O&M con tareas y frecuencias por componente, adaptado a tu proyecto, y te damos soporte técnico continuado con respuesta en menos de 48 horas."
+              },
+              {
+                "_id": "fc60011",
+                "pregunta": "¿Cómo responde el sistema al viento y al oleaje?",
+                "categorias": "Tecnología, Proyectos",
+                "respuesta": "Nuestro diseño aerodinámico a 5° disminuye el efecto de la presión de la carga de viento sobre el sistema flotante, y las uniones flexibles y semirrígidas permiten que la plataforma acompañe a la ola y disipe los esfuerzos. Hemos probado con buenos resultados en ensayos a escala real con oleaje de gran tamaño realizados por IHCantabria (Instituto de Hidráulica Ambiental de Cantabria).\nDefinimos las necesidades de cada proyecto con los datos reales de su ubicación. Cuando lo requiere, incorporamos rompeolas perimetrales dimensionados según el fetch, el viento dominante y la orientación de la planta. Este es el caso del proyecto Alqueva, en operación desde 2023 en un embalse con olas de casi 2 metros."
+              },
+              {
+                "_id": "fc60012",
+                "pregunta": "¿Cómo se limpian los módulos y qué ocurre con las aves?",
+                "categorias": "Proyectos, Tecnología, Aplicaciones",
+                "respuesta": "La limpieza de los módulos fotovoltaicos puede realizarse de forma manual o utilizando robots de limpieza certificados, que aprovechan el agua cercana y cuyo peso es soportado por nuestro sistema gracias a su alta flotabilidad. Las aves conviven con las plantas solares flotantes y suelen posarse en el perímetro. Cuando su presencia es elevada, ampliamos la franja perimetral de flotadores secundarios para que se posen en ella y no sobre los módulos, y ajustamos la frecuencia recomendada de limpieza. En casos de alta densidad valoramos, según la fauna del entorno, sistemas de disuasión o islas de anidamiento, que ya hemos incorporado con éxito en algunos proyectos."
+              },
+              {
+                "_id": "fc60013",
+                "pregunta": "¿Con qué materiales y cómo fabricáis el sistema de estructura flotante?",
+                "categorias": "Tecnología, Servicios",
+                "respuesta": "Producimos los flotadores por inyección en HDPE virgen aditivado contra la radiación UV y la oxidación. La inyección asegura espesores 100 % consistentes y sin tensiones residuales. Las uniones son de PA6 reforzado con fibra de vidrio, la tornillería es anticorrosión y sin contacto metálico con el agua, y las grapas son de aluminio 6063 T6. Fabricamos en tres líneas de producción propias ubicadas en Europa y USA, con un sistema de gestión certificado según ISO 9001 y trazabilidad de la calidad por proyecto."
+              },
+              {
+                "_id": "fc60014",
+                "pregunta": "¿Cuál es el plazo de suministro y cómo organizáis la logística?",
+                "categorias": "Servicios, Proyectos",
+                "respuesta": "En Isigenere detallamos el plazo de suministro en el contrato. Tras la firma, la primera entrega de material se realiza habitualmente entre 6 y 8 semanas (tiempo para inicio de la fabricación y avance en la ingeniería). Los siguientes envíos de material son periódicos y están acompasados con el ritmo de montaje para optimizar el espacio de acopio en obra. El diseño apilable y encajable de Isifloating reduce su volumen de almacenaje y transporte, llegando a ser entre 3 y 4 veces menor que el de otros sistemas: 1 MW en configuración estándar se transporta en unos 6 tráileres o 7 contenedores de 40' HC. Te ofrecemos flexibilidad en los Incoterms (por las siglas en inglés de International Commercial Terms o Términos de Comercio Internacional)."
+              },
+              {
+                "_id": "fc60015",
+                "pregunta": "¿Cuánto se tarda en instalar una planta y qué medios hacen falta?",
+                "categorias": "Proyectos, Tecnología",
+                "respuesta": "El sistema Isifloating está diseñado para un montaje sencillo y productivo: los módulos se fijan a los flotadores y se conectan en tierra, y las subzonas montadas se deslizan al agua sin grúas ni maquinaria pesada. Tras la curva de aprendizaje, el promedio es que 6 personas pueden instalar 1 MW (con módulos de 650 Wp) en unos 11 días hábiles. Este plazo incluye el montaje de la estructura solar flotante, la instalación de los módulos, el conexionado de strings y la puesta en agua de la plataforma. Este ratio no contempla el tiempo adicional necesario para la instalación del resto de elementos del sistema eléctrico (inversores, evacuación de cables, etc.) ni la ejecución del sistema de anclajes y amarres. Para optimizar el plan de construcción del proyecto, varias de estas actividades pueden planificarse en paralelo."
+              },
+              {
+                "_id": "fc60016",
+                "pregunta": "¿El sistema soporta nieve y heladas?",
+                "categorias": "Tecnología, Aplicaciones",
+                "respuesta": "Sí, nuestro sistema está calculado para la sobrecarga de nieve del emplazamiento de la planta FPV. El doble flotador por módulo aporta una flotabilidad de servicio de 0,54-0,57 kN/m² (configuración estándar), y la versión Isifloating 6.0 incorpora flotadores Snow para zonas con alta carga de nieve, en las que dimensionamos la flotabilidad en función de la carga requerida por su ubicación. Ante heladas, la forma troncopiramidal del flotador favorece que ascienda sobre el hielo, y el material HDPE que utilizamos tiene una temperatura de fragilización de −75 °C."
+              },
+              {
+                "_id": "fc60017",
+                "pregunta": "¿Es un sistema sostenible y reciclable?",
+                "categorias": "General, Tecnología",
+                "respuesta": "Sí, fabricamos los flotadores con HDPE y son 100 % reciclables, certificado por un instituto de materiales externo. Nuestro diseño apilable reduce su volumen de almacenaje y transporte, así como las emisiones asociadas. Además, para la planta de Alqueva desarrollamos junto a Corticeira Amorim una formulación propia que combina HDPE reciclado con compuestos de corcho, que disminuyó un 15 % el peso de la plataforma y la huella de CO₂ del proyecto en torno a un 30 %."
+              },
+              {
+                "_id": "fc60018",
+                "pregunta": "¿Os encargáis de los permisos del proyecto?",
+                "categorias": "Proyectos, Servicios",
+                "respuesta": "La tramitación de los permisos del proyecto corresponde a su promotor, que recibe nuestro apoyo al facilitarle la documentación técnica necesaria para ello, como los informes para solicitar los permisos ante confederaciones hidrográficas, organismos de cuenca y ayuntamientos. Contamos con experiencia en proyectos desarrollados en 16 países."
+              },
+              {
+                "_id": "fc60019",
+                "pregunta": "¿Para qué puedo usar la energía de una planta solar flotante?",
+                "categorias": "Aplicaciones, Proyectos",
+                "respuesta": "Hay tres aplicaciones principales: el autoconsumo, cuando produces energía para operar, atendiendo a procesos industriales o bombeos en el punto de demanda; la conectada a red, cuando generas energía a gran escala para venderla y obtener un beneficio; y la híbrida, que es cuando se combina o une con otras instalaciones energéticas para optimizar activos existentes, como es el caso Alqueva (EDP), planta solar flotante de 5 MW que opera hibridada con la central hidroeléctrica y su sistema de almacenamiento, produciendo ~7,5 GWh/año."
+              },
+              {
+                "_id": "fc6001a",
+                "pregunta": "¿Podré conseguir repuestos durante toda la vida útil de la planta?",
+                "categorias": "Servicios, Tecnología",
+                "respuesta": "En Isigenere fabricamos los componentes del sistema en nuestras propias líneas de producción, lo que nos permite suministrarte los repuestos que necesite tu planta durante su operación. En la oferta podemos incluir un lote de repuestos para disponer en obra de los componentes de sustitución más habituales. El Manual de O&M define qué elementos revisar y con qué frecuencia; por ejemplo, los cabos de amarre pueden requerir sustitución una o dos veces a lo largo de la vida útil del activo."
+              },
+              {
+                "_id": "fc6001b",
+                "pregunta": "¿Produce más energía una planta solar flotante que una en suelo?",
+                "categorias": "Tecnología, General",
+                "respuesta": "Sí. Cuánto más depende de la ubicación de la planta FPV y sus condiciones. Lo que sí está demostrado es que el agua ejerce un efecto refrigerante sobre los módulos, lo que mejora su rendimiento respecto a una instalación equivalente en suelo. En Isigenere lo calculamos con criterios conservadores y ajustados al emplazamiento del proyecto: simulamos la planta con los datos climáticos correspondientes a su emplazamiento y aplicamos el incremento de rendimiento que corresponde a ese clima. Así, las cifras de producción que te presentamos son defendibles ante ingenierías y financiadores."
+              },
+              {
+                "_id": "fc6001c",
+                "pregunta": "¿Puedo ampliar la planta en el futuro?",
+                "categorias": "Proyectos, Tecnología",
+                "respuesta": "Sí. El sistema Isifloating es modular y escalable; en proyectos grandes se organiza en islas independientes, lo que facilita crecer por fases. Así se construyó en la Comunidad de Regantes de Mérida, donde se han hecho 3 fases en los últimos años en la misma balsa. Si contemplas la posibilidad de realizar una o más ampliaciones, te recomendamos indicarlo desde el inicio del desarrollo de la primera planta FPV, porque lo tendremos en cuenta en el desarrollo de la distribución, el sistema de anclaje y amarre, y la evacuación eléctrica. En caso de surgir la ampliación cuando ya cuentas con una planta, también valoramos contigo la viabilidad técnica de nuevas ampliaciones durante su operación."
+              },
+              {
+                "_id": "fc6001d",
+                "pregunta": "¿Puedo visitar una planta en operación con tecnología Isifloating?",
+                "categorias": "Servicios, General, Proyectos",
+                "respuesta": "Sí. En Isigenere organizamos visitas a plantas en operación con tecnología Isifloating, sujetas a la autorización de sus propietarios y a sus protocolos de visita. Es una actividad muy bien valorada por nuestros clientes y socios para comprobar las ventajas que ofrecemos y el comportamiento del sistema en condiciones reales: el acceso y tránsito por las pasarelas, y las tareas de mantenimiento. Por este motivo incluimos una visita a planta en operación en nuestro programa de formación para instaladores. Si quieres que organicemos una visita, contacta con nuestros técnicos e indica el tipo de cuerpo de agua en el que estás interesado para proponerte la referencia más próxima."
+              },
+              {
+                "_id": "fc6001e",
+                "pregunta": "¿Qué componentes integran el sistema solar flotante Isifloating?",
+                "categorias": "Tecnología",
+                "respuesta": "El sistema solar flotante Isifloating está formado por tres sistemas que diseñamos como un único conjunto: sistema de estructura flotante, sistema de anclaje y amarre, y sistema de soporte de elementos eléctricos.\nLa estructura flotante está integrada por flotadores principales, que soportan los módulos unidos con grapas de fijación; flotadores secundarios, que forman pasarelas principales transitables, en las que ubicamos las bandejas de cableado y los inversores; uniones flexibles y semirrígidas que absorben y disipan cargas; y rompeolas perimetrales patentados, necesarios en proyectos en embalses y grandes cuerpos de agua, fabricados en hormigón de muy alto rendimiento (UHPC)."
+              },
+              {
+                "_id": "fc6001f",
+                "pregunta": "¿Qué documentación técnica entregáis?",
+                "categorias": "Servicios, Proyectos",
+                "respuesta": "En Isigenere calculamos y documentamos con claridad cada proyecto para facilitar que tú y tu equipo técnico validéis los entregables: planos de la distribución general, detalles constructivos, configuración eléctrica de strings, ubicación georreferenciada de los anclajes, definición de los amarres con longitudes de cabos, zona de montaje recomendada y memoria de cálculo mecánico del sistema de la estructura flotante y del sistema de anclaje y amarre. Además, entregamos el manual de montaje y el manual de operación y mantenimiento."
+              },
+              {
+                "_id": "fc60020",
+                "pregunta": "¿Qué efecto tiene la planta sobre la calidad del agua y la vida acuática?",
+                "categorias": "Aplicaciones, General",
+                "respuesta": "Según los ensayos y certificaciones de nuestro sistema Isifloating, no se han observado ni registrado efectos negativos sobre la calidad del agua. La cobertura parcial de la superficie reduce su evaporación y limita la proliferación de algas al disminuir la radiación solar que penetra en el agua.\nLa interacción con la vida acuática depende del porcentaje de superficie cubierta, que definimos específicamente en cada proyecto a partir de las características del cuerpo de agua y de sus estudios ambientales. Si lo deseas, podemos compartir una síntesis de las principales investigaciones disponibles sobre este tema."
+              },
+              {
+                "_id": "fc60021",
+                "pregunta": "¿Qué es la energía solar flotante (FPV)?",
+                "categorias": "General, Tecnología",
+                "respuesta": "La energía solar flotante o FPV, por sus siglas en inglés (Floating Photovoltaics), es la especialidad de la energía solar que instala módulos fotovoltaicos sobre plataformas flotantes en cuerpos de agua naturales o artificiales. A diferencia de una planta en suelo, la FPV responde de forma continua al viento, al oleaje y a las variaciones del nivel del agua, por lo que requiere ingeniería específica de flotabilidad, estructura, anclaje y amarre. El resultado es la transformación de superficies de agua en activos de generación de energía limpia y renovable sin ocupar suelo."
+              },
+              {
+                "_id": "fc60022",
+                "pregunta": "¿Qué experiencia respalda a Isigenere y en qué países trabajáis?",
+                "categorias": "General, Proyectos",
+                "respuesta": "Desde 2008, en Isigenere hemos desarrollado más de 100 proyectos en 16 países de 5 continentes. Nuestra primera planta FPV conectada a red opera de forma continua desde 2009 en Agost (España), considerada una de las primeras a nivel mundial.\nEntre nuestros proyectos de referencia están: Alqueva (EDP, Portugal), planta solar flotante más grande de Europa en embalse y operación híbrida con central hidroeléctrica y almacenamiento; Cheylas (EDF, Francia), instalada en una central de bombeo reversible; Torrelaguna (Canal de Isabel II, España), proyecto sobre un depósito de agua potable; Pleasanton (EE. UU.), instalación de dos plantas en canteras inundadas; y Seychelles (QAIR), en una bahía en el mar. Contamos con equipos de desarrollo de negocio en Europa, EE. UU. y Latinoamérica."
+              },
+              {
+                "_id": "fc60023",
+                "pregunta": "¿Qué formación y soporte ofrecéis durante la instalación?",
+                "categorias": "Servicios, Proyectos",
+                "respuesta": "En Isigenere ofrecemos una formación completa (online y presencial) a tu equipo de instaladores y facilitamos materiales claros y detallados, como el manual de instalación Isifloating y vídeos demostrativos accesibles 24/7 durante la construcción. La formación online incluye un test de validación de conocimientos para jefes de obra. Llevamos a cabo la formación presencial tanto en nuestras instalaciones, con visita a una planta en operación y revisión de planos con nuestro equipo técnico, como en el lugar de la obra antes de iniciar el montaje. Durante la construcción damos apoyo remoto continuo y, en las fases críticas, asistencia técnica por un ingeniero de Isigenere en obra."
+              },
+              {
+                "_id": "fc60024",
+                "pregunta": "¿Qué información necesitáis para diseñar mi proyecto?",
+                "categorias": "Proyectos, Servicios",
+                "respuesta": "Los datos que necesitamos para hacer el Estudio de Viabilidad Inicial (fase de oferta) son los de contacto y las coordenadas GPS del cuerpo de agua. Para el diseño detallado es necesario un levantamiento topográfico y batimétrico en CAD, un estudio hidrodinámico (niveles máximo, mínimo y de diseño, oleaje y corrientes), un estudio geotécnico del fondo y los criterios de viento y nieve del emplazamiento. Los estudios requeridos para determinar el diseño son aportados por el cliente o su equipo técnico. Al inicio del cálculo te enviamos un formulario de validación de datos para confirmar cada parámetro."
+              },
+              {
+                "_id": "fc60025",
+                "pregunta": "¿Qué módulos fotovoltaicos son compatibles?",
+                "categorias": "Tecnología, Proyectos",
+                "respuesta": "El sistema Isifloating está diseñado para módulos de gran formato, los más habituales en los proyectos actuales, tanto monofaciales como bifaciales (para estos utilizamos grapas específicas), y la versión Isifloating 6.0 admite módulos de mayores dimensiones. Los módulos se instalan con 5° de inclinación y admiten orientación norte-sur y este-oeste sin ocupar más superficie. Verificamos la compatibilidad del módulo que elijas en la fase de oferta."
+              },
+              {
+                "_id": "fc60026",
+                "pregunta": "¿Qué normas y certificaciones aplicáis en los cálculos del sistema Isifloating?",
+                "categorias": "Tecnología, General",
+                "respuesta": "Calculamos cada sistema Isifloating conforme a Eurocódigo (o normativa equivalente de ser necesario), prácticas marítimas recomendadas y guías de DNV para plantas solares flotantes (DNV-RP-0584 y JIPs de DNV), junto con la normativa local aplicable. Nuestro sistema de gestión de la calidad está certificado según ISO 9001, con trazabilidad de materiales por proyecto. Los flotadores son aptos para contacto con agua de consumo humano según la norma británica y americana, y los flotadores secundarios cuentan con marcado CE como pasarelas de mantenimiento en plataformas solares. Adicionalmente, nuestro sistema flotante ha superado ensayos que podremos facilitar en caso de ser requeridos."
+              },
+              {
+                "_id": "fc60027",
+                "pregunta": "¿Qué ocurre con la planta al final de su vida útil?",
+                "categorias": "Proyectos, Tecnología, General",
+                "respuesta": "El sistema Isifloating está diseñado también para facilitar su retirada. Como la plataforma se monta por subzonas y los flotadores se acoplan mediante uniones atornilladas, el desmontaje sigue el mismo proceso a la inversa: las subzonas se llevan a la orilla y se desmontan en tierra, sin necesidad de utilizar maquinaria pesada. Los flotadores de HDPE son 100 % reciclables y las grapas son de aluminio, también reciclable. En las instalaciones más antiguas con sistema Isifloating, los flotadores retirados se han reciclado generando un ingreso a los propietarios de las plantas por su venta."
+              },
+              {
+                "_id": "fc60028",
+                "pregunta": "¿Qué servicios ofrece Isigenere?",
+                "categorias": "Servicios",
+                "respuesta": "Nuestros servicios incluyen acompañarte desde el primer análisis y durante toda la vida útil del activo, cubriendo tus necesidades en cuatro áreas: ingeniería y consultoría (análisis del cuerpo de agua, diseño del sistema y documentación para bancabilidad y permisos); fabricación y suministro del sistema solar flotante Isifloating; formación y soporte en la instalación; y O&M y postventa, con manual de mantenimiento, inspecciones periódicas, soporte técnico continuado y documentación para due diligence."
+              },
+              {
+                "_id": "fc60029",
+                "pregunta": "¿Qué superficie necesita una planta y hay un tamaño mínimo o máximo?",
+                "categorias": "Proyectos, Tecnología",
+                "respuesta": "Como referencia, una planta de 1 MW en configuración estándar ocupa unos 6.000 m² de superficie de agua con módulos de 650 Wp; el tamaño del área exacto depende del módulo, de los pasillos de mantenimiento y de la geometría del cuerpo de agua. La potencia total no tiene límite: en proyectos grandes dividimos la planta en islas independientes que, además, permiten construir por fases."
+              },
+              {
+                "_id": "fc6002a",
+                "pregunta": "¿Se puede instalar solar flotante sobre agua potable?",
+                "categorias": "Aplicaciones, Proyectos",
+                "respuesta": "Sí. Los flotadores son aptos para contacto con agua destinada al consumo humano conforme a la norma británica y americana. En Torrelaguna diseñamos y suministramos para el Canal de Isabel II una planta de 3.770 módulos sobre un depósito de agua potable de 12.000 m², anclada a los muros del depósito e integrada con la generación hidroeléctrica existente. La cobertura parcial contribuye además a conservar el agua, al limitar su evaporación y la proliferación de algas."
+              },
+              {
+                "_id": "fc6002b",
+                "pregunta": "¿Cómo se controla el acceso a la planta y se protege la instalación?",
+                "categorias": "Proyectos, Tecnología",
+                "respuesta": "En Isigenere tenemos en cuenta el acceso a la planta FPV desde el diseño. En embalses, la planta suele situarse alejada de la orilla para acompañar las variaciones de nivel y se accede en embarcación, limitando los accesos no autorizados. En balsas, diseñamos una plataforma de acceso con flotadores secundarios. Proteger la instalación frente al impacto de elementos flotantes es una de las funciones de la pasarela perimetral que incluimos en nuestros diseños y del pantalán que instalamos en proyectos en embalses y con gran oleaje. La protección del recinto en tierra la defines tú o tu EPC (vallado, videovigilancia o control de accesos) y se integra en el diseño general de la planta."
+              },
+              {
+                "_id": "fc6002c",
+                "pregunta": "¿Dónde se instalan los inversores y transformadores y cómo llega el cableado a la orilla?",
+                "categorias": "Tecnología, Proyectos",
+                "respuesta": "Los inversores se pueden instalar en tierra (orilla) o sobre la planta. Adaptamos el ruteo de cableado en la planta según vuestro diseño eléctrico. Los flotadores secundarios pueden incluir soportes para bandejas de cables y posiciones para inversores de string o combiner boxes. Los transformadores pueden instalarse sobre pantalanes de hormigón sobre el agua. Para llegar a la orilla con el cableado de evacuación de energía utilizamos boyas, tramos flexibles y conductos que acompañan el movimiento de la plataforma, o cables submarinos cuando el proyecto lo requiere."
+              },
+              {
+                "_id": "fc6002d",
+                "pregunta": "¿Por qué los módulos se instalan con 5° de inclinación?",
+                "categorias": "Tecnología",
+                "respuesta": "Los módulos fotovoltaicos se instalan con una inclinación de 5° y con la parte trasera cerrada por el flotador porque priorizamos la estabilidad y la durabilidad del sistema a lo largo de toda su vida útil. Con ello logramos reducir 4,4 veces la carga de viento respecto a sistemas a 12° con la parte trasera abierta. Esto implica una menor fuerza sobre flotadores, uniones y el sistema de anclaje y amarre. La inclinación de 5° también acorta las sombras entre filas, permite disminuir su separación (respetando el espacio necesario para mantenimiento) y, por tanto, instalar la mayor potencia en una superficie de agua. El efecto refrigerante del agua es mayor por su proximidad al módulo y compensa la menor inclinación (según la ubicación). Y 5° incluso puede incrementar el rendimiento en verano comparado con soluciones de mayor elevación, especialmente útil para el bombeo en regadío."
+              },
+              {
+                "_id": "fc6002e",
+                "pregunta": "¿Se puede instalar en agua salada, en el mar, en ríos o en canales?",
+                "categorias": "Aplicaciones, Tecnología",
+                "respuesta": "La tecnología Isifloating está diseñada para cuerpos de agua interiores y entornos nearshore protegidos, incluso con agua salada. En 2021 desarrollamos nuestro primer proyecto en agua salobre y en 2026 nuestro primer proyecto nearshore en las islas Seychelles (6 MW). El mar abierto, con olas de temporal superiores a 3 metros, queda fuera de su ámbito de diseño. En ríos y canales con corriente, la fuerza del agua condiciona la estructura y su anclaje, por lo que solo estudiamos casos singulares como grandes canales de acuicultura."
+              }
+            ],
+            "vacio": "No encontramos preguntas con esa búsqueda. Prueba con otras palabras o elige otra categoría."
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

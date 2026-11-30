@@ -1,0 +1,66 @@
+/* Servicios · Por qué Isigenere — Figma 1131:33509 (1234×416 en y=3389, columna gap 48, centrada).
+   El título arranca justo donde termina serv-servicios (padding-bottom 100) y la sección termina en 3805 (formulario 100 abajo). */
+
+/* Título 1131:33510: 400 38/40 #706F6F, "Isigenere" Bold #57A232, centrado */
+.fs-serv-porque { padding: 0 16px; }
+.fs-serv-porque__title {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-serv-porque__title strong { font-weight: 700; color: #57a232; }
+
+/* Grilla 1131:33511: 2 filas (3 + 4 cards) centradas, gap 24 */
+.fs-serv-porque .fs-serv-porque__grid { display: flex; flex-direction: column; gap: 24px; margin-top: 48px; }
+.fs-serv-porque__row { display: flex; justify-content: center; gap: 24px; }
+
+/* Card 1131:33513: 290.5×152, borde 1 #57A232 INSIDE, radio 20, padding 20 (19 + borde), columna gap 12:
+   ícono 40 (círculo con tic, 1131:33514) + texto 400 16/20 #706F6F con negritas #57A232 */
+.fs-serv-motivo {
+  flex: 0 0 290.5px;
+  height: 152px;
+  padding: 19px;
+  border: 1px solid #57a232;
+  border-radius: 20px;
+  background: #fff;
+}
+.fs-serv-motivo::before {
+  content: '';
+  display: block;
+  width: 35px;
+  height: 35px;
+  background: url('../../icons/serv-check.svg') center / 35px 35px no-repeat;
+}
+.fs-serv-porque .fs-serv-motivo__text {
+  margin: 12px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+.fs-serv-motivo__text strong { font-weight: 700; color: #57a232; }
+
+/* Mobile — Figma 1131:43522: columna con padding 0/20/40/20, gap 20; título 26/30 tracking -1.56.
+   Card 350 de ancho, fila con padding 20 y gap 16, centrada en vertical: ícono 40 + texto 252 (15/21).
+   Acá el borde suma al layout (ícono en x+21, texto 252 = 350 − 2·21 − 40 − 16): padding CSS 20 + borde 1. */
+@media screen and (max-width: 749px) {
+  .fs-serv-porque { padding: 0 20px 40px; }
+  .fs-serv-porque__title { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-serv-porque .fs-serv-porque__grid { gap: 20px; margin-top: 20px; }
+  .fs-serv-porque__row { flex-direction: column; gap: 20px; }
+  .fs-serv-motivo {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 16px;
+    height: auto;
+    padding: 20px;
+  }
+  .fs-serv-motivo::before { flex: 0 0 40px; }
+  .fs-serv-porque .fs-serv-motivo__text { flex: 1 1 auto; margin: 0; font-size: 15px; line-height: 21px; }
+}

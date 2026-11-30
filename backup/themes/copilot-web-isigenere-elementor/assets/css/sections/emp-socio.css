@@ -1,0 +1,126 @@
+/* Compañía — Por qué somos tu socio técnico de confianza. Figma Empresa 1131:33994, franja 06 (1131:34455):
+   banda #57A232 de y=3398 a 4128 (730). Título 1131:34551 (caja 539×63, CENTER) · bajada 1131:34550 (735×39, CENTER) ·
+   4 tarjetas 305×399 (gap 20, desde x=81, y=3644), borde 1 blanco, radio 20. */
+
+.fs-emp-socio {
+  padding: 77.5px 0 85px;
+  background: #57a232;
+}
+
+/* Título: 400 38/40 tracking -2.28 blanco, 2 líneas en 539 → la primera en 3484 + (63 − 80)/2 = 3475.5 */
+.fs-emp-socio__title {
+  max-width: 539px;
+  margin: 0 auto;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #fff;
+}
+
+/* Bajada: 400 16/20 blanco, 735 de ancho, 2 líneas → 3564.5 */
+.fs-emp-socio__intro {
+  max-width: 735px;
+  margin: 9px auto 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.fs-emp-socio__cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 39.5px;
+  padding-left: 2px; /* Figma: x=81 (la fila centrada quedaría en 80) */
+}
+
+/* Tarjeta: círculo 42 (borde 1 blanco, ícono 22) en x=17/18, y=23; título 700 20/21.84 tracking -0.42 en una caja
+   de ancho fijo (233 / 190 / 257 / 190) y texto 400 16/20 (269). Las cajas de Figma están centradas en vertical y
+   cada tarjeta queda un poco distinta: la primera línea del título en 74.66 / 75.66 / 73.16 / 73.16 y la del texto
+   en 129 / 129.5 / 124.5 / 124.5 (medidas desde el borde exterior). */
+.fs-emp-socio__card {
+  position: relative;
+  flex: 0 0 305px;
+  box-sizing: border-box;
+  height: 399px;
+  padding: 73.66px 0 0 16px;
+  border: 1px solid #fff;
+  border-radius: 20px;
+}
+.fs-emp-socio__card::before {
+  content: '';
+  position: absolute;
+  top: 22px;
+  left: 16px;
+  box-sizing: border-box;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background: center / 22px 22px no-repeat;
+}
+.fs-emp-socio__card--tecnologia::before { background-image: url('../../icons/empresa/socio-tecnologia.svg'); }
+.fs-emp-socio__card--especializacion::before { background-image: url('../../icons/empresa/socio-especializacion.svg'); }
+.fs-emp-socio__card--ingenieria::before { background-image: url('../../icons/empresa/socio-ingenieria.svg'); }
+.fs-emp-socio__card--acompanamiento::before { background-image: url('../../icons/empresa/socio-acompanamiento.svg'); }
+
+.fs-emp-socio__card-title {
+  max-width: 233px;
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 21.84px;
+  letter-spacing: -0.42px;
+  color: #fff;
+}
+.fs-emp-socio__card-text {
+  max-width: 269px;
+  margin: 10.66px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #fff;
+}
+.fs-emp-socio__card:nth-child(2) { padding: 74.66px 0 0 17px; }
+.fs-emp-socio__card:nth-child(2)::before { left: 17px; }
+.fs-emp-socio__card:nth-child(2) .fs-emp-socio__card-title { max-width: 190px; }
+.fs-emp-socio__card:nth-child(2) .fs-emp-socio__card-text { margin-top: 10.16px; }
+.fs-emp-socio__card:nth-child(3) { padding-top: 72.16px; }
+.fs-emp-socio__card:nth-child(3) .fs-emp-socio__card-title { max-width: 257px; }
+.fs-emp-socio__card:nth-child(3) .fs-emp-socio__card-text { margin-top: 7.66px; }
+.fs-emp-socio__card:nth-child(4) { padding: 72.16px 0 0 17px; }
+.fs-emp-socio__card:nth-child(4)::before { left: 17px; }
+.fs-emp-socio__card:nth-child(4) .fs-emp-socio__card-title { max-width: 190px; }
+.fs-emp-socio__card:nth-child(4) .fs-emp-socio__card-text { margin-top: 7.66px; }
+
+/* Mobile — Figma Empresa Mobile 1131:43951 (390×1560): columna con padding 40/20, gap 20. Título 26/30 tracking -1.56
+   · bajada 15/21 · tarjetas 350 (borde 1 blanco, radio 20, padding 20 + borde, gap 12): círculo 42, título 700 18/22
+   tracking -0.4, texto 15/21. */
+@media screen and (max-width: 749px) {
+  .fs-emp-socio { padding: 40px 20px; }
+  .fs-emp-socio__title { max-width: none; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-emp-socio__intro { max-width: none; margin-top: 20px; font-size: 15px; line-height: 21px; }
+  .fs-emp-socio__cards { flex-direction: column; gap: 20px; margin-top: 20px; padding-left: 0; }
+  .fs-emp-socio .fs-emp-socio__card { flex: none; height: auto; padding: 74px 20px 20px; }
+  .fs-emp-socio .fs-emp-socio__card::before { top: 20px; left: 20px; }
+  .fs-emp-socio .fs-emp-socio__card .fs-emp-socio__card-title { max-width: none; font-size: 18px; line-height: 22px; letter-spacing: -0.4px; }
+  .fs-emp-socio .fs-emp-socio__card .fs-emp-socio__card-text { max-width: none; margin-top: 12px; font-size: 15px; line-height: 21px; }
+}
+
+/* ---------- Animación (capa común: motion.css; marcas: assets/js/emp/anim.js) ----------
+   Tarjetas con zoom escalonado; el círculo del ícono aparece con rebote cuando entra su tarjeta. */
+html.fs-anim .fs-emp-socio__card.fs-reveal::before {
+  opacity: 0;
+  scale: .4;
+  transition: opacity .45s var(--fs-ease), scale .7s cubic-bezier(.34, 1.56, .64, 1);
+  transition-delay: calc(var(--fs-i, 0) * 110ms + .35s);
+}
+html.fs-anim .fs-emp-socio__card.in::before { opacity: 1; scale: none; }

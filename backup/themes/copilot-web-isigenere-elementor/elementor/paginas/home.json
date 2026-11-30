@@ -1,0 +1,807 @@
+{
+	"version": "0.4",
+	"title": "Inicio",
+	"type": "page",
+	"page_settings": {
+		"template": "elementor_theme"
+	},
+	"content": [
+		{
+			"id": "e3a0005",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "e3a0006",
+					"elType": "widget",
+					"widgetType": "fs-hero",
+					"isInner": false,
+					"settings": {
+						"foto": {
+							"url": "tema:assets/images/heroes/home-hero-portada-2.webp",
+							"id": ""
+						},
+						"video": "tema:assets/video/home-hero.mp4",
+						"foto_alt": "Planta solar flotante Isifloating sobre una balsa de agua",
+						"titulo": "<strong>Transformamos</strong> el <strong>agua</strong> <br>en entornos <strong>seguros</strong> para <br><strong>energía solar flotante</strong>",
+						"texto": "Aplicamos tecnología Isifloating, propia y patentada, desde 2008, documentación clara y detallada, experiencia y soporte técnico a clientes y socios.",
+						"boton_texto": "VER CASOS EN OPERACIÓN",
+						"boton_enlace": {
+							"url": "/proyectos/",
+							"is_external": "",
+							"nofollow": "",
+							"custom_attributes": ""
+						},
+						"clientes": "Confían en Isigenere y en nuestra tecnología Isifloating",
+						"logos": [
+							{
+								"_id": "e3b0001",
+								"logo": {
+									"url": "tema:assets/images/logos/whitepine.png",
+									"id": ""
+								},
+								"nombre": "White Pine Renewables",
+								"clase": "whitepine"
+							},
+							{
+								"_id": "e3b0002",
+								"logo": {
+									"url": "tema:assets/images/logos/edf.png",
+									"id": ""
+								},
+								"nombre": "EDF",
+								"clase": "edf"
+							},
+							{
+								"_id": "e3b0003",
+								"logo": {
+									"url": "tema:assets/images/logos/edp.png",
+									"id": ""
+								},
+								"nombre": "EDP",
+								"clase": "edp"
+							},
+							{
+								"_id": "e3b0004",
+								"logo": {
+									"url": "tema:assets/images/logos/acciona.png",
+									"id": ""
+								},
+								"nombre": "Acciona",
+								"clase": "acciona"
+							}
+						]
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "e3a000b",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "e3a000c",
+					"elType": "widget",
+					"widgetType": "fs-cifras",
+					"isInner": false,
+					"settings": {
+						"titulo": "Proyectos reales.",
+						"titulo_destacado": "Datos que lo demuestran.",
+						"items": [
+							{
+								"_id": "e3b0007",
+								"numero": "+100",
+								"etiqueta": "Proyectos desarrollados"
+							},
+							{
+								"_id": "e3b0008",
+								"numero": "16",
+								"etiqueta": "Países"
+							},
+							{
+								"_id": "e3b0009",
+								"numero": "5",
+								"etiqueta": "Continentes"
+							},
+							{
+								"_id": "e3b000a",
+								"numero": "+18",
+								"etiqueta": "Años operando"
+							}
+						]
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "e3a0011",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "e3a0012",
+					"elType": "widget",
+					"widgetType": "fs-proceso",
+					"isInner": false,
+					"settings": {
+						"titulo": "La fiabilidad en solar flotante comienza con <strong>decisiones técnicas correctas desde el principio.</strong>",
+						"intro": "Te damos soporte técnico experto a lo largo del desarrollo del proyecto para que tomes decisiones informadas que faciliten el control de costes reales a corto, medio y largo plazo.\nEn 4 pasos transformamos superficies de agua en activos energéticos fiables, sin sorpresas.",
+						"pasos": [
+							{
+								"_id": "e3b000d",
+								"numero": "01",
+								"titulo": "Analizamos",
+								"texto": "Valoramos las características del cuerpo de agua, informes específicos y tus objetivos para determinar las claves que definen el sistema idóneo."
+							},
+							{
+								"_id": "e3b000e",
+								"numero": "02",
+								"titulo": "Diseñamos",
+								"texto": "Desarrollamos la configuración exacta y detallada del sistema solar flotante idóneo para tu proyecto, aplicando nuestra tecnología Isifloating."
+							},
+							{
+								"_id": "e3b000f",
+								"numero": "03",
+								"titulo": "Suministramos",
+								"texto": "Fabricamos y entregamos los componentes que integran el sistema solar flotante desarrollado, reduciendo costes y emisiones de CO₂."
+							},
+							{
+								"_id": "e3b0010",
+								"numero": "04",
+								"titulo": "Formamos",
+								"texto": "Instruimos y apoyamos a instaladores en la construcción de la planta solar flotante. Y facilitamos documentación de guía y buenas prácticas."
+							}
+						],
+						"boton_texto": "CONOCER NUESTRA COMPAÑÍA",
+						"boton_enlace": {
+							"url": "/compania/",
+							"is_external": "",
+							"nofollow": "",
+							"custom_attributes": ""
+						}
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "e3a0017",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "e3a0018",
+					"elType": "widget",
+					"widgetType": "fs-tecnologia",
+					"isInner": false,
+					"settings": {
+						"foto": {
+							"url": "tema:assets/images/tecnologia.jpg",
+							"id": ""
+						},
+						"foto_alt": "Planta solar flotante Isifloating en un lago",
+						"logo": {
+							"url": "tema:assets/images/logo-isifloating.png",
+							"id": ""
+						},
+						"logo_alt": "Isifloating",
+						"titulo": "Tecnología Solar Flotante diseñada para lograr un <strong>rendimiento estable, duradero y fiable</strong>",
+						"intro": "Desarrollada en 2008 y probada en más de 100 proyectos, nuestra tecnología es específica para responder al reto de transformar cuerpos de agua en espacios aptos y seguros para plantas solares.\nAplicada por expertos para proporcionar soluciones robustas basadas en:",
+						"claves": [
+							{
+								"_id": "e3b0013",
+								"titulo": "Ingeniería rigurosa",
+								"texto": "Diseñamos soluciones sólidas que facilitan la toma de decisiones informadas y certeras, respaldadas por criterio técnico experto."
+							},
+							{
+								"_id": "e3b0014",
+								"titulo": "Evolución continua",
+								"texto": "Aplicamos los avances en investigación y desarrollo para atender las necesidades presentes y futuras de la energía solar flotante."
+							},
+							{
+								"_id": "e3b0015",
+								"titulo": "Documentación",
+								"texto": "Argumentamos cada sistema solar flotante diseñado con documentación clara y detallada que facilita tomar decisiones informadas."
+							},
+							{
+								"_id": "e3b0016",
+								"titulo": "Adaptación",
+								"texto": "Desarrollamos cada proyecto adecuando la solución al entorno y los objetivos, incluyendo instalaciones existentes para una operación híbrida."
+							}
+						]
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "e3a001d",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "e3a001e",
+					"elType": "widget",
+					"widgetType": "fs-cuerpos",
+					"isInner": false,
+					"settings": {
+						"titulo": "¿Qué tipo de cuerpo de agua <strong>quieres convertir en un activo energético?</strong>",
+						"intro": "Nuestros sistemas se adaptan a los requerimientos técnicos de cada cuerpo de agua y su operación.",
+						"cards": [
+							{
+								"_id": "e3b0019",
+								"foto": {
+									"url": "tema:assets/images/cuerpos/balsas.jpg",
+									"id": ""
+								},
+								"etiqueta": "AGROINDUSTRIALES",
+								"titulo": "Balsas",
+								"texto": "Depósitos de agua construidos de nivel variable, oleaje reducido y de uso agrícola o industrial.",
+								"link_texto": "MÁS INFORMACIÓN →",
+								"link": {
+									"url": "/aplicaciones/#balsas",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b001a",
+								"foto": {
+									"url": "tema:assets/images/cuerpos/embalses.jpg",
+									"id": ""
+								},
+								"etiqueta": "HIDROENERGÉTICOS",
+								"titulo": "Embalses y lagos",
+								"texto": "Grandes superficies de agua muy profundas con importantes oscilaciones de nivel y oleaje por viento",
+								"link_texto": "MÁS INFORMACIÓN →",
+								"link": {
+									"url": "/aplicaciones/#embalses-y-lagos",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b001b",
+								"foto": {
+									"url": "tema:assets/images/cuerpos/embalses.jpg",
+									"id": ""
+								},
+								"etiqueta": "MINERO INDUSTRIALES",
+								"titulo": "Canteras y minas",
+								"texto": "Huecos de extracción inundados, con taludes verticales, gran calado, fondo irregular y nivel estable.",
+								"link_texto": "MÁS INFORMACIÓN →",
+								"link": {
+									"url": "/aplicaciones/#canteras-y-minas",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b001c",
+								"foto": {
+									"url": "tema:assets/images/cuerpos/singulares.jpg",
+									"id": ""
+								},
+								"etiqueta": "NEARSHORE Y ACUICULTURA",
+								"titulo": "Singulares",
+								"texto": "Ubicados junto a la costa, bahías, piscinas y grandes canales de cultivo de organismos acuáticos",
+								"link_texto": "MÁS INFORMACIÓN →",
+								"link": {
+									"url": "/aplicaciones/#singulares",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							}
+						]
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "e3a0023",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "e3a0024",
+					"elType": "widget",
+					"widgetType": "fs-servicios",
+					"isInner": false,
+					"settings": {
+						"titulo": "Mucho más que suministrar un <strong>sistema solar flotante</strong>",
+						"intro": "Aportamos criterio experto con transparencia e implicación real a lo largo del proyecto, sumando fiabilidad a la toma de decisiones. Garantizamos un servicio a medida basado en:",
+						"cards": [
+							{
+								"_id": "e3b001f",
+								"foto": {
+									"url": "tema:assets/images/servicios/ingenieria.jpg",
+									"id": ""
+								},
+								"titulo": "Ingeniería rigurosa documentada",
+								"texto": "Diseñamos soluciones sólidas, argumentadas y verificables para tomar decisiones certeras, respaldadas por documentación clara y detallada."
+							},
+							{
+								"_id": "e3b0020",
+								"foto": {
+									"url": "tema:assets/images/servicios/acompanamiento.jpg",
+									"id": ""
+								},
+								"titulo": "Acompañamiento experto y cercano",
+								"texto": "Combinamos la solvencia técnica de un especialista internacional en solar flotante con la cercanía de un equipo técnico implicado, accesible y comprometido."
+							},
+							{
+								"_id": "e3b0021",
+								"foto": {
+									"url": "tema:assets/images/servicios/fiabilidad.jpg",
+									"id": ""
+								},
+								"titulo": "Fiabilidad demostrada",
+								"texto": "Más de 100 proyectos en operación en 16 países avalan la fiabilidad y durabilidad de los sistemas solares flotantes que diseñamos y la confianza que nuestros clientes depositan en nosotros."
+							},
+							{
+								"_id": "e3b0022",
+								"foto": {
+									"url": "tema:assets/images/servicios/ecosistema.jpg",
+									"id": ""
+								},
+								"titulo": "Ecosistema experto",
+								"texto": "Construimos relaciones que perduran. Creamos un espacio colaborativo de conocimiento con especialistas en cada área de energía solar flotante."
+							}
+						],
+						"boton_texto": "VER SERVICIOS",
+						"boton_enlace": {
+							"url": "/servicios/",
+							"is_external": "",
+							"nofollow": "",
+							"custom_attributes": ""
+						}
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "e3a0029",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "e3a002a",
+					"elType": "widget",
+					"widgetType": "fs-proyectos-destacados",
+					"isInner": false,
+					"settings": {
+						"titulo": "Proyectos que ya generan <strong>energía limpia y renovable.</strong>",
+						"intro": "Casos destacados con retos que hemos resuelto con ingeniería rigurosa y una actitud creativa.",
+						"proyectos": [
+							{
+								"_id": "e3b0025",
+								"foto": {
+									"url": "tema:assets/images/proyectos/proyecto.jpg",
+									"id": ""
+								},
+								"bandera": "usa",
+								"etiqueta": "Industrial",
+								"titulo": "White Pine - Pleasanton",
+								"anio": "2026",
+								"tipo": "Cantera",
+								"uso": "Autoconsumo",
+								"potencia": "11,9",
+								"unidad": "MW",
+								"enlace": {
+									"url": "/proyectos/white-pine-pleasanton/",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b0026",
+								"foto": {
+									"url": "tema:assets/images/proyectos/proyecto.jpg",
+									"id": ""
+								},
+								"bandera": "espana",
+								"etiqueta": "Riego",
+								"titulo": "C.R Campo de Cartagena",
+								"anio": "2026",
+								"tipo": "Balsa de riego",
+								"uso": "Autoconsumo",
+								"potencia": "1,56",
+								"unidad": "MW",
+								"enlace": {
+									"url": "/proyectos/c-r-campo-de-cartagena/",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b0027",
+								"foto": {
+									"url": "tema:assets/images/proyectos/proyecto.jpg",
+									"id": ""
+								},
+								"bandera": "espana",
+								"etiqueta": "Gestión del agua",
+								"titulo": "Canal de Isabel II - Torrelaguna",
+								"anio": "2023",
+								"tipo": "Balsa de riego",
+								"uso": "Autoconsumo",
+								"potencia": "1,7",
+								"unidad": "MW",
+								"enlace": {
+									"url": "/proyectos/canal-de-isabel-ii-torrelaguna/",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b0028",
+								"foto": {
+									"url": "tema:assets/images/proyectos/proyecto.jpg",
+									"id": ""
+								},
+								"bandera": "portugal",
+								"etiqueta": "Hidroeléctrica",
+								"titulo": "EDP - Alqueva",
+								"anio": "2022",
+								"tipo": "Embalse",
+								"uso": "Conectada a red",
+								"potencia": "5,0",
+								"unidad": "MW",
+								"enlace": {
+									"url": "/proyectos/edp-alqueva/",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							}
+						],
+						"boton_texto": "VER PROYECTOS",
+						"boton_enlace": {
+							"url": "/proyectos/",
+							"is_external": "",
+							"nofollow": "",
+							"custom_attributes": ""
+						}
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "e3a0038",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "e3a0039",
+					"elType": "widget",
+					"widgetType": "fs-testimonios",
+					"isInner": false,
+					"settings": {
+						"titulo": "El mejor reflejo de nuestro compromiso es la voz de <strong>quienes nos conocen</strong>",
+						"intro": "Opiniones de clientes y socios sobre Isigenere y nuestra tecnología Isifloating.",
+						"testimonios": [
+							{
+								"_id": "e3b002b",
+								"cita": "“Tras 10 años de instalar Isifloating, no hemos tenido ningún problema con el material y el mantenimiento ha sido muy fácil”",
+								"nombre": "Francisco Romero",
+								"cargo": "Técnico de Mantenimiento en Valtec Areapro",
+								"empresa": "",
+								"enlace": {
+									"url": "",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b002c",
+								"cita": "“Isigenere desarrolla una tecnología innovadora al servicio del despliegue a gran escala de la energía fotovoltaica flotante. El profesionalismo de la empresa y la calidad de sus productos aseguran proyectos competitivos y sostenibles”",
+								"nombre": "Jesús Yago",
+								"cargo": "",
+								"empresa": "Intergia Energía Sostenible",
+								"enlace": {
+									"url": "http://intergia.es/",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b002d",
+								"cita": "“Isifloating tiene un mayor rendimiento de flotabilidad frente a otros competidores. Además, la facilidad y rapidez en la instalación son aspectos clave para nosotros”",
+								"nombre": "Rafael García",
+								"cargo": "Gerente de Construcción en Greening",
+								"empresa": "",
+								"enlace": {
+									"url": "",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b002e",
+								"cita": "“Isigenere desarrolla una tecnología innovadora al servicio del despliegue a gran escala de la energía fotovoltaica flotante. El profesionalismo de la empresa y la calidad de sus productos aseguran proyectos competitivos y sostenibles.”",
+								"nombre": "Miralem Huseinbasic",
+								"cargo": "Director de Desarrollo",
+								"empresa": "AMK Energy",
+								"enlace": {
+									"url": "",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b002f",
+								"cita": "“Empresa profesional y técnicamente perfecta. Buena atención y respuestas rápidas y fiables.”",
+								"nombre": "[Nombre pendiente]",
+								"cargo": "Responsable de Negocio de BESS",
+								"empresa": "VES Renewable",
+								"enlace": {
+									"url": "",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b0030",
+								"cita": "“Partner de primer nivel y buen compañero de viaje para proyectos FV flotante.”",
+								"nombre": "Salvador",
+								"cargo": "",
+								"empresa": "Geesol Renovables",
+								"enlace": {
+									"url": "",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b0031",
+								"cita": "“Aparte de su producto, la respuesta técnica y solvente del personal de Isigenere durante todas las fases de desarrollo del proyecto ha sido clave para abordar los desafíos en la instalación de la primera planta fotovoltaica flotante de Canarias.”",
+								"nombre": "Moisés Romero Arias",
+								"cargo": "Técnico de Operaciones",
+								"empresa": "BALTEN",
+								"enlace": {
+									"url": "",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b0032",
+								"cita": "“Excelente atención y notable conocimiento técnico.”",
+								"nombre": "Francisco de Asís López Fernández",
+								"cargo": "Ingeniero Agrónomo",
+								"empresa": "Lopezagronomo",
+								"enlace": {
+									"url": "",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							},
+							{
+								"_id": "e3b0033",
+								"cita": "“Felicito la eficiencia, profesionalismo y compromiso de todos.”",
+								"nombre": "Diretor Comercial",
+								"cargo": "",
+								"empresa": "ACR Energia Renováveis",
+								"enlace": {
+									"url": "",
+									"is_external": "",
+									"nofollow": "",
+									"custom_attributes": ""
+								}
+							}
+						],
+						"cert_titulo": "Certificaciones de calidad y membresías en asociaciones del sector:",
+						"certificaciones": [
+							{
+								"_id": "e3b0034",
+								"logo": {
+									"url": "tema:assets/images/certificaciones/unef.png",
+									"id": ""
+								},
+								"nombre": "UNEF – Unión Española Fotovoltaica",
+								"clase": "unef"
+							},
+							{
+								"_id": "e3b0035",
+								"logo": {
+									"url": "tema:assets/images/certificaciones/spr.png",
+									"id": ""
+								},
+								"nombre": "SPR – Asociación Peruana de Energías Renovables",
+								"clase": "spr"
+							},
+							{
+								"_id": "e3b0036",
+								"logo": {
+									"url": "tema:assets/images/certificaciones/appa.png",
+									"id": ""
+								},
+								"nombre": "APPA Renovables",
+								"clase": "appa"
+							},
+							{
+								"_id": "e3b0037",
+								"logo": {
+									"url": "tema:assets/images/certificaciones/sgs.png",
+									"id": ""
+								},
+								"nombre": "SGS – Certificación ISO 9001",
+								"clase": "sgs"
+							}
+						]
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "e3a003e",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "e3a003f",
+					"elType": "widget",
+					"widgetType": "fs-porque",
+					"isInner": false,
+					"settings": {
+						"titulo": "¿Por qué <strong>el sistema flotante </strong>sí importa en FPV?",
+						"intro": "Porque representa sólo el 15% de la inversión inicial, pero condiciona el 100% del rendimiento y mantenimiento de la planta solar flotante durante su vida útil.\nPor esto es importante valorar su impacto dentro de un marco temporal más amplio:",
+						"puntos": [
+							{
+								"_id": "e3b003a",
+								"texto": "<strong>Estabilidad: </strong>nuestros sistemas se adaptan a las condiciones de cada cuerpo de agua, minimizando su desgaste y prolongando su correcta operación."
+							},
+							{
+								"_id": "e3b003b",
+								"texto": "<strong>Flotabilidad:</strong> la tecnología Isifloating conserva su integridad en las condiciones más exigentes, maximizando la rentabilidad de la planta."
+							},
+							{
+								"_id": "e3b003c",
+								"texto": "<strong>Durabilidad:</strong> control de calidad riguroso en la fabricación de componentes desde 2008, reforzando la conservación de sus prestaciones."
+							},
+							{
+								"_id": "e3b003d",
+								"texto": "<strong>Accesibilidad: </strong>pasarelas perimetrales, internas y de acceso estables, con capacidad de carga de 250 kg, para facilitar los trabajos de O&amp;M."
+							}
+						],
+						"foto": {
+							"url": "tema:assets/images/porque-sistema-flotante.jpg",
+							"id": ""
+						},
+						"foto_alt": "Planta solar flotante Isifloating sobre una balsa de riego"
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "e3a0045",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "e3a0046",
+					"elType": "widget",
+					"widgetType": "fs-faq-home",
+					"isInner": false,
+					"settings": {
+						"titulo": "Preguntas frecuentes",
+						"preguntas": [
+							{
+								"_id": "e3b0040",
+								"faq_id": "fc60001"
+							},
+							{
+								"_id": "e3b0041",
+								"faq_id": "fc60002"
+							},
+							{
+								"_id": "e3b0042",
+								"faq_id": "fc60003"
+							},
+							{
+								"_id": "e3b0043",
+								"faq_id": "fc60004"
+							},
+							{
+								"_id": "e3b0044",
+								"faq_id": "fc60005"
+							}
+						],
+						"boton_texto": "RESOLVER OTRAS DUDAS",
+						"boton_enlace": {
+							"url": "/preguntas-frecuentes/",
+							"is_external": "",
+							"nofollow": "",
+							"custom_attributes": ""
+						}
+					},
+					"elements": []
+				}
+			]
+		},
+		{
+			"id": "e3a0047",
+			"elType": "container",
+			"isInner": false,
+			"settings": {
+				"content_width": "full",
+				"css_classes": "fs-sin-espacios"
+			},
+			"elements": [
+				{
+					"id": "e3a0048",
+					"elType": "widget",
+					"widgetType": "fs-form-estudio",
+					"isInner": false,
+					"settings": {
+						"variante": ""
+					},
+					"elements": []
+				}
+			]
+		}
+	]
+}

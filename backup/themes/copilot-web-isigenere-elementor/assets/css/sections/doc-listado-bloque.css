@@ -1,0 +1,239 @@
+/* Documentación técnica — pestañas 1131:30155 + cards 1131:30075 / 1131:30048 (Figma 1131:29997).
+   Mobile 1131:44617: pestañas que deslizan 1131:44621 + cards en columna 1131:44633… */
+
+.fs-doc-lis [hidden] { display: none !important; }
+
+/* ---------- Pestañas ---------- */
+/* Fila centrada (grupo 765 en x=338, centro 720.5), separación 20 entre cajas; texto 400 20/24 #706F6F.
+   Activa ("Todas (24)" 1131:30160): 700 #57A232 con línea 3 #57A232 a 2 debajo de la línea de texto (y=155).
+   Las cajas de Figma son 1.4–6.8 más anchas que el texto (109/146/192/111/127; en el navegador 106.5/139.2/190.6/106.7/120.8
+   con los textos de Figma): 2.1 a cada lado → fila de 764.8 (Figma 765) y centros a ±2 de los de Figma */
+.fs-doc-lis__tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.fs-doc-lis__tab {
+  flex: none;
+  margin: 0;
+  padding: 0 2.1px 2px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  background: none;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  white-space: nowrap;
+  color: #706f6f;
+  cursor: pointer;
+}
+.fs-doc-lis__tab[aria-pressed='true'] { font-weight: 700; color: #57a232; border-bottom-color: #57a232; }
+.fs-doc-lis__tab:focus-visible { outline: 2px solid #57a232; outline-offset: 2px; }
+
+/* ---------- Grilla ---------- */
+/* 3 columnas de 339 desde x=191 (separación 22), filas a 40 (y=431 y y=968): 56 debajo de la línea de la pestaña */
+/* Aviso de las Condiciones de descarga (ISE-043): informativo, 13/18 gris centrado entre las pestañas y las tarjetas */
+.fs-doc-lis__aviso { margin: 28px 0 0; font-family: var(--wp--preset--font-family--montserrat); font-size: 13px; line-height: 18px; text-align: center; color: #706f6f; }
+.fs-doc-lis__aviso a { color: #57a232; text-decoration: underline; text-underline-position: from-font; }
+.fs-doc-lis .fs-doc-lis__aviso + .fs-doc-lis__grid { margin-top: 28px; }
+.fs-doc-lis__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 339px);
+  gap: 40px 22px;
+  width: 1061px;
+  margin: 56px 0 0 max(16px, calc(50% - 529px));
+}
+
+/* Card (Group 370 1131:30077): 339×497, foto arriba (radio 20) y panel blanco (radio 20 abajo), sombra 0 0 4 rgba(0,0,0,.25).
+   Textos a 24 del borde; botones a 436.5 del borde superior (15.5 del inferior). Si el texto crece, la card crece. */
+.fs-doc-lis__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  min-height: 497px;
+  padding: 0 24px 15.5px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.25);
+  font-family: var(--wp--preset--font-family--montserrat);
+  overflow: hidden;
+}
+
+/* Foto 1131:30078: rectángulo 339×423 tapado desde y=255 por el panel blanco → se ven 339×255. Fill STRETCH con
+   imageTransform [0.8374, 0, 0.1014] [0, 1.5537, 0.0014]: la imagen entera mide 404.84×272.26 en (-41.06, -0.37).
+   object-fit: cover por si el cliente sube otra proporción */
+.fs-doc-lis__foto {
+  position: relative;
+  flex: none;
+  height: 255px;
+  margin: 0 -24px;
+  overflow: hidden;
+}
+.fs-doc-lis__foto img {
+  position: absolute;
+  top: -0.37px;
+  left: -41.06px;
+  width: 404.84px;
+  max-width: none;
+  height: 272.26px;
+  object-fit: cover;
+}
+
+/* Etiqueta 1131:30082: píldora 29 de alto, borde 1 #57A232 INSIDE, fondo blanco, a 12 del borde superior y 11 del derecho;
+   texto 400 12/12 mayúsculas #57A232 centrado. En Figma cada píldora tiene otro margen (6.3 / 8.5 / 5.6 alrededor de cajas
+   de texto con holgura distinta): padding 7 = TECNOLOGÍA 97.7 (Figma 95.9), MEDIOAMBIENTE 124.4 (127.8) */
+.fs-doc-lis__tag {
+  position: absolute;
+  top: 12px;
+  right: 11px;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: 29px;
+  padding: 0 7px;
+  border: 1px solid #57a232;
+  border-radius: 100px;
+  background: #fff;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 12px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #57a232;
+}
+
+/* Título 1131:30139: 700 20/21.84 (22) tracking -0.42 #57A232; caja de 45 a 21 debajo de la foto (y=276), texto centrado
+   en vertical: 2 líneas → 276.5; 3 líneas se reparten arriba y abajo de la caja como en Figma (1131:30103).
+   Ancho 306 (caja de 1131:30103): "Beneficios medioambientales" mide 300.1 y tiene que entrar en una línea. Las cajas de
+   Figma son distintas por card (294 / 294 / 306 / 272): con 306, "Política de Calidad Isigenere" (286) entra en 1 línea */
+.fs-doc-lis__title {
+  display: flex;
+  align-items: center;
+  flex: none;
+  box-sizing: border-box;
+  width: 306px; /* más que el contenido (291): la caja de Figma llega a 9 del borde derecho */
+  height: 45px;
+  margin: 21px 0 0;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 22px;
+  letter-spacing: -0.42px;
+  color: #57a232;
+}
+
+/* Texto 1131:30140: 400 16/20 #706F6F, caja 303; caja 79 en y=344 con 4 líneas (80) → 343.5. Hasta los botones: 13 mínimo */
+.fs-doc-lis__text {
+  width: 303px; /* caja de Figma, más ancha que el contenido (291) */
+  margin: 22.5px 0 13px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+
+/* Botones 1131:30141: "Ver" 97×42 (borde 1 #57A232, radio 30, ojo 21.5×17.5 + "VER" 12, separación 10) y, a 10,
+   "Descargar" 183×45 (#57A232, borde 1 blanco, radio 22.5, "DESCARGAR" 14/20 tracking 0.28 + ícono 16, separación 8) */
+.fs-doc-lis__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 45px;
+  margin-top: auto;
+}
+.fs-doc-lis__ver,
+.fs-doc-lis__descargar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  box-sizing: border-box;
+  font-weight: 400;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.fs-doc-lis__ver {
+  gap: 10px;
+  width: 97px;
+  height: 42px;
+  border: 1px solid #57a232;
+  border-radius: 30px;
+  background: #fff;
+  font-size: 12px;
+  line-height: 15px;
+  color: #57a232;
+}
+.fs-doc-lis__descargar {
+  gap: 8px;
+  width: 183px;
+  height: 45px;
+  border: 1px solid #fff;
+  border-radius: 22.5px;
+  background: #57a232;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  color: #fff;
+}
+.fs-doc-lis__ver:focus-visible,
+.fs-doc-lis__descargar:focus-visible { outline: 2px solid #57a232; outline-offset: 2px; }
+.fs-doc-lis__ico-ver { flex: none; width: 21.5px; height: 17.5px; }
+.fs-doc-lis__ver span { min-width: 26.9px; } /* caja de "VER" en Figma (1131:30154): el ícono queda en x=19 del botón */
+.fs-doc-lis__ico-descarga { flex: none; width: 16px; height: 16px; }
+
+.fs-doc-lis__empty {
+  margin: 56px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Mobile — Figma 1131:44617. Pestañas 1131:44621: fila 370 que desliza hasta el borde derecho (padding derecho 20),
+   separación 20, texto 15/21, activa con línea 3 a 6 debajo (30 de alto). Cards 350 en columna separadas 20, sin sombra:
+   foto 350×220 radio 20 (FILL), etiqueta a 12/12 (padding 5/10 + borde 1, texto 12/17 sin mayúsculas), y debajo,
+   separados 12: título 700 18/22 tracking -0.42, texto 15/21 y botones de 48 (Ver 110, Descargar el resto, separación 10). */
+@media screen and (max-width: 749px) {
+  .fs-doc-lis__tabs {
+    justify-content: flex-start;
+    margin-right: -20px;
+    padding-right: 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .fs-doc-lis__tabs::-webkit-scrollbar { display: none; }
+  .fs-doc-lis__tab { padding: 0 0 6px; font-size: 15px; line-height: 21px; }
+
+  .fs-doc-lis__grid { grid-template-columns: 100%; gap: 20px; width: auto; margin: 20px 0 0; }
+  .fs-doc-lis__card { min-height: 0; padding: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; }
+  .fs-doc-lis__foto { height: 220px; margin: 0; border-radius: 20px; }
+  .fs-doc-lis__foto img { top: 0; left: 0; width: 100%; height: 100%; }
+  .fs-doc-lis__tag { top: 12px; right: 12px; height: 29px; padding: 0 10px; line-height: 17px; } /* ISE-045: etiquetas en mayúsculas también en mobile (pedido de la clienta) */
+  .fs-doc-lis__title { display: block; width: auto; height: auto; margin: 12px 0 0; font-size: 18px; }
+  .fs-doc-lis__text { width: auto; margin: 12px 0 0; font-size: 15px; line-height: 21px; }
+  .fs-doc-lis__actions { height: 48px; margin-top: 12px; }
+  .fs-doc-lis__ver span { min-width: 0; }
+  .fs-doc-lis__ver { gap: 8px; width: 110px; height: 48px; padding: 0 16px; border-radius: 100px; font-size: 12px; line-height: 17px; }
+  .fs-doc-lis__descargar {
+    flex: 1 1 auto;
+    gap: 10px;
+    width: auto;
+    height: 48px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 100px;
+    font-size: 13px;
+    line-height: 19px;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+}
+
+/* Elementor (adaptación): bloques-wp.css subraya los links de .fs-section con (0,1,1) — Elementor saca el subrayado con
+   `.elementor a` y allá se lo devuelve como en la referencia —; los botones Ver/Descargar van sin subrayado (LESSONS). */
+.fs-section .fs-doc-lis__ver,
+.fs-section .fs-doc-lis__descargar { text-decoration: none; }

@@ -1,0 +1,104 @@
+/* Documentación técnica — Listado. Figma Documentación técnica 1131:29997 (página libre, sin frames de sección): migas
+   1131:30233, título y bajada 1131:30043, pestañas 1131:30155 y cards 1131:30075 / 1131:30048 (bloque doc-listado).
+   La sección arranca debajo del header (y=139) y termina con la última fila de cards (y=1465); el footer (margin-top 99.67)
+   queda en y=1565 como en Figma. Posiciones horizontales relativas al centro (720): el título y la bajada están centrados
+   en 723.5 en Figma (cajas corridas 3.5 px), las cards en 721.5. Entre 750 y 1439 no hay diseño: max(16px, …).
+   Las cajas de texto tienen textAlignVertical CENTER: la 1.ª línea arranca en top + (caja − líneas·lh)/2. */
+
+.fs-doc-listado {
+  /* Migas: caja 16 en y=161 con lh 24 → línea en y=157 (18 debajo del header). 0.33 abajo: footer en 1565 exacto */
+  padding: 18px 0 0.33px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  color: #706f6f;
+}
+
+/* Migas 1131:30233: "Inicio" 400 16/24 (x=188) · chevron 4×7 (x=237) · "Conocimiento" (x=246) · chevron (x=367) ·
+   "Documentos" 700 (x=376). Mismo espaciado que las migas de Conocimiento (con-hub) */
+.fs-doc-listado__crumbs {
+  margin: 0 0 0 max(16px, calc(50% - 532px));
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  word-spacing: 0.85px;
+  color: #706f6f;
+}
+.fs-doc-listado__crumbs a { color: inherit; text-decoration: none; }
+.fs-doc-listado__crumbs strong { margin-left: 2px; font-weight: 700; } /* "Conocimiento" mide 113 en caja de 116: "Documentos" en x=376 */
+
+/* Título 1131:30046: 700 50/54 tracking -2.28 #57A232, centrado en caja 605 (x=421); caja 38 en y=217 → línea en 209 */
+.fs-doc-listado__title {
+  box-sizing: border-box;
+  width: 605px;
+  margin: 28px 0 0 max(16px, calc(50% - 299px));
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 54px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #57a232;
+}
+
+/* Bajada 1131:30047: 400 20/24 #706F6F centrada en caja 667 (x=390); caja 47 en y=275 con 2 líneas (48) → 274.5 */
+.fs-doc-listado__text {
+  box-sizing: border-box;
+  width: 667px;
+  margin: 11.5px 0 0 max(16px, calc(50% - 330px));
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Pestañas (bloque doc-listado): caja 16 en y=350 con lh 24 → línea en 346 (23.5 debajo de la bajada).
+   Dos clases: la regla de WordPress del layout flow (0,1,0) le gana al style.css del bloque */
+.fs-doc-listado .fs-doc-lis { margin-top: 23.5px; }
+
+/* Mobile — Figma Documentación técnica Mobile 1131:44617 (390×1995): columna con padding 24/20/40/20 y gap 20; el footer
+   va pegado (y=2119). Migas 13/19 ("Inicio  ›  Conocimiento  ›  Documentos", dos espacios, "Documentos" 700),
+   título 700 32/36 tracking -1.46 centrado, bajada 17/23 centrada. */
+@media screen and (max-width: 749px) {
+  .fs-doc-listado { padding: 24px 20px 40px; }
+  .fs-doc-listado__crumbs { margin: 0; font-size: 13px; line-height: 19px; word-spacing: 3.6px; }
+  .fs-doc-listado__crumbs strong { margin-left: 0; }
+  .fs-doc-listado__title { width: auto; margin: 20px 0 0; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-doc-listado__text { width: auto; margin: 20px 0 0; font-size: 17px; line-height: 23px; }
+  .fs-doc-listado .fs-doc-lis { margin-top: 20px; }
+}
+
+/* ---------- Animación e interacción (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   Migas, título y bajada: entrada común de motion.js (suben escalonados). La fila de pestañas entra entera después de la
+   bajada (fs-reveal en blocks/doc-listado/render.php); el color y la línea cambian con una transición y las inactivas se
+   tiñen de verde al pasar el mouse.
+   Cards (fs-reveal fs-reveal--zoom en render.php): zoom (.94 → 1) escalonado por fila: el retardo va por columna (--fs-col,
+   lo calcula blocks/doc-listado/view.js sobre las cards visibles) y, en la primera carga, las que ya se ven esperan a la
+   cabecera (--fs-d0). Adentro, la foto se asienta (1.1 → 1) y la etiqueta aparece con rebote. Al cambiar de pestaña, las
+   cards que quedan vuelven a entrar (view.js, con window.fsReveal de motion.js: se reinician sin transición).
+   Botones Ver / Descargar: relleno y elevación de la capa común (.fs-btn-fx) sin la flecha (ya tienen ícono): el ojo
+   crece y la descarga baja. Solo opacity / translate / scale: al terminar, todo queda como en Figma. */
+html.fs-anim .fs-doc-lis__tabs.fs-reveal { transition-delay: 330ms; }
+.fs-doc-lis__tab { transition: color .35s var(--fs-ease), border-color .35s var(--fs-ease); }
+.fs-doc-lis__tab[aria-pressed='false']:hover { color: var(--fs-verde); border-bottom-color: rgba(87, 162, 50, .3); }
+
+.fs-doc-lis__card { --fs-doc-delay: calc(var(--fs-col, 0) * 110ms + var(--fs-d0, 0ms)); }
+html.fs-anim .fs-doc-lis__card.fs-reveal { transition-delay: var(--fs-doc-delay); }
+html.fs-anim .fs-doc-lis__card.fs-reveal .fs-doc-lis__foto img {
+  scale: 1.1;
+  transition: scale 1.4s var(--fs-ease) var(--fs-doc-delay);
+}
+html.fs-anim .fs-doc-lis__card.fs-reveal .fs-doc-lis__tag {
+  opacity: 0;
+  scale: .4;
+  transition: opacity .4s var(--fs-ease), scale .7s cubic-bezier(.34, 1.56, .64, 1);
+  transition-delay: calc(var(--fs-doc-delay) + .35s);
+}
+html.fs-anim .fs-doc-lis__card.in .fs-doc-lis__foto img { scale: none; }
+html.fs-anim .fs-doc-lis__card.in .fs-doc-lis__tag { opacity: 1; scale: none; }
+
+.fs-doc-lis .fs-btn-fx::after { content: none; }
+.fs-doc-lis__ico-ver,
+.fs-doc-lis__ico-descarga { transition: scale .35s var(--fs-ease), translate .35s var(--fs-ease); }
+.fs-doc-lis__ver:hover .fs-doc-lis__ico-ver,
+.fs-doc-lis__ver:focus-visible .fs-doc-lis__ico-ver { scale: 1.12; }
+.fs-doc-lis__descargar:hover .fs-doc-lis__ico-descarga,
+.fs-doc-lis__descargar:focus-visible .fs-doc-lis__ico-descarga { translate: 0 2px; }

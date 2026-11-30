@@ -1,0 +1,71 @@
+/* Proyectos financiados — Figma Apoyo Institucional 1131:31515 (desktop) / 1131:45256 (mobile).
+   Desktop: grupo de 1178 centrado (x=131); logo a la izquierda (columna de 442: el texto arranca en x=573) y texto
+   legal 736 a la derecha, alineados arriba. Mobile: logo arriba, texto abajo (gap 16), filete superior.
+   El margen superior del bloque (hueco desde la bajada) está en sections/apo-proyectos.css. */
+
+.fs-apo-proy {
+  box-sizing: border-box;
+  width: 1178px;
+  max-width: calc(100% - 32px);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/* Fila: cajas de texto con textAlignVertical CENTER y 1 px menos que sus líneas (139 = 7 × 20 − 1, 239, 179, 159):
+   la 1.ª línea queda 0.5 px por encima del logo; entre el final de un texto y el siguiente hay 55 */
+.fs-apo-proy__item {
+  display: grid;
+  grid-template-columns: 442px minmax(0, 736px);
+  align-items: start;
+}
+.fs-apo-proy .fs-apo-proy__item + .fs-apo-proy__item { margin-top: 55px; }
+
+/* Logos (los mismos bitmaps del footer, completos): la caja es diseño por variante; una imagen subida por el
+   cliente entra completa en esa caja (contain), alineada a la izquierda */
+.fs-apo-proy__logo {
+  display: block;
+  max-width: 100%;
+  margin-top: 0.5px;
+  object-fit: contain;
+  object-position: 0 50%;
+}
+/* image 23 (1131:31518): 406×43 FILL en x+4 */
+.fs-apo-proy__logo--gva-ivace-ue { width: 406px; height: 43px; margin-left: 4px; }
+/* image 26 (1131:31528): 187×95 FILL en x+113 */
+.fs-apo-proy__logo--gva-conselleria { width: 187px; height: 95px; margin-left: 113px; }
+/* image 25 (1131:31526): 350×67 FIT en x+0 */
+.fs-apo-proy__logo--ministerio-nextgeneu { width: 350px; height: 67px; margin-left: 0; }
+
+/* Texto 1131:31517…: Montserrat 400 16/20 #706F6F, ancho 736; «título» en 700 */
+.fs-apo-proy__text {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+.fs-apo-proy__text strong { font-weight: 700; }
+.fs-apo-proy__text a { color: inherit; }
+
+/* Mobile — Figma 1131:45256 "Proyectos financiados" (350 de ancho, gap 0): cada "Proyecto" 1131:45257… es una columna
+   con gap 16, padding 24/0/24/0 y borde superior 1 #E0E0E0 que suma al alto (el logo arranca en y=25) */
+@media screen and (max-width: 749px) {
+  .fs-apo-proy { width: auto; max-width: none; margin-right: 0; margin-left: 0; }
+  .fs-apo-proy__item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 24px 0;
+    border-top: 1px solid #e0e0e0;
+  }
+  .fs-apo-proy .fs-apo-proy__item + .fs-apo-proy__item { margin-top: 0; }
+  .fs-apo-proy__logo { margin-top: 0; margin-left: 0; }
+  /* 1131:45258 300×31.77 · 1131:45261 118.1×60.02 · 1131:45264 300×57.43 (FIT), todas en x=0 */
+  .fs-apo-proy__logo--gva-ivace-ue { width: 300px; height: 31.77px; margin-left: 0; }
+  .fs-apo-proy__logo--gva-conselleria { width: 118.1px; height: 60.02px; margin-left: 0; }
+  .fs-apo-proy__logo--ministerio-nextgeneu { width: 300px; height: 57.43px; }
+  /* Texto 1131:45259…: 400 15/21, ancho 350 */
+  .fs-apo-proy__text { font-size: 15px; line-height: 21px; }
+}

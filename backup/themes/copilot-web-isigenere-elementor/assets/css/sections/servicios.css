@@ -1,0 +1,158 @@
+/* Servicios — Figma Home 1131:31801, franja 08 (1131:32424). Fondo #57A232 y 3295–4122 (827px), 100px después. */
+
+.fs-servicios {
+  box-sizing: border-box;
+  height: 827px;
+  margin-top: 100px;
+  padding: 71px 16px 0; /* título en y=3366 */
+  background: #57a232;
+  color: #fff;
+}
+
+/* Título 38/40, tracking -2.28, caja 538 centrada en x=708; "sistema solar flotante" bold */
+.fs-servicios__title {
+  max-width: 538px;
+  margin: 0 0 0 max(0px, calc(50% - 281px));
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #fff;
+}
+.fs-servicios__title strong { font-weight: 700; }
+
+/* Bajada 16/20, caja 775 (x 320–1095), y=3465.5 */
+.fs-servicios .fs-servicios__intro {
+  max-width: 775px;
+  margin: 19.5px 0 0 max(0px, calc(50% - 400px));
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: #fff;
+}
+
+/* Cards 312.703×412.075, radio 20, gap 9.297, desde x=78, y=3545.
+   Desktops de menos de 1440 (ISE-043): la fila (1278.7) no se sale: el corrimiento cede primero y después las cards se
+   achican un poco (305 a 1280; el texto mide 257 desde x=28). A 1440 queda igual que Figma. */
+.fs-servicios .fs-servicios__cards {
+  display: flex;
+  gap: 9.297px;
+  margin: 39.5px 0 0 max(0px, min(calc(50% - 642px), calc(100% - 1278.7px)));
+}
+.fs-servicios__card {
+  position: relative;
+  flex: 0 1 312.703px;
+  height: 412.075px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+.fs-servicios__card > * { position: absolute; margin: 0; }
+.fs-servicios__foto { inset: 0; }
+.fs-servicios__foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Velo: 2 degradados superpuestos (transparente → negro 60%) en la mitad de abajo (211.038px) */
+.fs-servicios__card::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 211.038px;
+  border-radius: 0 0 20px 20px;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.8)), linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.8));
+  pointer-events: none;
+}
+.fs-servicios__card-title,
+.fs-servicios__text { z-index: 1; left: 28px; width: 257px; color: #fff; }
+.fs-servicios__card:first-child .fs-servicios__card-title,
+.fs-servicios__card:first-child .fs-servicios__text { left: 29px; }
+
+/* Título Bold 18/22, tracking -0.42, en y=+218; texto 16/18 en y=+266 */
+.fs-servicios .fs-servicios__card-title {
+  top: 218px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  letter-spacing: -0.42px;
+}
+.fs-servicios .fs-servicios__text {
+  top: 266px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 18px;
+}
+
+/* Botón blanco 340×54 en (547.48, 3997.07), texto verde 16/20 mayúsculas tracking 0.28 */
+.fs-servicios .fs-servicios__actions { margin: 40px 0 0 max(0px, calc(50% - 172.52px)); }
+.fs-servicios__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 340px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #57a232;
+}
+
+/* Mobile — Figma Home Mobile 1131:29687 (390×800): padding 40/20; carrusel de cards 280×390 (gap 16, padding
+   4/20/8/2) hasta el borde derecho + flechas (.fs-mcarousel); botón blanco al ancho a 20px.
+   Card: texto abajo (padding 24/20, gap 12); velo 260px abajo: transparente → negro .6 al 45% → .6. */
+@media screen and (max-width: 749px) {
+  .fs-servicios { height: auto; margin-top: 0; padding: 40px 20px; }
+  .fs-servicios__title { max-width: none; margin: 0; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-servicios .fs-servicios__intro { max-width: none; margin: 20px 0 0; font-size: 15px; line-height: 21px; }
+  .fs-servicios .fs-servicios__cards { gap: 16px; margin: 20px -20px 0 0; padding: 4px 20px 8px 2px; scroll-padding-left: 2px; }
+  .fs-servicios__card {
+    display: flex;
+    flex: 0 0 280px;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 12px;
+    height: 390px;
+    padding: 24px 20px;
+  }
+  .fs-servicios .fs-servicios__card > * { position: relative; }
+  .fs-servicios .fs-servicios__card > .fs-servicios__foto { position: absolute; inset: 0; }
+  .fs-servicios__card::after {
+    height: 260px;
+    border-radius: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6) 45%, rgba(0, 0, 0, 0.6));
+  }
+  .fs-servicios .fs-servicios__card:nth-child(n) .fs-servicios__card-title,
+  .fs-servicios .fs-servicios__card:nth-child(n) .fs-servicios__text { top: auto; left: auto; width: auto; }
+  .fs-servicios .fs-servicios__text { font-size: 15px; line-height: 21px; }
+  .fs-servicios .fs-servicios__actions { margin: 40px 0 0; } /* ISE-045: 40 bajo las flechas del carrusel (20 arriba de ellas), en todos los carruseles */
+  .fs-servicios__cta { width: 100%; }
+  .fs-servicios__cta .wp-block-button__link { width: 100%; font-size: 14px; letter-spacing: 0.3px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   motion.js marca el contenedor de cards (.fs-servicios__cards); él queda quieto y las cards entran con zoom
+   (.94 → 1), escalonadas 110 ms, cuando el contenedor entra en pantalla. */
+html.fs-anim .fs-servicios__cards.fs-reveal { opacity: 1; translate: none; }
+html.fs-anim .fs-servicios__cards.fs-reveal > .fs-servicios__card {
+  opacity: 0;
+  scale: .94;
+  transition: opacity .8s var(--fs-ease), scale .9s var(--fs-ease);
+  transition-delay: calc((var(--fs-i, 0) + var(--fs-card, 0)) * 110ms);
+}
+html.fs-anim .fs-servicios__cards.fs-reveal.in > .fs-servicios__card { opacity: 1; scale: none; }
+.fs-servicios__card:nth-child(2) { --fs-card: 1; }
+.fs-servicios__card:nth-child(3) { --fs-card: 2; }
+.fs-servicios__card:nth-child(4) { --fs-card: 3; }

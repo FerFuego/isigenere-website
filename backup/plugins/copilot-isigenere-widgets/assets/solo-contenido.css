@@ -1,0 +1,36 @@
+/* Editor de Elementor recortado para el rol Editor (solo contenido). Lo carga includes/solo-contenido.php solo para
+   quien no puede edit_theme_options. Los botones de la barra superior se ocultan también por su etiqueta traducida
+   (solo-contenido.js), porque la barra (React) no tiene ids estables salvo "Agregar elemento". */
+
+/* Barra superior: agregar elementos, Angie (IA), ajustes de página, estructura, buscador, novedades */
+#ele-add-element,
+#elementor-editor-wrapper-v2 [aria-label="Angie"],
+#elementor-editor-wrapper-v2 [aria-label="Page Settings"],
+#elementor-editor-wrapper-v2 [aria-label="Structure"],
+#elementor-editor-wrapper-v2 [aria-label="Finder"],
+#elementor-editor-wrapper-v2 [aria-label="What's New"] { display: none !important; }
+
+/* Panel de widgets (lo que se ve cuando no hay nada elegido): en su lugar, cómo se edita */
+#elementor-panel-header-add-button,
+#elementor-panel-elements-navigation,
+#elementor-panel-elements-search-area,
+#elementor-panel-elements-notice-area,
+#elementor-panel-elements-wrapper,
+#elementor-panel-page-elements .elementor-panel-category,
+#elementor-panel-get-pro-elements,
+#elementor-panel-get-pro-elements-sticky,
+.elementor-panel-editor-sticky-promotion { display: none !important; }
+#elementor-panel-page-elements::before {
+  content: "Hacé clic en un texto, una imagen o un botón de la página para cambiarlo. El diseño (orden, tamaños, colores y secciones) es fijo.";
+  display: block;
+  padding: 24px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Panel de un elemento: sin pestañas (Estilo y Avanzado son diseño); en Contenido el JS deja solo lo editable */
+#elementor-panel-page-editor .elementor-panel-navigation { display: none !important; }
+
+/* Estructura (navegador) y menú contextual (clic derecho: duplicar, pegar estilo, borrar…) */
+#elementor-navigator,
+.elementor-context-menu { display: none !important; }

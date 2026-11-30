@@ -1,0 +1,159 @@
+/* Páginas legales (ISI-027) — Política de privacidad 1131:40318, Aviso legal 1131:40580, Política de cookies 1131:40775,
+   Condiciones de descarga 1131:40972, Condiciones de uso 1131:41167 (mobile 1131:45327 / 45555 / 45721 / 45884 / 46049).
+   Un solo diseño: frame "Contenido" (846 de ancho, centrado en x 297, auto-layout vertical gap 16) con título, fecha y el
+   cuerpo de texto. Los "espacio" de Figma (frames vacíos de 8 y 24 en el flujo) son márgenes: 24 antes de cada h2 y 8 antes
+   de cada h3 y del primer párrafo. Patterns generados por desarrollo/Legales/generar.py.
+   Desktop: el Contenido arranca en y 171 (header 139 → 32) y el footer está 100 por debajo del último texto: footer.css ya
+   trae margin-top 99.67, así que la sección termina sin padding. */
+
+.fs-leg {
+  padding: 32px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  color: #706f6f;
+}
+
+/* Contenido 1131:40347: 846 de ancho centrado. Por debajo de 886 (sin artboard de tablet) deja 20 por lado: gap declarado. */
+.fs-leg__cabecera,
+.fs-leg__cuerpo {
+  width: min(846px, calc(100% - 40px));
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/* Título 1131:40348: 700 38/44 #57A232 */
+.fs-leg .fs-leg__titulo {
+  margin: 0;
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 44px;
+  color: #57a232;
+}
+
+/* Fecha 1131:40349: 400 14/20 #706F6F, 16 debajo del título */
+.fs-leg .fs-leg__fecha {
+  margin: 16px 0 0;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #706f6f;
+}
+
+/* Cuerpo: columna con gap 16 (el del Contenido). De la fecha al primer párrafo: 16 + espacio 8 + 16 = 40.
+   Es un grupo libre (templateLock false): las reglas van por tipo de bloque, así lo que agregue el cliente sale igual. */
+.fs-leg .fs-leg__cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 40px;
+}
+.fs-leg .fs-leg__cuerpo > * { margin: 0; }
+
+/* Párrafo 1131:40351: 400 16/24 #706F6F */
+.fs-leg .fs-leg__cuerpo > p,
+.fs-leg .fs-leg__cuerpo li {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #706f6f;
+}
+
+/* h2 1131:40353: 700 24/30 #57A232; espacio 24 antes → 16 + 24 + 16 = 56 desde el bloque anterior */
+.fs-leg .fs-leg__cuerpo > h2 {
+  margin-top: 40px;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+  color: #57a232;
+}
+
+/* h3 1131:40435: 700 18/24 #706F6F; espacio 8 antes → 40 desde el bloque anterior */
+.fs-leg .fs-leg__cuerpo > h3 {
+  margin-top: 24px;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  color: #706f6f;
+}
+
+/* Lista 1131:40354: columna gap 10. Punto 1131:40355 (fila gap 12): "Tic" 20×24 con la viñeta (elipse 8×8 #706F6F en
+   x 6, y 8) + texto que llena el resto (x 32). */
+.fs-leg .fs-leg__cuerpo > ul,
+.fs-leg .fs-leg__cuerpo > ol {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+.fs-leg .fs-leg__cuerpo li {
+  position: relative;
+  margin: 0;
+  padding-left: 32px;
+}
+.fs-leg .fs-leg__cuerpo li::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #706f6f;
+}
+
+/* Negritas ("Razón social:", "Datos recogidos:"…): 700, mismo color */
+.fs-leg strong { font-weight: 700; }
+
+/* Links (URL y correos): #57A232 subrayado */
+.fs-leg a {
+  color: #57a232;
+  text-decoration: underline;
+}
+
+/* Mobile — Figma 1131:45327 (y las otras 4): Contenido 390 de ancho, padding 40/20/40/20, gap 16, arranca en y 124.3
+   (header 124) y el footer va pegado debajo (footer.css mobile: margin-top 0). Sin frames "espacio": el h2 es un frame
+   "Título sección" con padding-top 16 (→ 32 antes) y el h3 va a 16 como el resto. Viñeta: fila gap 12 con padding-left 4,
+   punto 8×21 (elipse 8×8 en y 7) y texto en x 24; los ítems van a 16 entre sí (son hijos sueltos del Contenido).
+   Los links en mobile son verdes SIN subrayado (así en Figma; en desktop subrayados). */
+@media screen and (max-width: 749px) {
+  .fs-leg { padding: 40px 20px; }
+  .fs-leg__cabecera,
+  .fs-leg__cuerpo { width: auto; }
+
+  /* Título 1131:45337: 700 32/36, tracking -1.4592 */
+  .fs-leg .fs-leg__titulo { font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+
+  /* Fecha 1131:45338: 400 13/19 */
+  .fs-leg .fs-leg__fecha { font-size: 13px; line-height: 19px; }
+
+  .fs-leg .fs-leg__cuerpo { margin-top: 16px; }
+
+  /* Párrafo 1131:45339 / ítem 1131:45345: 400 15/21 #706F6F */
+  .fs-leg .fs-leg__cuerpo > p,
+  .fs-leg .fs-leg__cuerpo li { font-size: 15px; line-height: 21px; }
+
+  /* h2 1131:45341: 700 18/22, tracking -0.4 */
+  .fs-leg .fs-leg__cuerpo > h2 { margin-top: 16px; font-size: 18px; line-height: 22px; letter-spacing: -0.4px; }
+
+  /* h3 1131:45419: 700 15/21 */
+  .fs-leg .fs-leg__cuerpo > h3 { margin-top: 0; font-size: 15px; line-height: 21px; }
+
+  .fs-leg .fs-leg__cuerpo > ul,
+  .fs-leg .fs-leg__cuerpo > ol { gap: 16px; }
+  .fs-leg .fs-leg__cuerpo li { padding-left: 24px; }
+  .fs-leg .fs-leg__cuerpo li::before { top: 7px; left: 4px; }
+
+  .fs-leg a { text-decoration: none; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   assets/js/leg/anim.js marca: la cabecera como un hero (.fs-hero-like: título y fecha entran escalonados al cargar) y
+   cada bloque del cuerpo como .fs-reveal, escalonado entre los que entran juntos (--fs-i). En las listas, la viñeta de
+   cada ítem aparece con rebote cuando la lista ya está entrando, una detrás de otra (--fs-li = posición en la lista, tope 8).
+   Solo scale: el punto no cambia de lugar ni de medida al terminar. */
+html.fs-anim .fs-leg__cuerpo > .fs-reveal > li::before {
+  scale: 0;
+  transition: scale .6s cubic-bezier(.34, 1.56, .64, 1);
+  transition-delay: calc(var(--fs-i, 0) * 110ms + 250ms + var(--fs-li, 0) * 70ms);
+}
+html.fs-anim .fs-leg__cuerpo > .fs-reveal.in > li::before { scale: none; }

@@ -1,0 +1,145 @@
+/* Tipos de cuerpo de agua — Figma Home 1131:31801, franja 07 (1131:32239 + 1131:32653, y 2540–3195). */
+
+.fs-cuerpos { padding: 99px 16px 0; } /* título en y=2539 */
+
+/* Título: 38/40, tracking -2.28, caja 707 centrada en x=705.5 (no en 720); gris + verde bold */
+.fs-cuerpos__title {
+  max-width: 707px;
+  margin: 0 0 0 max(0px, calc(50% - 368px));
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-cuerpos__title strong { font-weight: 700; color: #57a232; }
+
+/* Bajada 16/20, caja 607 (x 417), y=2636.5 */
+.fs-cuerpos .fs-cuerpos__intro {
+  max-width: 607px;
+  margin: 17.5px auto 0;
+  padding-left: 1px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Cards 300 de ancho, gap 31, desde x=90 (el bloque está corrido 16.5px a la derecha del centro); y=2716.
+   Desktops de menos de 1440 (ISE-043): la fila (4 × 300 + 3 × 31 = 1293) no se sale: el corrimiento a la derecha cede
+   primero y después el gap se achica (16 a 1280). A 1440 queda igual que Figma. */
+.fs-cuerpos .fs-cuerpos__cards {
+  display: flex;
+  gap: min(31px, calc((100% - 1200px) / 3));
+  margin: 39.5px 0 0 max(0px, min(calc(50% - 630px), calc(100% - 1293px)));
+}
+.fs-cuerpos__card { position: relative; flex: 0 0 300px; height: 479px; text-align: center; }
+.fs-cuerpos__card > * { position: absolute; left: 50%; margin: 0; transform: translateX(-50%); }
+
+.fs-cuerpos__foto { top: 0; width: 300px; height: 300px; }
+.fs-cuerpos__foto img { display: block; width: 100%; height: 100%; border-radius: 20px; object-fit: cover; }
+
+/* Etiqueta: píldora blanca con borde 1px #57A232, alto 29.188, en y=+312; Montserrat 400 12/12 mayúsculas verde */
+.fs-cuerpos .fs-cuerpos__badge {
+  top: 312px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 29.188px;
+  border: 1px solid #57a232;
+  border-radius: 999px;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 12px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #57a232;
+}
+
+/* Título: Bold 18/22, tracking -0.42, gris */
+.fs-cuerpos .fs-cuerpos__card-title {
+  width: 300px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  letter-spacing: -0.42px;
+  color: #706f6f;
+}
+
+/* Texto: 16/18, gris, centrado */
+.fs-cuerpos .fs-cuerpos__text {
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 18px;
+  color: #706f6f;
+}
+
+/* Link: SemiBold 12/19, tracking 1.65, mayúsculas, subrayado, verde; y=+461 */
+.fs-cuerpos .fs-cuerpos__link {
+  top: 461px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 19px;
+  letter-spacing: 1.65px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.fs-cuerpos__link a { color: #57a232; text-decoration: underline; text-underline-position: from-font; }
+
+/* Valores de cada card tal como están en Figma (no son parejos) */
+.fs-cuerpos__card:nth-child(1) .fs-cuerpos__badge { width: 146.146px; }
+.fs-cuerpos__card:nth-child(2) .fs-cuerpos__badge { width: 178.998px; }
+.fs-cuerpos__card:nth-child(3) .fs-cuerpos__badge { width: 176.852px; }
+.fs-cuerpos__card:nth-child(4) .fs-cuerpos__badge { top: 312.5px; width: 198.907px; height: 29px; }
+.fs-cuerpos__card:nth-child(1) .fs-cuerpos__card-title { top: 350.19px; }
+.fs-cuerpos__card:nth-child(2) .fs-cuerpos__card-title,
+.fs-cuerpos__card:nth-child(3) .fs-cuerpos__card-title { top: 353.19px; }
+.fs-cuerpos__card:nth-child(4) .fs-cuerpos__card-title { top: 354.16px; }
+.fs-cuerpos__card:nth-child(1) .fs-cuerpos__text { top: 379.5px; width: 242px; }
+.fs-cuerpos__card:nth-child(2) .fs-cuerpos__text { top: 385px; width: 242px; }
+.fs-cuerpos__card:nth-child(3) .fs-cuerpos__text { top: 381px; width: 257px; }
+.fs-cuerpos__card:nth-child(4) .fs-cuerpos__text { top: 385.5px; width: 248px; }
+
+/* Mobile — Figma Home Mobile 1131:29655 (390×767): padding 0/20/40; carrusel de cards de 270 (gap 16) que llega
+   al borde derecho (370 de ancho, padding derecho 20) + flechas debajo (.fs-mcarousel, base.css).
+   Card en columna centrada, gap 12: foto 270 radio 20 · etiqueta 31 (padding 6/12, 12/17) · título 700 18/22 ·
+   texto 15/21 · link 600 12/19 tracking 1.6 sin subrayado. */
+@media screen and (max-width: 749px) {
+  .fs-cuerpos { padding: 0 20px 40px; }
+  .fs-cuerpos__title { max-width: none; margin: 0; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-cuerpos .fs-cuerpos__intro { max-width: none; margin: 20px 0 0; padding-left: 0; font-size: 15px; line-height: 21px; }
+  .fs-cuerpos .fs-cuerpos__cards { align-items: flex-start; gap: 16px; margin: 20px -20px 0 0; padding-right: 20px; }
+  .fs-cuerpos__card { display: flex; flex: 0 0 270px; flex-direction: column; align-items: center; gap: 12px; height: auto; }
+  .fs-cuerpos .fs-cuerpos__card > * { position: static; margin: 0; transform: none; }
+  .fs-cuerpos__foto { width: 270px; height: 270px; }
+  .fs-cuerpos .fs-cuerpos__card:nth-child(n) .fs-cuerpos__badge { width: auto; height: 31px; padding: 6px 12px; line-height: 17px; }
+  .fs-cuerpos .fs-cuerpos__card-title { width: auto; }
+  .fs-cuerpos .fs-cuerpos__card:nth-child(n) .fs-cuerpos__text { width: auto; font-size: 15px; line-height: 21px; }
+  .fs-cuerpos .fs-cuerpos__link { letter-spacing: 1.6px; }
+  .fs-cuerpos__link a { text-decoration: none; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   motion.js marca el contenedor de cards (.fs-cuerpos__cards); él queda quieto y las cards entran con zoom (.94 → 1),
+   escalonadas 110 ms, cuando el contenedor entra en pantalla. */
+html.fs-anim .fs-cuerpos__cards.fs-reveal { opacity: 1; translate: none; }
+html.fs-anim .fs-cuerpos__cards.fs-reveal > .fs-cuerpos__card {
+  opacity: 0;
+  scale: .94;
+  transition: opacity .8s var(--fs-ease), scale .9s var(--fs-ease);
+  transition-delay: calc((var(--fs-i, 0) + var(--fs-card, 0)) * 110ms);
+}
+html.fs-anim .fs-cuerpos__cards.fs-reveal.in > .fs-cuerpos__card { opacity: 1; scale: none; }
+.fs-cuerpos__card:nth-child(2) { --fs-card: 1; }
+.fs-cuerpos__card:nth-child(3) { --fs-card: 2; }
+.fs-cuerpos__card:nth-child(4) { --fs-card: 3; }

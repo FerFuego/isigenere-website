@@ -1,0 +1,163 @@
+/* Tecnología — piezas comunes a las secciones tec-* (Figma 1131:35941 desktop / 1131:41564 mobile).
+   Todo cuelga de clases fs-tec-* (las reglas generales, solo de las secciones .fs-section fs-tec-*: el formulario compartido no se toca). */
+
+/* Reset de márgenes de los bloques dentro de las secciones de la página (los espacios van en cada hoja) */
+:where(.fs-section[class*="fs-tec-"]) :where(h1, h2, h3, h4, p, figure) { margin: 0; }
+.fs-section[class*="fs-tec-"] a:where(:not(.wp-element-button)) { color: inherit; text-decoration: none; }
+.fs-section[class*="fs-tec-"] img { display: block; }
+
+/* Título centrado de sección: Montserrat 400 38/44 #706F6F, parte final 700 #57A232 (1131:36054, 36105, 36341) */
+.fs-section .fs-tec-h2 {
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 44px;
+  letter-spacing: 0;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-tec-h2 strong { font-weight: 700; color: #57a232; }
+
+/* Hueco de imagen (Figma todavía sin foto). Desktop: caja blanca, "IMAGEN · …" 600 12/15 tracking 1 #57A232
+   en mayúsculas, centrado (1131:36001). Mobile: caja #D9D9D9 radio 20, "ACÁ VA IMAGEN" 600 + nombre 400, 11/13.4 #706F6F (1131:41585). */
+.fs-tec-ph {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background: #fff;
+  text-align: center;
+}
+/* ISE-047: fotos de la clienta en los huecos (mismo tamaño y radio que el hueco; la foto lo cubre) */
+.fs-tec-ph--foto { display: block; margin: 0; overflow: hidden; background: #d9d9d9; }
+.fs-tec-ph--foto .fs-tec-ph__img,
+.elementor .fs-tec-ph--foto .fs-tec-ph__img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; border-radius: 0; }
+.fs-tec-ph .fs-tec-ph__d {
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #57a232;
+}
+
+/* Etiqueta de sistema: píldora 26px (borde 1 #57A232, radio 100, texto 600 12/15 tracking 1.2 a 14px) + nombre
+   600 14/17 tracking 1.4 a 12px (1131:36112, 1131:36567, 1131:36177) */
+.fs-tec-eyebrow { display: flex; align-items: center; gap: 12px; }
+.fs-tec-eyebrow .fs-tec-eyebrow__pill {
+  box-sizing: border-box;
+  width: 103px; /* caja fija en Figma (105 en los sistemas 02 y 03): el texto llega a 7px del borde */
+  height: 26px;
+  padding: 5px 0 5px 13px;
+  border: 1px solid #57a232;
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 1.2px;
+  white-space: nowrap;
+  color: #57a232;
+}
+.fs-tec-eyebrow .fs-tec-eyebrow__label {
+  position: relative;
+  top: 1px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 17px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #57a232;
+}
+
+/* Intro de cada sistema (1131:36110, 36175, 36265): título 600px a la izquierda (etiqueta + 24 + 44/50),
+   bajada 600px en x=760 (16/24) alineada abajo con el título */
+.fs-tec-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 600px) minmax(0, 600px);
+  justify-content: space-between;
+  align-items: end;
+}
+.fs-tec-intro .fs-tec-intro__title {
+  margin-top: 24px;
+  font-weight: 400;
+  font-size: 44px;
+  line-height: 50px;
+  color: #706f6f;
+}
+.fs-tec-intro__title strong { font-weight: 700; color: #57a232; }
+.fs-tec-intro .fs-tec-intro__text { font-size: 16px; line-height: 24px; color: #706f6f; }
+
+/* Lista con tic (instancia "Tic · lista (20 px)": círculo + check #57A232); texto a 30px (16/22) */
+.fs-tec-checks { display: flex; flex-direction: column; gap: 10px; }
+.fs-tec-checks .fs-tec-check {
+  position: relative;
+  padding-left: 30px;
+  font-size: 16px;
+  line-height: 22px;
+  color: #706f6f;
+}
+.fs-tec-check::before {
+  content: '';
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  background: #57a232;
+  -webkit-mask: url('../../icons/tic.svg') center / 20px 20px no-repeat;
+  mask: url('../../icons/tic.svg') center / 20px 20px no-repeat;
+}
+.fs-tec-check strong { font-weight: 700; }
+
+/* Chip: 36px, borde 1 blanco, radio 100, punto 6px a 16 y texto 500 14/18 a 30 (1131:36031).
+   Variante etiqueta (1131:36168): 600 14/18 a 16, sin punto. */
+.fs-tec-chip {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: 36px;
+  padding: 0 15px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  font-weight: 500;
+  font-size: 12px; /* ISE-045: como las demás etiquetas del sitio — mayúsculas 12, tracking 0.5, sin punto */
+  line-height: 18px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #fff;
+}
+.fs-tec-chip::before {
+  content: none;
+  flex: 0 0 6px;
+  height: 6px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #fff;
+}
+.fs-tec-chip--tag { font-weight: 600; }
+.fs-tec-chip--tag::before { content: none; }
+
+/* Mobile — Figma 1131:41564: títulos 26/30 tracking -1.6; huecos grises; etiqueta de sistema 29px (texto 12/17 + nombre 13/19);
+   listas 15/21 con el tic a la altura del texto; chips 37px sin punto (13/19). */
+@media screen and (max-width: 749px) {
+  .fs-section .fs-tec-h2 { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+
+  .fs-tec-ph { background: #d9d9d9; }
+  .fs-tec-ph .fs-tec-ph__m { font-weight: 400; font-size: 11px; line-height: 15px; color: #706f6f; }
+  .fs-tec-ph__m strong { font-weight: 600; }
+
+  .fs-tec-eyebrow .fs-tec-eyebrow__pill { width: auto; height: 29px; padding: 5px 12px; font-size: 12px; line-height: 17px; letter-spacing: 0; }
+  .fs-tec-eyebrow .fs-tec-eyebrow__label { top: 0; font-size: 13px; line-height: 19px; letter-spacing: 0; }
+
+  .fs-tec-intro { display: flex; flex-direction: column; gap: 20px; }
+  .fs-tec-intro .fs-tec-intro__title { margin-top: 20px; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-tec-intro .fs-tec-intro__text { font-size: 15px; line-height: 21px; }
+
+  .fs-tec-checks .fs-tec-check { font-size: 15px; line-height: 21px; }
+  .fs-tec-check::before { top: 0; }
+
+  .fs-tec-chip { height: 37px; font-size: 12px; line-height: 19px; }
+  .fs-tec-chip::before { content: none; }
+}

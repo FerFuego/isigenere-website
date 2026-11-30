@@ -1,0 +1,178 @@
+/* Conocimiento — Accesos. Figma Conocimiento 1131:30297 (página libre, sin frames de sección): migas 1131:30418,
+   título 1131:30423, tarjetas 1131:30426. La sección arranca debajo del header (y=139) y termina con las tarjetas (y=834);
+   el footer (margin-top 99.67) queda en y=934 como en Figma. Posiciones horizontales relativas al centro (720);
+   entre 750 y 1439 no hay diseño: max(16px, …) evita que las migas salgan de la pantalla (las tarjetas, 845, desbordan como el resto del sitio).
+   Las cajas de texto tienen textAlignVertical CENTER: la 1.ª línea arranca en top + (caja − líneas·lh)/2. */
+
+.fs-con-hub {
+  /* Migas: caja 16 en y=160 con lh 24 → línea en y=156 (17 debajo del header). 0.33 abajo: footer en 934 exacto */
+  padding: 17px 0 0.33px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  color: #706f6f;
+}
+
+/* Migas 1131:30419: "Inicio" 400 16/24 (caja x=187) · chevron 4×7 #706F6F (x=236) · "Conocimiento" 700 (x=245) */
+.fs-con-hub__crumbs {
+  margin: 0 0 0 max(16px, calc(50% - 533px));
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  word-spacing: 0.85px; /* "Conocimiento" en x=245 (los espacios de " › " suman lo que separa el chevron de las cajas) */
+  color: #706f6f;
+}
+.fs-con-hub__crumbs a { color: inherit; text-decoration: none; }
+.fs-con-hub__crumbs strong { font-weight: 700; }
+
+/* Título 1131:30424: 50/54 tracking -2.28, centrado en caja 637 (x=402); "+18 años de criterio técnico" 400 #706F6F,
+   "a tu disposición." 700 #57A232. Caja 105 en y=199 con 2 líneas (108) → 1.ª línea en 197.5 */
+.fs-con-hub__title {
+  box-sizing: border-box;
+  width: 637px;
+  margin: 17.5px 0 0 max(16px, calc(50% - 318px));
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 54px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-con-hub__title strong { font-weight: 700; color: #57a232; }
+
+/* Bajada 1131:30425: 400 20/24 #706F6F centrada en caja 667 (x=387); caja 23 en y=324 → línea en 323.5 */
+.fs-con-hub__text {
+  box-sizing: border-box;
+  width: 667px;
+  margin: 18px 0 0 max(16px, calc(50% - 333px));
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Tarjetas 1131:30427: 2 × 415×447 desde x=299 (gap 15) en y=387 */
+.fs-con-hub__cards {
+  display: grid;
+  grid-template-columns: 415px 415px;
+  gap: 15px;
+  width: 845px;
+  margin: 39.5px 0 0 max(16px, calc(50% - 421px));
+}
+
+/* Tarjeta 1131:30430: fondo blanco, borde 1 #57A232 INSIDE, radio 20. Contenido a x=54 / y=65 del borde exterior
+   (padding CSS = Figma − 1). Botón abajo a 64 del borde: si el texto crece, la tarjeta crece (min-height = Figma) */
+.fs-con-hub__card {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  min-height: 447px;
+  padding: 64px 53px 63px;
+  border: 1px solid #57a232;
+  border-radius: 20px;
+  background: #fff;
+}
+/* Ícono 1131:30436: círculo 46 con borde 1 #57A232 INSIDE (sin relleno: el fill gris está oculto);
+   descarga 16×16 en (15,15) · documento 13×16 en (17,15) del círculo. Margen inferior = hueco hasta el título (127 − 111) */
+.fs-con-hub__card::before {
+  content: '';
+  flex: none;
+  box-sizing: border-box;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 16px;
+  border: 1px solid #57a232;
+  border-radius: 50%;
+  background: no-repeat;
+  background-origin: border-box;
+}
+.fs-con-hub__card--docs::before {
+  background-image: url('../../icons/con-descarga.svg');
+  background-position: 15px 15px;
+  background-size: 16px 16px;
+}
+.fs-con-hub__card--blog::before {
+  background-image: url('../../icons/con-documento.svg');
+  background-position: 17px 15px;
+  background-size: 13px 16px;
+}
+
+/* Título 1131:30439 / 1131:30447: 600 20/26 tracking -0.42 #57A232; cajas 268 y 254 (cortan distinto:
+   "Fichas, informes y / presentaciones" · "Blog, prensa y noticias / del sector"). Caja 44 en y=131, 2 líneas → 127 */
+.fs-con-hub__card-title {
+  margin: 0;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: -0.42px;
+  color: #57a232;
+}
+.fs-con-hub__card--docs .fs-con-hub__card-title { max-width: 268px; }
+.fs-con-hub__card--blog .fs-con-hub__card-title { max-width: 254px; }
+
+/* Texto 1131:30440 / 1131:30448: 400 16/20 #706F6F caja 308; caja 114 en y=195 con 6 líneas (120) → 192.
+   Hasta el botón (y=329): 17 */
+.fs-con-hub__card-text {
+  width: 308px;
+  max-width: 100%;
+  margin: 13px 0 17px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+
+/* Botón 1131:30442: 340×54 #57A232, borde 1 blanco INSIDE, radio 100; texto 400 16/20 mayúsculas tracking 0.28,
+   centrado en caja 308 (padding 16) */
+.fs-con-hub__actions { margin-top: auto; }
+.fs-con-hub__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 340px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* Mobile — Figma Conocimiento Mobile 1131:44535 (390×997): columna con padding 24/20/40/20 y gap 20; el footer va
+   pegado (y=1121). Migas 13/19 ("Inicio  ›  Conocimiento", dos espacios), título 32/36 tracking -1.46 centrado,
+   bajada 17/23 centrada. Tarjetas 350 (1131:44539 / 1131:44547): auto-layout vertical gap 16, padding 28/24/24/24 con
+   el borde 1 incluido en el layout (contenido a 29/25 del borde exterior); título 600 18/22, texto 15/21, botón
+   300×54 con texto 14/20 tracking 0.28. */
+@media screen and (max-width: 749px) {
+  .fs-con-hub { padding: 24px 20px 40px; }
+  .fs-con-hub__crumbs { margin: 0; font-size: 13px; line-height: 19px; word-spacing: 3.6px; }
+  .fs-con-hub__title { width: auto; margin: 20px 0 0; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-con-hub__text { width: auto; margin: 20px 0 0; font-size: 17px; line-height: 23px; }
+  .fs-con-hub__cards { grid-template-columns: 100%; gap: 20px; width: auto; margin: 20px 0 0; }
+  .fs-con-hub__card { min-height: 0; padding: 28px 24px 24px; }
+  .fs-con-hub__card--docs .fs-con-hub__card-title,
+  .fs-con-hub__card--blog .fs-con-hub__card-title { max-width: none; font-size: 18px; line-height: 22px; }
+  /* En Figma "Fichas, informes y presentaciones" corta en 2 líneas en la caja 300 (44 de alto); en el navegador mide
+     299.9 y entraría en 1: tope entre la 1.ª línea (158) y la línea entera */
+  .fs-con-hub__card--docs .fs-con-hub__card-title { max-width: 280px; }
+  .fs-con-hub__card-text { width: auto; margin: 16px 0; font-size: 15px; line-height: 21px; }
+  .fs-con-hub__cta { width: 100%; }
+  .fs-con-hub__cta .wp-block-button__link { width: 100%; padding: 0 8px; font-size: 14px; }
+}
+
+/* ---------- Animación (capa común: motion.css; marcas: assets/js/conocimiento/anim.js) ----------
+   Migas, título y bajada suben escalonados; después, las tarjetas entran con zoom (.94 → 1) y el círculo del ícono
+   aparece con rebote (.4 → 1) cuando entra su tarjeta, como los íconos de Compañía. Solo opacity/scale: sin medidas nuevas. */
+html.fs-anim .fs-con-hub__card.fs-reveal::before {
+  opacity: 0;
+  scale: .4;
+  transition: opacity .45s var(--fs-ease), scale .7s cubic-bezier(.34, 1.56, .64, 1);
+  transition-delay: calc(var(--fs-i, 0) * 110ms + .35s);
+}
+html.fs-anim .fs-con-hub__card.in::before { opacity: 1; scale: none; }

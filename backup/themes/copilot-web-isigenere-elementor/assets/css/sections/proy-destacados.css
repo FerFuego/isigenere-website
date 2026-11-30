@@ -1,0 +1,38 @@
+/* Proyectos — Destacados. Figma Proyectos 1131:36825, franja 02: título en y=785 (100 después del hero), cards en y=870,
+   fin de la sección en y=1295 (borde inferior de las cards). Carrusel en blocks/proy-destacados. */
+
+.fs-proy-destacados { padding: 100px 0 0; }
+
+/* Título 1131:36829: 700 38/40, tracking -2.28, verde; caja 541×45 (texto centrado en vertical) en x=187 */
+.fs-proy-destacados__title {
+  max-width: 541px;
+  margin: 0 0 0 max(16px, calc(50% - 533px));
+  padding: 2.5px 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  color: #57a232;
+}
+
+/* Cards 40px debajo de la caja del título */
+.fs-proy-destacados .fs-proy-dcar { margin-top: 40px; }
+
+/* Mobile — Figma Proyectos Mobile 1131:42583 (390×614): padding 40/20, gap 20; título 700 26/30 tracking -1.6;
+   carrusel con flechas centradas debajo (blocks/proy-destacados). */
+@media screen and (max-width: 749px) {
+  .fs-proy-destacados { padding: 40px 20px; }
+  .fs-proy-destacados__title { max-width: none; margin: 0; padding: 0; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-proy-destacados .fs-proy-dcar { margin-top: 20px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) — igual que el carrusel de la Home ----------
+   Cards con zoom (.94 → 1) escalonadas (clases fs-reveal fs-reveal--zoom en blocks/proy-destacados/render.php) y potencia
+   0 → valor (.fs-count). Las que arrancan fuera de la ventana del carrusel (4.ª en adelante en desktop, 2.ª en adelante en
+   mobile) entran sin retardo cuando se las desplaza a la vista. Flechas: crecen al pasar el mouse y al final vuelven al
+   principio (motion.css + carousel-arrows.js, por [data-fs-carousel]). */
+html.fs-anim .fs-proy-destacados .fs-proy-dcar__card.fs-reveal:nth-child(n+4) { transition-delay: 0s; }
+@media screen and (max-width: 749px) {
+  html.fs-anim .fs-proy-destacados .fs-proy-dcar__card.fs-reveal:nth-child(n+2) { transition-delay: 0s; }
+}

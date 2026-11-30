@@ -1,0 +1,220 @@
+/* Aplicaciones · Cada entorno, una respuesta técnica — Figma Aplicaciones 1131:32709, franja 04 (1131:32917, y 788–2976).
+   Título 1131:32920 · bajada 32919 · 4 filas (32922 / 32941 / 32958 / 32979) de 448 / 488 / 488 / 468, separadas 40.
+   Fila: foto + columna de 437 a 20px (la foto alterna izquierda / derecha); la foto mide lo que la columna.
+   Textos con alineación vertical CENTER en su caja: la línea arranca en caja + (alto caja − alto líneas) / 2. */
+
+.fs-apl-entornos { padding: 97.5px 16px 0; } /* título (caja 77, 2 líneas de 40) en y=788 → primera línea 786.5. El header del tema mide 139 (Home) y el de esta página en Figma 138: se absorbe acá */
+
+/* Título 38/40, tracking -2.28, caja 541 centrada; "Cada entorno," gris + "una respuesta técnica" Bold verde */
+.fs-apl-entornos__title {
+  max-width: 541px;
+  margin: 0 auto;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-apl-entornos__title strong { font-weight: 700; color: #57a232; }
+
+/* Pestañas 01–04 (ISE-043, pedido del cliente): el componente de Servicios (serv-servicios.css; fijas debajo del header
+   al recorrer las filas, la activa marcada por serv/tabs.js), 40 bajo la bajada y 9 sobre la primera fila.
+   4 pestañas iguales en 1112: 247 + 3 × (1 + 20 + 247) con 20 entre ellas. */
+.fs-apl-entornos .fs-apl-entornos__tabs { margin: 40px -16px 0; }
+.fs-apl-entornos .fs-serv-tab { width: 247px; }
+.fs-apl-entornos .fs-serv-tab + .fs-serv-tab { width: 268px; }
+/* Sin los ajustes finos por pestaña de Servicios (márgenes de Figma de cada una): las cuatro parejas */
+.fs-apl-entornos .fs-apl-entornos__tabs .fs-serv-tab:nth-child(n) .fs-serv-tab__title { max-width: none; margin-top: 8.08px; }
+.fs-apl-entornos .fs-apl-entornos__tabs .fs-serv-tab:nth-child(n) .fs-serv-tab__text { margin-top: 8.08px; }
+.fs-apl-entornos .fs-apl-entornos__tabs + .fs-apl-entornos__rows { margin-top: 9px; }
+.fs-apl-entornos .fs-apl-entornos__row { scroll-margin-top: 192px; }
+/* ISE-045: con la banda compacta (serv-servicios.css) */
+@media screen and (min-width: 750px) {
+  .fs-apl-entornos .fs-apl-entornos__row { scroll-margin-top: 90px; }
+}
+
+/* Bajada 16/20 gris, caja 683 centrada en y=885 (caja 39 → línea 884.5) */
+.fs-apl-entornos .fs-apl-entornos__intro {
+  max-width: 683px;
+  margin: 18px auto 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Filas: bloque de 979 desde x=230.7 (centrado), primera fila en y=964, 40 entre filas */
+.fs-apl-entornos .fs-apl-entornos__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 979px;
+  margin: 39.5px auto 0;
+}
+.fs-apl-entornos__row { display: flex; align-items: stretch; gap: 20px; scroll-margin-top: 20px; }
+.fs-apl-entornos__row:nth-child(even) { flex-direction: row-reverse; justify-content: flex-end; } /* foto a la derecha */
+
+/* Foto FILL, radio 20: 522 en las filas 1-2 y 517 en las 3-4; alto = el de la columna */
+.fs-apl-entornos__img { flex: 0 0 522px; margin: 0; }
+.fs-apl-entornos__row:nth-child(n + 3) .fs-apl-entornos__img { flex-basis: 517px; }
+.fs-apl-entornos__img img { display: block; width: 100%; height: 100%; border-radius: 20px; object-fit: cover; }
+
+/* Columna 437: etiqueta (30) · título · texto · lista · botón, 20 entre cada uno */
+.fs-apl-entornos__body {
+  display: flex;
+  flex: 0 0 437px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  font-family: var(--wp--preset--font-family--montserrat);
+}
+.fs-apl-entornos .fs-apl-entornos__body > * { margin: 0; }
+
+/* Etiqueta: círculo 30 blanco con borde 1px #57A232 y el número (500 12) + nombre a 36 (700 12, mayúsculas, tracking -0.42) */
+.fs-apl-entornos__badge { display: flex; align-items: center; gap: 6px; height: 30px; }
+.fs-apl-entornos .fs-apl-entornos__badge > * { margin: 0; }
+.fs-apl-entornos__num {
+  display: flex;
+  flex: 0 0 30px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 30px;
+  border: 1px solid #57a232;
+  border-radius: 28px;
+  background: #fff;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 13px;
+  color: #57a232;
+}
+.fs-apl-entornos__label {
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 17px;
+  letter-spacing: -0.42px;
+  text-transform: uppercase;
+  color: #57a232;
+}
+
+/* Título 700 20/21.84, tracking -0.42, verde, caja 390×44 (2 líneas = 43.68, centradas en la caja → 0.16 arriba y abajo) */
+.fs-apl-entornos__heading {
+  max-width: 390px;
+  padding: 0.16px 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 21.84px;
+  letter-spacing: -0.42px;
+  color: #57a232;
+}
+
+/* Texto 16/20 gris, caja 437 */
+.fs-apl-entornos__text { font-size: 16px; line-height: 20px; color: #706f6f; }
+
+/* Lista: ítems separados por una línea en blanco (20), texto a 32.7 del tic; tic 20 (1131:32937) ≈2px abajo de la línea.
+   Ancho del texto como en Figma: 405 / 405 / 388 / 373 */
+.fs-apl-entornos .fs-apl-entornos__list {
+  box-sizing: border-box;
+  width: 437.7px;
+  padding: 0;
+  list-style: none;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+.fs-apl-entornos__row:nth-child(3) .fs-apl-entornos__list { width: 420.7px; }
+.fs-apl-entornos__row:nth-child(4) .fs-apl-entornos__list { width: 405.7px; }
+.fs-apl-entornos__list li { position: relative; margin: 0; padding-left: 32.7px; }
+.fs-apl-entornos__list li + li { margin-top: 20px; }
+.fs-apl-entornos__list li::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: -0.7px;
+  width: 20px;
+  height: 20px;
+  background: #57a232;
+  -webkit-mask: url('../../icons/tic.svg') center / 20px 20px no-repeat;
+  mask: url('../../icons/tic.svg') center / 20px 20px no-repeat;
+}
+
+/* Botón 340×54 alineado con el texto de la lista (x +32): #57A232, borde 1px blanco, radio 100; 400 16/20 mayúsculas, tracking 0.28 */
+.fs-apl-entornos .fs-apl-entornos__actions { margin-left: 32px; }
+.fs-apl-entornos__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 340px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* Mobile — Figma Aplicaciones Mobile 1131:42202 (390×3566): columna con padding 40/20, gap 20; título 26/30 tracking -1.56,
+   bajada 15/21; filas apiladas con gap 40, cada una en columna con gap 16: foto 350×300 radio 20 · "01   BALSAS"
+   (12/19 tracking 1.65, número 500 + nombre 700, sin círculo) · título 700 18/22 · texto 15/21 · lista (gap 12, tic 20 +
+   12 + texto 318, 15/21) · botón 350×54 texto 14/20. */
+@media screen and (max-width: 749px) {
+  .fs-apl-entornos { padding: 40px 20px; }
+  .fs-apl-entornos .fs-apl-entornos__tabs.fs-serv-tabs { margin: 4px 0 0; } /* 3 clases: le gana a la regla común de serv-servicios.css */ /* tarjetas: serv-servicios.css (mobile) */
+  .fs-apl-entornos .fs-apl-entornos__tabs + .fs-apl-entornos__rows { margin-top: 20px; }
+  .fs-apl-entornos__title { max-width: none; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-apl-entornos .fs-apl-entornos__intro { max-width: none; margin-top: 20px; font-size: 15px; line-height: 21px; }
+  .fs-apl-entornos .fs-apl-entornos__rows { max-width: none; margin-top: 20px; }
+  .fs-apl-entornos__row,
+  .fs-apl-entornos__row:nth-child(even) { flex-direction: column; justify-content: flex-start; gap: 16px; }
+  .fs-apl-entornos__img,
+  .fs-apl-entornos__row:nth-child(n + 3) .fs-apl-entornos__img { flex: 0 0 auto; height: 300px; }
+  .fs-apl-entornos__body { flex: 0 0 auto; gap: 16px; }
+  .fs-apl-entornos__badge { gap: 14.4px; height: 19px; } /* "01" + 3 espacios */
+  .fs-apl-entornos__num {
+    display: block;
+    flex: 0 0 auto;
+    height: auto;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    line-height: 19px;
+    letter-spacing: 1.65px;
+  }
+  .fs-apl-entornos__label { line-height: 19px; letter-spacing: 1.65px; }
+  .fs-apl-entornos__heading { max-width: none; padding: 0; font-size: 18px; line-height: 22px; }
+  .fs-apl-entornos__text { font-size: 15px; line-height: 21px; }
+  .fs-apl-entornos .fs-apl-entornos__list,
+  .fs-apl-entornos__row:nth-child(n) .fs-apl-entornos__list { width: 100%; font-size: 15px; line-height: 21px; }
+  .fs-apl-entornos__list li { padding-left: 32px; }
+  .fs-apl-entornos__list li + li { margin-top: 12px; }
+  .fs-apl-entornos__list li::before { top: 0; left: 0; }
+  .fs-apl-entornos .fs-apl-entornos__actions { width: 100%; margin-left: 0; }
+  .fs-apl-entornos__cta { width: 100%; }
+  .fs-apl-entornos__cta .wp-block-button__link { width: 100%; font-size: 14px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   Desktop: columnas texto/imagen enfrentadas, cada una entra desde su lado: la foto desde el borde donde está (izquierda
+   en las filas impares, derecha en las pares) y la columna de texto desde el contrario. Escalonado de la columna:
+   etiqueta (número + nombre juntos) · título · texto · lista · botón, 110 ms. Mobile (filas apiladas): hacia arriba.
+   Solo opacity/translate: las anclas (#balsas, #embalses-y-lagos…) caen en el mismo lugar con o sin animación. */
+@media screen and (min-width: 750px) {
+  html.fs-anim .fs-apl-entornos__row:nth-child(odd) .fs-apl-entornos__img.fs-reveal:not(.in),
+  html.fs-anim .fs-apl-entornos__row:nth-child(even) .fs-apl-entornos__body .fs-reveal:not(.in) { translate: -36px 0; }
+  html.fs-anim .fs-apl-entornos__row:nth-child(even) .fs-apl-entornos__img.fs-reveal:not(.in),
+  html.fs-anim .fs-apl-entornos__row:nth-child(odd) .fs-apl-entornos__body .fs-reveal:not(.in) { translate: 36px 0; }
+}
+html.fs-anim .fs-apl-entornos__badge > .fs-reveal { transition-delay: 0s; }
+html.fs-anim .fs-apl-entornos__body > .fs-reveal { transition-delay: calc((var(--fs-i, 0) + 1) * 110ms); }

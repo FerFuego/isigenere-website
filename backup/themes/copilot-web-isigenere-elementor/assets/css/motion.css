@@ -1,0 +1,208 @@
+/* Animación e interacción del sitio (prototipo de animaciones aprobado por Mauro, 2026-10-15).
+   Capa común: header fijo, botones, links con flecha, menú, redes, aparición al hacer scroll, FAQ, campos, footer.
+   Reglas: no cambia medidas (solo opacity / translate / scale, que no afectan el layout); los estados ocultos solo
+   existen con html.fs-anim (lo pone motion.js si hay IntersectionObserver y no se pidió "reducir movimiento"):
+   sin JS o con movimiento reducido todo se ve completo. Se usan las propiedades individuales translate/scale (no
+   transform) para no pisar los transform propios de cada elemento (centrados con translateX(-50%), etc.).
+   Lo propio de cada página va en su hoja (sections/<slug>.css), con estas mismas clases. */
+
+:root {
+  --fs-ease: cubic-bezier(.22, .8, .24, 1);
+  --fs-verde: #57a232;
+  --fs-verde-osc: #468a26;
+  --fs-verde-suave: #eaf4e4;
+}
+
+/* ---------- Header fijo (Figma: el header queda visible al bajar, ver Servicios) ----------
+   El template part entero es sticky y sube lo que mide la barra de contacto (--fs-topbar-h, la calcula motion.js):
+   queda pegada solo la nav. Al bajar, la nav desktop se achica 13px (97 → 84) y el logo 169 → 140; el margen inferior
+   compensa esos 13px para que el contenido no salte. */
+header.fs-site-header {
+  position: sticky;
+  top: calc(-1 * var(--fs-topbar-h, 42px));
+  z-index: 50;
+}
+body.admin-bar header.fs-site-header { top: calc(var(--wp-admin--admin-bar--height, 32px) - var(--fs-topbar-h, 42px)); }
+.fs-nav { transition: height .35s var(--fs-ease), box-shadow .35s var(--fs-ease), padding .35s var(--fs-ease); }
+.fs-nav__logo img { transition: width .35s var(--fs-ease), height .35s var(--fs-ease); }
+.fs-scrolled .fs-nav { box-shadow: 0 8px 24px -16px rgba(0, 0, 0, .35); }
+@media screen and (min-width: 1200px) {
+  header.fs-site-header { transition: margin-bottom .35s var(--fs-ease); }
+  .fs-scrolled header.fs-site-header { margin-bottom: 13px; }
+  .fs-scrolled .fs-nav { height: 84px; padding-top: 10px; padding-bottom: 10px; }
+  .fs-scrolled .fs-nav__logo img { width: 140px; height: 53px; }
+  .fs-nav__menu, .fs-nav__actions { transition: translate .35s var(--fs-ease); }
+  .fs-scrolled .fs-nav__menu { translate: 0 6.6px; } /* siguen la línea base del logo achicado (header.css) */
+  .fs-scrolled .fs-nav__actions { translate: 0 6px; }
+}
+html { scroll-padding-top: var(--fs-header-h, 0px); }
+
+/* ---------- Menú y redes ---------- */
+.fs-nav__menu > ul > li > a::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: -6px;
+  left: 0;
+  height: 2px;
+  background: var(--fs-verde);
+  scale: 0 1;
+  transform-origin: left;
+  transition: scale .35s var(--fs-ease);
+}
+.fs-nav__menu > ul > li > a { position: relative; transition: color .25s; }
+.fs-nav__menu > ul > li > a:hover,
+.fs-nav__menu > ul > li > a:focus-visible { color: var(--fs-verde); }
+.fs-nav__menu > ul > li > a:hover::after,
+.fs-nav__menu > ul > li > a:focus-visible::after { scale: 1 1; }
+.fs-nav__social, .fs-footer__social, .fs-mnav__pie a[aria-label] { transition: translate .3s var(--fs-ease), rotate .3s var(--fs-ease); }
+.fs-nav__social:hover, .fs-footer__social:hover, .fs-mnav__pie a[aria-label]:hover { translate: 0 -2px; rotate: -6deg; }
+
+/* ---------- Botones (motion.js agrega .fs-btn-fx; .fs-btn-fx--claro si el fondo es blanco) ----------
+   Relleno verde oscuro de izquierda a derecha, sube 2px con sombra y aparece una flecha. */
+.fs-btn-fx {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition: translate .35s var(--fs-ease), box-shadow .35s var(--fs-ease), color .35s var(--fs-ease);
+}
+.fs-btn-fx::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--fs-verde-osc);
+  scale: 0 1;
+  transform-origin: left;
+  transition: scale .5s var(--fs-ease);
+}
+.fs-btn-fx--claro::before { background: var(--fs-verde-suave); }
+.fs-btn-fx::after {
+  content: '→';
+  vertical-align: top; /* sin esto la flecha baja el texto del botón unos px */
+  display: inline-block;
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  translate: -8px 0;
+  transition: max-width .35s var(--fs-ease), margin .35s var(--fs-ease), opacity .35s var(--fs-ease), translate .35s var(--fs-ease);
+}
+/* El hover solo con mouse (hover: hover): en pantallas táctiles el navegador deja el botón tocado en :hover y el efecto
+   quedaba activo (ISE-043). Con teclado, :focus-visible. */
+@media (hover: hover) {
+  .fs-btn-fx:hover { translate: 0 -2px; box-shadow: 0 12px 26px -10px rgba(52, 104, 25, .55); }
+  .fs-btn-fx:hover::before { scale: 1 1; }
+  .fs-btn-fx:hover::after { max-width: 1.2em; margin-left: 10px; opacity: 1; translate: 0 0; }
+  .fs-link-fx:hover .fs-flecha { translate: 5px 0; }
+  .fs-link-fx--sub:hover { background-size: 100% 1px; }
+}
+.fs-btn-fx:focus-visible { translate: 0 -2px; box-shadow: 0 12px 26px -10px rgba(52, 104, 25, .55); }
+.fs-btn-fx:focus-visible::before { scale: 1 1; }
+.fs-btn-fx:focus-visible::after { max-width: 1.2em; margin-left: 10px; opacity: 1; translate: 0 0; }
+.fs-btn-fx:active { translate: 0 0; scale: .98; }
+
+/* ---------- Flechas de carrusel: crecen al pasar el mouse ---------- */
+.fs-arrow, [data-fs-carousel] [data-prev], [data-fs-carousel] [data-next] { transition: scale .3s var(--fs-ease); }
+.fs-arrow:not([disabled]):hover, [data-fs-carousel] [data-prev]:not([disabled]):hover, [data-fs-carousel] [data-next]:not([disabled]):hover { scale: 1.12; }
+.fs-arrow:not([disabled]):active, [data-fs-carousel] [data-prev]:not([disabled]):active, [data-fs-carousel] [data-next]:not([disabled]):active { scale: .94; }
+
+/* ---------- Links con flecha ("Más información →", "Ver caso →"): motion.js envuelve la flecha ---------- */
+.fs-link-fx .fs-flecha { display: inline-block; transition: translate .35s var(--fs-ease); }
+.fs-link-fx:focus-visible .fs-flecha { translate: 5px 0; }
+.fs-link-fx--sub {
+  background: linear-gradient(currentColor, currentColor) left bottom / 0% 1px no-repeat;
+  transition: background-size .4s var(--fs-ease);
+}
+.fs-link-fx--sub:focus-visible { background-size: 100% 1px; }
+
+/* ---------- Campos: sin el borde negro del navegador al escribir (ISE-043) ----------
+   El foco ya se ve: línea verde que crece (abajo), halo de los buscadores o borde verde de la caja del mensaje. Las
+   casillas conservan un contorno verde solo con teclado. */
+:is(.fs-ev__form, .fs-cto-contacto__form, .fs-pdet-ct__form, .fs-footer__form, .fs-not-lis__search, .fs-faqs-preguntas__buscar) :is(input, select, textarea):focus { outline: none; }
+:is(.fs-ev__form, .fs-cto-contacto__form, .fs-pdet-ct__form, .fs-footer__form) input[type="checkbox"]:focus-visible { outline: 2px solid var(--fs-verde); outline-offset: 2px; }
+
+/* ---------- Campos: línea verde que crece al enfocar ---------- */
+.fs-ev__field, .fs-footer__field, .fs-field-fx { position: relative; }
+.fs-ev__field::after, .fs-footer__field::after, .fs-field-fx::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: var(--fs-verde);
+  scale: 0 1;
+  transform-origin: left;
+  transition: scale .45s var(--fs-ease);
+  pointer-events: none;
+}
+.fs-footer__field::after { background: #fff; }
+.fs-ev__field:focus-within::after, .fs-footer__field:focus-within::after, .fs-field-fx:focus-within::after { scale: 1 1; }
+
+/* ---------- FAQ (details nativos; motion.js anima la altura y deja una sola abierta) ---------- */
+.fs-faq__item summary::after { transition: rotate .45s var(--fs-ease), background-color .35s; }
+.fs-faq__item[open] summary::after { rotate: 180deg; }
+.fs-faq__item summary:hover::after { background-color: var(--fs-verde-suave); }
+
+/* ---------- Footer: los links se corren al pasar el mouse ---------- */
+.fs-footer__links a { display: inline-block; transition: translate .3s var(--fs-ease); }
+.fs-footer__links a:hover, .fs-footer__links a:focus-visible { translate: 6px 0; }
+
+/* ---------- Aparición al hacer scroll (motion.js marca .fs-reveal y --fs-i; .in al entrar) ----------
+   Variantes: --zoom, --izq, --der, --fade (solo opacidad: elementos con transform propio y el footer).
+   html.fs-anim-ini (motion.js, hasta que todo está marcado): sin transiciones, así lo que arranca oculto se oculta de
+   golpe en vez de transicionar 1 → 0 (cuando se pone fs-anim la página ya tiene estilos calculados). */
+html.fs-anim-ini *, html.fs-anim-ini *::before, html.fs-anim-ini *::after { transition: none !important; }
+main { overflow-x: clip; } /* las entradas laterales no generan scroll horizontal (clip no rompe sticky) */
+html.fs-anim .fs-reveal {
+  opacity: 0;
+  translate: 0 28px;
+  transition: opacity .8s var(--fs-ease), translate .9s var(--fs-ease), scale .9s var(--fs-ease);
+  transition-delay: calc(var(--fs-i, 0) * 110ms);
+}
+html.fs-anim .fs-reveal--izq { translate: -36px 0; }
+html.fs-anim .fs-reveal--der { translate: 36px 0; }
+html.fs-anim .fs-reveal--zoom { translate: none; scale: .94; }
+html.fs-anim .fs-reveal--fade { translate: none; }
+html.fs-anim hr.fs-reveal { translate: none; scale: 0 1; transform-origin: left; transition-duration: .8s, 1.1s, 1.1s; }
+html.fs-anim .fs-reveal.in { opacity: 1; translate: none; scale: none; }
+/* window.fsReveal (motion.js) devuelve al estado inicial, sin transición, lo que vuelve a entrar (al filtrar, etc.) */
+.fs-reveal-reinicio, .fs-reveal-reinicio *, .fs-reveal-reinicio::before, .fs-reveal-reinicio::after,
+.fs-reveal-reinicio *::before, .fs-reveal-reinicio *::after { transition: none !important; }
+
+/* Hero (primera sección con -hero en la clase, o contenedor marcado a mano con .fs-hero-like; ver motion.js): la foto
+   hace un zoom suave y el contenido entra escalonado */
+html.fs-anim .fs-hero-bg { scale: 1.08; transition: scale 2.6s cubic-bezier(.2, .7, .2, 1); }
+html.fs-anim .fs-hero-in {
+  opacity: 0;
+  translate: 0 22px;
+  transition: opacity .9s var(--fs-ease), translate 1s var(--fs-ease);
+  transition-delay: calc(var(--fs-i, 0) * 120ms + .15s);
+}
+html.fs-anim .fs-cargado .fs-hero-bg { scale: none; }
+html.fs-anim .fs-cargado .fs-hero-in { opacity: 1; translate: none; }
+
+/* Formulario Estudio de Viabilidad: números que aparecen con rebote + anillo */
+html.fs-anim .fs-ev__incluye.fs-reveal .fs-ev__num {
+  position: relative;
+  scale: 0;
+  rotate: -90deg;
+  transition: scale .7s cubic-bezier(.34, 1.56, .64, 1), rotate .7s cubic-bezier(.34, 1.56, .64, 1);
+}
+html.fs-anim .fs-ev__incluye.fs-reveal li:nth-child(2) .fs-ev__num { transition-delay: .11s; }
+html.fs-anim .fs-ev__incluye.fs-reveal li:nth-child(3) .fs-ev__num { transition-delay: .22s; }
+html.fs-anim .fs-ev__incluye.in .fs-ev__num { scale: none; rotate: none; }
+html.fs-anim .fs-ev__incluye.in .fs-ev__num::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  animation: fs-anillo 1.1s var(--fs-ease) .6s 1 both;
+}
+@keyframes fs-anillo { 0% { opacity: .9; scale: 1; } 100% { opacity: 0; scale: 2; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,33 @@
+{
+  "version": "0.4",
+  "title": "Documentación técnica",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_theme"
+  },
+  "content": [
+    {
+      "id": "fc20001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "fc20002",
+          "elType": "widget",
+          "widgetType": "fs-doc-listado",
+          "isInner": false,
+          "settings": {
+            "migas": "<a href=\"/\">Inicio</a> › <a href=\"/conocimiento/\">Conocimiento</a> › <strong>Documentos</strong>",
+            "titulo": "Documentación técnica",
+            "texto": "Fichas técnicas, documentos medioambientales y presentaciones corporativas de Isigenere e Isifloating."
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

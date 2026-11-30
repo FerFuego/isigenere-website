@@ -1,0 +1,129 @@
+/* Pestañas Misión / Visión / Valores (Compañía).
+   Pestañas 1131:34417: fila centrada con gap 12, 20 debajo del título; píldoras de 46 (padding 13/32 + texto 700 16/19.5,
+   borde 1 #57A232 que no suma al ancho: 119 / 116 / 126), radio 100; activa #57A232 con texto blanco, inactivas blancas
+   con texto #57A232.
+   Paneles (cada estado de Figma tiene su propio espaciado y su propia tarjeta):
+   1 Misión 1131:34424 — bajada 958 (20/24.38, 3 líneas) 20 debajo de las pestañas; tarjetas 283 × ≥180 con gap 40,
+     radio 20, padding 20, ícono 26 · 10 · título 700 18/21.94 · 10 · texto 400 16/19.5.
+   2 Visión 1131:34924 — bajada 894; tarjetas iguales de alto (202), radio 12, texto 15/18.3.
+   3 Valores 1131:35183 — bajada 891 (2 líneas) 44 debajo de las pestañas y 40 hasta las tarjetas; 3 columnas de
+     390.67 (gap 40, filas 32), tarjetas de 144, radio 12, texto 15/18.3. */
+
+/* El margen con 2 clases: el layout "flow" de WordPress pone margin-block-start 0 a los hijos directos */
+.fs-section .fs-emp-tabs { margin-top: 20px; }
+
+.fs-emp-tabs__list { display: flex; justify-content: center; gap: 12px; }
+.fs-emp-tabs__tab {
+  box-sizing: border-box;
+  height: 46px;
+  margin: 0;
+  padding: 0 31px;
+  border: 1px solid #57a232;
+  border-radius: 100px;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 19.5px;
+  color: #57a232;
+  cursor: pointer;
+}
+.fs-emp-tabs__tab.is-active { background: #57a232; color: #fff; }
+.fs-emp-tabs__tab:focus-visible { outline: 2px solid #57a232; outline-offset: 2px; }
+
+.fs-emp-tabs__panel[hidden] { display: none; }
+
+.fs-emp-tabs__lead {
+  max-width: 958px;
+  margin: 20px auto 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Interlineados "automáticos" de Figma (24.38, 21.94, 19.5, 18.3): las cajas miden un entero por línea (72 = 3 × 24,
+   22, 60 = 3 × 20, 54 = 3 × 18) → se usa ese entero */
+.fs-emp-tabs__cards {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 20px;
+}
+.fs-emp-tabs__card {
+  flex: 0 0 283px;
+  box-sizing: border-box;
+  min-height: 180px;
+  padding: 19px;
+  border: 1px solid #57a232;
+  border-radius: 20px;
+  background: #fff;
+}
+.fs-emp-tabs__icon { display: block; width: 26px; height: 26px; }
+.fs-emp-tabs__icon svg { display: block; width: 26px; height: 26px; }
+.fs-emp-tabs__card-title {
+  margin: 10px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  color: #706f6f;
+}
+.fs-emp-tabs__card-text {
+  margin: 10px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+
+/* 2 · Visión */
+.fs-emp-tabs__panel--2 .fs-emp-tabs__lead { max-width: 894px; }
+.fs-emp-tabs__panel--2 .fs-emp-tabs__cards { align-items: stretch; }
+.fs-emp-tabs__panel--2 .fs-emp-tabs__card { min-height: 0; border-radius: 12px; }
+.fs-emp-tabs__panel--2 .fs-emp-tabs__card-text,
+.fs-emp-tabs__panel--3 .fs-emp-tabs__card-text { font-size: 15px; line-height: 18px; }
+
+/* 3 · Valores */
+.fs-emp-tabs__panel--3 .fs-emp-tabs__lead { max-width: 891px; margin-top: 44px; }
+.fs-emp-tabs__panel--3 .fs-emp-tabs__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 390.67px);
+  gap: 32px 40px;
+  margin-top: 40px;
+}
+.fs-emp-tabs__panel--3 .fs-emp-tabs__card { min-height: 0; border-radius: 12px; }
+
+/* Mobile — Figma Empresa Mobile 1131:43994 + tarjetas (solo está dibujada Misión: Visión y Valores toman lo mismo).
+   Píldoras de 46 con padding 24 (+ borde, que acá sí suma: 102 / 99 / 108) y texto 700 15/21 · bajada 17/23 (350) ·
+   tarjetas 350 en columna (gap 20), radio 20, padding 20 + borde, ícono 26 · 10 · título 18/22 tracking -0.4 · 10 ·
+   texto 15/21. */
+@media screen and (max-width: 749px) {
+  .fs-emp-tabs__tab { padding: 0 24px; font-size: 15px; line-height: 21px; }
+  .fs-emp-tabs .fs-emp-tabs__lead { max-width: none; margin-top: 20px; font-size: 17px; line-height: 23px; }
+  /* Lista compacta (ISE-044, Figma mobile): filas separadas por líneas #CCD1C9 (también arriba y abajo), ícono 20 verde a
+     6 del borde + 18 + nombre 700 15/21 gris; sin el texto de cada una. Debajo, flechas que pasan de pestaña (mvv.js). */
+  .fs-emp-tabs .fs-emp-tabs__cards { display: flex; flex-direction: column; align-items: stretch; gap: 0; margin-top: 20px; border-top: 1px solid #ccd1c9; }
+  .fs-emp-tabs .fs-emp-tabs__card,
+  .fs-emp-tabs .fs-emp-tabs__panel--2 .fs-emp-tabs__card,
+  .fs-emp-tabs .fs-emp-tabs__panel--3 .fs-emp-tabs__card {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 18px;
+    min-height: 0;
+    padding: 16.5px 0 16.5px 6px;
+    border: 0;
+    border-bottom: 1px solid #ccd1c9;
+    border-radius: 0;
+  }
+  .fs-emp-tabs .fs-emp-tabs__icon,
+  .fs-emp-tabs .fs-emp-tabs__icon svg { flex: 0 0 20px; width: 20px; height: 20px; }
+  .fs-emp-tabs .fs-emp-tabs__card-title { margin: 0; font-size: 15px; line-height: 21px; letter-spacing: 0; color: #706f6f; }
+  .fs-emp-tabs .fs-emp-tabs__card-text { display: none; }
+  .fs-emp-tabs > .fs-arrows { margin-top: 20px; } /* ISE-045: 20 como en todos los carruseles (antes 32) */
+}

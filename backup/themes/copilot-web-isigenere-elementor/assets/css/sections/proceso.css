@@ -1,0 +1,156 @@
+/* Proceso — Figma Home 1131:31801, franja 05 (1131:32383, y 1266–1794). 100px después de la sección anterior. */
+
+.fs-proceso { padding: 100px 16px 0; text-align: center; }
+
+/* Título: 38/40, tracking -2.28, #706F6F, caja 624 centrada (x 409–1033), 3 líneas desde y=1266; final en verde bold */
+.fs-proceso__title {
+  max-width: 624px;
+  margin: 0 auto;
+  padding-left: 2px; /* Figma centra la caja en 721 */
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  color: #706f6f;
+}
+.fs-proceso__title strong { font-weight: 700; color: #57a232; }
+
+/* Bajada: 16/20 #706F6F, caja 773 centrada (720.5), y=1416 (30px después del título) */
+.fs-proceso__intro { max-width: 773px; margin: 30px auto 0; padding-left: 1px; }
+.fs-proceso__intro p {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+
+/* Pasos: columnas 252 · 268 · 247 · 257, gap 20, desde x=178; círculo en y=1524 (48px después de la bajada) */
+.fs-proceso__pasos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 48px;
+  text-align: left;
+}
+.fs-proceso__paso:nth-child(1) { flex: 0 0 252px; }
+.fs-proceso__paso:nth-child(2) { flex: 0 0 268px; }
+.fs-proceso__paso:nth-child(3) { flex: 0 0 247px; }
+.fs-proceso__paso:nth-child(4) { flex: 0 0 257px; }
+
+/* Número: círculo 48 blanco, borde 1px #57A232; Montserrat 500 18/23 verde */
+.fs-proceso .fs-proceso__num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 48px;
+  height: 48px;
+  margin: 0;
+  border: 1px solid #57a232;
+  border-radius: 24px;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 23px;
+  color: #57a232;
+}
+/* Título del paso: SemiBold 18/22, tracking -0.42, verde, y=1576 (4px después del círculo) */
+.fs-proceso .fs-proceso__paso-title {
+  margin: 4px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 22px;
+  letter-spacing: -0.42px;
+  color: #57a232;
+}
+/* Texto: 16/20 #706F6F, y=1600 */
+.fs-proceso .fs-proceso__paso-text {
+  margin: 2px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+.fs-proceso__paso:nth-child(1) .fs-proceso__paso-text { padding-left: 1px; } /* Figma: texto en x=179 */
+
+/* Botón: 340×54 en y=1740 (40px después de los textos), centrado */
+.fs-proceso__actions { justify-content: center; margin-top: 40px; }
+.fs-proceso__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 340px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* Mobile — Figma Home Mobile 1131:29611 (390×1233): padding 40/20, gap 20; pasos apilados (178 c/u, gap 20). */
+@media screen and (max-width: 749px) {
+  .fs-proceso { padding: 40px 20px; }
+  .fs-proceso__title { max-width: none; padding-left: 0; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-proceso__intro { max-width: none; margin-top: 20px; padding-left: 0; }
+  .fs-proceso__intro p { font-size: 15px; line-height: 21px; }
+  .fs-proceso__pasos { flex-direction: column; gap: 20px; margin-top: 20px; }
+  .fs-proceso__paso:nth-child(n) { flex: none; }
+  /* Círculo 48 → título 600 18/22 a 12px → texto 15/21 a 12px */
+  .fs-proceso .fs-proceso__num { line-height: 22px; }
+  .fs-proceso .fs-proceso__paso-title { margin-top: 12px; }
+  .fs-proceso .fs-proceso__paso-text { margin-top: 12px; font-size: 15px; line-height: 21px; }
+  .fs-proceso__paso:nth-child(1) .fs-proceso__paso-text { padding-left: 0; }
+  .fs-proceso__actions { margin-top: 20px; }
+  .fs-proceso__cta { width: 100%; }
+  .fs-proceso__cta .wp-block-button__link { width: 100%; font-size: 14px; letter-spacing: 0.3px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   El número de cada paso aparece con rebote (escala .4 → 1). En desktop los pasos entran como bloques escalonados
+   (110 ms; el rebote, 160 ms) y una línea punteada une los cuatro círculos por detrás y se dibuja de izq. a der. */
+html.fs-anim .fs-proceso .fs-proceso__num.fs-reveal {
+  translate: none;
+  scale: .4;
+  transition: opacity .4s, scale .6s cubic-bezier(.34, 1.56, .64, 1);
+  transition-delay: calc(var(--fs-paso, 0) * 160ms + .1s);
+}
+html.fs-anim .fs-proceso .fs-proceso__num.fs-reveal.in { scale: none; }
+
+@media screen and (min-width: 750px) {
+  .fs-proceso__paso:nth-child(2) { --fs-paso: 1; }
+  .fs-proceso__paso:nth-child(3) { --fs-paso: 2; }
+  .fs-proceso__paso:nth-child(4) { --fs-paso: 3; }
+  html.fs-anim .fs-proceso__paso > .fs-reveal:not(.fs-proceso__num) { transition-delay: calc(var(--fs-paso, 0) * 110ms); }
+
+  /* Línea: del centro del círculo 01 (x 178+24) al del 04 (252+268+247 + 3 gaps de 20 = 827); centro en y=24 */
+  .fs-proceso__pasos { position: relative; }
+  .fs-proceso .fs-proceso__num { position: relative; z-index: 1; }
+  .fs-proceso__pasos::before {
+    content: '';
+    position: absolute;
+    top: 24px;
+    left: calc(50% - 518px);
+    width: 827px;
+    height: 1px;
+    background: linear-gradient(90deg, #57a232 50%, transparent 0) 0 0 / 8px 1px repeat-x;
+    opacity: .5;
+    transform-origin: left;
+    transition: scale 1.4s var(--fs-ease) .2s;
+    pointer-events: none;
+  }
+  html.fs-anim .fs-proceso__pasos:has(.fs-reveal):not(:has(.fs-reveal.in))::before { scale: 0 1; }
+}

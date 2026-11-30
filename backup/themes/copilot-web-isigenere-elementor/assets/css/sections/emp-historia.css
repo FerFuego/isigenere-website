@@ -1,0 +1,73 @@
+/* Compañía — Casi 20 años. Figma Empresa 1131:33994, franja 05 (1131:34319, y 2773–3398): encabezado 1131:34323
+   (803 de ancho en y=2773) + carrusel 1131:34331 (viewport 1221 en x=110, y=2934). El carrusel es el bloque
+   emp-historia (blocks/emp-historia/style.css). 100 debajo del carrusel empieza la banda verde. */
+
+/* Título 1131:34324: caja 45 (CENTER) con 1 línea de 40 → 2.5 abajo */
+.fs-emp-historia { padding: 2.5px 0 100px; }
+
+/* Título: 700 38/40 tracking -2.28 #57A232; "Casi 20 años" 400 #706F6F */
+.fs-emp-historia__title {
+  max-width: 803px;
+  margin: 0 auto;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-emp-historia__title strong { font-weight: 700; color: #57a232; }
+
+/* Intro 1131:34325: caja 720×45 en y=2838 (CENTER, 2 líneas de 20 → 2840.5), 400 16/20 centrado */
+.fs-emp-historia__intro {
+  max-width: 720px;
+  margin: 25px auto 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Mobile — Figma Empresa Mobile 1131:43857 (390×453): columna con padding 0/20/40, gap 20. Título 26/30 tracking
+   -1.56 (2 líneas) · intro 15/21 (4 líneas). */
+@media screen and (max-width: 749px) {
+  .fs-emp-historia { padding: 0 20px 40px; }
+  .fs-emp-historia__title { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-emp-historia__intro { margin-top: 20px; font-size: 15px; line-height: 21px; }
+}
+
+/* ---------- Animación e interacción (capa común: motion.css; marcas: assets/js/emp/anim.js) ----------
+   La línea de tiempo aparece con un fundido y los hitos se encadenan: cada uno aparece, su círculo rebota y la línea
+   hasta el siguiente se dibuja (como los pasos 01–04 del prototipo). Solo opacidad y escala (≤ 1 al terminar): el track
+   desliza y un desplazamiento le cambiaría el ancho de scroll. */
+html.fs-anim .fs-emp-hcar.fs-reveal .fs-emp-hcar__item {
+  --fs-k: 0;
+  opacity: 0;
+  transition: opacity .7s var(--fs-ease) calc(var(--fs-k) * 150ms + .1s);
+}
+html.fs-anim .fs-emp-hcar.fs-reveal .fs-emp-hcar__item:nth-child(2) { --fs-k: 1; }
+html.fs-anim .fs-emp-hcar.fs-reveal .fs-emp-hcar__item:nth-child(3) { --fs-k: 2; }
+html.fs-anim .fs-emp-hcar.fs-reveal .fs-emp-hcar__item:nth-child(4) { --fs-k: 3; }
+html.fs-anim .fs-emp-hcar.fs-reveal .fs-emp-hcar__item:nth-child(n+5) { --fs-k: 4; }
+html.fs-anim .fs-emp-hcar.fs-reveal .fs-emp-hcar__year {
+  scale: .4;
+  transition: scale .6s cubic-bezier(.34, 1.56, .64, 1) calc(var(--fs-k) * 150ms + .15s);
+}
+html.fs-anim .fs-emp-hcar.fs-reveal .fs-emp-hcar__item::before {
+  scale: 0 1;
+  transform-origin: left;
+  transition: scale 1s var(--fs-ease) calc(var(--fs-k) * 150ms + .35s);
+}
+html.fs-anim .fs-emp-hcar.in .fs-emp-hcar__item { opacity: 1; }
+html.fs-anim .fs-emp-hcar.in .fs-emp-hcar__year,
+html.fs-anim .fs-emp-hcar.in .fs-emp-hcar__item::before { scale: none; }
+
+/* Flechas: crecen al pasar el mouse (como las de los carruseles de la capa común) */
+.fs-emp-hcar__btn { transition: scale .3s var(--fs-ease); }
+.fs-emp-hcar__btn:hover { scale: 1.12; }
+.fs-emp-hcar__btn:active { scale: .94; }
+/* El track toma el foco para moverse con las flechas del teclado (view.js) */
+.fs-emp-hcar__track:focus-visible { outline: 2px solid #57a232; outline-offset: 4px; }

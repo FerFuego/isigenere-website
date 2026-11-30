@@ -1,0 +1,322 @@
+{
+ "version": "0.4",
+ "title": "Servicios",
+ "type": "page",
+ "page_settings": {
+  "template": "elementor_theme"
+ },
+ "content": [
+  {
+   "id": "c510001",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c510000",
+     "elType": "widget",
+     "widgetType": "fs-serv-hero",
+     "isInner": false,
+     "settings": {
+      "hero_bg": {
+       "url": "tema:assets/images/heroes/servicios-drakenrijk.webp",
+       "id": ""
+      },
+      "hero_bg_alt": "Equipo de Isigenere sobre una planta solar flotante Isifloating",
+      "hero_title": "Mucho más que<br><strong>suministrar flotadores.</strong>",
+      "hero_text": "Te acompañamos desde el primer análisis hasta y durante la vida útil del activo, Más de 100 plantas en operación en 16 países respaldan cada recomendación.",
+      "hero_cta_enlace": {
+       "url": "#servicios",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "hero_cta": "Ver los servicios"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c510003",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c510002",
+     "elType": "widget",
+     "widgetType": "fs-serv-intro",
+     "isInner": false,
+     "settings": {
+      "intro_title": "Todo lo que necesitas<br><strong>para hacer realidad tu proyecto</strong>",
+      "intro_text": "Desde la ingeniería inicial hasta el soporte postventa. Trabajamos con EPCs, ingenierías, operadores y propietarios de activos en todas las fases del proyecto, con un equipo dedicado en exclusiva a solar flotante desde 2008."
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c51000d",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c51000c",
+     "elType": "widget",
+     "widgetType": "fs-serv-servicios",
+     "isInner": false,
+     "settings": {
+      "tab_filas": [
+       {
+        "_id": "c510004",
+        "tab_num": "01",
+        "tab_title_enlace": {
+         "url": "#ingenieria-y-consultoria",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "tab_title": "Ingeniería y consultoría",
+        "tab_text": "Análisis, diseño y documentación"
+       },
+       {
+        "_id": "c510005",
+        "tab_num": "02",
+        "tab_title_enlace": {
+         "url": "#fabricacion-y-suministro",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "tab_title": "Fabricación y suministro",
+        "tab_text": "Calidad controlada y entrega puntual."
+       },
+       {
+        "_id": "c510006",
+        "tab_num": "03",
+        "tab_title_enlace": {
+         "url": "#formacion-y-soporte",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "tab_title": "Formación y soporte en instalación",
+        "tab_text": "Formación certificada y equipo técnico en obra."
+       },
+       {
+        "_id": "c510007",
+        "tab_num": "04",
+        "tab_title_enlace": {
+         "url": "#om-y-postventa",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "tab_title": "O&M y postventa",
+        "tab_text": "Toda la vida útil del activo."
+       }
+      ],
+      "row_filas": [
+       {
+        "_id": "c510008",
+        "row_atributos": " id=\"ingenieria-y-consultoria\" class=\"wp-block-group fs-serv-row is-layout-flow wp-block-group-is-layout-flow\"",
+        "row_img": {
+         "url": "tema:assets/images/servicios/serv-servicio.jpg",
+         "id": ""
+        },
+        "row_img_alt": "Planta solar flotante Isifloating con técnicos de Isigenere",
+        "eyebrow_num": "01",
+        "eyebrow_label": "Ingeniería y consultoría",
+        "row_title": "El proyecto bien diseñado no da sorpresas",
+        "row_text": "Analizamos el cuerpo de agua y sus condiciones hidráulicas y climáticas antes de definir el diseño del sistema flotante más adecuado. Calculamos conforme a Eurocódigo, a las prácticas marítimas recomendadas y a las guías de DNV. Optimizamos el conjunto equilibrando el coste de los materiales con las opciones y costes de instalación para maximizar el TCO del proyecto.",
+        "item_title": "Análisis de factibilidad",
+        "item_text": "Estudio técnico del cuerpo de agua con base en la batimetría, topografía, niveles de operación, oleaje, geotecnia y condicionantes regulatorios.",
+        "item_title_2": "Documentación para bancabilidad",
+        "item_text_2": "Memorias de cálculo, informes estructurales y análisis de vida útil del activo, con la trazabilidad normativa que exigen ingenierías, financiadores e inversores.",
+        "item_title_3": "Diseño del sistema",
+        "item_text_3": "Ingeniería de detalle del sistema flotante: layout, cálculo de cargas de viento, ola y corriente, anclajes y amarres, conexionado eléctrico y estructura de accesos.",
+        "item_title_4": "Documentación para tramitar permisos",
+        "item_text_4": "Soporte en informes para conseguir los permisos ante Confederaciones Hidrográficas, ayuntamientos y organismos de cuenca. Experiencia en proyectos en 16 países.",
+        "row_cta_enlace": {
+         "url": "#estudio-viabilidad",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "row_cta": "Solicitar análisis"
+       },
+       {
+        "_id": "c510009",
+        "row_atributos": " id=\"fabricacion-y-suministro\" class=\"wp-block-group fs-serv-row is-layout-flow wp-block-group-is-layout-flow\"",
+        "row_img": {
+         "url": "tema:assets/images/servicios/serv-servicio.jpg",
+         "id": ""
+        },
+        "row_img_alt": "Planta solar flotante Isifloating con técnicos de Isigenere",
+        "eyebrow_num": "02",
+        "eyebrow_label": "Fabricación y suministro",
+        "row_title": "Fabricación propia. Calidad Controlada.",
+        "row_text": "Fabricamos los componentes del sistema Isifloating bajo un riguroso control de calidad propio en nuestras propias líneas de producción, tres a nivel mundial. Esta gestión integral nos permite asegurar plazos, materiales y trazabilidad de cada componente.",
+        "item_title": "Sistema Isifloating completo",
+        "item_text": "En la fabricación podemos integrar la estructura flotante, el sistema de anclajes y amarres, así como los componentes que sirven de soporte para los elementos eléctricos.",
+        "item_title_2": "Control de calidad",
+        "item_text_2": "Proceso riguroso y completo para asegurar la calidad de cada componente, desde los materiales hasta su distribución, con trazabilidad por proyecto y sistema de gestión certificado según ISO 9001.",
+        "item_title_3": "Materiales certificados",
+        "item_text_3": "Utilizamos HDPE virgen y nuestra propia formulación innovadora que lo combina con corcho natural, desarrollada para responder a los retos de proyectos grandes en embalses. Vida útil mayor a 25 años.",
+        "item_title_4": "Logística optimizada",
+        "item_text_4": "Sistema modular y apilable diseñado para minimizar costes logísticos e impacto de emisiones de CO<sub>2</sub>. Flexibilidad en los INCOTERMS y experiencia en aduanas para envíos internacionales.",
+        "row_cta_enlace": {
+         "url": "#estudio-viabilidad",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "row_cta": "Solicitar análisis"
+       },
+       {
+        "_id": "c51000a",
+        "row_atributos": " id=\"formacion-y-soporte\" class=\"wp-block-group fs-serv-row is-layout-flow wp-block-group-is-layout-flow\"",
+        "row_img": {
+         "url": "tema:assets/images/servicios/serv-servicio.jpg",
+         "id": ""
+        },
+        "row_img_alt": "Planta solar flotante Isifloating con técnicos de Isigenere",
+        "eyebrow_num": "03",
+        "eyebrow_label": "Formación y soporte en instalación",
+        "row_title": "El equipo en obra sabe lo que hace.",
+        "row_text": "El diseño del sistema Isifloating simplifica y agiliza su instalación, facilitando al personal encargado un aprendizaje rápido y una elevada productividad. Formamos a los instaladores y les damos el soporte necesario para reducir su curva de aprendizaje.",
+        "item_title": "Formación de instaladores",
+        "item_text": "Formación online y presencial previa, en obra y en nuestras instalaciones (visita a planta Isifloating y revisión de planos). Test de conocimientos para jefes de obra. Certificado de técnico instalador Isifloating.",
+        "item_title_2": "Apoyo técnico en la puesta en marcha",
+        "item_text_2": "Protocolo de verificación y pruebas de funcionamiento detallado para que el instalador realice su control de calidad y apoyo de Isigenere en la revisión.",
+        "item_title_3": "Asistencia técnica en obra",
+        "item_text_3": "Ingeniero de Isigenere en obra durante las fases críticas de montaje. Resolución de dudas en tiempo real y apoyo remoto continuo según las condiciones que afectan a la planta durante el montaje.",
+        "item_title_4": "Manual de instalación",
+        "item_text_4": "Documentación clara de montaje, componentes y herramientas, con buenas prácticas, seguridad y salud, y resolución de problemas. Vídeos demostrativos para que los instaladores accedan 24/7.",
+        "row_cta_enlace": {
+         "url": "#estudio-viabilidad",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "row_cta": "Solicitar análisis"
+       },
+       {
+        "_id": "c51000b",
+        "row_atributos": " id=\"om-y-postventa\" class=\"wp-block-group fs-serv-row is-layout-flow wp-block-group-is-layout-flow\"",
+        "row_img": {
+         "url": "tema:assets/images/servicios/serv-servicio.jpg",
+         "id": ""
+        },
+        "row_img_alt": "Planta solar flotante Isifloating con técnicos de Isigenere",
+        "eyebrow_num": "04",
+        "eyebrow_label": "O&M y postventa",
+        "row_title": "Activo productivo durante toda su vida útil.",
+        "row_text": "Aportamos el soporte técnico que necesites en todo momento, facilitamos documentación clara y detallada, resolvemos tus dudas y valoramos la viabilidad de ampliaciones.",
+        "item_title": "Manual de O&M",
+        "item_text": "Facilitamos documentación técnica clara y detallada para los trabajos de operación y mantenimiento, con tareas y frecuencias definidas por componente y adaptadas a cada proyecto.",
+        "item_title_2": "Inspecciones periódicas",
+        "item_text_2": "Protocolo de inspección visual y estructural para prevenir incidencias que repercutan en la operación de la planta solar flotante.",
+        "item_title_3": "Soporte técnico continuado",
+        "item_text_3": "Línea de soporte técnico para atender todas tus consultas. Respondemos en menos de 48 horas.",
+        "item_title_4": "Documentación para due diligence",
+        "item_text_4": "Informes técnicos actualizados para posibles auditorías, refinanciación o venta del activo. Historial completo de la instalación.",
+        "row_cta_enlace": {
+         "url": "#estudio-viabilidad",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "row_cta": "Solicitar información"
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c510011",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c510010",
+     "elType": "widget",
+     "widgetType": "fs-serv-porque",
+     "isInner": false,
+     "settings": {
+      "porque_title": "Por qué <strong>Isigenere</strong>",
+      "motivo_filas": [
+       {
+        "_id": "c510001",
+        "motivo_text": "<strong>+100 proyectos </strong>desarrollados en 16 países avalan nuestra experiencia"
+       },
+       {
+        "_id": "c510002",
+        "motivo_text": "<strong>Ayudamos y acompañamos</strong> a clientes y socios, sin asumir dirección de obra, ni montaje."
+       },
+       {
+        "_id": "c510003",
+        "motivo_text": "<strong>Asesoramos</strong> para <strong>optimizar</strong> el CAPEX y los costes de instalación y mantenimiento."
+       },
+       {
+        "_id": "c51000c",
+        "motivo_text": "<strong>Tecnología propia y patentada</strong> desde 2008."
+       },
+       {
+        "_id": "c51000d",
+        "motivo_text": "<strong>Dedicación exclusiva</strong> a solar flotante."
+       },
+       {
+        "_id": "c51000e",
+        "motivo_text": "Trabajamos con <strong>ingenierías, instaladores y propietarios</strong>."
+       },
+       {
+        "_id": "c51000f",
+        "motivo_text": "Cálculos según <strong>Eurocódigo y JIPs de DNV</strong>."
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c510013",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c510012",
+     "elType": "widget",
+     "widgetType": "fs-form-estudio",
+     "isInner": false,
+     "settings": {
+      "variante": "pagina"
+     },
+     "elements": []
+    }
+   ]
+  }
+ ]
+}

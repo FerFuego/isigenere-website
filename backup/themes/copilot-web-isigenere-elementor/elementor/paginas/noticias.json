@@ -1,0 +1,33 @@
+{
+  "version": "0.4",
+  "title": "Noticias",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_theme"
+  },
+  "content": [
+    {
+      "id": "fc30001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "fc30002",
+          "elType": "widget",
+          "widgetType": "fs-not-listado",
+          "isInner": false,
+          "settings": {
+            "migas": "<a href=\"/\">Inicio</a> › <a href=\"/conocimiento/\">Conocimiento</a> › <strong>Noticias</strong>",
+            "titulo": "Blog, prensa y sector",
+            "texto": "Artículos técnicos, notas de prensa, apariciones en medios y noticias del sector de la fotovoltaica flotante."
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

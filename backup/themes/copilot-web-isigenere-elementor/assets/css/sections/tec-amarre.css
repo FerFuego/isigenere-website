@@ -1,0 +1,69 @@
+/* Tecnología · Amarre elástico — Figma 1131:36569 (y 8239, 100px después de las cajas de anclaje): 1280×249 #57A232, radio 20.
+   Texto 705.8 en (56,48): 600 12/15 tracking 1.2 mayúsculas, 700 32/38 a 14, 16/24 a 14 (blanco).
+   Logos 1131:36575 en (738,71): caja blanca 374×108 radio 20; Isigenere 158.9×60.2 en (35,23), "&" 13×15 #57A232 en (205,50),
+   Seaflex 108.1×21.2 en (231.5,44.3) (bitmap blanco con exposición -1: se ve #2B2B2B). */
+
+.fs-section.fs-tec-amarre { padding: 100px max(16px, calc(50% - 640px)) 0; }
+.fs-tec-amarre .fs-tec-amarre__card {
+  position: relative;
+  box-sizing: border-box;
+  min-height: 249px;
+  padding: 48px 56px;
+  border-radius: 20px;
+  background: #57a232;
+  color: #fff;
+}
+/* ISE-042: en Figma la caja de texto (705.8) se mete debajo de los logos; como en la captura del cliente, el texto corta
+   en 690 y los logos van a 88 del borde derecho (x=818), centrados en vertical. */
+.fs-tec-amarre .fs-tec-amarre__copy { max-width: 690px; }
+.fs-tec-amarre .fs-tec-amarre__eyebrow { font-weight: 600; font-size: 12px; line-height: 15px; letter-spacing: 1.2px; text-transform: uppercase; }
+.fs-tec-amarre .fs-tec-amarre__title { margin-top: 14px; font-weight: 700; font-size: 32px; line-height: 38px; color: #fff; }
+.fs-tec-amarre .fs-tec-amarre__text { margin-top: 14px; font-size: 16px; line-height: 24px; }
+
+.fs-tec-amarre .fs-tec-amarre__logos {
+  position: absolute;
+  top: 50%;
+  right: 88px;
+  translate: 0 -50%;
+  display: flex;
+  align-items: flex-start;
+  width: 374px;
+  height: 108px;
+  border-radius: 20px;
+  background: #fff;
+}
+.fs-tec-amarre .fs-tec-amarre__isigenere { order: 1; width: 158.9px; height: 60.2px; margin: 23px 0 0 35px; }
+.fs-tec-amarre__logos::before {
+  content: '';
+  order: 2;
+  flex: 0 0 13px;
+  height: 15px;
+  margin: 50px 0 0 11.1px;
+  background: url('../../icons/tecnologia/amp.svg') center / 13px 15px no-repeat;
+}
+.fs-tec-amarre .fs-tec-amarre__seaflex { order: 3; width: 108.1px; height: 21.2px; margin: 44.3px 0 0 13.5px; }
+.fs-tec-amarre__logos img { width: 100%; height: 100%; object-fit: contain; }
+
+/* Mobile — Figma 1131:41926 (350×357.1): padding 28/20, gap 16; 600 11/17 tracking 2, 700 26/30 tracking -1.6, 15/21;
+   logos en caja 310×80.1 (padding 16/20, gap 20, centrados), Isigenere 127.1×48.1 y Seaflex 118.9×23.3, sin "&". */
+@media screen and (max-width: 749px) {
+  .fs-section.fs-tec-amarre { padding: 0 20px 40px; }
+  .fs-tec-amarre .fs-tec-amarre__card { min-height: 0; padding: 28px 20px; }
+  .fs-tec-amarre .fs-tec-amarre__eyebrow { font-size: 11px; line-height: 17px; letter-spacing: 2px; }
+  .fs-tec-amarre .fs-tec-amarre__title { margin-top: 16px; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-tec-amarre .fs-tec-amarre__text { margin-top: 16px; font-size: 15px; line-height: 21px; }
+  .fs-tec-amarre .fs-tec-amarre__logos {
+    position: static;
+    translate: none;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: auto;
+    height: auto;
+    margin-top: 16px;
+    padding: 16px 20px;
+  }
+  .fs-tec-amarre__logos::before { content: none; }
+  .fs-tec-amarre .fs-tec-amarre__isigenere { width: 127.1px; height: 48.1px; margin: 0; }
+  .fs-tec-amarre .fs-tec-amarre__seaflex { width: 118.9px; height: 23.3px; margin: 0; }
+}

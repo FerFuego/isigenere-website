@@ -1,0 +1,197 @@
+/* Proyecto (ficha) — "Otros proyectos" (bloque pdet-otros). Figma 1131:39093: 100 debajo del cuerpo; título 400 38/40
+   tracking −2.28 centrado (caja 45, y 3358.9), 3 cards 337×405 en x 191.6 (cada 362.2, gap 25.2) a 40 del título, botón
+   "Ver todos" 340×54 en x 575 (Figma no lo centra: 145 a la izquierda del centro) a 40 de las cards. 100 debajo va el
+   formulario (fs-ev-wrap). Card = la del carrusel de destacados (proy-destacados) con 405 de alto: nombre +265, datos y
+   potencia +292, "VER CASO →" +366.2, chips a +18.8 (borde derecho a 13), textos a +27.3. */
+
+.fs-section.fs-pdet-otros {
+  padding: 100px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+}
+.fs-pdet-otros__title {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 45px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Fila de cards: 4px de padding para la sombra (0 0 4 rgba(0,0,0,.25)) */
+.fs-pdet-otros__track {
+  display: flex;
+  gap: 25.21px;
+  box-sizing: content-box;
+  width: 1061.4px;
+  max-width: calc(100% - 40px);
+  margin: 36px 0 -4px max(16px, calc(50% - 532.4px));
+  padding: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.fs-pdet-otros__track::-webkit-scrollbar { display: none; }
+
+.fs-pdet-card {
+  position: relative;
+  flex: 0 0 337px;
+  height: 405px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.25);
+}
+.fs-pdet-card > * { position: absolute; margin: 0; }
+.fs-pdet-card__foto { top: 0; left: 0.42px; width: 336.577px; height: 244.635px; overflow: hidden; border-radius: 20px 20px 0 0; }
+.fs-pdet-card__foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.fs-pdet-card__chips { top: 18.79px; right: 13px; display: flex; align-items: center; gap: 8px; }
+.fs-pdet-card__flag { display: block; width: 28.749px; height: 28.749px; }
+.fs-pdet-card__tag {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: 28.749px;
+  padding: 0 12px;
+  border: 1px solid #57a232;
+  border-radius: 14.374px;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.48px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #57a232;
+}
+.fs-pdet-card__title {
+  top: 265.01px;
+  left: 27.3px;
+  width: 285px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  color: #57a232;
+}
+.fs-pdet-card__meta {
+  top: 292.01px;
+  left: 27.3px;
+  width: 285px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 21px;
+  color: #706f6f;
+}
+/* Potencia 1131:39289: Bold verde, cifra 24/24 + unidad 16/26, borde derecho en +315.3 */
+.fs-pdet-card__power {
+  top: 292.01px;
+  right: 21.7px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 26px;
+  text-align: right;
+  white-space: nowrap;
+  color: #57a232;
+}
+.fs-pdet-card__power span { font-size: 24px; line-height: 24px; }
+.fs-pdet-card__link { top: 363.5px; left: 27.27px; font-size: 12px; line-height: 19px; text-decoration: none; }
+.fs-pdet-card__link img { display: none; }
+.fs-pdet-card__link-txt {
+  display: inline;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 19px;
+  letter-spacing: 1.65px;
+  text-transform: uppercase;
+  text-decoration: underline;
+  color: #57a232;
+}
+.fs-section .fs-pdet-card__link { text-decoration: none; }
+
+/* Botón 1131:39159: verde, borde 1 blanco, radio 100, "VER TODOS" 400 16/20 tracking 0.3 blanco */
+.fs-pdet-otros__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 340px;
+  height: 54px;
+  margin: 40px 0 0 max(16px, calc(50% - 145px));
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #57a232;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #fff;
+}
+/* Hover: relleno verde oscuro + flecha de la capa común (.fs-btn-fx, motion.css) */
+
+/* Mobile — Figma 1131:43246 (auto-layout vertical, gap 20, padding 0/20/40/20; 40 después del contacto): título 400 26/30
+   tracking −1.56; fila deslizable hasta el borde (padding 4/20/8/2, gap 16) de cards 300 (foto 218, contenido p20/24/24 gap 12:
+   nombre 700 18/22, datos 15/21 | potencia 24/24, "VER CASO →" 600 12/19 tracking 1.65 subrayado); botón 350×54, 14/20. */
+@media screen and (max-width: 749px) {
+  .fs-section.fs-pdet-otros { padding: 40px 20px 40px; }
+  .fs-pdet-otros__title { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-pdet-otros__track {
+    box-sizing: border-box;
+    width: auto;
+    max-width: none;
+    margin: 20px -20px 0; /* a sangre a los dos lados: la sombra de la primera card no se corta (ISE-042) */
+    padding: 4px 20px 8px 22px;
+    gap: 16px;
+    scroll-snap-type: x mandatory;
+    scroll-padding: 0 0 0 22px;
+  }
+  .fs-pdet-card {
+    display: grid;
+    flex: 0 0 300px;
+    align-self: flex-start;
+    grid-template-columns: 1fr auto;
+    align-content: start;
+    column-gap: 12px;
+    height: auto;
+    padding-bottom: 24px;
+    scroll-snap-align: start;
+  }
+  .fs-pdet-card > * { position: static; }
+  .fs-pdet-card > .fs-pdet-card__chips { position: absolute; top: 16px; right: 16px; gap: 6px; }
+  .fs-pdet-card__foto { grid-column: 1 / -1; width: 100%; height: 218px; margin-bottom: 20px; border-radius: 0; }
+  .fs-pdet-card__tag { height: 30px; border-radius: 100px; line-height: 16px; letter-spacing: 0.5px; }
+  .fs-pdet-card__title { grid-column: 1 / -1; width: auto; margin: 0 24px 12px; font-size: 18px; line-height: 22px; letter-spacing: -0.4px; }
+  .fs-pdet-card__meta { width: auto; margin-left: 24px; font-size: 15px; line-height: 21px; }
+  .fs-pdet-card__power { align-self: start; margin-right: 24px; line-height: 24px; }
+  .fs-pdet-card__link { grid-column: 1 / -1; justify-self: start; margin: 12px 24px 0; font-size: 12px; line-height: 19px; text-decoration: none; }
+  .fs-pdet-card__link img { display: none; }
+  .fs-pdet-card__link-txt {
+    display: inline;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 19px;
+    letter-spacing: 1.65px;
+    text-transform: uppercase;
+    text-decoration: underline;
+    color: #57a232;
+  }
+  .fs-pdet-otros__btn { width: 100%; margin: 20px 0 0; font-size: 14px; letter-spacing: 0.28px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   Título hacia arriba y cards con zoom (.94 → 1) escalonadas (motion.js; clases en blocks/pdet-otros/render.php), potencia
+   0 → valor (.fs-count). "Ver todos" entra desde su contenedor (.fs-pdet-otros__actions), así el botón conserva su hover.
+   En mobile la fila se desliza: las cards que arrancan fuera (2.ª en adelante) entran sin retardo al desplazarlas. */
+@media screen and (max-width: 749px) {
+  html.fs-anim .fs-pdet-otros .fs-pdet-card.fs-reveal:nth-child(n+2) { transition-delay: 0s; }
+}
+
+/* Elementor (adaptación del CSS copiado): el subrayado de links de las secciones se devuelve con
+   `.fs-section a:where(…)` (bloques-wp.css, 0,1,1), que le gana a las reglas de solo clase de arriba. */
+.fs-section .fs-pdet-otros__btn { text-decoration: none; }
+@media screen and (max-width: 749px) {
+  .fs-section .fs-pdet-card__link { text-decoration: none; }
+}

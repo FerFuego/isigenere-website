@@ -1,0 +1,75 @@
+/* Proyectos destacados — Figma Home 1131:31801, franja 09 (1131:31820, y 4222–4901). Carrusel en blocks/proyectos-carrusel. */
+
+.fs-proyectos { padding: 100.08px 0 0; } /* título en y=4222.08 */
+
+/* Título 38/40, tracking -2.28, caja 632 centrada; gris + verde bold */
+.fs-proyectos__title {
+  max-width: 632px;
+  margin: 0 auto;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-proyectos__title strong { font-weight: 700; color: #57a232; }
+
+/* Bajada 16/20, caja 735 (x 352–1087), y=4322 */
+.fs-proyectos .fs-proyectos__intro {
+  max-width: 735px;
+  margin: 19.92px 0 0 max(16px, calc(50% - 368px));
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Carrusel: cards en y=4402 (40px después de la bajada) */
+.fs-proyectos .fs-pcar { margin-top: 40px; }
+
+/* Botón 340×54 en (570, 4847), mismo estilo que los botones verdes */
+.fs-proyectos .fs-proyectos__actions { margin: 20px 0 0 max(16px, calc(50% - 150px)); }
+.fs-proyectos__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 340px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* Mobile — Figma Home Mobile 1131:29709 (390×801): padding 40/20, gap 20; carrusel (blocks/proyectos-carrusel)
+   con flechas centradas debajo; botón al ancho. */
+@media screen and (max-width: 749px) {
+  .fs-proyectos { padding: 40px 20px; }
+  .fs-proyectos__title { max-width: none; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-proyectos .fs-proyectos__intro { max-width: none; margin: 20px 0 0; font-size: 15px; line-height: 21px; }
+  .fs-proyectos .fs-pcar { margin-top: 20px; }
+  .fs-proyectos .fs-proyectos__actions { margin: 40px 0 0; } /* ISE-045: 40 bajo las flechas del carrusel (20 arriba de ellas), en todos los carruseles */
+  .fs-proyectos__cta { width: 100%; }
+  .fs-proyectos__cta .wp-block-button__link { width: 100%; font-size: 14px; letter-spacing: 0.3px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   Cards del carrusel con zoom (.94 → 1), escalonadas. Las que arrancan fuera de la ventana del carrusel (4.ª en
+   adelante en desktop, 2.ª en adelante en mobile) entran sin retardo cuando se las desplaza a la vista. */
+html.fs-anim .fs-proyectos .fs-pcar__card.fs-reveal:not(.in) { translate: none; scale: .94; }
+html.fs-anim .fs-proyectos .fs-pcar__card.fs-reveal:nth-child(n+4) { transition-delay: 0s; }
+@media screen and (max-width: 749px) {
+  html.fs-anim .fs-proyectos .fs-pcar__card.fs-reveal:nth-child(n+2) { transition-delay: 0s; }
+}

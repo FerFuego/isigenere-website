@@ -1,0 +1,63 @@
+/* Bloques de WordPress que usa el markup copiado de la referencia (block theme). Los widgets de sección imprimen el
+   mismo HTML que el sitio de referencia (wp-block-group, wp-block-image, wp-block-buttons, details, listas…); acá van
+   los estilos de núcleo que allá cargaba WordPress con esos bloques, para que el CSS de secciones copiado mida igual.
+   - Layout "flow" con block gap 0 (global-styles del theme.json de la referencia). Mismos selectores y especificidad que
+     los de WordPress clásico (que trae 24px): este archivo se imprime después y los pisa.
+   - Estilo base de botones (global-styles) y CSS de los bloques button, buttons, details, group, image y list
+     (wp-includes/blocks/<bloque>/style.min.css de WordPress 6.8, solo lo que aplica a este markup).
+   Copiado tal cual: no editar a mano (si cambia WordPress, volver a copiarlo de la referencia). */
+
+/* global-styles: layout */
+:root { --wp--style--block-gap: 0px; }
+:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}
+:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}
+:root :where(.is-layout-flow) > *{margin-block-start: 0px;margin-block-end: 0;}
+:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}
+:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}
+:root :where(.is-layout-constrained) > *{margin-block-start: 0px;margin-block-end: 0;}
+:root :where(.is-layout-flex){gap: 0px;}
+:root :where(.is-layout-grid){gap: 0px;}
+.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}
+.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}
+.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}
+.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}
+.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}
+.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}
+.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}
+.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}
+body .is-layout-flex{display: flex;}
+.is-layout-flex{flex-wrap: wrap;align-items: center;}
+.is-layout-flex > :is(*, div){margin: 0;}
+body .is-layout-grid{display: grid;}
+.is-layout-grid > :is(*, div){margin: 0;}
+
+/* global-styles: botones */
+:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;line-height: inherit;padding: calc(0.667em + 2px) calc(1.333em + 2px);text-decoration: none;}
+
+/* wp-block-library (común) */
+.wp-element-button{cursor:pointer}
+html :where(img[class*=wp-image-]){height:auto;max-width:100%}
+:where(figure){margin:0 0 1em}
+
+/* wp-block-group */
+.wp-block-group{box-sizing:border-box}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}
+
+/* wp-block-button */
+.wp-block-button__link{align-content:center;box-sizing:border-box;cursor:pointer;display:inline-block;height:100%;text-align:center;word-break:break-word}.wp-block-button__link.aligncenter{text-align:center}.wp-block-button__link.alignright{text-align:right}:where(.wp-block-button__link){border-radius:9999px;box-shadow:none;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}.wp-block-button[style*=text-decoration] .wp-block-button__link{text-decoration:inherit}.wp-block-buttons>.wp-block-button.has-custom-width{max-width:none}.wp-block-buttons>.wp-block-button.has-custom-width .wp-block-button__link{width:100%}.wp-block-buttons>.wp-block-button.has-custom-font-size .wp-block-button__link{font-size:inherit}.wp-block-buttons>.wp-block-button.wp-block-button__width-25{width:calc(25% - var(--wp--style--block-gap, .5em)*.75)}.wp-block-buttons>.wp-block-button.wp-block-button__width-50{width:calc(50% - var(--wp--style--block-gap, .5em)*.5)}.wp-block-buttons>.wp-block-button.wp-block-button__width-75{width:calc(75% - var(--wp--style--block-gap, .5em)*.25)}.wp-block-buttons>.wp-block-button.wp-block-button__width-100{flex-basis:100%;width:100%}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-25{width:25%}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-50{width:50%}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-75{width:75%}.wp-block-button.is-style-squared,.wp-block-button__link.wp-block-button.is-style-squared{border-radius:0}.wp-block-button.no-border-radius,.wp-block-button__link.no-border-radius{border-radius:0!important}:root :where(.wp-block-button .wp-block-button__link.is-style-outline),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link){border:2px solid;padding:.667em 1.333em}:root :where(.wp-block-button .wp-block-button__link.is-style-outline:not(.has-text-color)),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-text-color)){color:currentColor}:root :where(.wp-block-button .wp-block-button__link.is-style-outline:not(.has-background)),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-background)){background-color:initial;background-image:none}
+
+/* wp-block-buttons */
+.wp-block-buttons{box-sizing:border-box}.wp-block-buttons.is-vertical{flex-direction:column}.wp-block-buttons.is-vertical>.wp-block-button:last-child{margin-bottom:0}.wp-block-buttons>.wp-block-button{display:inline-block;margin:0}.wp-block-buttons.is-content-justification-left{justify-content:flex-start}.wp-block-buttons.is-content-justification-left.is-vertical{align-items:flex-start}.wp-block-buttons.is-content-justification-center{justify-content:center}.wp-block-buttons.is-content-justification-center.is-vertical{align-items:center}.wp-block-buttons.is-content-justification-right{justify-content:flex-end}.wp-block-buttons.is-content-justification-right.is-vertical{align-items:flex-end}.wp-block-buttons.is-content-justification-space-between{justify-content:space-between}.wp-block-buttons.aligncenter{text-align:center}.wp-block-buttons:not(.is-content-justification-space-between,.is-content-justification-right,.is-content-justification-left,.is-content-justification-center) .wp-block-button.aligncenter{margin-left:auto;margin-right:auto;width:100%}.wp-block-buttons[style*=text-decoration] .wp-block-button,.wp-block-buttons[style*=text-decoration] .wp-block-button__link{text-decoration:inherit}.wp-block-buttons.has-custom-font-size .wp-block-button__link{font-size:inherit}.wp-block-buttons .wp-block-button__link{width:100%}.wp-block-button.aligncenter{text-align:center}
+
+/* wp-block-details */
+.wp-block-details{box-sizing:border-box}.wp-block-details summary{cursor:pointer}
+
+/* wp-block-list */
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}
+
+/* wp-block-image (lo que aplica: imagen simple, sin alineación ni lightbox) */
+.wp-block-image>a,.wp-block-image>figure>a{display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}.wp-block-image[style*=border-radius] img,.wp-block-image[style*=border-radius]>a{border-radius:inherit}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-image figure{margin:0}
+
+/* Links: en la referencia van subrayados (global-styles: a:where(:not(.wp-element-button))) y Elementor los deja sin
+   subrayar con `.elementor a{text-decoration:none}` (0,1,1). Se devuelve el subrayado dentro de las secciones con la
+   misma especificidad: el CSS de secciones, que se imprime después, sigue mandando. */
+.fs-section a:where(:not(.wp-element-button)) { text-decoration: underline; }

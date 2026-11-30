@@ -1,0 +1,34 @@
+{
+  "version": "0.4",
+  "title": "Aviso legal",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_theme"
+  },
+  "content": [
+    {
+      "id": "fc7a001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "fc7a002",
+          "elType": "widget",
+          "widgetType": "fs-leg",
+          "isInner": false,
+          "settings": {
+            "variante": "aviso-legal",
+            "titulo": "Aviso legal",
+            "fecha": "Última actualización: 2026",
+            "cuerpo": "<p>Del sitio web <a href=\"https://www.isifloating.com\">https://www.isifloating.com</a> (en adelante, Sitio Web) de Isigenere S.L. (en adelante, Nosotros). Cuando hablamos de «Usuario» o «Usuarios», nos referimos a cualquier persona física o jurídica que acceda, navegue o utilice el Sitio Web.</p>\n<h2 class=\"wp-block-heading\">1. Información general</h2>\n<p>En cumplimiento de lo establecido en la Ley 34/2002, de Servicios de la Sociedad de la Información y Comercio Electrónico (LSSI), te informamos de que este Sitio Web es titularidad de Isigenere S.L.</p>\n<ul class=\"wp-block-list\">\n<li><strong>Razón social:</strong> Isigenere S.L.</li>\n<li><strong>CIF:</strong> B-54390786</li>\n<li><strong>Dirección:</strong> Calle Constitución 19, Beneixama, 03460, Alicante, España</li>\n<li><strong>Correo electrónico de contacto:</strong> <a href=\"mailto:isifloating@isigenere.com\">isifloating@isigenere.com</a></li>\n<li><strong>Correo electrónico de privacidad:</strong> <a href=\"mailto:rrhh@isigenere.com\">rrhh@isigenere.com</a></li>\n</ul>\n<p>Al navegar por este Sitio Web, aceptas este Aviso Legal y te comprometes a utilizar el sitio de forma adecuada y conforme a la normativa vigente.</p>\n<h2 class=\"wp-block-heading\">2. Objeto del Sitio Web</h2>\n<p>En este Sitio Web compartimos información sobre nuestros servicios de ingeniería, soluciones de energía renovable y tecnología fotovoltaica flotante. También ponemos a tu disposición formularios de contacto, solicitud de estudios, suscripción a noticias del sector y envío de candidaturas profesionales.</p>\n<h2 class=\"wp-block-heading\">3. Condiciones de uso</h2>\n<p>Como Usuario, te comprometes a:</p>\n<ul class=\"wp-block-list\">\n<li>Utilizar el Sitio Web de forma lícita y respetuosa.</li>\n<li>No realizar actividades que puedan dañar, sobrecargar o inutilizar el sitio.</li>\n<li>No intentar acceder a áreas restringidas sin autorización.</li>\n<li>No introducir software malicioso, scripts automatizados o contenido ofensivo.</li>\n</ul>\n<p>Nos reservamos el derecho a limitar o bloquear el acceso a Usuarios que incumplan estas condiciones.</p>\n<h2 class=\"wp-block-heading\">4. Propiedad intelectual e industrial</h2>\n<p>Todos los contenidos de este Sitio Web —textos, imágenes, diseños, logotipos, documentos descargables, vídeos, gráficos y estructura del sitio— son propiedad de Isigenere S.L. o de terceros que nos han autorizado su uso.</p>\n<p>Queda prohibido:</p>\n<ul class=\"wp-block-list\">\n<li>Reproducir, distribuir o comunicar públicamente cualquier contenido sin autorización explícita de Isigenere S.L.</li>\n<li>Modificar o transformar los materiales publicados.</li>\n<li>Utilizar nuestros documentos técnicos o gráficos con fines comerciales sin permiso expreso de Isigenere S.L.</li>\n</ul>\n<p>Puedes visualizar y descargar los documentos disponibles en el Sitio Web únicamente para uso personal o profesional informativo, nunca para redistribución o explotación comercial.</p>\n<h2 class=\"wp-block-heading\">5. Enlaces externos</h2>\n<p>En este Sitio Web incluimos enlaces a sitios de terceros para ampliar información o facilitar recursos. No somos responsables del contenido, políticas de privacidad o prácticas de dichos sitios externos. Te recomendamos revisar sus condiciones antes de navegar por ellos.</p>\n<h2 class=\"wp-block-heading\">6. Responsabilidad</h2>\n<p>Aunque trabajamos para mantener el Sitio Web actualizado y seguro, no podemos garantizar la ausencia total de errores técnicos, la disponibilidad continua del servicio ni la exactitud absoluta de toda la información publicada.</p>\n<p>No asumimos responsabilidad por daños derivados del uso del Sitio Web, descargas de documentos o contenidos de terceros e interacciones en enlaces externos.</p>\n<p>Si detectas cualquier incidencia, puedes escribirnos al correo electrónico de contacto: <a href=\"mailto:isifloating@isigenere.com\">isifloating@isigenere.com</a>.</p>\n<h2 class=\"wp-block-heading\">7. Protección de datos personales</h2>\n<p>El tratamiento de tus datos personales se regula en nuestra Política de Privacidad, donde detallamos:</p>\n<ul class=\"wp-block-list\">\n<li>Qué datos recogemos.</li>\n<li>Para qué los utilizamos.</li>\n<li>Tus derechos como Usuario.</li>\n<li>Cómo puedes ejercerlos.</li>\n</ul>\n<p>Te invitamos a consultar nuestra Política de Privacidad para obtener información completa y actualizada.</p>\n<h2 class=\"wp-block-heading\">8. Política de cookies</h2>\n<p>Utilizamos cookies técnicas y de terceros (Google Maps, YouTube). Puedes consultar su uso y configuración en nuestra Política de Cookies.</p>\n<h2 class=\"wp-block-heading\">9. Legislación aplicable y jurisdicción</h2>\n<p>Este Aviso Legal se rige por la legislación española. Para cualquier conflicto relacionado con el uso del Sitio Web, nos someteremos a los juzgados y tribunales de Villena (Alicante), salvo que la normativa establezca otra jurisdicción.</p>\n<h2 class=\"wp-block-heading\">10. Modificaciones del Aviso Legal</h2>\n<p>Podemos actualizar este Aviso Legal para adaptarlo a cambios normativos o mejoras en nuestros servicios. La versión vigente será siempre la publicada en esta página.</p>"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

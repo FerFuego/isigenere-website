@@ -1,0 +1,108 @@
+{
+  "version": "0.4",
+  "title": "Proyectos",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_theme"
+  },
+  "content": [
+    {
+      "id": "5b10001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "5b10002",
+          "elType": "widget",
+          "widgetType": "fs-proy-hero",
+          "isInner": false,
+          "settings": {
+            "foto": {
+              "url": "tema:assets/images/heroes/proyectos-capdepera.webp",
+              "id": ""
+            },
+            "foto_alt": "Planta solar flotante Isifloating sobre una balsa de riego",
+            "migas": "<a href=\"/\">Inicio</a> › <strong>Proyectos</strong>",
+            "titulo": "Cuerpos de agua que <br><strong>ya generan energía</strong>",
+            "texto": "Más de 100 proyectos en 16 países. Balsas, embalses y lagos, canteras y explotaciones mineras, y otras superficies de agua singulares. Todos con tecnología Isifloating.",
+            "boton_texto": "OBTENER ESTUDIO GRATIS",
+            "boton_enlace": {
+              "url": "#estudio-viabilidad",
+              "is_external": "",
+              "nofollow": "",
+              "custom_attributes": ""
+            }
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "5b10003",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "5b10004",
+          "elType": "widget",
+          "widgetType": "fs-proy-destacados",
+          "isInner": false,
+          "settings": {
+            "titulo": "Proyectos destacados."
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "5b10005",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "5b10006",
+          "elType": "widget",
+          "widgetType": "fs-proy-listado",
+          "isInner": false,
+          "settings": {
+            "titulo": "Todos los proyectos."
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "5b10007",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "css_classes": "fs-sin-espacios"
+      },
+      "elements": [
+        {
+          "id": "5b10008",
+          "elType": "widget",
+          "widgetType": "fs-form-estudio",
+          "isInner": false,
+          "settings": {
+            "variante": "pagina"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

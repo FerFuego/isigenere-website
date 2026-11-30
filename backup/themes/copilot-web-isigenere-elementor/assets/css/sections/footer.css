@@ -1,0 +1,206 @@
+/* Footer — Figma componente Footer 1043:9970 (instancia 1131:32511) + 1131:32654. Composición libre de 845.33px
+   (y 8260.67–9106 en la Home); 99.67px después del formulario. Posiciones = Figma, relativas al centro (720). */
+
+.fs-footer {
+  position: relative;
+  margin-top: 99.67px;
+  overflow: hidden;
+  color: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+}
+/* Fondo: rectángulo verde de 1449px desde x=-4.5 con radio 50 (solo se ven las curvas de arriba) */
+.fs-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -4.5px;
+  bottom: 0;
+  left: -4.5px;
+  border-radius: 50px 50px 0 0;
+  background: #57a232;
+}
+.fs-footer__stage { position: relative; height: 893.73px; } /* 845.33 + 48.4: la imagen de ayudas mide 102.4 (antes 54) */
+.fs-footer__stage > * { position: absolute; margin: 0; }
+.fs-footer a { color: inherit; text-decoration: none; }
+
+/* Rótulos: SemiBold 11/17.05, tracking 1.98, mayúsculas */
+.fs-footer__kicker { font-weight: 600; font-size: 11px; line-height: 17.05px; letter-spacing: 1.98px; text-transform: uppercase; white-space: nowrap; }
+.fs-footer__kicker--news { top: 84.03px; left: calc(50% - 331.5px); }
+.fs-footer__kicker--sitio { top: 430.33px; left: calc(50% - 108.5px); }
+.fs-footer__kicker--politicas { top: 430.33px; left: calc(50% + 103.5px); }
+.fs-footer__kicker--contacto { top: 430.33px; left: calc(50% + 333.5px); }
+
+/* Newsletter: texto 13.6/22.44 caja 309 */
+.fs-footer__news-text { top: 112.03px; left: calc(50% - 331.5px); width: 309px; font-weight: 400; font-size: 16px; line-height: 24px; } /* ISE-045: 16 como los campos (antes 13.6), igual en mobile */
+.fs-footer__form { top: 84.03px; left: calc(50% + 3.9px); width: 340px; }
+.fs-footer__field { display: block; width: 314px; margin-left: 14.6px; }
+.fs-footer__field + .fs-footer__field { margin-top: 15px; }
+.fs-footer__field input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 24px; /* texto 17 + 6 + línea 1px blanca */
+  padding: 0 0 6px;
+  border: 0;
+  border-bottom: 1px solid #fff;
+  border-radius: 0;
+  background: transparent;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 17px;
+  color: #fff;
+}
+.fs-footer__field input::placeholder { color: #fff; opacity: 1; }
+/* Legal: checkbox 17 (borde 1px blanco, radio 4) en (739.5, +206.03); texto 12/17 en x=768.5, caja 295.4 */
+/* Texto legal breve (ISE-045, como los demás formularios): va dentro del form (orden en mobile) pero en desktop se
+   muestra en la columna izquierda, 18 debajo del texto del newsletter (x=50%-331.5, caja 309) */
+.fs-footer__form { position: absolute; }
+.fs-footer__info-legal { position: absolute; top: 166px; /* 18 bajo el texto de 16 (y=+250) */ left: -335.4px; width: 309px; margin: 0; font-weight: 400; font-size: 10.5px; line-height: 15px; }
+.fs-footer__info-legal strong { font-weight: 600; }
+.fs-footer__info-legal a { text-decoration: underline; text-underline-position: from-font; }
+.fs-footer__legal { display: flex; gap: 12px; margin: 20px 0 0 15.6px; font-size: 12px; line-height: 17px; }
+.fs-footer__legal + .fs-footer__legal { margin-top: 12px; }
+.fs-footer__legal span { width: 295.4px; }
+.fs-footer__legal input {
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  background: transparent;
+  appearance: none;
+  cursor: pointer;
+}
+.fs-footer__legal input:checked { background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M4.5 8.8l2.6 2.6 5.4-5.4' fill='none' stroke='%2357a232' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 17px no-repeat; }
+.fs-footer__legal a { text-decoration: underline; text-underline-position: from-font; }
+/* Botón blanco 340×54 en (723.9, +281.03), texto verde 16/20 mayúsculas tracking 0.28 */
+.fs-footer__submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 340px;
+  height: 54px;
+  margin-top: 24px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 1000px;
+  background: #fff;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #57a232;
+  cursor: pointer;
+}
+
+/* Divisor 1064 en (189.5, +401.03) */
+.fs-footer__divider { top: 401.03px; left: calc(50% - 530.5px); width: 1064px; height: 1px; border: 0; background: #fff; }
+
+/* Marca */
+.fs-footer__logo { top: 430.33px; left: calc(50% - 530.5px); line-height: 0; }
+.fs-footer__logo img { display: block; width: 220px; height: 68px; }
+.fs-footer__claim { top: 514.03px; left: calc(50% - 531px); width: 340px; font-weight: 600; font-size: 16px; line-height: 22px; }
+.fs-footer__address { top: 574.03px; left: calc(50% - 531px); width: 273px; font-weight: 400; font-size: 14px; line-height: 20px; }
+
+/* Listas de links: 13.6/22.44 */
+.fs-footer__links { padding: 0; list-style: none; font-weight: 400; font-size: 13.6px; line-height: 22.44px; }
+.fs-footer__links--sitio { top: 458.33px; left: calc(50% - 108.5px); }
+.fs-footer__links--politicas { top: 458.33px; left: calc(50% + 103.5px); }
+@media screen and (min-width: 750px) {
+  .fs-footer__links--sitio { max-width: 200px; }
+  .fs-footer__links--politicas { max-width: 218px; }
+}
+.fs-footer__links--contacto { top: 458.33px; left: calc(50% + 353.5px); }
+.fs-footer__icon { display: block; }
+.fs-footer__icon--tel { top: 465.33px; left: calc(50% + 335.5px); width: 9px; height: 8px; }
+.fs-footer__icon--mail { top: 487.33px; left: calc(50% + 333.5px); width: 13px; height: 9px; }
+.fs-footer__social { top: 517.33px; line-height: 0; }
+.fs-footer__social img { display: block; width: 34px; height: 34px; }
+.fs-footer__social--linkedin { left: calc(50% + 333.5px); }
+.fs-footer__social--youtube { left: calc(50% + 377.5px); }
+
+/* Logos de ayudas (ISE-043): la imagen del cliente (fondo propio) con esquinas redondeadas como las demás fotos, 887 de
+   ancho como la franja de Figma (los logos quedan del mismo tamaño), centrada en 721, y=+688.53 */
+.fs-footer__ayudas {
+  top: 688.53px;
+  left: 50%; /* ISE-045: centrada en la página (antes +1, el centro de la franja de Figma) */
+  width: min(887px, 100% - 40px);
+  line-height: 0;
+  transform: translateX(-50%);
+}
+.fs-footer__ayudas img { display: block; width: 100%; height: auto; border-radius: 20px; }
+
+/* Copyright 13.1/20.34 centrado en x=721.5, 25.6 debajo de los logos (y=+816.53; en Figma 768.13 con la franja de 54) */
+.fs-footer__copy { top: 816.53px; left: 50%; font-weight: 400; font-size: 13.1px; line-height: 20.34px; white-space: nowrap; transform: translateX(-50%); }
+
+
+/* Mobile — Figma Home Mobile 1131:29907 (390×1464.6): verde a sangre sin radio, padding 40/20/24. El escenario
+   absoluto de desktop pasa a una grilla de 2 columnas (165 + 20 + 165) en el orden del markup:
+   newsletter (gap 20) · línea · marca (gap 16) · Sitio | Políticas · Contacto · logos de ayudas · copyright,
+   bloques separados 40. */
+@media screen and (max-width: 749px) {
+  .fs-footer { margin-top: 0; padding: 40px 20px 24px; }
+  .fs-footer::before { right: 0; left: 0; border-radius: 0; }
+  /* Columnas que se reparten el ancho (165 + 20 + 165 a 390): con 165 fijas, en teléfonos más angostos (375, 360) el footer
+     se corría a la derecha y la imagen de los logos quedaba descentrada (ISE-045) */
+  .fs-footer__stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 20px; height: auto; }
+  .fs-footer .fs-footer__stage > * { position: static; grid-column: 1 / -1; transform: none; }
+
+  .fs-footer .fs-footer__kicker--news { grid-row: 1; }
+  .fs-footer .fs-footer__news-text { grid-row: 2; }
+  .fs-footer .fs-footer__form { grid-row: 3; }
+  .fs-footer .fs-footer__divider { grid-row: 4; }
+  .fs-footer .fs-footer__logo { grid-row: 5; }
+  .fs-footer .fs-footer__claim { grid-row: 6; }
+  .fs-footer .fs-footer__address { grid-row: 7; }
+
+  /* Rótulos 600 11/17 tracking 2 */
+  .fs-footer__kicker { line-height: 17px; letter-spacing: 2px; }
+
+  /* Newsletter: texto 13/19 a 20; campos de 39 (padding 8, texto 16/22, gap 8, línea 1) separados 20 */
+  .fs-footer .fs-footer__news-text { width: auto; margin-top: 20px; font-size: 16px; line-height: 24px; } /* ISE-045: 16 como los campos */
+  .fs-footer .fs-footer__form { width: auto; margin-top: 20px; }
+  .fs-footer__field { width: auto; margin-left: 0; padding-top: 8px; }
+  .fs-footer__field + .fs-footer__field { margin-top: 20px; }
+  .fs-footer__field input { height: 31px; padding-bottom: 8px; font-size: 16px; line-height: 22px; }
+  .fs-footer__legal { margin: 20px 0 0; }
+  .fs-footer__info-legal { position: static; width: auto; margin-top: 20px; }
+  .fs-footer__legal span { width: auto; }
+  .fs-footer__legal input { flex: 0 0 20px; width: 20px; height: 20px; }
+  .fs-footer__submit { width: 100%; margin-top: 20px; font-size: 14px; letter-spacing: 0.3px; }
+
+  .fs-footer .fs-footer__divider { width: auto; margin-top: 40px; }
+
+  /* Marca: logo 180×55.6 · claim 600 15/21 · dirección 13/19, gap 16 */
+  .fs-footer .fs-footer__logo { justify-self: start; margin-top: 40px; }
+  .fs-footer__logo img { width: 180px; height: 55.6px; }
+  .fs-footer .fs-footer__claim { width: auto; margin-top: 16px; font-size: 15px; line-height: 21px; }
+  .fs-footer .fs-footer__address { width: auto; margin-top: 16px; font-size: 13px; line-height: 19px; }
+
+  /* Sitio | Políticas: rótulo + lista 13/26 a 12 */
+  .fs-footer .fs-footer__kicker--sitio { grid-column: 1; grid-row: 8; margin-top: 40px; }
+  .fs-footer .fs-footer__kicker--politicas { grid-column: 2; grid-row: 8; margin-top: 40px; }
+  .fs-footer__links { font-size: 13px; line-height: 26px; }
+  .fs-footer .fs-footer__links--sitio { grid-column: 1; grid-row: 9; margin-top: 12px; }
+  .fs-footer .fs-footer__links--politicas { grid-column: 2; grid-row: 9; align-self: start; margin-top: 12px; }
+
+  /* Contacto: rótulo · teléfono y mail 13/19 con ícono de 14 a 10px (filas cada 31) · redes 34 (gap 10) a 16 */
+  .fs-footer .fs-footer__kicker--contacto { grid-row: 10; margin-top: 40px; }
+  .fs-footer .fs-footer__links--contacto { grid-row: 11; margin-top: 12px; padding-left: 24px; line-height: 19px; }
+  .fs-footer__links--contacto li + li { margin-top: 12px; }
+  .fs-footer .fs-footer__icon { grid-row: 11; justify-self: start; align-self: start; }
+  .fs-footer .fs-footer__icon--tel { margin: 17.5px 0 0 2.5px; } /* 12 + 5.5 */
+  .fs-footer .fs-footer__icon--mail { width: 14px; height: 10px; margin-top: 47.5px; } /* 12 + 31 + 4.5 */
+  .fs-footer .fs-footer__social { grid-row: 12; justify-self: start; margin-top: 16px; }
+  .fs-footer .fs-footer__social--youtube { margin-left: 44px; }
+
+  /* Logos de ayudas: caja blanca 350, padding 16, columna centrada con gap 12 */
+  .fs-footer .fs-footer__ayudas { grid-row: 13; width: auto; min-width: 0; margin-top: 40px; }
+  .fs-footer .fs-footer__ayudas img { max-width: 100%; }
+
+  .fs-footer .fs-footer__copy { grid-row: 14; margin-top: 40px; font-size: 13px; line-height: 19px; text-align: center; }
+}

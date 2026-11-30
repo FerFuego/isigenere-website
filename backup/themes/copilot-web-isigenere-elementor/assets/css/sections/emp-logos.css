@@ -1,0 +1,41 @@
+/* Compañía — Empresas que ya confían. Figma Empresa 1131:33994, franja 09 (1131:34800, y 5832–5971): rectángulo de
+   1569 con borde 1 #57A232 que sale de la pantalla (se ven las líneas de arriba y abajo) · texto 1131:34828 (x=193,
+   caja 46 CENTER → primera línea en 5877) · fila de logos (bloque emp-logos) en una ventana de x=513 a 1360 con
+   fundidos blancos a los lados. 100 debajo empieza el formulario (fs-ev-wrap). */
+
+.fs-emp-logos {
+  box-sizing: border-box;
+  height: 139px;
+  border-top: 1px solid #57a232;
+  border-bottom: 1px solid #57a232;
+}
+.fs-emp-logos__inner { position: relative; max-width: 1440px; height: 100%; margin: 0 auto; }
+
+/* Texto: 400 20/25 tracking -1 #706F6F; "ya confían en Isigenere" 700 #57A232 */
+.fs-emp-logos__text {
+  position: absolute;
+  top: 44px;
+  left: 193px;
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  letter-spacing: -1px;
+  color: #706f6f;
+}
+.fs-emp-logos__text strong { font-weight: 700; color: #57a232; }
+
+/* Ventana de logos: 847 de ancho desde x=513; los logos centrados en y=5905 (72 desde el borde) */
+.fs-emp-logos .fs-emp-marquee { position: absolute; top: 42px; left: 513px; width: 847px; height: 60px; }
+
+/* Mobile — Figma Empresa Mobile 1131:44086 (390×196): tarjeta 350 con borde 1 #57A232, radio 20, padding 24/20
+   (+ borde), gap 20: texto 17/23 (2 líneas) + pista de 308×40 con fundidos de 14. */
+@media screen and (max-width: 749px) {
+  /* ISE-045 (pedido de la clienta): sin caja, como en desktop y como las certificaciones de la Home: una línea arriba y
+     otra abajo de lado a lado; los 40 hasta el formulario pasan a margen (antes, padding de la franja con la caja dentro) */
+  .fs-emp-logos { height: auto; margin-bottom: 40px; padding: 0; }
+  .fs-emp-logos__inner { height: auto; padding: 24px 20px; }
+  .fs-emp-logos__text { position: static; font-size: 17px; line-height: 23px; letter-spacing: 0; }
+  .fs-emp-logos .fs-emp-marquee { position: relative; top: auto; left: auto; width: auto; height: 40px; margin-top: 20px; }
+}

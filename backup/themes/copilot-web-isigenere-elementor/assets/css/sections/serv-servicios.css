@@ -1,0 +1,423 @@
+/* Servicios · Pestañas + los 4 servicios — Figma Servicios 1131:33268, franjas 03–07 (y 977–3289) y estado
+   "Servicios detalle" 1131:33657: al recorrer los servicios, las pestañas quedan fijas arriba sobre una banda blanca
+   (en Figma: 4 px sobre las pestañas y 13 debajo, rectángulo 1131:33758) y se marca el servicio visible (assets/js/serv/tabs.js).
+   La sección arranca en 973 (= 977 − 4, fin de serv-intro) y termina 100 debajo del último servicio (Por qué en 3389).
+   Selectores de 2 clases para los márgenes: le ganan a :root :where(.is-layout-flow) > * (PROBLEMAS D19). */
+
+.fs-serv-servicios { padding-bottom: 100px; }
+
+/* ---------- Pestañas (1131:33357, 1112×166 centradas en x=164) ----------
+   También en Aplicaciones · entornos (ISE-043; widths propios en apl-entornos.css). */
+
+/* Bloque fijo: banda blanca 4 + 166 + 13 = 183 (1131:33758 en el estado detalle). Primer servicio en 1165 → 9 debajo.
+   Queda pegada justo debajo del header fijo (Figma 1131:33657: el header sigue visible arriba de las pestañas):
+   --fs-header-h = barra de admin + nav (97 → 84 al bajar), lo calcula motion.js. No se anima (fs-no-reveal en el markup). */
+:is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tabs {
+  position: sticky;
+  top: var(--fs-header-h, 0px);
+  z-index: 20;
+  padding: 4px 0 13px;
+  background: #fff;
+}
+
+/* Fila: 4 pestañas de 267 · 238 · 267 · 217 separadas por líneas de 1×166 #706F6F con 20 a cada lado */
+.fs-serv-tabs__bar { display: flex; width: 1112px; height: 166px; margin: 0 auto; }
+.fs-serv-tab {
+  position: relative;
+  flex: 0 0 auto;
+  width: 267px;
+  padding-top: 15px;
+}
+:is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab + .fs-serv-tab { margin-left: 20px; padding-left: 20px; border-left: 1px solid #706f6f; }
+.fs-serv-tab:nth-child(2) { width: 259px; }  /* 1 + 20 + 238 */
+.fs-serv-tab:nth-child(3) { width: 288px; }  /* 1 + 20 + 267 */
+.fs-serv-tab:nth-child(4) { width: 238px; }  /* 1 + 20 + 217 */
+
+/* Número en círculo 49.2 (borde 1 INSIDE, fondo blanco): Montserrat 500 18/23, tracking -0.42 */
+:is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab__num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 49.2px;
+  height: 49.2px;
+  margin: 0;
+  border: 1px solid #706f6f;
+  border-radius: 50%;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 23px;
+  letter-spacing: -0.42px;
+  color: #706f6f;
+}
+
+/* Nombre: 700 16/21.84 mayúsculas tracking -0.42; caja de 19 (1 línea) en y=1050.7 → línea en 1049.28 (8.08 bajo el círculo).
+   La 3.ª (2 líneas en 235 de ancho, caja 39) → 1048.36 */
+:is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab__title {
+  margin: 8.08px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 21.84px;
+  letter-spacing: -0.42px;
+  text-transform: uppercase;
+  color: #706f6f;
+}
+:is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab:nth-child(3) .fs-serv-tab__title { max-width: 235px; margin-top: 7.16px; }
+.fs-serv-tab__title a { color: inherit; text-decoration: none; }
+.fs-serv-tab__title a::after { content: ''; position: absolute; inset: 0; } /* toda la pestaña es el link */
+.fs-serv-tab__title a:focus-visible { outline: none; }
+.fs-serv-tab:has(a:focus-visible) { outline: 2px solid #57a232; outline-offset: 4px; }
+
+/* Bajada: 400 16/20 #706F6F. Cajas de Figma: 1 línea (19) en y=1079.7 → 8.08 bajo el nombre; la 2.ª (2 líneas, caja 29) → 3.08;
+   la 3.ª (2 líneas, caja 34 en y=1099.7) → 4.66 */
+:is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab__text {
+  margin: 8.08px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+:is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab:nth-child(2) .fs-serv-tab__text { margin-top: 3.08px; }
+:is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab:nth-child(3) .fs-serv-tab__text { margin-top: 4.66px; }
+
+/* Subrayado de la activa (1131:33373): 266×1 #57A232, 22.5 debajo de la bajada (y 1121.7).
+   Al cambiar de pestaña el subrayado crece de izquierda a derecha y los colores pasan suave (lenguaje del menú). */
+.fs-serv-tab::after {
+  content: '';
+  display: block;
+  width: calc(100% - 1px);
+  height: 1px;
+  margin-top: 22.5px;
+  background: #57a232;
+  scale: 0 1;
+  transform-origin: left;
+  transition: scale .45s var(--fs-ease, ease);
+}
+:is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab__num { transition: border-color .3s, color .3s; }
+:is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab__title { transition: color .3s; }
+:is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab:hover .fs-serv-tab__title { color: #57a232; }
+
+/* Activa (Figma: la 1.ª): número, círculo y nombre #57A232 + subrayado. Sin JS queda marcada la 1.ª. */
+.fs-serv-tab.is-active .fs-serv-tab__num,
+.fs-serv-tabs__bar:not(.is-ready) .fs-serv-tab:first-child .fs-serv-tab__num { border-color: #57a232; color: #57a232; }
+.fs-serv-tab.is-active .fs-serv-tab__title,
+.fs-serv-tabs__bar:not(.is-ready) .fs-serv-tab:first-child .fs-serv-tab__title { color: #57a232; }
+.fs-serv-tab.is-active::after,
+.fs-serv-tabs__bar:not(.is-ready) .fs-serv-tab:first-child::after { scale: 1 1; }
+
+/* ISE-045 (pedido de la clienta): arriba, sin scroll, las pestañas son las de siempre; cuando la banda queda fija
+   (serv/tabs.js le pone .is-compacta) pasa a una fila compacta: número en círculo de 40 + nombre al lado, sin la bajada,
+   centrado entre las líneas (12 arriba y 12 hasta el subrayado). tabs.js compensa la diferencia de alto con
+   margin-bottom para que el contenido de abajo no salte. Solo desktop: en mobile no son fijas. */
+@media screen and (min-width: 750px) {
+  :is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tabs.is-compacta { padding: 0 0 8px; }
+  .fs-serv-tabs.is-compacta .fs-serv-tabs__bar { height: auto; }
+  :is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tabs.is-compacta .fs-serv-tab {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    column-gap: 12px;
+    align-items: center;
+    padding-top: 12px;
+  }
+  :is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tabs.is-compacta .fs-serv-tab__num { width: 40px; height: 40px; font-size: 16px; line-height: 20px; }
+  :is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tabs.is-compacta .fs-serv-tabs__bar .fs-serv-tab:nth-child(n) .fs-serv-tab__title { max-width: none; margin: 0; }
+  :is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tabs.is-compacta .fs-serv-tab__text { display: none; }
+  .fs-serv-tabs.is-compacta .fs-serv-tab::after { grid-column: 1 / -1; margin-top: 12px; }
+  .fs-serv-tabs.is-compacta .fs-serv-tabs__bar { animation: fs-tabs-compacta .25s ease both; }
+  .fs-section.fs-serv-servicios .fs-serv-row { scroll-margin-top: 90px; } /* banda compacta (~76) + aire */
+}
+@keyframes fs-tabs-compacta { from { opacity: 0; } to { opacity: 1; } }
+
+/* ---------- Servicios (filas foto + texto; 516 de alto, la 4.ª 456; 40 entre filas) ---------- */
+
+/* Fila 1 (1131:33557): foto 413 a la izquierda (x 187), texto 632 en x 622 → 1067 desde 187 */
+.fs-serv-servicios .fs-serv-row {
+  display: flex;
+  align-items: stretch;
+  gap: 22px;
+  width: 1067px;
+  margin: 40px 0 0 calc(50% - 533px); /* x 187 */
+  scroll-margin-top: 192px; /* banda fija (183) + 9 como en Figma; el header fijo lo suma html { scroll-padding-top } */
+}
+.fs-serv-servicios .fs-serv-tabs + .fs-serv-row { margin-top: 9px; }
+/* Filas 2 y 4 (1131:33607, 33630): texto 642 a la izquierda (x 187), foto 417 a la derecha (x 837) */
+.fs-serv-servicios .fs-serv-row:nth-child(odd) { flex-direction: row-reverse; justify-content: flex-end; gap: 8px; }
+/* Fila 3 (1131:33578): foto 417 en x 186, texto 642 en x 620 → 1076 */
+.fs-serv-servicios .fs-serv-row:nth-child(4) { gap: 17px; width: 1076px; margin-left: calc(50% - 534px); }
+
+/* Foto: recorte STRETCH de la misma foto en las 4 (x 53.2–94.3 %, y 1.2–99 %), radio 20. Con cover sobre la foto entera
+   ese recorte queda en object-position X 92 % (filas 1–3) y 97 % (fila 4, 417×456): el cliente puede cambiarla sin deformar. */
+.fs-serv-row__img {
+  position: relative;
+  flex: 0 0 417px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 20px;
+}
+.fs-serv-row:nth-child(2) .fs-serv-row__img { flex-basis: 413px; }
+.fs-serv-row__img img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.fs-serv-row__body { flex: 0 0 642px; }
+.fs-serv-row:nth-child(2) .fs-serv-row__body { flex-basis: 632px; }
+
+/* Etiqueta (1131:33572): círculo 30 (borde 1 #57A232, fondo blanco) con el número 500 12; nombre en x+36,
+   700 12/21.84 mayúsculas tracking -0.42 #57A232 */
+.fs-serv-eyebrow { display: flex; align-items: center; gap: 6px; height: 30px; }
+.fs-serv-servicios .fs-serv-eyebrow__num {
+  display: flex;
+  flex: 0 0 30px;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  margin: 0;
+  border: 1px solid #57a232;
+  border-radius: 50%;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 13px;
+  color: #57a232;
+}
+.fs-serv-servicios .fs-serv-eyebrow__label {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 21.84px;
+  letter-spacing: -0.42px;
+  text-transform: uppercase;
+  color: #57a232;
+}
+
+/* Título (1131:33577): caja 434×22 en y=40 → línea 21.84 en 40.08; 700 20/21.84 tracking -0.42 #57A232. La 4.ª: caja 471 */
+.fs-serv-servicios .fs-serv-row__title {
+  max-width: 434px;
+  margin: 10.08px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 21.84px;
+  letter-spacing: -0.42px;
+  color: #57a232;
+}
+.fs-serv-row:nth-child(5) .fs-serv-row__title { max-width: 471px; }
+
+/* Texto (1131:33576): 624 de ancho en y=72; 400 16/20 #706F6F */
+.fs-serv-servicios .fs-serv-row__text {
+  max-width: 624px;
+  margin: 10.08px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+
+/* Ítems: 2×2, 10 debajo del texto; columnas en x 0 y 325 (la 2.ª fila en 326; en la fila 3, 327), 10 entre filas.
+   Cada ítem = un texto de Figma: 1.ª línea 700 #57A232 + resto 400 #706F6F, 16/20. Anchos de caja de Figma. */
+.fs-serv-servicios .fs-serv-row__items {
+  display: grid;
+  grid-template-columns: 305px 1fr;
+  align-items: start;
+  gap: 10px 20px;
+  margin-top: 10px;
+}
+.fs-serv-item { width: 305px; }
+.fs-serv-item:nth-child(2) { width: 317px; }
+.fs-serv-item:nth-child(3) { width: 306px; }
+.fs-serv-item:nth-child(4) { width: 306px; margin-left: 1px; }
+.fs-serv-row:nth-child(2) .fs-serv-item:nth-child(2) { width: 301px; }
+.fs-serv-row:nth-child(4) .fs-serv-item:nth-child(4) { margin-left: 2px; }
+.fs-serv-servicios .fs-serv-item__title,
+.fs-serv-servicios .fs-serv-item__text {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-size: 16px;
+  line-height: 20px;
+}
+.fs-serv-servicios .fs-serv-item__title { font-weight: 700; color: #57a232; }
+.fs-serv-servicios .fs-serv-item__text { font-weight: 400; color: #706f6f; }
+
+/* Botón (1131:33570): 340×54, 10 debajo de los ítems; x dentro del texto 144 · 144 · 136 · 108.5.
+   #57A232, borde 1 blanco, radio 100; texto 400 16/20 mayúsculas tracking 0.28 blanco */
+.fs-serv-servicios .fs-serv-row__ctas { margin: 10px 0 0 144px; }
+.fs-serv-servicios .fs-serv-row:nth-child(4) .fs-serv-row__ctas { margin-left: 136px; }
+.fs-serv-servicios .fs-serv-row:nth-child(5) .fs-serv-row__ctas { margin-left: 108.5px; }
+.fs-serv-row__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 340px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* ---------- Animación (capa común motion.css / motion.js) ----------
+   Foto y texto enfrentados: cada uno entra desde su lado, como las columnas texto/imagen del prototipo. Filas 1 y 3
+   (hijos 2 y 4 de la sección): foto a la izquierda; filas 2 y 4 (row-reverse): foto a la derecha. El texto entra escalonado
+   (etiqueta, título, texto, ítems, botón). Mismo recorrido que .fs-reveal--izq / --der (36 px); :not(.in) deja que .in lo anule. */
+@media screen and (min-width: 750px) {
+  html.fs-anim .fs-serv-row:nth-child(even) > .fs-serv-row__img.fs-reveal:not(.in),
+  html.fs-anim .fs-serv-row:nth-child(odd) > .fs-serv-row__body > .fs-reveal:not(.in) { translate: -36px 0; }
+  html.fs-anim .fs-serv-row:nth-child(odd) > .fs-serv-row__img.fs-reveal:not(.in),
+  html.fs-anim .fs-serv-row:nth-child(even) > .fs-serv-row__body > .fs-reveal:not(.in) { translate: 36px 0; }
+}
+/* Mobile: foto arriba y texto abajo (no están enfrentados) → la foto entra con zoom y el texto sube */
+@media screen and (max-width: 749px) {
+  html.fs-anim .fs-serv-row__img.fs-reveal:not(.in) { translate: none; scale: .94; }
+}
+
+/* ---------- Mobile — Figma Servicios Mobile 1131:43407 ----------
+   Pestañas 1131:43425 "Navegación servicios · desliza": fila que desliza (370 de ancho desde x 20 hasta el borde, 20 al final),
+   4 ítems de 200, gap 16; cada ítem columna gap 10: círculo 48 (500 18/22), nombre 700 15/21, bajada 400 15/21.
+   Sin líneas ni subrayado; la activa en verde y SIN mayúsculas ("Ingeniería y consultoría"), las demás en mayúsculas.
+   En mobile no quedan fijas (Figma no dibuja ese estado). 20 debajo de la bajada de serv-intro, 40 hasta el primer servicio.
+   Servicios 1131:43446/43465/43484/43503: columna con padding 0/20/40/20, gap 20: foto 350×320 (FILL, radio 20), etiqueta
+   "01   INGENIERÍA…" 12/19 tracking 1.65 (número 500, nombre 700), título 700 18/22, texto 400 15/21, ítems con título
+   700 15/21 + 6 + texto 15/21, botón 350×54 (texto 14/20). */
+@media screen and (max-width: 749px) {
+  .fs-serv-servicios { padding-bottom: 0; }
+  /* Pestañas mobile (ISE-044, Figma mobile de Servicios y Aplicaciones): lista de tarjetas de 350 (borde 1 verde, radio 20,
+     padding 10/15/12, gap 10): círculo 34 (500 15 verde) a la izquierda, a 14 del texto; nombre 700 16/20 mayúsculas
+     verde, bajada 400 13/17 gris y "MÁS INFORMACIÓN →" 600 11/16 tracking 1.65 verde. Toda la tarjeta lleva a su fila.
+     No quedan fijas ni marcan la activa. */
+  :is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tabs { position: static; margin: 0 0 40px; padding: 0; background: none; }
+  .fs-serv-servicios .fs-serv-tabs { margin: 0 20px 40px; } /* la sección no tiene padding lateral en mobile */
+  .fs-serv-tabs__bar { flex-direction: column; gap: 10px; width: auto; height: auto; }
+  :is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab,
+  :is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab + .fs-serv-tab,
+  .fs-apl-entornos .fs-apl-entornos__tabs .fs-serv-tab:nth-child(n) {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr);
+    column-gap: 14px;
+    width: auto;
+    margin: 0;
+    padding: 10px 15px 11px;
+    border: 1px solid #57a232;
+    border-radius: 20px;
+  }
+  .fs-serv-tab::after { display: none; }
+  :is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab .fs-serv-tab__num {
+    grid-row: 1 / span 2;
+    width: 34px;
+    height: 34px;
+    margin-top: 4px;
+    border-color: #57a232;
+    font-size: 15px;
+    line-height: 18px;
+    letter-spacing: 0;
+    color: #57a232;
+  }
+  :is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab:nth-child(n) .fs-serv-tab__title,
+  .fs-apl-entornos .fs-apl-entornos__tabs .fs-serv-tab:nth-child(n) .fs-serv-tab__title {
+    grid-column: 2;
+    max-width: none;
+    margin: 0;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    color: #57a232;
+  }
+  :is(.fs-serv-servicios, .fs-apl-entornos) .fs-serv-tab:nth-child(n) .fs-serv-tab__text,
+  .fs-apl-entornos .fs-apl-entornos__tabs .fs-serv-tab:nth-child(n) .fs-serv-tab__text {
+    grid-column: 2;
+    margin: 0;
+    font-size: 13px;
+    line-height: 17px;
+  }
+  .fs-serv-tab__text::after {
+    content: 'Más información →';
+    display: block;
+    margin-top: 4px;
+    font-weight: 600;
+    font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 1.65px;
+    text-transform: uppercase;
+    color: #57a232;
+  }
+
+  .fs-serv-servicios .fs-serv-row,
+  .fs-serv-servicios .fs-serv-row:nth-child(n),
+  .fs-serv-servicios .fs-serv-tabs + .fs-serv-row {
+    flex-direction: column;
+    gap: 0;
+    width: auto;
+    margin: 0;
+    padding: 0 20px 40px;
+    scroll-margin-top: 20px;
+  }
+  .fs-serv-row__img,
+  .fs-serv-row:nth-child(n) .fs-serv-row__img { flex: 0 0 auto; height: 320px; }
+  .fs-serv-row__img img,
+  .fs-serv-row:nth-child(n) .fs-serv-row__img img { object-position: 50% 50%; }
+  .fs-serv-row__body,
+  .fs-serv-row:nth-child(n) .fs-serv-row__body { flex: 0 0 auto; }
+
+  /* Etiqueta: un solo texto "01   INGENIERÍA Y CONSULTORÍA" (3 espacios), envuelve desde el número. Primer hijo del cuerpo:
+     3 clases para el margen (D19); tamaño de letra en el contenedor para que la línea mida 19 (E12) y el espacio del HTML
+     entre los dos párrafos mida lo mismo que en Figma ("01   " = 30.39 = "01" 15.75 + espacio 4.89 + 9.75). */
+  .fs-serv-servicios .fs-serv-row__body > .fs-serv-eyebrow {
+    display: block;
+    height: auto;
+    margin-top: 20px;
+    font-family: var(--wp--preset--font-family--montserrat);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 19px;
+    letter-spacing: 1.65px;
+  }
+  .fs-serv-servicios .fs-serv-eyebrow__num,
+  .fs-serv-servicios .fs-serv-eyebrow__label {
+    display: inline;
+    width: auto;
+    height: auto;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    font-size: 12px;
+    line-height: 19px;
+    letter-spacing: 1.65px;
+  }
+  .fs-serv-servicios .fs-serv-eyebrow__num { margin-right: 9.75px; }
+
+  .fs-serv-servicios .fs-serv-row__title,
+  .fs-serv-row:nth-child(n) .fs-serv-row__title { max-width: none; margin-top: 20px; font-size: 18px; line-height: 22px; }
+  /* Fila 2: Figma corta "Fabricación propia. ⏎Calidad Controlada." con un salto propio de mobile */
+  .fs-serv-row:nth-child(3) .fs-serv-row__title { max-width: 200px; } /* "Fabricación propia." 172.5 < 200 < 245.2 "… Calidad" */
+  .fs-serv-servicios .fs-serv-row__text { max-width: none; margin-top: 20px; font-size: 15px; line-height: 21px; }
+  .fs-serv-servicios .fs-serv-row__items { display: block; margin-top: 0; }
+  .fs-serv-item,
+  .fs-serv-row:nth-child(n) .fs-serv-item:nth-child(n) { width: auto; margin: 20px 0 0; }
+  .fs-serv-servicios .fs-serv-item__title,
+  .fs-serv-servicios .fs-serv-item__text { font-size: 15px; line-height: 21px; }
+  .fs-serv-servicios .fs-serv-item__text { margin-top: 6px; }
+  .fs-serv-servicios .fs-serv-row__ctas,
+  .fs-serv-servicios .fs-serv-row:nth-child(n) .fs-serv-row__ctas { margin: 20px 0 0; }
+  .fs-serv-row__cta { width: 100%; }
+  .fs-serv-row__cta .wp-block-button__link { width: 100%; font-size: 14px; }
+}

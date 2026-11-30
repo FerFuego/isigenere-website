@@ -1,0 +1,101 @@
+/* Cifras — Figma Home 1131:31801, franja 04. Fondo 1131:31810 (#57A232, y 718–1166 = 448px) que
+   arranca 66px DEBAJO del hero (se ve en sus esquinas redondeadas). Contenido 1131:32633. */
+
+.fs-hero { z-index: 1; } /* el hero queda por encima del fondo verde que se mete debajo */
+
+.fs-cifras {
+  position: relative;
+  z-index: 0;
+  box-sizing: border-box;
+  height: 448px;
+  margin-top: -66px; /* 784 (fin del hero) → 718 */
+  padding: 158px 16px 0; /* primera línea del título en y=876 */
+  background: #57a232;
+  color: #fff;
+}
+
+/* Título: 2 líneas 38/40, tracking -2.28, centrado; caja 707 (y 880–952, el texto de 80px la desborda centrado) */
+.fs-cifras__title {
+  max-width: 707px;
+  margin: 0 auto;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #fff;
+}
+.fs-cifras__title strong { font-weight: 700; }
+
+/* 4 columnas separadas 80px, centradas (x 351–1090); números en y=1000 (caja 35), etiquetas centradas en y≈1061.5 */
+.fs-cifras__items {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-top: 44px; /* 956 → 1000 */
+  padding-left: 1px; /* Figma centra el bloque en 720.5 */
+}
+.fs-cifras__item { text-align: center; }
+.fs-cifras .fs-cifras__num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 35px;
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 22px;
+  letter-spacing: -0.42px;
+}
+.fs-cifras .fs-cifras__label {
+  margin: 16.5px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+/* Cada columna es una caja de ancho fijo en Figma (más ancha que su texto, PROBLEMAS B23):
+   +100 → 199 (x 351) · 16 → 70 (x 630) · 5 → 98 (x 780) · +18 → 132 (x 958) */
+.fs-cifras__item:nth-child(1) { flex: 0 0 199px; }
+.fs-cifras__item:nth-child(2) { flex: 0 0 70px; }
+.fs-cifras__item:nth-child(3) { flex: 0 0 98px; }
+.fs-cifras__item:nth-child(4) { flex: 0 0 132px; }
+
+/* Mobile — Figma Home Mobile 1131:29596 (390×351): fondo verde a continuación del hero (sin meterse debajo),
+   padding 40/20; título 26/30 tracking -1.6; cifras en grilla 2×2 de 165, gap 20 horizontal y 24 vertical. */
+@media screen and (max-width: 749px) {
+  .fs-cifras { height: auto; margin-top: 0; padding: 40px 20px; }
+  .fs-cifras__title { max-width: none; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-cifras__items {
+    display: grid;
+    grid-template-columns: repeat(2, 165px);
+    justify-content: center;
+    column-gap: 20px;
+    row-gap: 24px;
+    margin-top: 20px;
+    padding-left: 0;
+  }
+  .fs-cifras__item:nth-child(n) { flex: none; }
+  /* Número 700 44/44 tracking -0.4; etiqueta 15/21 a 8px, puede ir en 2 líneas */
+  .fs-cifras .fs-cifras__num { height: 44px; font-size: 44px; line-height: 44px; letter-spacing: -0.4px; }
+  .fs-cifras .fs-cifras__label { margin-top: 8px; font-size: 15px; line-height: 21px; white-space: normal; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   motion.js marca el contenedor (.fs-cifras__items) y cuenta los números; él queda quieto y cada cifra sube
+   escalonada 110 ms. */
+html.fs-anim .fs-cifras__items.fs-reveal { opacity: 1; translate: none; }
+html.fs-anim .fs-cifras__items.fs-reveal > .fs-cifras__item {
+  opacity: 0;
+  translate: 0 28px;
+  transition: opacity .8s var(--fs-ease), translate .9s var(--fs-ease);
+  transition-delay: calc((var(--fs-i, 0) + var(--fs-cifra, 0)) * 110ms);
+}
+html.fs-anim .fs-cifras__items.fs-reveal.in > .fs-cifras__item { opacity: 1; translate: none; }
+.fs-cifras__item:nth-child(2) { --fs-cifra: 1; }
+.fs-cifras__item:nth-child(3) { --fs-cifra: 2; }
+.fs-cifras__item:nth-child(4) { --fs-cifra: 3; }

@@ -1,0 +1,32 @@
+/* Compañía — Misión · Visión · Valores. Figma Empresa 1131:33994, franja 07 (1131:34415, y 4228–4686) con la pestaña
+   Misión; Visión y Valores en los estados 1131:34924 y 1131:35183. Las pestañas y los paneles son el bloque emp-mvv
+   (blocks/emp-mvv/style.css). 100 arriba y 100 abajo (y 4128–4786 con Misión). */
+
+.fs-emp-mvv { padding: 100px 0; }
+
+/* Título 1131:34416: caja 1252, 2 líneas, 400 38/46.32 centrado #706F6F; "Qué", "dónde", "cómo" 700 #57A232 */
+.fs-emp-mvv__title {
+  max-width: 1252px;
+  margin: 0 auto;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 46px;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-emp-mvv__title strong { font-weight: 700; color: #57a232; }
+
+/* Mobile — Figma Empresa Mobile 1131:43992 (390×1189): columna con padding 40/20, gap 20; título 26/30 tracking -1.56
+   (3 líneas: "vamos" queda sola). */
+@media screen and (max-width: 749px) {
+  .fs-emp-mvv { padding: 40px 20px; }
+  .fs-emp-mvv__title { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+}
+
+/* ---------- Animación e interacción ----------
+   Pestañas: el color cambia con una transición y las inactivas se tiñen de verde suave al pasar el mouse. Al cambiar de
+   pestaña, la bajada y las tarjetas del panel nuevo aparecen escalonadas (blocks/emp-mvv/view.js, solo opacidad y
+   desplazamiento: las alturas son las de cada panel). La entrada al hacer scroll: assets/js/emp/anim.js. */
+.fs-emp-tabs__tab { transition: background-color .35s var(--fs-ease), color .35s var(--fs-ease); }
+.fs-emp-tabs__tab:not(.is-active):hover { background-color: var(--fs-verde-suave, #eaf4e4); }

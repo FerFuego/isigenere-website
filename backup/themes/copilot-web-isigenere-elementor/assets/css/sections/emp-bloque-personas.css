@@ -1,0 +1,62 @@
+/* Personas (Compañía) — Figma Empresa 1131:34836 / 1131:34874. Fila de 5 tarjetas de 204 repartidas en 1110
+   (directivos, 42.5 debajo del título) o 1100 (desarrollo de negocio = gap 20, 37.5 debajo de la bajada).
+   Tarjeta 204×321: foto circular 204 · nombre 600 18/22 tracking -0.42 #57A232 (línea en +220) · cargo 400 16/20
+   #706F6F (en +244, caja 206 / 184) · LinkedIn 18 #57A232 en +303. */
+
+.fs-emp-personas {
+  display: flex;
+  justify-content: space-between;
+  width: 1110px;
+  max-width: calc(100% - 32px);
+}
+.fs-emp-personas--negocio { width: 1100px; }
+/* Márgenes con 2 clases: el layout "flow" de WordPress pone margin-block-start 0 a los hijos directos */
+.fs-section .fs-emp-personas { margin: 42.5px auto 0; }
+.fs-section .fs-emp-personas--negocio { margin-top: 37.5px; }
+
+.fs-emp-personas__card { position: relative; flex: 0 0 204px; height: 321px; text-align: center; }
+.fs-emp-personas__photo { display: block; width: 204px; height: 204px; border-radius: 50%; object-fit: cover; }
+.fs-emp-personas__name {
+  margin: 16px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 22px;
+  letter-spacing: -0.42px;
+  white-space: nowrap;
+  color: #57a232;
+}
+.fs-emp-personas__role {
+  width: 206px;
+  margin: 2px -1px 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+.fs-emp-personas--negocio .fs-emp-personas__role { width: 184px; margin: 2px 10px 0; }
+.fs-emp-personas__in { position: absolute; top: 303px; left: 93px; display: block; width: 18px; height: 18px; color: #57a232; }
+.fs-emp-personas__in svg { display: block; width: 18px; height: 18px; }
+
+/* Mobile — Figma Empresa Mobile 1131:44031 / 1131:44058: 2 columnas de 165 (gap 20, filas 28), la impar centrada;
+   tarjeta en columna con gap 8: foto 140 · nombre (165, puede ir en 2 líneas) · cargo 15/21 · LinkedIn 18. */
+@media screen and (max-width: 749px) {
+  .fs-emp-personas,
+  .fs-emp-personas--negocio { flex-wrap: wrap; justify-content: center; gap: 28px 20px; width: auto; max-width: none; }
+  .fs-section .fs-emp-personas,
+  .fs-section .fs-emp-personas--negocio { margin-top: 20px; }
+  .fs-emp-personas__card { display: flex; flex-direction: column; align-items: center; gap: 8px; flex: 0 0 165px; height: auto; }
+  .fs-emp-personas__photo { width: 140px; height: 140px; }
+  .fs-emp-personas__name { margin: 0; white-space: normal; }
+  .fs-emp-personas__role,
+  .fs-emp-personas--negocio .fs-emp-personas__role { width: auto; margin: 0; font-size: 15px; line-height: 21px; }
+  .fs-emp-personas__in { position: static; }
+}
+
+/* Elementor (adaptación): `.elementor img { height: auto; border-radius: 0 }` (frontend.min.css, 0,1,1) le gana a la
+   clase sola de la foto; se repiten alto y radio con más especificidad. */
+.elementor .fs-emp-personas__photo { height: 204px; border-radius: 50%; }
+@media (max-width: 749px) {
+  .elementor .fs-emp-personas__photo { height: 140px; }
+}

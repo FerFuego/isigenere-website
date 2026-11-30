@@ -1,0 +1,86 @@
+/* Compañía — Equipo. Figma Empresa 1131:33994, franja 08 (1131:34835, y 4786–5732): título 1131:34872 (caja 724×45,
+   CENTER) · directivos 1131:34836 (fila de 1110, fotos en y=4871) · bajada 1131:34873 (724×45, CENTER, 2 líneas de 25)
+   · desarrollo de negocio 1131:34874 (fila de 1100, fotos en y=5317) · botón 1131:34901 (217×54 en y=5678).
+   Las personas son el bloque emp-personas (blocks/emp-personas/style.css). 100 hasta la franja de logos. */
+
+.fs-emp-equipo { padding: 2.5px 0 100px; }
+
+/* Título: 400 38/40 tracking -2.28 #706F6F; "equipo directivo" 700 #57A232 */
+.fs-emp-equipo__title {
+  max-width: 724px;
+  margin: 0 auto;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-emp-equipo__title strong { font-weight: 700; color: #57a232; }
+
+/* Bajada: 400 20/25 centrado, resaltados 700 #57A232; primera línea en 5229.5 (37.5 debajo de las tarjetas de 321) */
+.fs-emp-equipo__intro {
+  max-width: 724px;
+  margin: 37.5px auto 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  text-align: center;
+  color: #706f6f;
+}
+.fs-emp-equipo__intro strong { font-weight: 700; color: #57a232; }
+
+/* Botón "Conectar": 217×54 #57A232, radio 1000, texto 400 16/20 mayúsculas tracking 0.28 blanco; 40 debajo */
+.fs-emp-equipo__ctas { display: flex; justify-content: center; margin: 40px 0 0; }
+.fs-emp-equipo__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 217px;
+  height: 54px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 1000px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* Mobile — Figma Empresa Mobile 1131:44029 (390×1820): columna con padding 0/20/40, gap 20. Título 26/30 tracking
+   -1.56 · bajada 17/23 (3 líneas) · botón 350×54 con borde 1 blanco, radio 100, texto 14/20 tracking 0.28. */
+@media screen and (max-width: 749px) {
+  .fs-emp-equipo { padding: 0 20px 40px; }
+  .fs-emp-equipo__title { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-emp-equipo__intro { margin-top: 20px; font-size: 17px; line-height: 23px; }
+  .fs-emp-equipo__ctas { margin-top: 20px; }
+  .fs-emp-equipo__cta { width: 100%; }
+  .fs-emp-equipo__cta .wp-block-button__link { width: 100%; padding: 0 8px; border: 1px solid #fff; border-radius: 100px; font-size: 14px; }
+}
+
+/* ---------- Animación e interacción (capa común: motion.css; marcas: assets/js/emp/anim.js) ----------
+   Personas: la tarjeta aparece con un fundido, la foto hace zoom y el nombre y el cargo suben, escalonados por fila. */
+html.fs-anim .fs-emp-personas__card.fs-reveal .fs-emp-personas__photo {
+  scale: .82;
+  transition: scale 1.1s var(--fs-ease) calc(var(--fs-i, 0) * 110ms);
+}
+html.fs-anim .fs-emp-personas__card.fs-reveal .fs-emp-personas__name,
+html.fs-anim .fs-emp-personas__card.fs-reveal .fs-emp-personas__role {
+  opacity: 0;
+  translate: 0 12px;
+  transition: opacity .7s var(--fs-ease), translate .8s var(--fs-ease);
+  transition-delay: calc(var(--fs-i, 0) * 110ms + .2s);
+}
+html.fs-anim .fs-emp-personas__card.in .fs-emp-personas__photo { scale: none; }
+html.fs-anim .fs-emp-personas__card.in .fs-emp-personas__name,
+html.fs-anim .fs-emp-personas__card.in .fs-emp-personas__role { opacity: 1; translate: none; }
+/* LinkedIn (cuando tiene enlace): se eleva y rota, como las redes del header y el footer */
+a.fs-emp-personas__in { transition: translate .3s var(--fs-ease), rotate .3s var(--fs-ease); }
+a.fs-emp-personas__in:hover, a.fs-emp-personas__in:focus-visible { translate: 0 -2px; rotate: -6deg; }

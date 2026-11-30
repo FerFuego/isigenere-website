@@ -1,0 +1,163 @@
+/* Hero — Figma Home 1131:31801, franja 03 (y 139–784, 645px de alto).
+   Foto 1131:31812 · velo 1131:31813 · título 32522 · bajada 32518 · botón 32519 · línea 32523 · "Confían" 32512 · logos 32513.
+   Coordenadas de Figma relativas al inicio de la sección (y=139). */
+
+.fs-hero {
+  position: relative;
+  height: clamp(580px, 44.7917vw, 860px); /* ISE-043: 645 a 1440; acompaña al ancho (mismo encuadre de la foto), entre 580 (lugar para el texto y los logos) y el de 1920 */
+  overflow: hidden;
+  border-radius: 0 0 50px 50px;
+}
+
+/* Foto: 1457.95×645 desde x=-6.95 (desborda y la recorta la sección), FILL = cover */
+.fs-hero__bg { position: absolute; top: 0; left: -0.4826%; width: 101.2465%; height: 100%; margin: 0; }
+.fs-hero__bg img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* Video de fondo (ISE-044, solo escritorio): encima de la foto (que es su portada) y debajo del velo; aparece con un
+   fundido cuando empieza a reproducirse (hero-video.js). */
+.fs-hero__video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .8s; pointer-events: none; }
+.fs-hero__video.is-playing { opacity: 1; }
+@media screen and (max-width: 749px) { .fs-hero__video { display: none; } }
+
+/* Velo: dos degradados iguales superpuestos (negro 60% → transparente), 844.396px desde x=-11 */
+.fs-hero::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: -11px;
+  width: 844.396px;
+  height: 100%;
+  background:
+    linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6)),
+    linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+  border-bottom-left-radius: 50px;
+  pointer-events: none;
+}
+
+.fs-hero__content {
+  position: relative;
+  z-index: 2;
+  padding: 0 0 0 clamp(16px, 5.5556vw, 80px); /* x=80 en todos los héroes con foto (ISE-042); en Figma x=87 */
+}
+
+/* Título: Montserrat 50/54, tracking -2.28, blanco; caja 694×162 */
+.fs-hero__title {
+  max-width: 694px;
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 54px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  color: #fff;
+}
+.fs-hero__title strong { font-weight: 700; }
+
+/* Bajada: 20/24 blanco; caja 565×72 en y=411 */
+.fs-hero__text {
+  max-width: 565px;
+  margin: 20px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  color: #fff;
+}
+
+/* Botón: 360×54 en y=503, #57A232, borde 1px blanco, radio 100; texto 16/20 mayúsculas, tracking 0.28 */
+.fs-hero__actions { margin: 20px 0 0; }
+.fs-hero__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 360px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* Línea blanca 546×1 en y=577 + "Confían…" (Montserrat 500 17/17.05, caja 583) en y=598 */
+.fs-hero__clients {
+  position: relative;
+  max-width: 583px;
+  margin: 41px 0 0; /* 557 (fin del botón) → 598 */
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 17.05px;
+  color: #fff;
+}
+.fs-hero__clients::before {
+  content: '';
+  position: absolute;
+  top: -21px; /* línea en y=577 */
+  left: 0;
+  width: 546px;
+  max-width: 100%;
+  height: 1px;
+  background: #fff;
+}
+
+/* Logos en y≈647, separados 40px; tamaño y desplazamiento vertical de cada uno = Figma */
+.fs-hero__logos { display: flex; align-items: flex-start; gap: 40px; margin-top: 31.95px; }
+.fs-hero__logo { flex: 0 0 auto; margin: 0; }
+.fs-hero__logo img { display: block; width: 100%; height: 100%; }
+.fs-hero__logo--whitepine { width: 127.579px; height: 34.924px; }
+/* primer hijo: WordPress le anula el margen con :root :where(.is-layout-flow) > :first-child (0,2,0) → PROBLEMAS D19 */
+.fs-hero .fs-hero__logos > .fs-hero__logo--whitepine { margin-top: 5.7px; }
+.fs-hero__logo--edf { width: 95.846px; height: 40.784px; }
+.fs-hero__logo--edp { width: 95.464px; height: 35.202px; margin-top: 5.7px; }
+.fs-hero__logo--acciona { width: 96.473px; height: 43.363px; margin-top: 1.54px; }
+
+/* Mobile — Figma Home Mobile 1131:29583 (390×545.6): columna con padding 40/20, gap 20; foto a sangre sin radio;
+   velo vertical negro .6 → .25 sobre toda la sección. */
+
+/* Desktop (ISE-043): el bloque de texto centrado en el alto de la foto; el margen izquierdo es el mismo en todos (x=80) */
+@media screen and (min-width: 750px) {
+  .fs-hero { display: flex; flex-direction: column; justify-content: center; }
+}
+
+@media screen and (max-width: 749px) {
+  .fs-hero__bg img { object-position: 70% 50%; } /* encuadre mobile de la foto oficial (ISE-044): la planta a la vista */
+  .fs-hero { height: auto; border-radius: 0; }
+  .fs-hero__bg { left: 0; width: 100%; }
+  .fs-hero::before {
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.25));
+    border-radius: 0;
+  }
+  .fs-hero__content { padding: 40px 20px; }
+  /* Título 32/36, tracking -1.5, 4 líneas en 350 (los <br> de desktop no aplican) */
+  .fs-hero__title { max-width: none; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-hero__title br { display: none; }
+  .fs-hero__text { max-width: none; font-size: 17px; line-height: 23px; }
+  /* Botón al ancho (350×54), texto 14/20 tracking 0.3 */
+  .fs-hero__cta { width: 100%; }
+  .fs-hero__cta .wp-block-button__link { width: 100%; font-size: 14px; letter-spacing: 0.3px; }
+  /* Línea 350×1 a 20px del botón; "Confían…" 500 15/21 (caja 308) a 20px de la línea */
+  .fs-hero__clients { max-width: 308px; font-size: 15px; line-height: 21px; }
+  .fs-hero__clients::before { width: 100%; }
+  /* Logos repartidos en 350 (SPACE_BETWEEN, gap 12), centrados en una fila de 32.6 */
+  .fs-hero__logos { justify-content: space-between; align-items: center; gap: 12px; height: 32.6px; margin-top: 20px; }
+  .fs-hero .fs-hero__logos > .fs-hero__logo { margin-top: 0; }
+  .fs-hero__logo--whitepine { width: 96.6px; height: 26.4px; }
+  .fs-hero__logo--edf { width: 72.5px; height: 30.8px; }
+  .fs-hero__logo--edp { width: 72.5px; height: 26.7px; }
+  .fs-hero__logo--acciona { width: 72.5px; height: 32.6px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   La línea blanca se dibuja de izquierda a derecha después de que entra el contenido del hero. */
+html.fs-anim .fs-hero__clients::before { scale: 0 1; transform-origin: left; transition: scale 1.1s var(--fs-ease) .9s; }
+html.fs-anim .fs-hero.fs-cargado .fs-hero__clients::before { scale: none; }

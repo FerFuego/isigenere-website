@@ -1,0 +1,145 @@
+/* Aplicaciones · Del cuerpo de agua al activo, en tres fases — Figma Aplicaciones 1131:32709, franja 08 (1131:33018, y 4528–5023).
+   Banda #57A232 a todo el ancho (495 de alto) · título 1131:33027 · 3 fases (33032 / 33039 / 33046) de 355 / 347 / 363
+   a 50 entre sí, en un bloque de 1165 centrado · línea blanca 1px (1131:33030) que une los círculos · botón 1131:33053. */
+
+.fs-apl-fases {
+  margin-top: 100.5px; /* 100 después de los usos (y=4428; la grilla mide 0.5 menos que en Figma) */
+  padding: 48.5px 16px 49px; /* título (caja 77, 2 líneas) en y=+50 → primera línea +48.5; botón termina a 49 del final */
+  background: #57a232;
+  color: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+}
+
+/* Título 400 38/40, tracking -2.28, blanco, caja 541 centrada; "en tres fases" Bold */
+.fs-apl-fases__title {
+  max-width: 541px;
+  margin: 0 auto;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #fff;
+}
+.fs-apl-fases__title strong { font-weight: 700; }
+
+/* Fases en y=+171 */
+.fs-apl-fases .fs-apl-fases__steps {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 42.5px 0 0;
+}
+/* Línea: de centro a centro de los círculos de los extremos (804 de largo), a 23 del borde superior de los círculos */
+.fs-apl-fases__steps::before {
+  content: '';
+  position: absolute;
+  top: 23px;
+  left: calc(50% - 404.5px);
+  width: 804px;
+  height: 1px;
+  background: #fff;
+}
+.fs-apl-fases__step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.fs-apl-fases .fs-apl-fases__step > * { margin: 0; }
+.fs-apl-fases__step:nth-child(1) { flex: 0 0 355px; }
+.fs-apl-fases__step:nth-child(2) { flex: 0 0 347px; }
+.fs-apl-fases__step:nth-child(3) { flex: 0 0 363px; }
+
+/* Número: círculo 48 blanco con borde 1px #57A232; 500 18/23 verde */
+.fs-apl-fases__num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #57a232;
+  border-radius: 24px;
+  background: #fff;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 23px;
+  color: #57a232;
+}
+
+/* Título 600 18/22, tracking -0.42, blanco, a 14 del círculo */
+.fs-apl-fases .fs-apl-fases__step-title {
+  margin-top: 14px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 22px;
+  letter-spacing: -0.42px;
+  color: #fff;
+}
+
+/* Texto 400 16/20 blanco (caja 79 en y=+265 → línea +264.5) */
+.fs-apl-fases .fs-apl-fases__text { margin-top: 9.5px; font-size: 16px; line-height: 20px; }
+
+/* Botón 340×54 centrado en y=+392: blanco con borde blanco, texto #57A232 400 16/20 mayúsculas, tracking 0.28 */
+.fs-apl-fases .fs-apl-fases__actions { justify-content: center; margin: 47.5px 0 0; }
+.fs-apl-fases__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 340px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 100px;
+  background: #fff;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #57a232;
+}
+
+/* Mobile — Figma Aplicaciones Mobile 1131:42394 (390×816): banda verde con padding 40/20, gap 20; título 26/30 tracking -1.56;
+   fases en columna (gap 24), cada una centrada con gap 12: círculo 48 (número 500 18/22) · título 600 18/22 · texto 15/21;
+   sin línea; botón 350×54 texto 14/20. */
+@media screen and (max-width: 749px) {
+  .fs-apl-fases { margin-top: 0; padding: 40px 20px; }
+  .fs-apl-fases__title { max-width: none; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-apl-fases .fs-apl-fases__steps { flex-direction: column; gap: 24px; margin-top: 20px; }
+  .fs-apl-fases__steps::before { display: none; }
+  .fs-apl-fases__step:nth-child(n) { flex: 0 0 auto; }
+  .fs-apl-fases__num { line-height: 22px; }
+  .fs-apl-fases .fs-apl-fases__step-title { margin-top: 12px; }
+  .fs-apl-fases .fs-apl-fases__text { margin-top: 12px; font-size: 15px; line-height: 21px; }
+  .fs-apl-fases .fs-apl-fases__actions { margin-top: 20px; }
+  .fs-apl-fases__cta { width: 100%; }
+  .fs-apl-fases__cta .wp-block-button__link { width: 100%; font-size: 14px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   Como los pasos 01–04 del prototipo: cada fase entra escalonada (--fs-paso), su número aparece con rebote (.4 → 1, 160 ms
+   entre fases) y la línea blanca que une los círculos se dibuja de izquierda a derecha cuando aparece el primer número.
+   Mobile (fases apiladas, sin línea): cada fase entra al llegar a ella, sin retraso por posición. */
+.fs-apl-fases__step:nth-child(2) { --fs-paso: 1; }
+.fs-apl-fases__step:nth-child(3) { --fs-paso: 2; }
+html.fs-anim .fs-apl-fases__step > .fs-reveal { transition-delay: calc((var(--fs-i, 0) + var(--fs-paso, 0)) * 110ms); }
+html.fs-anim .fs-apl-fases__step > .fs-apl-fases__num.fs-reveal {
+  transition: opacity .4s var(--fs-ease), scale .6s cubic-bezier(.34, 1.56, .64, 1);
+  transition-delay: calc(var(--fs-paso, 0) * 160ms + .1s);
+}
+html.fs-anim .fs-apl-fases__step > .fs-apl-fases__num.fs-reveal:not(.in) { translate: none; scale: .4; }
+@supports selector(:has(*)) {
+  html.fs-anim .fs-apl-fases__steps::before { scale: 0 1; transform-origin: left; transition: scale 1.4s var(--fs-ease) .2s; }
+  html.fs-anim .fs-apl-fases__steps:has(.fs-apl-fases__num.in)::before { scale: none; }
+}
+@media screen and (max-width: 749px) {
+  .fs-apl-fases__step:nth-child(n) { --fs-paso: 0; }
+}

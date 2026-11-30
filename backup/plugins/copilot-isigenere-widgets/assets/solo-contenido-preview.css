@@ -1,0 +1,8 @@
+/* Vista previa del editor (iframe) para el rol Editor: sin agregar secciones ni las manijas de cada elemento (mover,
+   duplicar, borrar). Se edita haciendo clic en el contenido. */
+#elementor-add-new-section,
+.elementor-add-section,
+.elementor-add-section-inline,
+.elementor-editor-element-settings,
+.elementor-first-add,
+.elementor-empty-view { display: none !important; }

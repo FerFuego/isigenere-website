@@ -1,0 +1,142 @@
+/* Compañía — Decisiones informadas. Figma Empresa 1131:33994, franja 02 (y 685–1191):
+   líneas 1131:34212 (rectángulo 1530×406 en y=785, borde 1 INSIDE #57A232 al 50%: se ven arriba y abajo),
+   título 1131:34213 (x=188, y=846), lista 1131:34632 (y=951), cifras 1131:34785 (569×307 en x=680, y=846). */
+
+.fs-emp-decisiones { padding-top: 100px; }
+
+.fs-emp-decisiones__inner {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  box-sizing: border-box;
+  height: auto;
+  margin: 0 auto;
+  padding: 64px 0;
+  border-top: 1px solid rgba(87, 162, 50, 0.5);
+  border-bottom: 1px solid rgba(87, 162, 50, 0.5);
+}
+
+/* Columna izquierda 452 (x 188–640). Título: caja 85 con 2 líneas de 40 (CENTER) → primera línea 2.5 abajo */
+.fs-emp-decisiones__col { flex: 0 0 452px; padding-top: 2.5px; }
+
+/* Título 1131:34214: 400 38/40 tracking -2.28 #706F6F; "Proyectos que perduran." 700 #57A232 */
+.fs-emp-decisiones__title {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  color: #706f6f;
+}
+.fs-emp-decisiones__title strong { font-weight: 700; color: #57a232; }
+
+/* Lista 1131:34632: ítems 414 (tic 20 + gap 12 + texto 382), separados 14; texto 400 16/20, resaltados 700 #57A232 */
+.fs-emp-decisiones__list {
+  width: 414px;
+  margin: 22.5px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.fs-emp-decisiones__list li {
+  position: relative;
+  min-height: 40px;
+  margin: 0;
+  padding: 0 0 0 32px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+.fs-emp-decisiones__list li + li { margin-top: 14px; }
+.fs-emp-decisiones__list li strong { font-weight: 700; color: #57a232; }
+/* Tic 1131:34634 (círculo 20 + check, trazo #57A232): el mismo dibujo que assets/icons/tic.svg, como máscara */
+.fs-emp-decisiones__list li::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  background: #57a232;
+  -webkit-mask: url('../../icons/tic.svg') center / 20px 20px no-repeat;
+  mask: url('../../icons/tic.svg') center / 20px 20px no-repeat;
+}
+
+/* Cifras 1131:34785: rejilla 2×2 de 284.5×153.5; divisores #E0E0E0 (vertical 1×271 desde y=18, horizontal 533×1 desde x=18) */
+.fs-emp-decisiones__kpis {
+  position: relative;
+  display: grid;
+  grid-template-columns: 284.5px 284.5px;
+  grid-template-rows: 153.5px 153.5px;
+  flex: 0 0 569px;
+  height: 307px;
+}
+.fs-emp-decisiones__kpis::before,
+.fs-emp-decisiones__kpis::after { content: ''; position: absolute; background: #e0e0e0; }
+.fs-emp-decisiones__kpis::before { top: 18px; left: 284.5px; width: 1px; height: 271px; }
+.fs-emp-decisiones__kpis::after { top: 153.5px; left: 18px; width: 533px; height: 1px; }
+
+/* Cada cifra: columna centrada (gap 4): número 700 76/80 #57A232 + etiqueta 400 18/23 #706F6F */
+.fs-emp-decisiones__kpi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.fs-emp-decisiones__num,
+.fs-emp-decisiones__label {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  text-align: center;
+  white-space: nowrap;
+}
+.fs-emp-decisiones__num { font-weight: 700; font-size: 76px; line-height: 80px; color: #57a232; }
+.fs-emp-decisiones__label { font-weight: 400; font-size: 18px; line-height: 23px; color: #706f6f; }
+
+/* Mobile — Figma Empresa Mobile 1131:43690 (390×607): columna con padding 40/20, gap 20, sin líneas.
+   Título 26/30 tracking -1.56 · ítems 15/21 (texto 318, separados 20) · cifras: 2 columnas de 165 (gap 20, filas 24),
+   padding arriba 12, número 700 44/44 tracking -0.42 + gap 6 + etiqueta 15/21; sin divisores. */
+@media screen and (max-width: 749px) {
+  .fs-emp-decisiones { padding: 40px 20px; }
+  .fs-emp-decisiones__inner { display: block; height: auto; padding: 0; border: 0; }
+  .fs-emp-decisiones__col { padding-top: 0; }
+  .fs-emp-decisiones__title { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-emp-decisiones__list { width: auto; margin-top: 20px; }
+  .fs-emp-decisiones__list li { min-height: 0; font-size: 15px; line-height: 21px; }
+  .fs-emp-decisiones__list li + li { margin-top: 20px; }
+  .fs-emp-decisiones__kpis {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 24px 20px;
+    height: auto;
+    margin-top: 20px;
+    padding-top: 12px;
+  }
+  .fs-emp-decisiones__kpis::before,
+  .fs-emp-decisiones__kpis::after { content: none; }
+  .fs-emp-decisiones__kpi { flex: 0 0 165px; justify-content: flex-start; gap: 6px; }
+  .fs-emp-decisiones__num { font-size: 44px; line-height: 44px; letter-spacing: -0.42px; }
+  .fs-emp-decisiones__label { font-size: 15px; line-height: 21px; white-space: normal; }
+}
+
+/* ---------- Animación (capa común: motion.css; marcas: assets/js/emp/anim.js) ----------
+   Título y lista entran desde la izquierda; cada cifra con zoom y contando (fs-count). Los tics aparecen con rebote,
+   uno tras otro, y los divisores de las cifras se dibujan (vertical de arriba abajo, horizontal de izquierda a derecha). */
+html.fs-anim .fs-emp-decisiones__list.fs-reveal li::before {
+  scale: 0;
+  transition: scale .6s cubic-bezier(.34, 1.56, .64, 1) .35s;
+}
+html.fs-anim .fs-emp-decisiones__list.fs-reveal li:nth-child(2)::before { transition-delay: .46s; }
+html.fs-anim .fs-emp-decisiones__list.fs-reveal li:nth-child(3)::before { transition-delay: .57s; }
+html.fs-anim .fs-emp-decisiones__list.fs-reveal li:nth-child(n+4)::before { transition-delay: .68s; }
+html.fs-anim .fs-emp-decisiones__list.in li::before { scale: none; }
+@supports selector(:has(*)) {
+  html.fs-anim .fs-emp-decisiones__kpis::before { scale: 1 0; transform-origin: top; transition: scale 1.1s var(--fs-ease) .25s; }
+  html.fs-anim .fs-emp-decisiones__kpis::after { scale: 0 1; transform-origin: left; transition: scale 1.1s var(--fs-ease) .4s; }
+  html.fs-anim .fs-emp-decisiones__kpis:has(> .in)::before,
+  html.fs-anim .fs-emp-decisiones__kpis:has(> .in)::after { scale: none; }
+}

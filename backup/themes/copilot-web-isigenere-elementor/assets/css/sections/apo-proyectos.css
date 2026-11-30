@@ -1,0 +1,75 @@
+/* Apoyo Institucional — Figma 1131:31344 (página libre, sin frames de sección): título 1131:31514, bajada 1131:31513 y
+   proyectos 1131:31515 (bloque "Proyectos financiados", su CSS en blocks/apo-proyectos/style.css). La sección arranca
+   debajo del header (y=139) y termina con el último proyecto; el footer (margin-top 99.67) queda en y=1851 como en Figma.
+   Mobile 1131:45253 "Apoyo institucional": columna con padding 40/20/40/20 y gap 20.
+   Las cajas de texto desktop tienen textAlignVertical CENTER: la 1.ª línea arranca en top + (caja − líneas·lh)/2. */
+
+.fs-section.fs-apo-proyectos {
+  /* Título: caja 96 en y=211 con 2 líneas de 54 (108) → 1.ª línea en y=205 (66 debajo del header).
+     Abajo: el último texto (1131:31523, caja 202 en y=1549) termina en "
+": Figma le suma una línea vacía (9 líneas
+     + 1 = 200, centradas → 1550–1750) y el footer queda a 100 de la caja (y=1851). Esa línea vacía no es contenido:
+     va como padding (1751.33 − 1728.5 del último texto en el navegador = 22.83) */
+  padding: 66px 0 22.83px;
+  font-family: var(--wp--preset--font-family--montserrat);
+}
+
+/* Título 1131:31514: Montserrat 700 50/54, tracking −2.28, #57A232, centrado en caja 770 (x=335) */
+.fs-apo-proyectos__title {
+  box-sizing: border-box;
+  width: 770px;
+  max-width: calc(100% - 32px);
+  margin: 0 auto;
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 54px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #57a232;
+}
+
+/* Bajada 1131:31513: 400 20/24 #706F6F centrada en caja 667 (x=387); caja 47 en y=327 con 2 líneas (48) → y=326.5,
+   13.5 debajo del final del título (313) */
+.fs-apo-proyectos__text {
+  box-sizing: border-box;
+  width: 667px;
+  max-width: calc(100% - 32px);
+  margin: 13.5px auto 0;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Proyectos: el 1.º texto (caja 139 en y=414, 7 líneas) arranca en y=413.5 → 39 debajo de la bajada (374.5) */
+.fs-section.fs-apo-proyectos .fs-apo-proy { margin-top: 39px; }
+
+@media screen and (max-width: 749px) {
+  /* 1131:45253: padding 40/20/40/20; el footer mobile no tiene margen superior. Arriba +0.3: el header mobile de
+     Figma mide 124.3 (el del sitio 124). Abajo +14: el último texto (1131:45274) termina en "
+" y Figma lo mide 413
+     (19 líneas = 399 + 14); esa línea vacía no es contenido → padding (footer en y=3177.1 como en Figma) */
+  .fs-section.fs-apo-proyectos { padding: 40.3px 20px 54px; }
+  /* 1131:45254: 700 32/36, tracking −1.4592, 3 líneas (108) en caja 350 */
+  .fs-apo-proyectos__title { width: auto; max-width: none; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  /* 1131:45255: 400 17/23, 3 líneas (69), gap 20 */
+  .fs-apo-proyectos__text { width: auto; max-width: none; margin-top: 20px; font-size: 17px; line-height: 23px; }
+  /* 1131:45256: gap 20 desde la bajada */
+  .fs-section.fs-apo-proyectos .fs-apo-proy { margin-top: 20px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   assets/js/apo/anim.js marca: título y bajada como un hero (.fs-hero-like, entran escalonados al cargar) y, en cada
+   proyecto, el logo y el texto por separado (.fs-reveal; desktop --izq / --der: columnas enfrentadas). --fs-i es la
+   posición del proyecto entre los que entran juntos (va en la fila y lo heredan logo y texto; los que están a la vista
+   al cargar siguen al título y la bajada): el texto sigue a su logo 110 ms después. Mobile: el filete
+   superior aparece con su proyecto (solo el color del borde: el alto no cambia). */
+html.fs-anim .fs-apo-proy__item > .fs-apo-proy__text.fs-reveal { transition-delay: calc((var(--fs-i, 0) + 1) * 110ms); }
+@media screen and (max-width: 749px) {
+  html.fs-anim .fs-apo-proy__item--fx {
+    transition: border-top-color .8s var(--fs-ease);
+    transition-delay: calc(var(--fs-i, 0) * 110ms);
+  }
+  html.fs-anim .fs-apo-proy__item--fx:not(.in) { border-top-color: transparent; }
+}

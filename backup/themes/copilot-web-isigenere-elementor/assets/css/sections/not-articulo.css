@@ -1,0 +1,297 @@
+/* Noticia (artículo) — plantilla templates/single.html. Figma Noticia 1131:31532 (página libre): migas 1131:31590 +
+   1131:31589, tipo + fecha 1131:31578, título 1131:31588, imagen + pie 1131:31585, "En este artículo" 1131:31533,
+   cuerpo + galería + firma 1131:31598, "También te puede interesar" 1131:31614. Columna de 850 centrada (x 295–1145).
+   El header termina en 139; las relacionadas terminan en 2665 y el footer (margin-top 99.67) va en 2866.
+   Las cajas de texto tienen textAlignVertical CENTER: la 1.ª línea arranca en top + (caja − líneas·lh)/2. */
+
+.fs-section.fs-not-articulo {
+  padding: 19px 0 0; /* migas: caja 16 en y=162 con lh 24 → línea en 158 */
+  font-family: var(--wp--preset--font-family--montserrat);
+  color: #706f6f;
+}
+
+/* ---------- Cabecera (bloque not-cabecera) ---------- */
+
+/* Migas: "Inicio" 400 16/24 (x=191) · › · "Conocimiento" (249) · › · "Noticias" (379) · › · título acortado 700 (466) */
+.fs-not-cab__crumbs {
+  margin: 0 0 0 max(16px, calc(50% - 529px));
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  word-spacing: 0.85px;
+  color: #706f6f;
+}
+.fs-not-cab__crumbs a { color: inherit; text-decoration: none; }
+.fs-not-cab__crumbs strong { font-weight: 700; word-spacing: normal; } /* el word-spacing es para los separadores › */
+/* Las cajas de Figma son más anchas que los textos: "Noticias" en x=379 y el título acortado en x=466 (chevron en 457) */
+.fs-not-cab__crumbs a:nth-of-type(3) { margin-left: 2px; }
+.fs-not-cab__crumbs strong { margin-left: 8px; }
+
+/* Tipo + fecha 1131:31578: etiqueta 60×29 en (287, 197); "Enero 2025" 400 12/20 en x=371 (24 después de la etiqueta) */
+.fs-not-cab__meta {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 15px 0 0 max(16px, calc(50% - 433px));
+}
+.fs-not-cab__fecha { font-weight: 400; font-size: 12px; line-height: 20px; color: #706f6f; }
+
+/* Título 1131:31588: 700 38/43 tracking -0.42 #57A232, caja 845 en x=295; caja 77 en y=246 con 2 líneas → 241.5 */
+.fs-not-cab__title {
+  box-sizing: border-box;
+  width: 845px;
+  max-width: calc(100% - 32px);
+  margin: 15.5px 0 0 max(16px, calc(50% - 425px));
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 43px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  color: #57a232;
+}
+
+/* Imagen 1131:31586: 849×530 radio 20 en (296, 343); pie 1131:31587 400 12/20 en x=295, caja 19 en y=883 → 882.5 */
+.fs-not-cab__foto { width: 849px; max-width: calc(100% - 32px); margin: 15.5px 0 0 max(16px, calc(50% - 424px)); }
+.fs-not-cab__foto img { display: block; width: 100%; height: 530px; border-radius: 20px; object-fit: cover; }
+.fs-not-cab__pie { margin: 9.5px 0 0 -1px; font-weight: 400; font-size: 12px; line-height: 20px; color: #706f6f; }
+
+/* ---------- "En este artículo" (bloque not-indice) 1131:31533: caja 848×155 en (297, 922), fondo blanco, radio 20 (el
+   borde es blanco: no se ve). Texto en x+26, 1.ª línea en y+17.5: "En este artículo" 700 16/20, línea en blanco,
+   lista numerada 400 16/20 con sangría (texto a 24 del margen). Figma pone 4 "Sección" de relleno: acá salen los H2. */
+.fs-not-indice {
+  box-sizing: border-box;
+  width: 848px;
+  max-width: calc(100% - 32px);
+  margin: 19.5px 0 0 max(16px, calc(50% - 423px));
+  padding: 17.5px 26px;
+  border-radius: 20px;
+  background: #fff;
+}
+.fs-not-indice__title { margin: 0; font-weight: 700; font-size: 16px; line-height: 20px; color: #706f6f; }
+.fs-not-indice__list { margin: 20px 0 0; padding: 0 0 0 24px; font-weight: 400; font-size: 16px; line-height: 20px; color: #706f6f; }
+.fs-not-indice__list li { margin: 0; padding: 0; }
+.fs-not-indice__list a { color: inherit; text-decoration: none; }
+.fs-not-indice__list a:hover,
+.fs-not-indice__list a:focus-visible { color: #57a232; text-decoration: underline; }
+
+/* ---------- Cuerpo (core/post-content) 1131:31613 / 1131:31599: columna 850 en x=295. Párrafos 400 16/20 #706F6F,
+   títulos H2 700 20 (mismo gris), H3 700 16/20; entre bloques una línea en blanco (20). 1.ª línea en 1092.5
+   (15.5 debajo del índice). Las reglas llevan 3 clases: le ganan al reset de márgenes del layout flow (D19). ---------- */
+.fs-section.fs-not-articulo .fs-not-cuerpo {
+  box-sizing: border-box;
+  width: 850px;
+  max-width: calc(100% - 32px);
+  margin: 0 0 0 max(16px, calc(50% - 425px));
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+}
+.fs-section.fs-not-articulo .fs-not-cuerpo > * { margin-top: 20px; margin-bottom: 0; }
+.fs-section.fs-not-articulo .fs-not-cuerpo > :first-child { margin-top: 15.5px; }
+.fs-not-cuerpo p { margin: 0; }
+.fs-not-cuerpo h2,
+.fs-not-cuerpo h3,
+.fs-not-cuerpo h4 {
+  margin: 0;
+  scroll-margin-top: 24px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  color: #706f6f;
+}
+.fs-not-cuerpo h2 { font-size: 20px; line-height: 20px; }
+.fs-not-cuerpo h3,
+.fs-not-cuerpo h4 { font-size: 16px; line-height: 20px; }
+.fs-not-cuerpo a { color: #57a232; text-decoration: underline; }
+.fs-not-cuerpo strong { font-weight: 700; }
+/* Listas y citas: sin diseño en Figma (estilo del cuerpo) */
+.fs-not-cuerpo ul,
+.fs-not-cuerpo ol { padding-left: 24px; }
+.fs-not-cuerpo li + li { margin-top: 4px; }
+.fs-not-cuerpo blockquote { padding: 0 0 0 20px; border-left: 3px solid #57a232; }
+.fs-not-cuerpo blockquote p { font-weight: 600; font-size: 18px; line-height: 24px; color: #57a232; }
+.fs-not-cuerpo blockquote cite { display: block; margin-top: 8px; font-style: normal; font-size: 12px; line-height: 20px; }
+/* Imagen suelta: como la de la cabecera (radio 20, pie 12/20) */
+.fs-not-cuerpo .wp-block-image img { display: block; max-width: 100%; height: auto; border-radius: 20px; }
+.fs-not-cuerpo .wp-block-image figcaption,
+.fs-not-cuerpo .wp-element-caption { margin: 9.5px 0 0; font-size: 12px; line-height: 20px; color: #706f6f; text-align: left; }
+
+/* Galería 1131:31600: 3 imágenes 265×177 radio 20 (FILL) cada 288 (gap 23), pie 400 12/16 8 debajo. Sube 15.5 desde el
+   texto y el texto siguiente arranca 18 debajo del pie. Se pisan los estilos de la galería nativa (pie sobre la foto). */
+.fs-section.fs-not-articulo .fs-not-cuerpo > .wp-block-gallery { margin-top: 15.5px; }
+.fs-section.fs-not-articulo .fs-not-cuerpo > .wp-block-gallery + * { margin-top: 18px; }
+.fs-not-cuerpo .wp-block-gallery.has-nested-images {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 23px;
+  --wp--style--unstable-gallery-gap: 23px;
+}
+.fs-not-cuerpo .wp-block-gallery.has-nested-images figure.wp-block-image:not(#fs-not) {
+  display: block;
+  flex: 0 0 265px;
+  width: 265px;
+  margin: 0;
+}
+.fs-not-cuerpo .wp-block-gallery.has-nested-images figure.wp-block-image:not(#fs-not) img {
+  display: block;
+  width: 100%;
+  height: 177px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+.fs-not-cuerpo .wp-block-gallery.has-nested-images figure.wp-block-image:not(#fs-not)::before { display: none; }
+.fs-not-cuerpo .wp-block-gallery.has-nested-images figure.wp-block-image:not(#fs-not) figcaption {
+  position: static;
+  max-height: none;
+  margin: 8px 0 0;
+  padding: 0;
+  overflow: visible;
+  background: none;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: left;
+  text-shadow: none;
+  color: #706f6f;
+}
+
+/* Firma (pattern not-firma) 1131:31610: foto 75 redonda; texto 16/20 a 15 de la foto ("Emilio Pons" 700), 1.ª línea 12.5
+   debajo del borde superior de la foto; 20 debajo del texto anterior */
+.fs-not-firma { display: flex; align-items: flex-start; gap: 15px; }
+.fs-not-firma .fs-not-firma__foto { flex: 0 0 75px; width: 75px; margin: 0; }
+.fs-not-cuerpo .fs-not-firma .fs-not-firma__foto img { width: 75px; height: 75px; border-radius: 50%; object-fit: cover; }
+.fs-not-firma .fs-not-firma__texto { margin: 12.5px 0 0; font-size: 16px; line-height: 20px; color: #706f6f; }
+
+/* ---------- "También te puede interesar" (bloque not-relacionadas) 1131:31614: título 700 38/40 tracking -2.28 #57A232
+   centrado en y=2074 (76 debajo de la firma); cards como las del listado, 3 × 339 gap 24, 40 debajo del título.
+   Termina en 2665: el footer va 200 más abajo (99.67 son su margin-top). ---------- */
+.fs-section.fs-not-rel {
+  margin: 76px 0 0;
+  padding: 0 0 101.33px;
+  font-family: var(--wp--preset--font-family--montserrat);
+}
+.fs-not-rel__title {
+  margin: 0 16px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #57a232;
+}
+.fs-not-rel__track {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 1065px;
+  max-width: calc(100% - 32px);
+  margin: 40px auto 0;
+}
+
+/* Mobile — Figma Noticia Mobile 1131:44914 (390×2260): columna con padding 24/20/40/20 y gap 20. Migas 13/19 en una
+   línea (el título se corta con "…"), etiqueta + fecha (gap 12), título 700 32/36 tracking -1.5, imagen 350×219,
+   pie 12/17. Índice 1131:44923: caja con borde 1 #CCD1C9, radio 20, padding 20, título 700 15/21, ítems 400 15/21 sin
+   números (gap 8). Cuerpo: H2 700 18/22 tracking -0.4, párrafos 15/21, H3 700 15/21. Galería 1131:44930: fila que
+   desliza (265 c/u, gap 12), pie 12/17. Firma 1131:44942: foto 64, gap 16, texto 15/21 centrado en alto.
+   Relacionadas 1131:44945: padding 0/20/40/20, título 26/30 tracking -1.6, carrusel 1131:44947 (cards 280, gap 16). */
+@media screen and (max-width: 749px) {
+  .fs-section.fs-not-articulo { padding: 24px 20px 40px; }
+  .fs-not-cab__crumbs a:nth-of-type(3),
+  .fs-not-cab__crumbs strong { margin-left: 0; }
+  .fs-not-cab__crumbs {
+    overflow: hidden;
+    margin: 0;
+    font-size: 13px;
+    line-height: 19px;
+    word-spacing: 3.6px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .fs-not-cab__meta { gap: 12px; margin: 20px 0 0; }
+  .fs-not-cab__fecha { line-height: 17px; }
+  .fs-not-cab__title { width: auto; max-width: none; margin: 20px 0 0; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-not-cab__foto { width: auto; max-width: none; margin: 20px 0 0; }
+  .fs-not-cab__foto img { height: 219px; }
+  .fs-not-cab__pie { margin: 20px 0 0; line-height: 17px; }
+
+  .fs-not-indice { width: auto; max-width: none; margin: 20px 0 0; padding: 20px; border: 1px solid #ccd1c9; }
+  .fs-not-indice__title { font-size: 15px; line-height: 21px; }
+  .fs-not-indice__list { margin-top: 8px; padding: 0; list-style: none; font-size: 15px; line-height: 21px; }
+
+  .fs-section.fs-not-articulo .fs-not-cuerpo { width: auto; max-width: none; margin: 0; font-size: 15px; line-height: 21px; }
+  .fs-section.fs-not-articulo .fs-not-cuerpo > :first-child { margin-top: 20px; }
+  .fs-not-cuerpo h2 { font-size: 18px; line-height: 22px; letter-spacing: -0.4px; }
+  .fs-not-cuerpo h3,
+  .fs-not-cuerpo h4 { font-size: 15px; line-height: 21px; }
+  .fs-not-cuerpo .wp-block-image figcaption,
+  .fs-not-cuerpo .wp-element-caption { margin-top: 8px; line-height: 17px; }
+
+  .fs-section.fs-not-articulo .fs-not-cuerpo > .wp-block-gallery { margin-top: 20px; }
+  .fs-section.fs-not-articulo .fs-not-cuerpo > .wp-block-gallery + * { margin-top: 20px; }
+  .fs-not-cuerpo .wp-block-gallery.has-nested-images {
+    flex-wrap: nowrap;
+    gap: 12px;
+    margin-right: -20px;
+    padding-right: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .fs-not-cuerpo .wp-block-gallery.has-nested-images::-webkit-scrollbar { display: none; }
+  .fs-not-cuerpo .wp-block-gallery.has-nested-images figure.wp-block-image:not(#fs-not) { scroll-snap-align: start; }
+  .fs-not-cuerpo .wp-block-gallery.has-nested-images figure.wp-block-image:not(#fs-not) figcaption { line-height: 17px; }
+
+  .fs-not-firma { align-items: center; gap: 16px; }
+  .fs-not-firma .fs-not-firma__foto { flex-basis: 64px; width: 64px; }
+  .fs-not-cuerpo .fs-not-firma .fs-not-firma__foto img { width: 64px; height: 64px; }
+  .fs-not-firma .fs-not-firma__texto { margin: 0; font-size: 15px; line-height: 21px; }
+
+  .fs-section.fs-not-rel { margin: 0; padding: 0 20px 40px; }
+  .fs-not-rel__title { margin: 0; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-not-rel__track {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    width: auto;
+    max-width: none;
+    margin: 20px -20px 0 0;
+    padding-right: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .fs-not-rel__track::-webkit-scrollbar { display: none; }
+  .fs-not-rel__track > .fs-not-card { flex: 0 0 280px; scroll-snap-align: start; }
+  .fs-not-rel__track .fs-not-card__foto { height: 200px; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   assets/js/not/anim.js marca y observa (motion.js no entra en el <article> de la noticia): la cabecera entra como un
+   hero (.fs-hero-like, la anima motion.js: migas, etiqueta + fecha, título y foto escalonados; foto con zoom 1.08 → 1,
+   recortada por .fs-not-cab__marco con el mismo alto y radio que la foto); "En este artículo" sube y sus ítems llegan desde la izquierda; cada bloque del
+   cuerpo hacia arriba, imágenes y fotos de la galería con zoom; la foto de la firma aparece con rebote (como los tics de
+   la ficha de proyecto). "También te puede interesar": título hacia arriba y cards con zoom escalonadas (motion.js); en
+   mobile la fila se desliza: las cards que arrancan fuera (2.ª en adelante) entran sin retardo al desplazarlas. */
+.fs-not-cab__marco { overflow: hidden; border-radius: 20px; isolation: isolate; }
+html.fs-anim .fs-not-indice.fs-reveal li {
+  opacity: 0;
+  translate: -12px 0;
+  transition: opacity .6s var(--fs-ease), translate .7s var(--fs-ease);
+  transition-delay: calc(var(--fs-li, 0) * 80ms + .25s);
+}
+html.fs-anim .fs-not-indice.in li { opacity: 1; translate: none; }
+html.fs-anim .fs-not-firma.fs-reveal .fs-not-firma__foto {
+  scale: 0;
+  transition: scale .7s cubic-bezier(.34, 1.56, .64, 1);
+  transition-delay: .2s;
+}
+html.fs-anim .fs-not-firma.in .fs-not-firma__foto { scale: none; }
+@media screen and (max-width: 749px) {
+  html.fs-anim .fs-not-rel .fs-not-card.fs-reveal:nth-child(n+2) { transition-delay: 0s; }
+}
+
+/* Elementor (adaptación): bloques-wp.css subraya los links de .fs-section con (0,1,1) como la referencia (Elementor lo
+   quita con `.elementor a`); la etiqueta del tipo de contenido va sin subrayado (LESSONS). */
+.fs-section .fs-not-cab__tag { text-decoration: none; }

@@ -1,0 +1,161 @@
+<?php
+/**
+ * Base de los widgets propios. Reglas (SKILL-WORDPRESS-ELEMENTOR):
+ * - Solo controles de CONTENIDO (textos, imágenes, links, listas). El diseño es el CSS del tema (.fs-<slug>): sin pestaña
+ *   Estilo ni controles de diseño, así el cliente no puede romper nada y el JSON de la página queda chico.
+ * - Cada widget declara qué de lo suyo es editable por el rol Editor en editable(): lo usa el candado del servidor
+ *   (includes/solo-contenido.php) y el panel recortado del editor.
+ * - El markup es el mismo que el del sitio de referencia, para reusar su CSS y motion.js sin cambios.
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+abstract class FS_Widget_Base extends \Elementor\Widget_Base {
+
+	public function get_categories() {
+		return array( 'isigenere' );
+	}
+
+	public function get_icon() {
+		return 'eicon-code';
+	}
+
+	/** Sin el div .elementor-widget-container (markup optimizado de Elementor): el widget imprime solo su markup. */
+	public function has_widget_inner_wrapper(): bool {
+		return false;
+	}
+
+	/**
+	 * Clase extra en el wrapper. Elementor anula el margen de todo <figure> dentro de un widget con
+	 * `.elementor .elementor-widget:not(.elementor-widget-text-editor):not(.elementor-widget-theme-post-content) figure`
+	 * (especificidad 0,4,1; frontend.min.css de 4.3.5), y el CSS de la referencia da márgenes a las figuras (logos del
+	 * hero, foto de "Por qué"…). Los widgets propios imprimen contenido "de post" y se excluyen como el de contenido del
+	 * tema. Es la única regla de Elementor que usa esa clase (LESSONS 2026-10-16, Home).
+	 */
+	protected function get_html_wrapper_class() {
+		return parent::get_html_wrapper_class() . ' elementor-widget-theme-post-content';
+	}
+
+	/**
+	 * Lo editable por el rol Editor: lista de claves, o clave => [ 'campos' => [...], 'filas' => 'fijas'|'libres' ] para
+	 * los repeaters ('libres' = puede agregar, quitar y reordenar filas).
+	 */
+	abstract public static function editable(): array;
+
+	// ---------- Ayudas para los widgets de sección (receta de páginas: DECISIONS "Receta por página", ISE-003) ----------
+	// Un widget de sección declara sus campos con campos() y en render() imprime el markup de la referencia usando
+	// txt() / html() / parrafos() / src() / href() / figura(). Así cada widget queda en: editable() + campos() + render().
+
+	/** Etiquetas permitidas en los campos 'html' (títulos con negrita, saltos de línea, algún link). */
+	public static function kses_inline(): array {
+		return array(
+			'strong' => array(),
+			'b'      => array(),
+			'em'     => array(),
+			'i'      => array(),
+			'u'      => array(),
+			'sub'    => array(),
+			'sup'    => array(),
+			'br'     => array(),
+			'span'   => array( 'class' => true ),
+			'a'      => array( 'href' => true, 'target' => true, 'rel' => true, 'class' => true ),
+		);
+	}
+
+	/**
+	 * Definición de un control de contenido. Tipos: 'text' (una línea), 'html' (textarea con <strong>/<br>/<a>),
+	 * 'textarea' (párrafos: uno por línea, ver parrafos()), 'imagen' (Medios), 'enlace' (URL), 'select' ($opciones),
+	 * 'diseno' (texto que es diseño: clase/variante; no editable por el Editor, el panel recortado no lo muestra).
+	 */
+	protected function control_de( string $tipo, string $label, array $opciones = array() ): array {
+		switch ( $tipo ) {
+			case 'html':
+				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::TEXTAREA, 'rows' => 3, 'description' => 'Admite &lt;strong&gt;negrita&lt;/strong&gt; y &lt;br&gt; (salto de línea).' );
+			case 'textarea':
+				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::TEXTAREA, 'rows' => 5, 'description' => 'Un párrafo por línea.' );
+			case 'imagen':
+				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::MEDIA );
+			case 'enlace':
+				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::URL, 'options' => false, 'label_block' => true );
+			case 'select':
+				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::SELECT, 'options' => $opciones );
+			default: // 'text', 'diseno'
+				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::TEXT, 'label_block' => true );
+		}
+	}
+
+	/**
+	 * Registra la sección "Contenido" del panel. $campos: id => [ tipo, etiqueta, (opciones del select) ] o, para una
+	 * lista (repeater), id => [ 'lista', etiqueta, [ id => [ tipo, etiqueta, … ] ], title_field opcional ].
+	 */
+	protected function campos( array $campos, string $titulo = 'Contenido' ): void {
+		$this->start_controls_section( 'contenido', array( 'label' => $titulo ) );
+		foreach ( $campos as $id => $def ) {
+			if ( 'lista' === $def[0] ) {
+				$rep = new \Elementor\Repeater();
+				foreach ( $def[2] as $sub => $subdef ) {
+					$rep->add_control( $sub, $this->control_de( $subdef[0], $subdef[1], $subdef[2] ?? array() ) );
+				}
+				$this->add_control(
+					$id,
+					array(
+						'label'       => $def[1],
+						'type'        => \Elementor\Controls_Manager::REPEATER,
+						'fields'      => $rep->get_controls(),
+						'title_field' => $def[3] ?? '{{{ ' . array_key_first( $def[2] ) . ' }}}',
+					)
+				);
+			} else {
+				$this->add_control( $id, $this->control_de( $def[0], $def[1], $def[2] ?? array() ) );
+			}
+		}
+		$this->end_controls_section();
+	}
+
+	/** Texto plano, escapado. */
+	protected static function txt( $v ): string {
+		return esc_html( (string) $v );
+	}
+
+	/** Texto con formato en línea (kses_inline). */
+	protected static function html( $v ): string {
+		return wp_kses( (string) $v, self::kses_inline() );
+	}
+
+	/** Un <p> por línea no vacía de un campo 'textarea' ($clase opcional en cada <p>). */
+	protected static function parrafos( $v, string $clase = '' ): string {
+		$out = '';
+		foreach ( preg_split( '/\R+/', trim( (string) $v ) ) ?: array() as $linea ) {
+			if ( '' !== trim( $linea ) ) {
+				$out .= '<p' . ( $clase ? ' class="' . esc_attr( $clase ) . '"' : '' ) . '>' . self::html( trim( $linea ) ) . "</p>\n";
+			}
+		}
+		return $out;
+	}
+
+	/** URL de un control de imagen (MEDIA), escapada. */
+	protected static function src( $media ): string {
+		return esc_url( is_array( $media ) ? (string) ( $media['url'] ?? '' ) : (string) $media );
+	}
+
+	/** href de un control de enlace (URL), escapado. */
+	protected static function href( $link ): string {
+		return esc_url( is_array( $link ) ? (string) ( $link['url'] ?? '' ) : (string) $link );
+	}
+
+	/** Markup del bloque Imagen de la referencia: <figure class="wp-block-image size-full …"><img …></figure>. */
+	protected static function figura( string $clase, $media, $alt = '' ): string {
+		return '<figure class="wp-block-image size-full ' . esc_attr( $clase ) . '"><img decoding="async" src="' . self::src( $media ) . '" alt="' . esc_attr( (string) $alt ) . '"/></figure>';
+	}
+
+	/** Markup del bloque Botones de la referencia (motion.js le da el efecto por .wp-block-button__link). */
+	protected static function boton( string $base, $texto, $link ): string {
+		return '<div class="wp-block-buttons ' . esc_attr( $base ) . '__actions is-layout-flex wp-block-buttons-is-layout-flex">' . "\n"
+			. '<div class="wp-block-button ' . esc_attr( $base ) . '__cta"><a class="wp-block-button__link wp-element-button" href="' . self::href( $link ) . '">' . self::txt( $texto ) . "</a></div>\n</div>";
+	}
+
+	/** URL de un archivo del tema activo (íconos fijos del diseño). */
+	protected static function tema( string $rel ): string {
+		return esc_url( get_stylesheet_directory_uri() . '/' . ltrim( $rel, '/' ) );
+	}
+}

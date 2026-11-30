@@ -1,0 +1,61 @@
+/* Tecnología · Anclaje a medida — Figma 1131:36210 (y 7673, 100px después de la decisión crítica).
+   Columna 656: título 1131:36212 (texto 32/38, final 700 #57A232) y 4 puntos a 24 (cada uno 78 de alto: tic en y+15,
+   texto 16/23 en (32,16); el 4.º en 600). Columna 560 en x=800: "Tipos de anclaje" 560×194 y "Opciones" 560×252 a 20
+   (borde 1 #57A232, radio 20, padding 28): 700 18/22 + filas a 16 de 2 × 247×42 (gap 10, filas a 16): punto 8 en (14,17),
+   texto 500 14/18 en (32,12). */
+
+.fs-section.fs-tec-anclaje {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 64px;
+  padding: 100px max(16px, calc(50% - 640px)) 0;
+}
+.fs-tec-anclaje .fs-tec-anclaje__copy { flex: 0 1 656px; min-width: 0; }
+.fs-tec-anclaje .fs-tec-anclaje__title { font-weight: 400; font-size: 32px; line-height: 38px; color: #706f6f; }
+.fs-tec-anclaje__title strong { font-weight: 700; color: #57a232; }
+.fs-tec-anclaje .fs-tec-anclaje__puntos { gap: 0; margin-top: 24px; }
+.fs-tec-anclaje .fs-tec-anclaje__puntos .fs-tec-check { min-height: 78px; padding: 16px 0 0 32px; font-size: 16px; line-height: 23px; }
+.fs-tec-anclaje__puntos .fs-tec-check::before { top: 15px; }
+.fs-tec-anclaje__puntos .fs-tec-check strong { font-weight: 600; }
+
+.fs-tec-anclaje .fs-tec-anclaje__boxes { display: flex; flex: 0 0 560px; flex-direction: column; gap: 20px; }
+.fs-tec-anclaje .fs-tec-anclaje__box { padding: 27px; border: 1px solid #57a232; border-radius: 20px; background: #fff; }
+.fs-tec-anclaje .fs-tec-anclaje__box-title { font-weight: 700; font-size: 18px; line-height: 22px; color: #57a232; }
+.fs-tec-anclaje .fs-tec-anclaje__items { display: grid; grid-template-columns: 247px 247px; gap: 16px 10px; margin-top: 16px; }
+.fs-tec-anclaje .fs-tec-anclaje__item {
+  position: relative;
+  height: 42px;
+  padding: 12px 0 0 32px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  color: #706f6f;
+}
+.fs-tec-anclaje__item::before {
+  content: '';
+  position: absolute;
+  top: 17px;
+  left: 14px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #57a232;
+}
+
+/* Mobile — Figma 1131:41886 (390×943): padding 0/20/40, gap 20; título 26/30 (2 líneas); puntos tic 20 + 10 + 15/21,
+   separados 16; cajas 350 (padding 20, gap 16): 700 18/22 tracking -0.4 + lista en columna gap 14 (punto 8 + 10 + 500 14/18). */
+@media screen and (max-width: 749px) {
+  .fs-section.fs-tec-anclaje { flex-direction: column; gap: 20px; padding: 0 20px 40px; }
+  .fs-tec-anclaje .fs-tec-anclaje__copy,
+  .fs-tec-anclaje .fs-tec-anclaje__boxes { flex: none; width: 100%; }
+  .fs-tec-anclaje .fs-tec-anclaje__title { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-tec-anclaje .fs-tec-anclaje__puntos { gap: 16px; margin-top: 20px; }
+  .fs-tec-anclaje .fs-tec-anclaje__puntos .fs-tec-check { min-height: 0; padding: 0 0 0 30px; font-size: 15px; line-height: 21px; }
+  .fs-tec-anclaje__puntos .fs-tec-check::before { top: 0; }
+  .fs-tec-anclaje .fs-tec-anclaje__box { padding: 20px; }
+  .fs-tec-anclaje .fs-tec-anclaje__box-title { letter-spacing: -0.4px; }
+  .fs-tec-anclaje .fs-tec-anclaje__items { display: flex; flex-direction: column; gap: 14px; }
+  .fs-tec-anclaje .fs-tec-anclaje__item { height: 18px; padding: 0 0 0 18px; }
+  .fs-tec-anclaje__item::before { top: 5px; left: 0; }
+}

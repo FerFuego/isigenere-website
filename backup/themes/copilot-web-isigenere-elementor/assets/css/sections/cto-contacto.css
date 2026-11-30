@@ -1,0 +1,362 @@
+/* Contacto — Formulario por perfil. Figma Contacto 1131:35445: frame "Formulario de contacto" 1131:35556
+   (1262×847 en (89, 190)) + datos 1131:35666. Estados: Proveedores 1131:35686, Candidatos 1131:35751.
+   Grilla de 1262 centrada: [60 | texto 400 | 62 | 60 | formulario 620 | 60]. La caja con borde (1131:35557,
+   740 de ancho desde x=522) envuelve pestañas + formulario; su alto sigue al formulario del perfil activo.
+   Header 139 → la caja arranca a 51 (190 − 139). 40 hasta "Nuestras oficinas" (1077 − 1037). */
+
+.fs-section.fs-cto-contacto {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 60px 400px 62px 60px 620px 60px minmax(0, 1fr);
+  align-items: start;
+  padding: 51px 0 40px;
+  color: #706f6f;
+  font-family: var(--wp--preset--font-family--montserrat);
+}
+.fs-cto-contacto__bloque { display: contents; }
+
+/* Caja 1131:35557: blanco, borde 1 #57A232, radio 20 */
+.fs-cto-contacto__caja {
+  grid-column: 5 / 8;
+  grid-row: 1 / 3;
+  align-self: stretch;
+  border: 1px solid #57a232;
+  border-radius: 20px;
+  background: #fff;
+}
+
+/* ---------- Columna de texto (1131:35569 "Texto por perfil": 400, gap 24) + datos (gap 32 debajo) ---------- */
+.fs-cto-contacto .fs-cto-contacto__izq {
+  display: flex;
+  grid-column: 3;
+  grid-row: 1 / 3;
+  flex-direction: column;
+  gap: 32px;
+  padding-top: 48px; /* texto en y=238 = 190 + 48 */
+}
+.fs-cto-contacto__izq > *,
+.fs-cto-contacto__perfil > *,
+.fs-cto-contacto__datos > * { margin: 0; }
+.fs-cto-contacto__perfil { display: flex; flex-direction: column; gap: 24px; }
+
+/* Perfil visible = pestaña activa (view.js pone data-perfil en la sección; sin JS, Clientes) */
+.fs-cto-contacto__perfil--proveedores,
+.fs-cto-contacto__perfil--candidatos,
+.fs-cto-contacto[data-perfil="proveedores"] .fs-cto-contacto__perfil--clientes,
+.fs-cto-contacto[data-perfil="candidatos"] .fs-cto-contacto__perfil--clientes { display: none; }
+.fs-cto-contacto[data-perfil="proveedores"] .fs-cto-contacto__perfil--proveedores,
+.fs-cto-contacto[data-perfil="candidatos"] .fs-cto-contacto__perfil--candidatos { display: flex; }
+
+/* Título 1131:35570: Regular 38/44 #706F6F; 2.ª línea Bold #57A232 */
+.fs-cto-contacto .fs-cto-contacto__title {
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 44px;
+  letter-spacing: 0;
+  color: #706f6f;
+}
+.fs-cto-contacto__title strong { font-weight: 700; color: #57a232; }
+/* Candidatos 1131:35766: la caja del título mide 428 (más que la columna de 400) */
+.fs-cto-contacto__perfil--candidatos .fs-cto-contacto__title { width: 428px; }
+
+/* Párrafos 1131:35572 / 35573: Regular 16/24 */
+.fs-cto-contacto .fs-cto-contacto__text { font-weight: 400; font-size: 16px; line-height: 24px; }
+
+/* Datos 1131:35666: ícono círculo 34 (borde 1 #57A232) + texto 16/20 subrayado a 14.
+   Teléfono y = 0, correo y = 55, redes y = 112 (Clientes). */
+.fs-cto-contacto__datos { display: flex; flex-direction: column; }
+.fs-cto-contacto .fs-cto-contacto__dato {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 34px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+}
+.fs-cto-contacto__dato::before { content: ''; flex: 0 0 34px; height: 34px; background: url('../../icons/cto-telefono.svg') center / 34px 34px no-repeat; }
+.fs-cto-contacto__dato--email::before { background-image: url('../../icons/cto-mail.svg'); }
+.fs-cto-contacto .fs-cto-contacto__dato--email { margin-top: 21px; }
+.fs-cto-contacto__dato a { color: inherit; text-decoration: none; } /* sin subrayar, como en el header y el footer (ISE-043) */
+
+/* Redes 1131:35675 / 35678: círculos 34, gap 10 (el texto del link queda para lectores de pantalla) */
+.fs-cto-contacto .fs-cto-contacto__redes { display: flex; gap: 10px; margin-top: 23px; font-size: 0; line-height: 0; }
+.fs-cto-contacto__redes a {
+  display: block;
+  flex: 0 0 34px;
+  height: 34px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: url('../../icons/cto-linkedin.svg') center / 34px 34px no-repeat;
+  color: transparent;
+}
+.fs-cto-contacto__redes a:nth-child(2) { background-image: url('../../icons/cto-youtube.svg'); }
+
+/* ---------- Pestañas 1131:35558: 620×34 en y=48 de la caja, 3 × 206.67 ---------- */
+/* Texto 16/21.84 centrado; barra 8 debajo: activa 3 #57A232, inactiva 1 #706F6F al 30 % */
+.fs-cto-contacto__tabs {
+  display: flex;
+  grid-column: 6;
+  grid-row: 1;
+  align-items: flex-start;
+  height: 34px;
+  margin-top: 48px;
+}
+.fs-cto-contacto__tab {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 21.84px;
+  color: #706f6f;
+  cursor: pointer;
+}
+.fs-cto-contacto__tab span { display: block; height: 22px; white-space: nowrap; }
+.fs-cto-contacto__tab::after { content: ''; align-self: stretch; height: 1px; background: rgba(112, 111, 111, 0.3); }
+.fs-cto-contacto__tab.is-active { font-weight: 700; color: #57a232; }
+.fs-cto-contacto__tab.is-active::after { height: 3px; background: #57a232; }
+.fs-cto-contacto__tab:focus-visible { outline: 2px solid #57a232; outline-offset: 2px; }
+
+/* ---------- Formulario 1131:35574: 620, gap 44 entre campos y pie; 32 debajo de las pestañas, 48 al borde ---------- */
+.fs-cto-contacto__forms { grid-column: 6; grid-row: 2; margin: 32px 0 48px; }
+.fs-cto-contacto__form { display: flex; flex-direction: column; gap: 44px; margin: 0; }
+.fs-cto-contacto__form[hidden] { display: none; }
+
+/* Campos 1131:35575: gap 28. Campo 620×30: texto 16/20 + gap 9 + línea 1 #706F6F al 40 % */
+.fs-cto-contacto__campos { display: flex; flex-direction: column; gap: 28px; }
+.fs-cto-contacto__campo { position: relative; display: block; margin: 0; }
+.fs-cto-contacto__campo input,
+.fs-cto-contacto__campo select,
+.fs-cto-contacto__campo textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 30px;
+  margin: 0;
+  padding: 0 0 9px;
+  border: 0;
+  border-bottom: 1px solid rgba(112, 111, 111, 0.4);
+  border-radius: 0;
+  background: transparent;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #706f6f;
+  outline-offset: 2px;
+}
+.fs-cto-contacto__campo input::placeholder,
+.fs-cto-contacto__campo textarea::placeholder { color: #706f6f; opacity: 1; }
+/* Mensaje 1131:35597: 81 de alto (texto 20 + gap 60 + línea 1) */
+.fs-cto-contacto__campo textarea { height: 81px; padding: 0; resize: none; }
+/* ISE-045 (pedido de la clienta): el Mensaje en caja, como el del formulario de estudio (.fs-ev__textarea) */
+.fs-cto-contacto .fs-cto-contacto__campo--mensaje textarea {
+  height: 170px; /* ISE-045: la página es corta → más lugar para el mensaje (pedido de la clienta) */
+  padding: 10px 16px;
+  border: 1px solid #ccd1c9;
+  border-radius: 12px;
+  background: #fff;
+  line-height: 20px;
+  transition: border-color .25s;
+}
+.fs-cto-contacto .fs-cto-contacto__campo--mensaje textarea:focus { border-color: #57a232; outline: none; }
+.fs-cto-contacto .fs-cto-contacto__campo--mensaje::after { display: none; } /* sin la línea de foco: cambia el borde */
+@media screen and (max-width: 749px) { .fs-cto-contacto .fs-cto-contacto__campo--mensaje textarea { height: 150px; } }
+/* Desplegables (Área de interés, País): la flecha del menú (Conocimiento) 7×4 #706F6F a la derecha, centrada con el
+   texto (ISE-043; en Figma 1131:35784 era un triángulo relleno de 10×6) */
+.fs-cto-contacto__campo select {
+  appearance: none;
+  padding-right: 20px;
+  background: url('../../icons/chevron.svg') right 0 top 8px / 7px 4px no-repeat;
+  cursor: pointer;
+}
+/* Subir CV 1131:35795: 620×32 — fila 22 (texto 16/20 + "ADJUNTAR ARCHIVO" SemiBold 14/22 #57A232) + gap 9 + línea */
+.fs-cto-contacto .fs-cto-contacto__campo--archivo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  height: 32px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid rgba(112, 111, 111, 0.4);
+  font-size: 16px;
+  line-height: 20px;
+  cursor: pointer;
+}
+.fs-cto-contacto__archivo-texto { overflow: hidden; min-width: 0; text-overflow: ellipsis; white-space: nowrap; }
+.fs-cto-contacto__archivo-boton { flex: 0 0 auto; font-weight: 600; font-size: 14px; line-height: 22px; color: #57a232; }
+.fs-cto-contacto__campo--archivo input[type="file"] {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: 0;
+  opacity: 0;
+}
+.fs-cto-contacto__campo--archivo:focus-within { outline: 2px solid #57a232; outline-offset: 2px; }
+
+/* Pie 1131:35600: gap 20 — "* Campos obligatorios" 12/20, aviso legal (casilla 17 radio 3 + gap 14 + texto 14/20), botón */
+.fs-cto-contacto__pie { display: flex; flex-direction: column; gap: 20px; }
+.fs-cto-contacto .fs-cto-contacto__info-legal { color: #706f6f; } /* ISE-043: en lugar de "* Campos obligatorios" */
+.fs-cto-contacto__info-legal a { color: #57a232; }
+.fs-cto-contacto .fs-cto-contacto__obligatorios { margin: 0; font-size: 12px; line-height: 20px; }
+.fs-cto-contacto__legal { display: flex; align-items: center; gap: 14px; font-size: 14px; line-height: 20px; cursor: pointer; }
+.fs-cto-contacto__legal input {
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  border: 1px solid #706f6f;
+  border-radius: 3px;
+  background: #fff;
+  appearance: none;
+  cursor: pointer;
+}
+/* Estado marcado: Figma no lo dibuja; mismo tic que el formulario del footer (en #57A232) */
+.fs-cto-contacto__legal input:checked { background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M4.5 8.8l2.6 2.6 5.4-5.4' fill='none' stroke='%2357a232' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 17px no-repeat; border-color: #57a232; }
+.fs-cto-contacto__legal input:focus-visible { outline: 2px solid #57a232; outline-offset: 2px; }
+.fs-cto-contacto__legal a { color: #57a232; text-decoration: underline; }
+
+/* Botón 1131:35605: 340×54, radio 27, #57A232, padding 17/16; texto Regular 16/20, tracking 0.28, mayúsculas */
+.fs-cto-contacto__submit {
+  align-self: flex-start;
+  width: 340px;
+  height: 54px;
+  margin: 0;
+  padding: 17px 16px;
+  border: 0;
+  border-radius: 27px;
+  background: #57a232;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #fff;
+  cursor: pointer;
+}
+.fs-cto-contacto__submit:focus-visible { outline: 2px solid #57a232; outline-offset: 2px; }
+
+/* Editor: los tres perfiles a la vista para poder editarlos; sin grilla (el editor envuelve el bloque) */
+.editor-styles-wrapper .fs-section.fs-cto-contacto { display: block; padding: 51px 89px 40px; }
+.editor-styles-wrapper .fs-cto-contacto .fs-cto-contacto__perfil { display: flex; margin-bottom: 32px; }
+.editor-styles-wrapper .fs-cto-contacto__caja { display: none; }
+.editor-styles-wrapper .fs-cto-contacto__forms { width: 620px; margin-left: 522px; }
+.editor-styles-wrapper .fs-cto-contacto__tabs { width: 620px; margin-left: 522px; }
+
+/* ===== Mobile — Figma 1131:44233 "Contacto" (390): V gap 20, padding 32/20/40/20 =====
+   Orden: pestañas (1392:3051) → textos → datos → formulario con borde (1131:44257). */
+@media screen and (max-width: 749px) {
+  .fs-section.fs-cto-contacto {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 20px;
+    padding: 32px 20px 40px;
+  }
+  .fs-cto-contacto__caja { display: none; }
+
+  /* Pestañas 1131:44258: 350×32, 3 × 116.67, alineadas abajo; texto 14/21; barra inactiva 1 #706F6F */
+  .fs-cto-contacto__tabs { grid-column: 1; grid-row: 1; align-items: flex-end; height: 32px; margin-top: 0; }
+  .fs-cto-contacto__tab { font-size: 14px; line-height: 21px; }
+  .fs-cto-contacto__tab span { height: 21px; }
+  .fs-cto-contacto__tab::after { background: #706f6f; }
+
+  /* Textos y datos: todo a gap 20 */
+  .fs-cto-contacto .fs-cto-contacto__izq { grid-column: 1; grid-row: 2; gap: 20px; padding-top: 0; }
+  .fs-cto-contacto__perfil { gap: 20px; }
+  /* Título 1131:44234: Regular 26/30, tracking −1.56; 2.ª línea Bold #57A232 */
+  .fs-cto-contacto .fs-cto-contacto__title { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-cto-contacto__perfil--candidatos .fs-cto-contacto__title { width: auto; }
+  .fs-cto-contacto .fs-cto-contacto__text { font-size: 15px; line-height: 21px; }
+  .fs-cto-contacto__datos { gap: 20px; }
+  .fs-cto-contacto .fs-cto-contacto__dato { font-size: 15px; line-height: 21px; }
+  .fs-cto-contacto .fs-cto-contacto__dato--email,
+  .fs-cto-contacto .fs-cto-contacto__redes { margin-top: 0; }
+  .fs-cto-contacto__dato a { text-decoration: none; }
+
+  /* Formulario 1131:44257: 350, borde 1 #57A232 (suma al layout), radio 20, padding 24/20, gap 16 */
+  .fs-cto-contacto__forms {
+    grid-column: 1;
+    grid-row: 3;
+    margin: 0;
+    padding: 24px 20px;
+    border: 1px solid #57a232;
+    border-radius: 20px;
+  }
+  .fs-cto-contacto__form,
+  .fs-cto-contacto__campos,
+  .fs-cto-contacto__pie { gap: 16px; }
+  /* Campo 1131:44268: 308×39 — padding-top 8, texto 16/22, gap 8, línea 1 #CCD1C9 (también Mensaje) */
+  .fs-cto-contacto__campo input,
+  .fs-cto-contacto__campo select,
+  .fs-cto-contacto__campo textarea {
+    height: 39px;
+    padding: 8px 0;
+    border-bottom-color: #ccd1c9;
+    line-height: 22px;
+  }
+  .fs-cto-contacto__campo select { padding-right: 20px; background-position: right 0 top 17px; }
+  /* CV (sin diseño mobile): misma línea que los demás campos; el texto puede pasar a 2 líneas */
+  .fs-cto-contacto .fs-cto-contacto__campo--archivo { height: auto; min-height: 39px; padding: 8px 0; border-bottom-color: #ccd1c9; line-height: 22px; }
+  .fs-cto-contacto__archivo-texto { white-space: normal; }
+  .fs-cto-contacto .fs-cto-contacto__obligatorios { line-height: 17px; }
+  /* Casilla 1131:44293: 20×20 radio 4 + gap 12 + texto 12/17; link verde sin subrayado */
+  .fs-cto-contacto__legal { align-items: flex-start; gap: 12px; font-size: 12px; line-height: 17px; }
+  .fs-cto-contacto__legal input { flex-basis: 20px; width: 20px; height: 20px; border-radius: 4px; }
+  .fs-cto-contacto__legal input:checked { background-size: 20px; }
+  .fs-cto-contacto__legal a { text-decoration: none; }
+  /* Botón 1131:44296: 308×54, radio 100, borde 1 blanco, texto 14/20 */
+  .fs-cto-contacto__submit { width: 100%; padding: 0 8px; border: 1px solid #fff; border-radius: 100px; font-size: 14px; }
+}
+
+/* ===== Animación e interacción (capa común: assets/css/motion.css + motion.js; marcas: assets/js/cto/anim.js) =====
+   Solo opacity / translate / scale / color: no cambia ninguna medida. Con "reducir movimiento" motion.css apaga todo. */
+
+/* Entrada (desktop): la caja, las pestañas y el formulario escalan juntos desde el centro de la caja (anim.js pone
+   el transform-origin), con el mismo retardo: entran como un solo panel. El texto del perfil entra desde la izquierda
+   (0–2) y los datos de contacto lo siguen (3–5). */
+@media screen and (min-width: 750px) {
+  html.fs-anim .fs-cto-contacto__bloque > .fs-reveal { transition-delay: .15s; }
+}
+html.fs-anim .fs-cto-contacto__datos > .fs-reveal { transition-delay: calc((var(--fs-i, 0) + 3) * 110ms); }
+
+/* Cambio de pestaña (view.js pone .fs-cto-cambio la primera vez que el usuario cambia): el texto y el formulario
+   nuevos entran con un fundido y la barra verde de la pestaña activa se dibuja de izquierda a derecha.
+   Sin cambio de alturas: el contenido es el mismo que sin animación, solo cambia cómo aparece. */
+@keyframes fs-cto-fundido { from { opacity: 0; translate: 0 10px; } }
+@keyframes fs-cto-barra { from { scale: 0 1; } }
+html.fs-anim .fs-cto-cambio .fs-cto-contacto__perfil,
+html.fs-anim .fs-cto-cambio .fs-cto-contacto__form { animation: fs-cto-fundido .5s var(--fs-ease) both; }
+html.fs-anim .fs-cto-cambio .fs-cto-contacto__form { animation-delay: .06s; }
+html.fs-anim .fs-cto-cambio .fs-cto-contacto__tab.is-active::after { transform-origin: left; animation: fs-cto-barra .45s var(--fs-ease) both; }
+
+/* Pestañas: color al pasar el mouse (la activa queda como está) */
+.fs-cto-contacto__tab { transition: color .25s; }
+.fs-cto-contacto__tab::after { transition: background-color .35s var(--fs-ease); }
+.fs-cto-contacto__tab:not(.is-active):hover { color: #57a232; }
+.fs-cto-contacto__tab:not(.is-active):hover::after { background-color: rgba(87, 162, 50, 0.6); }
+
+/* Campos: la línea verde de .fs-field-fx (motion.css) va sobre la línea gris; en el CV la línea es el borde del
+   label (bottom 0 quedaría 1px arriba) */
+.fs-cto-contacto .fs-cto-contacto__campo--archivo.fs-field-fx::after { bottom: -1px; }
+.fs-cto-contacto__archivo-boton { transition: color .25s; }
+.fs-cto-contacto__campo--archivo:hover .fs-cto-contacto__archivo-boton { color: #468a26; }
+
+/* Redes: se elevan y rotan (como las del header y el footer) */
+.fs-cto-contacto__redes a { transition: translate .3s var(--fs-ease), rotate .3s var(--fs-ease); }
+.fs-cto-contacto__redes a:hover,
+.fs-cto-contacto__redes a:focus-visible { translate: 0 -2px; rotate: -6deg; }
+
+/* Botón: efecto .fs-btn-fx (motion.css). La flecha (::after inline-block con overflow hidden) tiene la línea base en
+   su borde inferior y agranda la línea: bajaba el texto 5px (2.5 en mobile). Arriba, no mueve nada. */
+.fs-cto-contacto__submit.fs-btn-fx::after { vertical-align: top; }

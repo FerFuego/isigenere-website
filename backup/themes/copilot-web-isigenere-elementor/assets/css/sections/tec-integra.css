@@ -1,0 +1,54 @@
+/* Tecnología · Cómo se integra todo — Figma 1131:36164 (y 6226, 97px después del rompeolas): 1280×480, radio 20,
+   foto (FILL) + degradado horizontal rgba(13,31,13,.85) → .2 al 65%; texto 560 en (64,156): 400 32/38 blanco
+   (final 700), 16/24 a 24, etiquetas a 20 (600 14/18, borde blanco, gap 10). */
+
+.fs-section.fs-tec-integra { padding: 97px max(16px, calc(50% - 640px)) 0; }
+.fs-tec-integra .fs-tec-integra__card {
+  position: relative;
+  box-sizing: border-box;
+  min-height: 480px;
+  overflow: hidden;
+  border-radius: 20px;
+  color: #fff;
+}
+.fs-tec-integra .fs-tec-integra__bg { position: absolute; inset: 0; }
+.fs-tec-integra__bg img { width: 100%; height: 100%; object-fit: cover; }
+.fs-tec-integra__card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(13, 31, 13, 0.85) 0%, rgba(13, 31, 13, 0.2) 65%);
+  pointer-events: none;
+}
+.fs-tec-integra .fs-tec-integra__copy { position: relative; z-index: 1; max-width: 688px; padding: 156px 64px 72px; /* 560 + padding */ }
+.fs-tec-integra .fs-tec-integra__title { font-weight: 400; font-size: 32px; line-height: 38px; color: #fff; }
+.fs-tec-integra__title strong { font-weight: 700; }
+.fs-tec-integra .fs-tec-integra__text { margin-top: 24px; font-size: 16px; line-height: 24px; }
+/* El frame de las etiquetas mide 568 (8 más que el texto): entran en una fila */
+.fs-tec-integra .fs-tec-integra__tags { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px -60px 0 0; } /* ISE-045: en mayúsculas las 3 etiquetas miden 615 → +60 para que sigan en una fila */
+
+/* Mobile — Figma 1131:41849 (350×513): padding 160/20/24, gap 20; degradado vertical negro .1 → .6 (35%) → .7;
+   título 26/30 tracking -1.6, texto 15/21, etiquetas 37px 600 13/19 gap 8. */
+@media screen and (max-width: 749px) {
+  .fs-section.fs-tec-integra { padding: 0 20px 40px; }
+  .fs-tec-integra .fs-tec-integra__card { min-height: 0; }
+  .fs-tec-integra__card::after { background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.6) 35%, rgba(0, 0, 0, 0.7) 100%); }
+  .fs-tec-integra .fs-tec-integra__copy { max-width: none; padding: 160px 20px 24px; }
+  .fs-tec-integra .fs-tec-integra__title { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-tec-integra .fs-tec-integra__text { margin-top: 20px; font-size: 15px; line-height: 21px; }
+  .fs-tec-integra .fs-tec-integra__tags { gap: 8px; margin-right: 0; }
+}
+
+/* Animación (motion.css + assets/js/tec/anim.js): la card entra con zoom, la foto se asienta (1.08 → 1, como el hero)
+   y el texto entra escalonado. La card recorta la foto (overflow hidden): no cambia medidas. */
+html.fs-anim .fs-tec-integra__card.fs-reveal .fs-tec-integra__bg img { scale: 1.08; transition: scale 2.6s cubic-bezier(.2, .7, .2, 1); }
+html.fs-anim .fs-tec-integra__card.in .fs-tec-integra__bg img { scale: none; }
+html.fs-anim .fs-tec-integra__card.fs-reveal .fs-tec-integra__copy > * {
+  opacity: 0;
+  translate: 0 22px;
+  transition: opacity 0.9s var(--fs-ease), translate 1s var(--fs-ease);
+  transition-delay: 0.3s;
+}
+html.fs-anim .fs-tec-integra__card.fs-reveal .fs-tec-integra__copy > :nth-child(2) { transition-delay: 0.42s; }
+html.fs-anim .fs-tec-integra__card.fs-reveal .fs-tec-integra__copy > :nth-child(3) { transition-delay: 0.54s; }
+html.fs-anim .fs-tec-integra__card.in .fs-tec-integra__copy > * { opacity: 1; translate: none; }

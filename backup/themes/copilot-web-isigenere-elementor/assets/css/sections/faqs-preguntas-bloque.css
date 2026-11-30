@@ -1,0 +1,7 @@
+/* CSS de núcleo del bloque Buscar (core/search, WordPress 6.8: wp-block-search) que usa el buscador de FAQs con el
+   markup de la referencia. En la referencia lo imprime WordPress antes que el tema; acá (tema clásico + Elementor) no se
+   carga: va copiado, solo lo que usa el buscador sin botón (sin el ancho de la etiqueta, que acá es
+   screen-reader-text y le ganaría), y se carga antes que faqs-preguntas.css (orden alfabético). */
+.wp-block-search__inside-wrapper{display:flex;flex:auto;flex-wrap:nowrap;max-width:100%}
+.wp-block-search__input{appearance:none;border:1px solid #949494;flex-grow:1;margin-left:0;margin-right:0;min-width:3rem;padding:8px;text-decoration:unset!important}
+:where(.wp-block-search__input){font-family:inherit;font-size:inherit;font-style:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit;text-transform:inherit}

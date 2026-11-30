@@ -1,0 +1,769 @@
+[
+  {
+    "dev_id": 62,
+    "title": "Flower Farm - Naivasha",
+    "slug": "flower-farm-naivasha",
+    "meta": {
+      "fs_pdet_cliente": "Flower Farm",
+      "fs_pdet_coordenadas": "-0.657538, 36.472718",
+      "fs_pdet_tecnologia": "Isifloating",
+      "fs_pdet_ubicacion": "Naivasha",
+      "fs_proy_anio": "2021",
+      "fs_proy_cuerpo": "Balsa de riego",
+      "fs_proy_destacado": "0",
+      "fs_proy_potencia": "69",
+      "fs_proy_unidad": "kW",
+      "fs_proy_uso": "Autoconsumo"
+    },
+    "menu_order": 21,
+    "content": "<!-- wp:group {\"className\":\"fs-pdet-sec\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-sec\"><!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">Sobre el proyecto</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"className\":\"fs-pdet-titulo\"} -->\n<h2 class=\"wp-block-heading fs-pdet-titulo\">Agricultura &#45; Bombeo solar directo</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Sistema de riego con vida acuática. Sistema aislado de generador fotovoltaico para estación de bombeo de suministro de agua de una granja de flores.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"fs-pdet-mapa\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-mapa\"><!-- wp:image {\"id\":74,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"https://www.isigenere.com/wp-content/uploads/2026/10/mapa-pendiente-1024x675.jpg\" alt=\"Mapa de ubicación (pendiente)\" class=\"wp-image-74\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">UBICACIÓN</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->",
+    "gallery": [
+      {
+        "dev_id": 460,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/013-20-oc-ecoligo-kenia-1.webp",
+        "title": "Flower Farm - Naivasha — foto 1"
+      },
+      {
+        "dev_id": 461,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/013-20-oc-ecoligo-kenia-2.webp",
+        "title": "Flower Farm - Naivasha — foto 2"
+      },
+      {
+        "dev_id": 462,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/013-20-oc-ecoligo-kenia-3.webp",
+        "title": "Flower Farm - Naivasha — foto 3"
+      },
+      {
+        "dev_id": 463,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/013-20-oc-ecoligo-kenia-4.webp",
+        "title": "Flower Farm - Naivasha — foto 4"
+      },
+      {
+        "dev_id": 464,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/013-20-oc-ecoligo-kenia-5.webp",
+        "title": "Flower Farm - Naivasha — foto 5"
+      },
+      {
+        "dev_id": 465,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/013-20-oc-ecoligo-kenia-6.webp",
+        "title": "Flower Farm - Naivasha — foto 6"
+      },
+      {
+        "dev_id": 466,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/013-20-oc-ecoligo-kenia-7.webp",
+        "title": "Flower Farm - Naivasha — foto 7"
+      },
+      {
+        "dev_id": 467,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/013-20-oc-ecoligo-kenia-8.webp",
+        "title": "Flower Farm - Naivasha — foto 8"
+      }
+    ],
+    "thumbnail_dev_id": 460,
+    "terms": {
+      "proyecto_pais": {
+        "name": "Kenia",
+        "slug": "kenia"
+      },
+      "proyecto_sector": {
+        "name": "Riego",
+        "slug": "riego"
+      }
+    }
+  },
+  {
+    "dev_id": 63,
+    "title": "C.R. Mérida",
+    "slug": "c-r-merida",
+    "meta": {
+      "fs_pdet_cliente": "C.R. Mérida",
+      "fs_pdet_coordenadas": "38.873516, -6.453302",
+      "fs_pdet_tecnologia": "Isifloating",
+      "fs_pdet_ubicacion": "Mérida",
+      "fs_proy_anio": "2020",
+      "fs_proy_cuerpo": "Balsa de riego",
+      "fs_proy_destacado": "0",
+      "fs_proy_potencia": "2,5",
+      "fs_proy_unidad": "MW",
+      "fs_proy_uso": "Autoconsumo"
+    },
+    "menu_order": 22,
+    "content": "<!-- wp:group {\"className\":\"fs-pdet-sec\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-sec\"><!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">Sobre el proyecto</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"className\":\"fs-pdet-titulo\"} -->\n<h2 class=\"wp-block-heading fs-pdet-titulo\">Planta solar flotante para bombeo de agua de riego</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Sistema de riego con vida acuática. Sistema solar aislado de generador fotovoltaico para estación de bombeo de suministro de agua.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"fs-pdet-mapa\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-mapa\"><!-- wp:image {\"id\":74,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"https://www.isigenere.com/wp-content/uploads/2026/10/mapa-pendiente-1024x675.jpg\" alt=\"Mapa de ubicación (pendiente)\" class=\"wp-image-74\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">UBICACIÓN</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->",
+    "gallery": [
+      {
+        "dev_id": 371,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/merida-fases-1.webp",
+        "title": "C.R. Mérida — foto 1"
+      },
+      {
+        "dev_id": 372,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/merida-fases-2.webp",
+        "title": "C.R. Mérida — foto 2"
+      },
+      {
+        "dev_id": 373,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/merida-fases-3.webp",
+        "title": "C.R. Mérida — foto 3"
+      },
+      {
+        "dev_id": 374,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/merida-fases-4.webp",
+        "title": "C.R. Mérida — foto 4"
+      },
+      {
+        "dev_id": 375,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/merida-fases-5.webp",
+        "title": "C.R. Mérida — foto 5"
+      },
+      {
+        "dev_id": 376,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/merida-fases-6.webp",
+        "title": "C.R. Mérida — foto 6"
+      },
+      {
+        "dev_id": 377,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/merida-fases-7.webp",
+        "title": "C.R. Mérida — foto 7"
+      },
+      {
+        "dev_id": 378,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/merida-fases-8.webp",
+        "title": "C.R. Mérida — foto 8"
+      },
+      {
+        "dev_id": 379,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/merida-fases-9.webp",
+        "title": "C.R. Mérida — foto 9"
+      },
+      {
+        "dev_id": 380,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/merida-fases-10.webp",
+        "title": "C.R. Mérida — foto 10"
+      },
+      {
+        "dev_id": 381,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/merida-fases-11.webp",
+        "title": "C.R. Mérida — foto 11"
+      }
+    ],
+    "thumbnail_dev_id": 371,
+    "terms": {
+      "proyecto_pais": {
+        "name": "España",
+        "slug": "espana"
+      },
+      "proyecto_sector": {
+        "name": "Riego",
+        "slug": "riego"
+      }
+    }
+  },
+  {
+    "dev_id": 64,
+    "title": "C.R. Guadiana",
+    "slug": "c-r-guadiana",
+    "meta": {
+      "fs_pdet_cliente": "C.R. Guadiana",
+      "fs_pdet_coordenadas": "38.935604, -6.675397",
+      "fs_pdet_tecnologia": "Isifloating",
+      "fs_pdet_ubicacion": "Guadiana del Caudillo",
+      "fs_proy_anio": "2020",
+      "fs_proy_cuerpo": "Balsa de riego",
+      "fs_proy_destacado": "0",
+      "fs_proy_potencia": "1,7",
+      "fs_proy_unidad": "MW",
+      "fs_proy_uso": "Autoconsumo"
+    },
+    "menu_order": 23,
+    "content": "<!-- wp:group {\"className\":\"fs-pdet-sec\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-sec\"><!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">Sobre el proyecto</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"className\":\"fs-pdet-titulo\"} -->\n<h2 class=\"wp-block-heading fs-pdet-titulo\">Agricultura &#45; Bombeo solar directo</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Sistema de riego con vida acuática. Sistema solar aislado de generador fotovoltaico para estación de bombeo de suministro de agua.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"fs-pdet-mapa\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-mapa\"><!-- wp:image {\"id\":74,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"https://www.isigenere.com/wp-content/uploads/2026/10/mapa-pendiente-1024x675.jpg\" alt=\"Mapa de ubicación (pendiente)\" class=\"wp-image-74\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">UBICACIÓN</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->",
+    "gallery": [
+      {
+        "dev_id": 345,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-21-oc-guadiana-fase2-1.webp",
+        "title": "C.R. Guadiana — foto 1"
+      },
+      {
+        "dev_id": 346,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-21-oc-guadiana-fase2-2.webp",
+        "title": "C.R. Guadiana — foto 2"
+      },
+      {
+        "dev_id": 347,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-21-oc-guadiana-fase2-3.webp",
+        "title": "C.R. Guadiana — foto 3"
+      },
+      {
+        "dev_id": 348,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-21-oc-guadiana-fase2-4.webp",
+        "title": "C.R. Guadiana — foto 4"
+      },
+      {
+        "dev_id": 349,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-21-oc-guadiana-fase2-5.webp",
+        "title": "C.R. Guadiana — foto 5"
+      },
+      {
+        "dev_id": 350,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-21-oc-guadiana-fase2-6.webp",
+        "title": "C.R. Guadiana — foto 6"
+      },
+      {
+        "dev_id": 351,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-21-oc-guadiana-fase2-7.webp",
+        "title": "C.R. Guadiana — foto 7"
+      }
+    ],
+    "thumbnail_dev_id": 345,
+    "terms": {
+      "proyecto_pais": {
+        "name": "España",
+        "slug": "espana"
+      },
+      "proyecto_sector": {
+        "name": "Riego",
+        "slug": "riego"
+      }
+    }
+  },
+  {
+    "dev_id": 65,
+    "title": "Heidelberger - Dettelbach",
+    "slug": "heidelberger-dettelbach",
+    "meta": {
+      "fs_pdet_cliente": "Heidelberger - Dettelbach",
+      "fs_pdet_coordenadas": "49.800268, 10.182895",
+      "fs_pdet_tecnologia": "Isifloating",
+      "fs_pdet_ubicacion": "Dettelbach",
+      "fs_proy_anio": "2020",
+      "fs_proy_cuerpo": "Cantera",
+      "fs_proy_destacado": "0",
+      "fs_proy_potencia": "739",
+      "fs_proy_unidad": "kW",
+      "fs_proy_uso": "Autoconsumo"
+    },
+    "menu_order": 24,
+    "content": "<!-- wp:group {\"className\":\"fs-pdet-sec\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-sec\"><!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">Sobre el proyecto</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"className\":\"fs-pdet-titulo\"} -->\n<h2 class=\"wp-block-heading fs-pdet-titulo\">Generación de energía conectada a red en cantera activa</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Cantera activa de extracción de arena. Sistema de generador fotovoltaico. Sistema de amarre elástico Seaflex utilizado.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"fs-pdet-mapa\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-mapa\"><!-- wp:image {\"id\":74,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"https://www.isigenere.com/wp-content/uploads/2026/10/mapa-pendiente-1024x675.jpg\" alt=\"Mapa de ubicación (pendiente)\" class=\"wp-image-74\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">UBICACIÓN</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->",
+    "gallery": [
+      {
+        "dev_id": 476,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/006-20-oc-climagy-1.webp",
+        "title": "Heidelberger - Dettelbach — foto 1"
+      },
+      {
+        "dev_id": 477,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/006-20-oc-climagy-2.webp",
+        "title": "Heidelberger - Dettelbach — foto 2"
+      },
+      {
+        "dev_id": 478,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/006-20-oc-climagy-3.webp",
+        "title": "Heidelberger - Dettelbach — foto 3"
+      },
+      {
+        "dev_id": 479,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/006-20-oc-climagy-4.webp",
+        "title": "Heidelberger - Dettelbach — foto 4"
+      },
+      {
+        "dev_id": 480,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/006-20-oc-climagy-5.webp",
+        "title": "Heidelberger - Dettelbach — foto 5"
+      },
+      {
+        "dev_id": 481,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/006-20-oc-climagy-6.webp",
+        "title": "Heidelberger - Dettelbach — foto 6"
+      },
+      {
+        "dev_id": 482,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/006-20-oc-climagy-7.webp",
+        "title": "Heidelberger - Dettelbach — foto 7"
+      },
+      {
+        "dev_id": 483,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/006-20-oc-climagy-8.webp",
+        "title": "Heidelberger - Dettelbach — foto 8"
+      }
+    ],
+    "thumbnail_dev_id": 476,
+    "terms": {
+      "proyecto_pais": {
+        "name": "Alemania",
+        "slug": "alemania"
+      },
+      "proyecto_sector": {
+        "name": "Industrial",
+        "slug": "industrial"
+      }
+    }
+  },
+  {
+    "dev_id": 66,
+    "title": "Acciona - Sierra Brava",
+    "slug": "acciona-sierra-brava",
+    "meta": {
+      "fs_pdet_cliente": "Sierra Brava - Acciona",
+      "fs_pdet_coordenadas": "39.191974, -5.666292",
+      "fs_pdet_tecnologia": "Isifloating",
+      "fs_pdet_ubicacion": "Sierra Brava",
+      "fs_proy_anio": "2020",
+      "fs_proy_cuerpo": "Embalse",
+      "fs_proy_destacado": "0",
+      "fs_proy_potencia": "446",
+      "fs_proy_unidad": "kW",
+      "fs_proy_uso": "Conectada a red"
+    },
+    "menu_order": 25,
+    "content": "<!-- wp:group {\"className\":\"fs-pdet-sec\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-sec\"><!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">Sobre el proyecto</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"className\":\"fs-pdet-titulo\"} -->\n<h2 class=\"wp-block-heading fs-pdet-titulo\">Presa hidroeléctrica &#45; Conectada a la red</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Presa con variación significativa del nivel del agua. Sistema de generador fotovoltaico para conexión a la red. Sistema de amarre elástico Seaflex utilizado.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"fs-pdet-mapa\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-mapa\"><!-- wp:image {\"id\":74,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"https://www.isigenere.com/wp-content/uploads/2026/10/mapa-pendiente-1024x675.jpg\" alt=\"Mapa de ubicación (pendiente)\" class=\"wp-image-74\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">UBICACIÓN</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->",
+    "gallery": [
+      {
+        "dev_id": 288,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/06-19-oc-acciona-sierra-brava-1.webp",
+        "title": "Acciona - Sierra Brava — foto 1"
+      },
+      {
+        "dev_id": 289,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/06-19-oc-acciona-sierra-brava-3.webp",
+        "title": "Acciona - Sierra Brava — foto 2"
+      },
+      {
+        "dev_id": 290,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/06-19-oc-acciona-sierra-brava-4.webp",
+        "title": "Acciona - Sierra Brava — foto 3"
+      },
+      {
+        "dev_id": 291,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/06-19-oc-acciona-sierra-brava-7.webp",
+        "title": "Acciona - Sierra Brava — foto 4"
+      },
+      {
+        "dev_id": 292,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/06-19-oc-acciona-sierra-brava-10.webp",
+        "title": "Acciona - Sierra Brava — foto 5"
+      },
+      {
+        "dev_id": 293,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/06-19-oc-acciona-sierra-brava-11.webp",
+        "title": "Acciona - Sierra Brava — foto 6"
+      },
+      {
+        "dev_id": 294,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/06-19-oc-acciona-sierra-brava-30.webp",
+        "title": "Acciona - Sierra Brava — foto 7"
+      },
+      {
+        "dev_id": 295,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/06-19-oc-acciona-sierra-brava-31.webp",
+        "title": "Acciona - Sierra Brava — foto 8"
+      }
+    ],
+    "thumbnail_dev_id": 288,
+    "terms": {
+      "proyecto_pais": {
+        "name": "España",
+        "slug": "espana"
+      },
+      "proyecto_sector": {
+        "name": "Hidroeléctrica",
+        "slug": "hidroelectrica"
+      }
+    }
+  },
+  {
+    "dev_id": 67,
+    "title": "Rilland",
+    "slug": "rilland",
+    "meta": {
+      "fs_pdet_cliente": "Rilland",
+      "fs_pdet_coordenadas": "51.401537, 4.134638",
+      "fs_pdet_tecnologia": "Isifloating",
+      "fs_pdet_ubicacion": "Rilland",
+      "fs_proy_anio": "2020",
+      "fs_proy_cuerpo": "Balsa de riego",
+      "fs_proy_destacado": "0",
+      "fs_proy_potencia": "338",
+      "fs_proy_unidad": "kW",
+      "fs_proy_uso": "Conectada a red"
+    },
+    "menu_order": 26,
+    "content": "<!-- wp:group {\"className\":\"fs-pdet-sec\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-sec\"><!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">Sobre el proyecto</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"className\":\"fs-pdet-titulo\"} -->\n<h2 class=\"wp-block-heading fs-pdet-titulo\">Sistema híbrido solar flotante y solar en tejados</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Uso de solares en tejados y flotantes para atender las necesidades de los clientes finales en Limagrain Nederland. 75% de cobertura superficial para reducir la evaporación del agua en riego y depósitos contra incendios.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"fs-pdet-mapa\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-mapa\"><!-- wp:image {\"id\":74,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"https://www.isigenere.com/wp-content/uploads/2026/10/mapa-pendiente-1024x675.jpg\" alt=\"Mapa de ubicación (pendiente)\" class=\"wp-image-74\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">UBICACIÓN</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->",
+    "gallery": [
+      {
+        "dev_id": 521,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/20-maretek-holanda-1.webp",
+        "title": "Rilland — foto 1"
+      },
+      {
+        "dev_id": 522,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/20-maretek-holanda-3.webp",
+        "title": "Rilland — foto 2"
+      },
+      {
+        "dev_id": 523,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/20-maretek-holanda-4.webp",
+        "title": "Rilland — foto 3"
+      },
+      {
+        "dev_id": 524,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/maretek-holanda-2.webp",
+        "title": "Rilland — foto 4"
+      }
+    ],
+    "thumbnail_dev_id": 521,
+    "terms": {
+      "proyecto_pais": {
+        "name": "Países Bajos",
+        "slug": "paises-bajos"
+      },
+      "proyecto_sector": {
+        "name": "Riego",
+        "slug": "riego"
+      }
+    }
+  },
+  {
+    "dev_id": 68,
+    "title": "Hefer Magae",
+    "slug": "hefer-magae",
+    "meta": {
+      "fs_pdet_cliente": "Hefer Magae",
+      "fs_pdet_coordenadas": "32.370728, 34.963231",
+      "fs_pdet_tecnologia": "Isifloating",
+      "fs_pdet_ubicacion": "Hefer Magae",
+      "fs_proy_anio": "2020",
+      "fs_proy_cuerpo": "Balsa de riego",
+      "fs_proy_destacado": "0",
+      "fs_proy_potencia": "234",
+      "fs_proy_unidad": "kW",
+      "fs_proy_uso": "Conectada a red"
+    },
+    "menu_order": 27,
+    "content": "<!-- wp:group {\"className\":\"fs-pdet-sec\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-sec\"><!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">Sobre el proyecto</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"className\":\"fs-pdet-titulo\"} -->\n<h2 class=\"wp-block-heading fs-pdet-titulo\">Gestión del agua &#45; Conectada a la red</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Primera instalación remota debido a las restricciones por el COVID. Sistema de generador fotovoltaico para conexión a la red. Variaciones significativas en el nivel del agua diarias.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"fs-pdet-mapa\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-mapa\"><!-- wp:image {\"id\":74,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"https://www.isigenere.com/wp-content/uploads/2026/10/mapa-pendiente-1024x675.jpg\" alt=\"Mapa de ubicación (pendiente)\" class=\"wp-image-74\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">UBICACIÓN</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->",
+    "gallery": [
+      {
+        "dev_id": 468,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/001-20-oc-makor-israel-234kw-1.webp",
+        "title": "Hefer Magae — foto 1"
+      },
+      {
+        "dev_id": 469,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/001-20-oc-makor-israel-234kw-2.webp",
+        "title": "Hefer Magae — foto 2"
+      },
+      {
+        "dev_id": 470,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/001-20-oc-makor-israel-234kw-3.webp",
+        "title": "Hefer Magae — foto 3"
+      },
+      {
+        "dev_id": 471,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/001-20-oc-makor-israel-234kw-5.webp",
+        "title": "Hefer Magae — foto 4"
+      },
+      {
+        "dev_id": 472,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/001-20-oc-makor-israel-234kw-6.webp",
+        "title": "Hefer Magae — foto 5"
+      },
+      {
+        "dev_id": 473,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/001-20-oc-makor-israel-234kw-7.webp",
+        "title": "Hefer Magae — foto 6"
+      },
+      {
+        "dev_id": 474,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/001-20-oc-makor-israel-234kw-8.webp",
+        "title": "Hefer Magae — foto 7"
+      },
+      {
+        "dev_id": 475,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/001-20-oc-makor-israel-234kw9.webp",
+        "title": "Hefer Magae — foto 8"
+      }
+    ],
+    "thumbnail_dev_id": 468,
+    "terms": {
+      "proyecto_pais": {
+        "name": "Israel",
+        "slug": "israel"
+      },
+      "proyecto_sector": {
+        "name": "Gestión del agua",
+        "slug": "gestion-del-agua"
+      }
+    }
+  },
+  {
+    "dev_id": 69,
+    "title": "Large Winery - San Felipe",
+    "slug": "large-winery-san-felipe",
+    "meta": {
+      "fs_pdet_cliente": "Large Winery",
+      "fs_pdet_coordenadas": "-32.716612, -70.618299",
+      "fs_pdet_tecnologia": "Isifloating",
+      "fs_pdet_ubicacion": "San Felipe",
+      "fs_proy_anio": "2019",
+      "fs_proy_cuerpo": "Balsa de riego",
+      "fs_proy_destacado": "0",
+      "fs_proy_potencia": "230",
+      "fs_proy_unidad": "kW",
+      "fs_proy_uso": "Autoconsumo"
+    },
+    "menu_order": 28,
+    "content": "<!-- wp:group {\"className\":\"fs-pdet-sec\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-sec\"><!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">Sobre el proyecto</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"className\":\"fs-pdet-titulo\"} -->\n<h2 class=\"wp-block-heading fs-pdet-titulo\">Bodega &#45; Autoconsumo de bombeo (PPA)</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Evaporación significativa del nivel del agua cada año. Sistema de generador fotovoltaico para estación de bombeo de suministro de agua.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"fs-pdet-mapa\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-mapa\"><!-- wp:image {\"id\":74,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"https://www.isigenere.com/wp-content/uploads/2026/10/mapa-pendiente-1024x675.jpg\" alt=\"Mapa de ubicación (pendiente)\" class=\"wp-image-74\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">UBICACIÓN</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->",
+    "gallery": [
+      {
+        "dev_id": 492,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-19-oc-chile-solaer-san-felipe-01.webp",
+        "title": "Large Winery - San Felipe — foto 1"
+      },
+      {
+        "dev_id": 493,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-19-oc-chile-solaer-san-felipe-02.webp",
+        "title": "Large Winery - San Felipe — foto 2"
+      },
+      {
+        "dev_id": 494,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-19-oc-chile-solaer-san-felipe-03.webp",
+        "title": "Large Winery - San Felipe — foto 3"
+      },
+      {
+        "dev_id": 495,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-19-oc-chile-solaer-san-felipe-04.webp",
+        "title": "Large Winery - San Felipe — foto 4"
+      },
+      {
+        "dev_id": 496,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-19-oc-chile-solaer-san-felipe-05.webp",
+        "title": "Large Winery - San Felipe — foto 5"
+      },
+      {
+        "dev_id": 497,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-19-oc-chile-solaer-san-felipe-06.webp",
+        "title": "Large Winery - San Felipe — foto 6"
+      },
+      {
+        "dev_id": 498,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-19-oc-chile-solaer-san-felipe-09.webp",
+        "title": "Large Winery - San Felipe — foto 7"
+      },
+      {
+        "dev_id": 499,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-19-oc-chile-solaer-san-felipe-7.webp",
+        "title": "Large Winery - San Felipe — foto 8"
+      },
+      {
+        "dev_id": 500,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-19-oc-chile-solaer-san-felipe-10.webp",
+        "title": "Large Winery - San Felipe — foto 9"
+      },
+      {
+        "dev_id": 501,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-19-oc-chile-solaer-san-felipe-13.webp",
+        "title": "Large Winery - San Felipe — foto 10"
+      }
+    ],
+    "thumbnail_dev_id": 492,
+    "terms": {
+      "proyecto_pais": {
+        "name": "Chile",
+        "slug": "chile"
+      },
+      "proyecto_sector": {
+        "name": "Riego",
+        "slug": "riego"
+      }
+    }
+  },
+  {
+    "dev_id": 70,
+    "title": "Concha y Toro - Leyda",
+    "slug": "concha-y-toro-leyda",
+    "meta": {
+      "fs_pdet_cliente": "Concha y Toro",
+      "fs_pdet_coordenadas": "-33.570464, -71.372093",
+      "fs_pdet_tecnologia": "Isifloating",
+      "fs_pdet_ubicacion": "Leyda",
+      "fs_proy_anio": "2019",
+      "fs_proy_cuerpo": "Balsa de riego",
+      "fs_proy_destacado": "0",
+      "fs_proy_potencia": "115",
+      "fs_proy_unidad": "kW",
+      "fs_proy_uso": "Autoconsumo"
+    },
+    "menu_order": 29,
+    "content": "<!-- wp:group {\"className\":\"fs-pdet-sec\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-sec\"><!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">Sobre el proyecto</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"className\":\"fs-pdet-titulo\"} -->\n<h2 class=\"wp-block-heading fs-pdet-titulo\">Autoconsumo de extracción (PPA)</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Sistema de generador fotovoltaico para estación de bombeo de suministro de agua.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"fs-pdet-mapa\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-mapa\"><!-- wp:image {\"id\":74,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"https://www.isigenere.com/wp-content/uploads/2026/10/mapa-pendiente-1024x675.jpg\" alt=\"Mapa de ubicación (pendiente)\" class=\"wp-image-74\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">UBICACIÓN</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->",
+    "gallery": [
+      {
+        "dev_id": 402,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-19-oc-chile-solaer-san-felipe-leyda-1.webp",
+        "title": "Concha y Toro - Leyda — foto 1"
+      },
+      {
+        "dev_id": 403,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-19-oc-chile-solaer-san-felipe-leyda-2.webp",
+        "title": "Concha y Toro - Leyda — foto 2"
+      }
+    ],
+    "thumbnail_dev_id": 402,
+    "terms": {
+      "proyecto_pais": {
+        "name": "Chile",
+        "slug": "chile"
+      },
+      "proyecto_sector": {
+        "name": "Riego",
+        "slug": "riego"
+      }
+    }
+  },
+  {
+    "dev_id": 71,
+    "title": "C.R. Lorca - Huerto Chico",
+    "slug": "c-r-lorca-huerto-chico",
+    "meta": {
+      "fs_pdet_cliente": "C.R. Lorca",
+      "fs_pdet_coordenadas": "37.718055, -1.576844",
+      "fs_pdet_tecnologia": "Isifloating",
+      "fs_pdet_ubicacion": "La Hoya, Murcia",
+      "fs_proy_anio": "2016",
+      "fs_proy_cuerpo": "Balsa de riego",
+      "fs_proy_destacado": "0",
+      "fs_proy_potencia": "400",
+      "fs_proy_unidad": "kW",
+      "fs_proy_uso": "Autoconsumo"
+    },
+    "menu_order": 30,
+    "content": "<!-- wp:group {\"className\":\"fs-pdet-sec\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-sec\"><!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">Sobre el proyecto</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"className\":\"fs-pdet-titulo\"} -->\n<h2 class=\"wp-block-heading fs-pdet-titulo\">Agricultura &#45; Bombeo solar directo</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Modernización del sistema de riego. Gran cobertura para reducir la evaporación del agua. Sistema aislado de generador fotovoltaico para estación de bombeo de abastecimiento de agua.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"fs-pdet-mapa\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-mapa\"><!-- wp:image {\"id\":74,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"https://www.isigenere.com/wp-content/uploads/2026/10/mapa-pendiente-1024x675.jpg\" alt=\"Mapa de ubicación (pendiente)\" class=\"wp-image-74\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">UBICACIÓN</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->",
+    "gallery": [
+      {
+        "dev_id": 361,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-la-hoya-18-04.webp",
+        "title": "C.R. Lorca - Huerto Chico — foto 1"
+      },
+      {
+        "dev_id": 362,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-la-hoya-18-05.webp",
+        "title": "C.R. Lorca - Huerto Chico — foto 2"
+      },
+      {
+        "dev_id": 363,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-la-hoya-18-06.webp",
+        "title": "C.R. Lorca - Huerto Chico — foto 3"
+      },
+      {
+        "dev_id": 364,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-la-hoya-18-08.webp",
+        "title": "C.R. Lorca - Huerto Chico — foto 4"
+      },
+      {
+        "dev_id": 365,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-la-hoya-18-1.webp",
+        "title": "C.R. Lorca - Huerto Chico — foto 5"
+      },
+      {
+        "dev_id": 366,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-la-hoya-18-2.webp",
+        "title": "C.R. Lorca - Huerto Chico — foto 6"
+      },
+      {
+        "dev_id": 367,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-la-hoya-18-11.webp",
+        "title": "C.R. Lorca - Huerto Chico — foto 7"
+      },
+      {
+        "dev_id": 368,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-la-hoya-18-13.webp",
+        "title": "C.R. Lorca - Huerto Chico — foto 8"
+      },
+      {
+        "dev_id": 369,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-la-hoya-18-14.webp",
+        "title": "C.R. Lorca - Huerto Chico — foto 9"
+      },
+      {
+        "dev_id": 370,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/02-la-hoya-18-16.webp",
+        "title": "C.R. Lorca - Huerto Chico — foto 10"
+      }
+    ],
+    "thumbnail_dev_id": 361,
+    "terms": {
+      "proyecto_pais": {
+        "name": "España",
+        "slug": "espana"
+      },
+      "proyecto_sector": {
+        "name": "Riego",
+        "slug": "riego"
+      }
+    }
+  },
+  {
+    "dev_id": 72,
+    "title": "C.R. Virgen de la Paz - Agost",
+    "slug": "c-r-virgen-de-la-paz-agost",
+    "meta": {
+      "fs_pdet_cliente": "C.R. Virgen de la Paz",
+      "fs_pdet_coordenadas": "38.420042, -0.641295",
+      "fs_pdet_tecnologia": "Isifloating",
+      "fs_pdet_ubicacion": "Agost, Alicante",
+      "fs_proy_anio": "2009",
+      "fs_proy_cuerpo": "Balsa de riego",
+      "fs_proy_destacado": "0",
+      "fs_proy_potencia": "320",
+      "fs_proy_unidad": "kW",
+      "fs_proy_uso": "Conectada a red"
+    },
+    "menu_order": 31,
+    "content": "<!-- wp:group {\"className\":\"fs-pdet-sec\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-sec\"><!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">Sobre el proyecto</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"className\":\"fs-pdet-titulo\"} -->\n<h2 class=\"wp-block-heading fs-pdet-titulo\">Planta solar flotante más antigua &#45; Conectada a la red</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>La planta solar flotante más antigua instalada en 2009. Producción de energía a la venta Versión Isifloating 1.0 utilizada.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"fs-pdet-mapa\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group fs-pdet-mapa\"><!-- wp:image {\"id\":74,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"https://www.isigenere.com/wp-content/uploads/2026/10/mapa-pendiente-1024x675.jpg\" alt=\"Mapa de ubicación (pendiente)\" class=\"wp-image-74\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:paragraph {\"className\":\"fs-pdet-etiqueta\"} -->\n<p class=\"fs-pdet-etiqueta\">UBICACIÓN</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->",
+    "gallery": [
+      {
+        "dev_id": 387,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/09-agost-1.webp",
+        "title": "C.R. Virgen de la Paz - Agost — foto 1"
+      },
+      {
+        "dev_id": 388,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/09-agost-3.webp",
+        "title": "C.R. Virgen de la Paz - Agost — foto 2"
+      },
+      {
+        "dev_id": 389,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/09-agost-4.webp",
+        "title": "C.R. Virgen de la Paz - Agost — foto 3"
+      },
+      {
+        "dev_id": 390,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/09-agost-6.webp",
+        "title": "C.R. Virgen de la Paz - Agost — foto 4"
+      },
+      {
+        "dev_id": 391,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/09-agost-7.webp",
+        "title": "C.R. Virgen de la Paz - Agost — foto 5"
+      },
+      {
+        "dev_id": 392,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/09-agost-8.webp",
+        "title": "C.R. Virgen de la Paz - Agost — foto 6"
+      },
+      {
+        "dev_id": 393,
+        "url": "https://copilot-web-isigenere-elementor-develop-384702750757.europe-west1.run.app/wp-content/uploads/2026/11/09-agost5.webp",
+        "title": "C.R. Virgen de la Paz - Agost — foto 7"
+      }
+    ],
+    "thumbnail_dev_id": 387,
+    "terms": {
+      "proyecto_pais": {
+        "name": "España",
+        "slug": "espana"
+      },
+      "proyecto_sector": {
+        "name": "Riego",
+        "slug": "riego"
+      }
+    }
+  }
+]

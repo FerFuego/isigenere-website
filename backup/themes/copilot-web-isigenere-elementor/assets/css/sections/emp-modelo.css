@@ -1,0 +1,116 @@
+/* Compañía — Un modelo en el que ganamos todos. Figma Empresa 1131:33994, franja 04: cierre 1131:34763 (1253 de ancho
+   en x=94, y=2386, borde superior 1 #E0E0E0, padding arriba 48, fila con gap 64 centrada en vertical) + la cita, que en
+   Figma son nodos sueltos (“ 1131:34904, texto 1131:34905, ” 1131:34906, firma 1131:34907) dentro de la barra
+   1131:34775 (borde izquierdo 3 #57A232, padding izquierdo 32). Termina en 2686; la línea de tiempo arranca en 2773. */
+
+.fs-emp-modelo { padding-bottom: 87px; }
+
+.fs-emp-modelo__inner {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  width: 1253px;
+  max-width: calc(100% - 32px);
+  margin: 0 auto;
+  padding-top: 48px;
+  border-top: 1px solid #e0e0e0;
+}
+
+/* Columna 594.5: título 700 32/40 #57A232 (2 líneas) + gap 20 + beneficios (tic 20 + gap 14 + texto 500 16/22, gap 20) */
+.fs-emp-modelo__col { flex: 0 0 594.5px; }
+.fs-emp-modelo__title {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 40px;
+  color: #57a232;
+}
+.fs-emp-modelo__list { margin: 20px 0 0; padding: 0; list-style: none; }
+.fs-emp-modelo__list li {
+  position: relative;
+  margin: 0;
+  padding-left: 34px;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 22px;
+  color: #706f6f;
+}
+.fs-emp-modelo__list li + li { margin-top: 20px; }
+.fs-emp-modelo__list li::before {
+  content: '';
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  background: #57a232;
+  -webkit-mask: url('../../icons/tic.svg') center / 20px 20px no-repeat;
+  mask: url('../../icons/tic.svg') center / 20px 20px no-repeat;
+}
+
+/* Cita: barra 3 #57A232 a la izquierda + 32; columna con gap 14: “ (31×24) · texto 500 24/35 (531) · ” a la derecha · firma */
+.fs-emp-modelo__cita {
+  flex: 0 0 594.5px;
+  box-sizing: border-box;
+  padding-left: 32px;
+  border-left: 3px solid #57a232;
+}
+.fs-emp-modelo__quote {
+  max-width: 531px;
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 35px;
+  color: #706f6f;
+}
+.fs-emp-modelo__quote::before,
+.fs-emp-modelo__quote::after {
+  content: '';
+  display: block;
+  width: 31px;
+  height: 24px;
+  background: url('../../icons/empresa/comillas-abre.svg') 0 0 / 31px 24.57px no-repeat;
+}
+.fs-emp-modelo__quote::before { margin-bottom: 14px; }
+.fs-emp-modelo__quote::after { margin: 14px 0 0 auto; background-image: url('../../icons/empresa/comillas-cierra.svg'); }
+.fs-emp-modelo__author {
+  margin: 14px 0 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 21px;
+  color: #57a232;
+}
+
+/* Mobile — Figma Empresa Mobile 1131:43842 (390×504): columna con padding 0/20/40, gap 20. Título 700 26/30 tracking
+   -1.56 · beneficios 500 15/21 (tic + gap 12) · la cita es una tarjeta blanca con borde 1 #57A232, radio 20, padding
+   24 (+ borde), gap 12: comillas 24.7×19.6, texto 500 17/23, firma 700 15/21. */
+@media screen and (max-width: 749px) {
+  .fs-emp-modelo { padding: 0 20px 40px; }
+  .fs-emp-modelo__inner { flex-direction: column; align-items: stretch; gap: 20px; width: auto; max-width: none; padding: 0; border: 0; }
+  .fs-emp-modelo__col,
+  .fs-emp-modelo__cita { flex: none; }
+  .fs-emp-modelo__title { font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-emp-modelo__list li { padding-left: 32px; font-size: 15px; line-height: 21px; }
+  .fs-emp-modelo__list li::before { top: 0; }
+  .fs-emp-modelo__cita { padding: 24px; border: 1px solid #57a232; border-radius: 20px; background: #fff; }
+  .fs-emp-modelo__quote { max-width: none; font-size: 17px; line-height: 23px; }
+  .fs-emp-modelo__quote::before,
+  .fs-emp-modelo__quote::after { width: 24.7px; height: 19.6px; background-size: 24.7px 19.6px; }
+  .fs-emp-modelo__quote::before { margin-bottom: 12px; }
+  .fs-emp-modelo__quote::after { margin-top: 12px; }
+  .fs-emp-modelo__author { margin-top: 12px; font-size: 15px; line-height: 21px; }
+}
+
+/* ---------- Animación (capa común: motion.css; marcas: assets/js/emp/anim.js) ----------
+   Columna desde la izquierda y cita desde la derecha; los tics de los beneficios aparecen con rebote, uno tras otro. */
+html.fs-anim .fs-emp-modelo__col.fs-reveal .fs-emp-modelo__list li::before {
+  scale: 0;
+  transition: scale .6s cubic-bezier(.34, 1.56, .64, 1) .4s;
+}
+html.fs-anim .fs-emp-modelo__col.fs-reveal .fs-emp-modelo__list li:nth-child(2)::before { transition-delay: .51s; }
+html.fs-anim .fs-emp-modelo__col.fs-reveal .fs-emp-modelo__list li:nth-child(n+3)::before { transition-delay: .62s; }
+html.fs-anim .fs-emp-modelo__col.in .fs-emp-modelo__list li::before { scale: none; }

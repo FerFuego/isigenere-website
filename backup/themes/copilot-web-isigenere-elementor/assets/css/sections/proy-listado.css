@@ -1,0 +1,30 @@
+/* Proyectos — Todos los proyectos. Figma Proyectos 1131:37219, franja 03: grupo de 1062.8 en x=188, título en y=1395
+   (100 después de las cards destacadas), fin en y=4481 (borde inferior de la última fila). Filtros y grilla en blocks/proy-listado. */
+
+.fs-proy-listado { padding: 100px 16px 0; }
+.fs-proy-listado > * { max-width: 1062.8px; margin-right: auto; margin-left: auto; }
+
+/* Título 1131:37221: 700 38/40, tracking -2.28, verde; caja 541×45 (texto centrado en vertical) */
+.fs-proy-listado .fs-proy-listado__title {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 2.5px 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  color: #57a232;
+}
+
+/* Mobile — Figma Proyectos Mobile 1131:42637 (390×5069): padding 0/20/40/20, gap 20; título 700 26/30 tracking -1.6 */
+@media screen and (max-width: 749px) {
+  .fs-proy-listado { padding: 0 20px 40px; }
+  .fs-proy-listado .fs-proy-listado__title { padding: 0; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+}
+
+/* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
+   La barra de filtros no se anima (.fs-no-reveal). Las cards entran con zoom (.94 → 1) escalonado por fila: el retardo va
+   por columna (--fs-col, lo calcula blocks/proy-listado/view.js sobre las cards visibles). Al filtrar, las cards que quedan
+   vuelven a entrar (view.js, con window.fsReveal de motion.js: se reinician sin transición). Potencia 0 → valor (.fs-count). */
+html.fs-anim .fs-proy-lis__card.fs-reveal { transition-delay: calc(var(--fs-col, 0) * 110ms); }

@@ -1,0 +1,110 @@
+/* Preguntas frecuentes — Figma Home 1131:31801, franja 12 (1131:32480 + lista 1131:32606, y 6666–7350). */
+
+.fs-faq { padding: 100.5px 16px 0; } /* título en y=6666.58 */
+
+/* Título 38/40, tracking -2.28, gris, caja 394 centrada en x=721 */
+.fs-faq__title {
+  max-width: 394px;
+  margin: 0 0 0 max(0px, calc(50% - 196px));
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */;
+  text-align: center;
+  color: #706f6f;
+}
+
+/* Lista 846 en (298, 6751.17) */
+.fs-faq .fs-faq__lista { max-width: 846px; margin: 44.59px 0 0 max(0px, calc(50% - 422px)); }
+
+/* Ítem: padding 22 arriba/abajo, borde inferior 1px #57A232 */
+.fs-faq .fs-faq__item { margin: 0; padding: 22px 0; border-bottom: 1px solid #57a232; }
+.fs-faq__item summary {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+  cursor: pointer;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  color: #57a232;
+}
+.fs-faq__item summary::-webkit-details-marker { display: none; }
+/* Ícono: círculo 28, borde 1px verde, "+" / "−" Montserrat 500 16/20 */
+.fs-faq__item summary::after {
+  content: '+';
+  display: flex;
+  flex: 0 0 28px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 28px;
+  margin-left: auto;
+  border: 1px solid #57a232;
+  border-radius: 14px;
+  font-weight: 500;
+}
+.fs-faq__item[open] summary::after { content: '−'; }
+
+/* Respuesta: 14px después de la pregunta; 16/22 #706F6F */
+.fs-faq .fs-faq__answer {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  color: #706f6f;
+}
+.fs-faq__item summary + .fs-faq__answer { margin-top: 14px; }
+
+/* Botón 340×54 en (537, 7295.67), 33.5 después de la lista */
+.fs-faq .fs-faq__actions { margin: 33.5px 0 0 max(0px, calc(50% - 183px)); }
+.fs-faq__cta .wp-block-button__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 340px;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #57a232;
+  border-radius: 100px;
+  background: #57a232;
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* Mobile — Figma Home Mobile 1131:29810 (390×883 con la primera abierta): padding 40/20, gap 20; ítems con
+   padding 20/0, línea inferior 1px y gap 12; pregunta 700 15/21 (325) + "+"/"−" de texto 500 15/21 a 16px, sin círculo; respuesta 15/21. */
+@media screen and (max-width: 749px) {
+  .fs-faq { padding: 40px 20px; }
+  .fs-faq__title { max-width: none; margin: 0; font-size: 26px; line-height: 30px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-faq .fs-faq__lista { max-width: none; margin: 20px 0 0; }
+  .fs-faq .fs-faq__item { padding: 20px 0; } /* + línea inferior 1px verde (como desktop): 62 / 83 de alto */
+  .fs-faq__item summary { align-items: center; gap: 16px; font-size: 15px; line-height: 21px; } /* ISE-045: centrado como desktop */
+  /* ISE-045 (pedido de la clienta): el mismo ícono que desktop (círculo verde de 28 con +/−), centrado con la primera
+     línea de la pregunta (21) */
+  .fs-faq__item summary::after {
+    content: '';
+    align-self: center; /* centrado con la pregunta (1 o 2 líneas), como en desktop */
+    margin-top: 0;
+    background:
+      linear-gradient(#57a232, #57a232) center / 12px 2px no-repeat,
+      linear-gradient(#57a232, #57a232) center / 2px 12px no-repeat;
+    transition: rotate .45s var(--fs-ease), background-size .3s; /* + y − dibujados con trazo de 2 (el texto de 15 se veía fino) */
+  }
+  .fs-faq__item[open] summary::after { content: ''; background-size: 12px 2px, 2px 0; }
+  .fs-faq .fs-faq__answer { font-size: 15px; line-height: 21px; }
+  .fs-faq__item summary + .fs-faq__answer { margin-top: 12px; }
+  .fs-faq .fs-faq__actions { margin: 20px 0 0; }
+  .fs-faq__cta { width: 100%; }
+  .fs-faq__cta .wp-block-button__link { width: 100%; font-size: 14px; letter-spacing: 0.3px; }
+}

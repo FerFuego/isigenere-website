@@ -1,0 +1,768 @@
+{
+ "version": "0.4",
+ "title": "Compañía",
+ "type": "page",
+ "page_settings": {
+  "template": "elementor_theme"
+ },
+ "content": [
+  {
+   "id": "c540001",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c540000",
+     "elType": "widget",
+     "widgetType": "fs-emp-hero",
+     "isInner": false,
+     "settings": {
+      "hero_bg": {
+       "url": "tema:assets/images/heroes/compania-aguilas.webp",
+       "id": ""
+      },
+      "hero_bg_alt": "Equipo de Isigenere sobre una planta solar flotante Isifloating",
+      "hero_title": "<strong>Pioneros</strong> en <br>solar flotante <br><strong>desde 2008.</strong>",
+      "hero_text": "Desarrollamos sistemas flotantes a medida basados en tecnología Isifloating, propia y patentada. Generamos proyectos seguros, eficientes y sostenibles.",
+      "hero_cta_enlace": {
+       "url": "#estudio-viabilidad",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "hero_cta": "OBTENER ESTUDIO INICIAL"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c54000b",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c54000a",
+     "elType": "widget",
+     "widgetType": "fs-emp-decisiones",
+     "isInner": false,
+     "settings": {
+      "decisiones_title": "Decisiones informadas.<br><strong>Proyectos que perduran.</strong>",
+      "decisiones_list_li_filas": [
+       {
+        "_id": "c540002",
+        "li": "Recomendamos en base a <strong>datos rigurosos y análisis propios</strong>."
+       },
+       {
+        "_id": "c540003",
+        "li": "Aportamos información <strong>precisa, verificable y útil</strong> desde el primer día."
+       },
+       {
+        "_id": "c540004",
+        "li": "Facilitamos la toma de <strong>decisiones rápidas y certeras</strong>."
+       },
+       {
+        "_id": "c540005",
+        "li": "Desarrollamos proyectos <strong>seguros, robustos y duraderos</strong>."
+       }
+      ],
+      "decisiones_kpi_filas": [
+       {
+        "_id": "c540006",
+        "decisiones_num": "+100",
+        "decisiones_label": "Proyectos desplegados"
+       },
+       {
+        "_id": "c540007",
+        "decisiones_num": "+18",
+        "decisiones_label": "Años operativos"
+       },
+       {
+        "_id": "c540008",
+        "decisiones_num": "5",
+        "decisiones_label": "Continentes"
+       },
+       {
+        "_id": "c540009",
+        "decisiones_num": "16",
+        "decisiones_label": "Países"
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c54001f",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c54001e",
+     "elType": "widget",
+     "widgetType": "fs-emp-ecosistema",
+     "isInner": false,
+     "settings": {
+      "ecosistema_title": "<strong>Un ecosistema que alinea intereses</strong> para acelerar la solar flotante",
+      "ecosistema_intro": "En Isigenere trabajamos con un modelo de colaboración en el que cada actor aporta lo que mejor sabe hacer.",
+      "ecosistema_tag_filas": [
+       {
+        "_id": "c54000c",
+        "ecosistema_tag_atributos": " class=\"fs-emp-ecosistema__tag fs-emp-ecosistema__tag--isigenere\"",
+        "ecosistema_tag": "Isigenere"
+       },
+       {
+        "_id": "c54000d",
+        "ecosistema_tag_atributos": " class=\"fs-emp-ecosistema__tag fs-emp-ecosistema__tag--epc\"",
+        "ecosistema_tag": "EPC, ingeniería y fabricantes"
+       },
+       {
+        "_id": "c54000e",
+        "ecosistema_tag_atributos": " class=\"fs-emp-ecosistema__tag fs-emp-ecosistema__tag--banca\"",
+        "ecosistema_tag": "Banca, fondos y desarrolladores"
+       },
+       {
+        "_id": "c54000f",
+        "ecosistema_tag_atributos": " class=\"fs-emp-ecosistema__tag fs-emp-ecosistema__tag--cliente\"",
+        "ecosistema_tag": "Cliente final"
+       }
+      ],
+      "ecosistema_rol_title": "EPC, ingeniería y fabricantes",
+      "ecosistema_rol_list_li_filas": [
+       {
+        "_id": "c540010",
+        "li": "Mantienen la relación con el cliente final."
+       },
+       {
+        "_id": "c540011",
+        "li": "Ejecutan la instalación de la planta completa y responden con garantías globales."
+       },
+       {
+        "_id": "c540012",
+        "li": "Lideran el diseño eléctrico y el suministro de paneles, inversores y cableado."
+       }
+      ],
+      "ecosistema_rol_title_2": "Isigenere",
+      "ecosistema_rol_list_li_filas_2": [
+       {
+        "_id": "c540013",
+        "li": "Apoyo experto continuo para la toma de decisiones"
+       },
+       {
+        "_id": "c540014",
+        "li": "Soporte técnico desde el primer día"
+       },
+       {
+        "_id": "c540015",
+        "li": "Recomendaciones fundamentadas"
+       },
+       {
+        "_id": "c540016",
+        "li": "Datos rigurosos y análisis propio"
+       },
+       {
+        "_id": "c540017",
+        "li": "Documentación técnica clara y detallada"
+       },
+       {
+        "_id": "c540018",
+        "li": "Tecnología flotante propia y patentada"
+       },
+       {
+        "_id": "c540019",
+        "li": "Fabricación del sistema flotante"
+       }
+      ],
+      "ecosistema_rol_title_3": "Banca, fondos y desarrolladores",
+      "ecosistema_rol_text": "Aportan la relación comercial y los mecanismos de financiación que hacen posible la ejecución del proyecto:",
+      "ecosistema_rol_list_li_filas_3": [
+       {
+        "_id": "c54001a",
+        "li": "PPA"
+       },
+       {
+        "_id": "c54001b",
+        "li": "Renting"
+       },
+       {
+        "_id": "c54001c",
+        "li": "Subvenciones"
+       },
+       {
+        "_id": "c54001d",
+        "li": "Otras fórmulas"
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c540024",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c540023",
+     "elType": "widget",
+     "widgetType": "fs-emp-modelo",
+     "isInner": false,
+     "settings": {
+      "modelo_title": "Un modelo en el que ganamos todos",
+      "modelo_list_li_filas": [
+       {
+        "_id": "c540020",
+        "li": "Menos riesgo"
+       },
+       {
+        "_id": "c540021",
+        "li": "Plazos más cortos"
+       },
+       {
+        "_id": "c540022",
+        "li": "Solución completa y consolidada"
+       }
+      ],
+      "modelo_quote": "Cuando los intereses de todos los participantes están alineados, el proyecto fluye. Ese es el papel que ocupamos en la cadena de valor de la energía solar flotante.",
+      "modelo_author": "Andrés Franco, CEO de Isigenere"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c54002f",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c54002e",
+     "elType": "widget",
+     "widgetType": "fs-emp-historia",
+     "isInner": false,
+     "settings": {
+      "historia_title": "Casi 20 años <strong>mejorando nuestra tecnología</strong>",
+      "historia_intro": "Filosofía Kaizen, mejora continua desde el primer día: seis versiones del producto con un mismo objetivo, hacerlo más seguro, más duradero y más eficiente.",
+      "hcar_year": "<span>2008</span>",
+      "hcar_title": "Fundación de Isigenere:",
+      "hcar_text": "Pioneros en solar flotante a nivel mundial con la primera versión de Isifloating patentada.",
+      "hcar_year_2": "<span>2009</span>",
+      "hcar_title_2": "Primer proyecto con tecnología Isifloating:",
+      "hcar_text_2": "Lanzamiento de la primera planta solar flotante con tecnología Isifloating de venta de energía a la red en Agost (España). Hoy sigue en operación continua.",
+      "hcar_year_3": "<span>2015</span>",
+      "hcar_title_3": "Isifloating 2.0:",
+      "hcar_text_3": "Fabricación por termoconformado, uso exclusivo de plástico en la estructura, inclinación 5º que mejora el rendimiento aerodinámico, inclusión de conexión entre flotadores que aumenta la resistencia mecánica.",
+      "hcar_year_4": "<span>2017</span>",
+      "hcar_title_4": "Isifloating 3.0:",
+      "hcar_text_4": "Soporte para paneles de mayor tamaño, flotador apilable que reduce costes logísticos, incorpora HDPE para uniones, tornillos y tuercas.",
+      "hcar_year_5": "<span>2019</span>",
+      "hcar_title_filas": [
+       {
+        "_id": "c540025",
+        "hcar_title": "Primer proyecto internacional en Leyda, Chile, sobre una gran balsa de riego."
+       },
+       {
+        "_id": "c540026",
+        "hcar_title": "Isifloating 4.0:"
+       }
+      ],
+      "hcar_text_5": "Fabricación por inyección más precisa, mayor espesor en zonas críticas, etiquetado de flotadores para agilizar el montaje, flotadores de pasillo que facilita O&M e incorpora conectores de PA6 y fibra de vidrio, pantalanes para reducir fatiga y tamaño de ola.",
+      "hcar_year_6": "<span>2020</span>",
+      "hcar_title_filas_2": [
+       {
+        "_id": "c540027",
+        "hcar_title": "Proyecto en un gran embalse en España para Acciona (Sierra Brava)."
+       },
+       {
+        "_id": "c540028",
+        "hcar_title": "Primeros proyectos internacionales en Europa:"
+       }
+      ],
+      "hcar_text_6": "En Alemania sobre una cantera activa.<br>\nEn Holanda sobre una balsa de riego.",
+      "hcar_year_7": "<span>2021</span>",
+      "hcar_title_filas_3": [
+       {
+        "_id": "c540029",
+        "hcar_title": "Desarrollo de nueva fórmula para fabricar flotadores: más ligeros y con menor huella CO₂."
+       },
+       {
+        "_id": "c54002a",
+        "hcar_title": "Primer proyecto en un cuerpo de agua salada en Holanda: lago de agua reclamada al mar."
+       },
+       {
+        "_id": "c54002b",
+        "hcar_title": "Primeros proyectos en Asia y en África:"
+       }
+      ],
+      "hcar_text_7": "En Israel en balsa de tratamiento de agua.<br>\nEn Kenia sobre una balsa de riego con vida acuática.",
+      "hcar_year_8": "<span>2022</span>",
+      "hcar_title_5": "Isifloating 5.0:",
+      "hcar_text_8": "Soporte para paneles de mayor tamaño, flotadores secundarios de mayor flotabilidad, varios sistemas de fijación de panel.",
+      "hcar_year_9": "<span>2023</span>",
+      "hcar_title_6": "Proyecto Alqueva premiado por su innovación: EUSEW 2023:",
+      "hcar_text_9": "La mayor planta solar flotante híbrida con hidroeléctrica y almacenamiento de Europa. Galardonado por la Comisión Europea en la categoría de Innovación de los European Sustainable Energy Awards.",
+      "hcar_year_10": "<span>2024</span>",
+      "hcar_title_7": "Primer proyecto en balsa de acuicultura:",
+      "hcar_text_10": "En Ecuador, sobre una camaronera.",
+      "hcar_item_filas": [
+       {
+        "_id": "c54002c",
+        "hcar_year": "<span>2025</span>",
+        "hcar_title": "Firmamos el proyecto Nº 100.",
+        "hcar_title_2": "Isifloating 6.0:",
+        "hcar_text": "Soporte para paneles de mayor dimensión, optimización del sistema de pantalanes introduciendo soporte para centros de transformación, nuevos flotadores Snow para zonas con alta carga de nieve."
+       },
+       {
+        "_id": "c54002d",
+        "hcar_year": "<span>2026</span>",
+        "hcar_title": "Primer proyecto NearShore en Seychelles, sobre una bahía protegida.",
+        "hcar_title_2": "Proyecto de mayor envergadura de EE.UU.:",
+        "hcar_text": "Ubicado en Pleasanton sobre dos canteras inundadas, conectada a red, es la mayor planta solar flotante desplegada en EE.UU."
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c540035",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c540034",
+     "elType": "widget",
+     "widgetType": "fs-emp-socio",
+     "isInner": false,
+     "settings": {
+      "socio_title": "Por qué somos tu socio técnico de confianza",
+      "socio_intro": "Nos implicamos en cada fase del proyecto aportando nuestra experiencia, conocimiento y tecnología.",
+      "socio_card_filas": [
+       {
+        "_id": "c540030",
+        "socio_card_atributos": " class=\"wp-block-group fs-emp-socio__card fs-emp-socio__card--tecnologia is-layout-flow wp-block-group-is-layout-flow\"",
+        "socio_card_title": "Tecnología innovadora probada",
+        "socio_card_text": "Nuestra tecnología patentada, en continua mejora.<br>Incorporamos novedades tecnológicas útiles, eficientes y sostenibles.<br>Desarrollamos proyectos seguros, robustos y duraderos.<br>Aplicamos el control de calidad con rigor, precisión y solvencia."
+       },
+       {
+        "_id": "c540031",
+        "socio_card_atributos": " class=\"wp-block-group fs-emp-socio__card fs-emp-socio__card--especializacion is-layout-flow wp-block-group-is-layout-flow\"",
+        "socio_card_title": "Especialización en solar flotante",
+        "socio_card_text": "Nos dedicamos en exclusiva a sistemas solares flotantes.<br>Somos reconocidos como expertos a nivel internacional.<br>Aportamos valor real a nuestros clientes optimizando los proyectos.<br>Impulsamos el avance de la energía solar flotante."
+       },
+       {
+        "_id": "c540032",
+        "socio_card_atributos": " class=\"wp-block-group fs-emp-socio__card fs-emp-socio__card--ingenieria is-layout-flow wp-block-group-is-layout-flow\"",
+        "socio_card_title": "Ingeniería rigurosa y documentada",
+        "socio_card_text": "Diseñamos soluciones sólidas, argumentadas y verificables.<br>Facilitamos decisiones informadas y certeras.<br>Partimos de datos precisos y rigurosos.<br>Analizamos todas las variables necesarias y argumentamos cada detalle."
+       },
+       {
+        "_id": "c540033",
+        "socio_card_atributos": " class=\"wp-block-group fs-emp-socio__card fs-emp-socio__card--acompanamiento is-layout-flow wp-block-group-is-layout-flow\"",
+        "socio_card_title": "Acompañamiento experto y cercano",
+        "socio_card_text": "Damos soporte técnico en cada fase del proyecto.<br>Combinamos solvencia técnica con un equipo accesible y comprometido.<br>Construimos relaciones a largo plazo basadas en la confianza y el respeto.<br>Creamos un ecosistema de compañías especializado en hacer realidad proyectos solares flotantes."
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c54003a",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c540039",
+     "elType": "widget",
+     "widgetType": "fs-emp-mvv",
+     "isInner": false,
+     "settings": {
+      "mvv_title": "<strong>Qué</strong> nos mueve, a <strong>dónde</strong> vamos<br>y <strong>cómo</strong> trabajamos",
+      "tabs_tab_filas": [
+       {
+        "_id": "c540036",
+        "tabs_tab_atributos": " type=\"button\" role=\"tab\" id=\"fs-emp-mvv-1-tab-0\" class=\"fs-emp-tabs__tab is-active\" aria-selected=\"true\" aria-controls=\"fs-emp-mvv-1-panel-0\"",
+        "tabs_tab": "Misión"
+       },
+       {
+        "_id": "c540037",
+        "tabs_tab_atributos": " type=\"button\" role=\"tab\" id=\"fs-emp-mvv-1-tab-1\" class=\"fs-emp-tabs__tab\" aria-selected=\"false\" aria-controls=\"fs-emp-mvv-1-panel-1\" tabindex=\"-1\"",
+        "tabs_tab": "Visión"
+       },
+       {
+        "_id": "c540038",
+        "tabs_tab_atributos": " type=\"button\" role=\"tab\" id=\"fs-emp-mvv-1-tab-2\" class=\"fs-emp-tabs__tab\" aria-selected=\"false\" aria-controls=\"fs-emp-mvv-1-panel-2\" tabindex=\"-1\"",
+        "tabs_tab": "Valores"
+       }
+      ],
+      "tabs_lead": "Diseñar, desarrollar y suministrar soluciones de energía solar flotante que transforman superficies de agua en fuentes de energía limpia, facilitando decisiones informadas y certeras mediante documentación clara y criterio técnico experto.",
+      "tabs_card_title": "Soluciones a medida",
+      "tabs_card_text": "Adaptamos cada sistema al cuerpo de agua, su entorno y las necesidades del proyecto.",
+      "tabs_card_title_2": "Rigor en cada fase",
+      "tabs_card_text_2": "Sustentamos las decisiones en cálculos, criterios de ingeniería y documentación sólida.",
+      "tabs_card_title_3": "Decisiones informadas",
+      "tabs_card_text_3": "Información clara y estructurada para que clientes y socios evalúen opciones con seguridad.",
+      "tabs_card_title_4": "Criterio experto",
+      "tabs_card_text_4": "Somos el interlocutor técnico que explica, justifica y ajusta según evoluciona el proyecto.",
+      "tabs_lead_2": "Impulsar la adopción global de la energía solar flotante como solución clave para la transición energética, manteniendo nuestra esencia: ingeniería rigurosa, relaciones humanas sólidas y creatividad aplicada.",
+      "tabs_card_title_5": "Expansión del solar flotante",
+      "tabs_card_text_5": "Proyectos que demuestran su viabilidad, seguridad y eficiencia en distintos contextos y países.",
+      "tabs_card_title_6": "Referencia en rigor y claridad",
+      "tabs_card_text_6": "Aportamos mucho más que sistemas flotantes: también explicamos y documentamos con precisión.",
+      "tabs_card_title_7": "Relaciones a largo plazo",
+      "tabs_card_text_7": "Colaboración continua con clientes y socios, más allá de proyectos puntuales.",
+      "tabs_card_title_8": "Creatividad responsable",
+      "tabs_card_text_8": "Innovamos sin renunciar a la seguridad, la sostenibilidad y la fiabilidad técnica.",
+      "tabs_lead_3": "Nuestra brújula diaria: describen cómo trabajamos, cómo resolvemos los desafíos y cómo nos relacionamos con clientes y socios.",
+      "tabs_card_title_9": "Innovación aplicada",
+      "tabs_card_text_9": "Mejora continua con propósito, con novedades tecnológicas útiles y eficientes.",
+      "tabs_card_title_10": "Excelencia técnica",
+      "tabs_card_text_10": "Sistemas seguros, robustos y adaptados a cada entorno, con el máximo rigor y precisión.",
+      "tabs_card_title_11": "Fiabilidad",
+      "tabs_card_text_11": "Cumplimos lo que prometemos: soluciones duraderas y decisiones responsables.",
+      "tabs_card_title_12": "Colaboración y transparencia",
+      "tabs_card_text_12": "Relaciones sólidas basadas en la confianza, el respeto y el intercambio de conocimiento.",
+      "tabs_card_title_13": "Acompañamiento experto",
+      "tabs_card_text_13": "Experiencia, criterio técnico y cercanía en cada fase del proyecto.",
+      "tabs_card_title_14": "Compromiso sostenible",
+      "tabs_card_text_14": "Energía limpia aprovechando superficies de agua de forma responsable."
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c540046",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c540045",
+     "elType": "widget",
+     "widgetType": "fs-emp-equipo",
+     "isInner": false,
+     "settings": {
+      "equipo_title": "Nuestro <strong>equipo directivo</strong>",
+      "personas_card_filas": [
+       {
+        "_id": "c54003b",
+        "personas_photo": {
+         "url": "tema:assets/images/empresa/persona-andres.jpg",
+         "id": ""
+        },
+        "personas_photo_alt": "Andrés Franco",
+        "personas_name": "Andrés Franco",
+        "personas_role": "CEO",
+        "personas_linkedin": {
+         "url": "https://www.linkedin.com/in/andres-franco/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       {
+        "_id": "c54003c",
+        "personas_photo": {
+         "url": "tema:assets/images/empresa/persona-andres.jpg",
+         "id": ""
+        },
+        "personas_photo_alt": "Diego de Cárdenas",
+        "personas_name": "Diego de Cárdenas",
+        "personas_role": "COO",
+        "personas_linkedin": {
+         "url": "https://www.linkedin.com/in/diego-de-c%C3%A1rdenas/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       {
+        "_id": "c54003d",
+        "personas_photo": {
+         "url": "tema:assets/images/empresa/persona-emilio.jpg",
+         "id": ""
+        },
+        "personas_photo_alt": "Emilio Pons",
+        "personas_name": "Emilio Pons",
+        "personas_role": "Director de Ingeniería y Desarrollo",
+        "personas_linkedin": {
+         "url": "https://www.linkedin.com/in/emilioponspuig/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       {
+        "_id": "c54003e",
+        "personas_photo": {
+         "url": "tema:assets/images/empresa/persona-armando.jpg",
+         "id": ""
+        },
+        "personas_photo_alt": "Armando Acosta",
+        "personas_name": "Armando Acosta",
+        "personas_role": "Director de Producción y Logística",
+        "personas_linkedin": {
+         "url": "https://www.linkedin.com/in/armando-acosta-21583767/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       {
+        "_id": "c54003f",
+        "personas_photo": {
+         "url": "tema:assets/images/empresa/persona-oscar.jpg",
+         "id": ""
+        },
+        "personas_photo_alt": "Oscar Rodríguez",
+        "personas_name": "Oscar Rodríguez",
+        "personas_role": "CFO",
+        "personas_linkedin": {
+         "url": "https://www.linkedin.com/in/oscar-rodriguez-682223/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       }
+      ],
+      "equipo_intro": "Conecta con nuestro equipo de <strong>Desarrollo de Negocio</strong> y descubre cómo <strong>impulsar tu proyecto solar flotante.</strong>",
+      "personas_card_filas_2": [
+       {
+        "_id": "c540040",
+        "personas_photo": {
+         "url": "tema:assets/images/empresa/persona-andres.jpg",
+         "id": ""
+        },
+        "personas_photo_alt": "Adrián Piñole",
+        "personas_name": "Adrián Piñole",
+        "personas_role": "D.N. Europa Central y del Norte",
+        "personas_linkedin": {
+         "url": "https://www.linkedin.com/in/adri%C3%A1n-pi%C3%B1ole-campos-b79aab5a/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       {
+        "_id": "c540041",
+        "personas_photo": {
+         "url": "tema:assets/images/empresa/persona-andres.jpg",
+         "id": ""
+        },
+        "personas_photo_alt": "Dâmaso Silva D.N.",
+        "personas_name": "Dâmaso Silva D.N.",
+        "personas_role": "Portugal e Itália",
+        "personas_linkedin": {
+         "url": "https://www.linkedin.com/in/d%C3%A2maso-silva-64476126/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       {
+        "_id": "c540042",
+        "personas_photo": {
+         "url": "tema:assets/images/empresa/persona-andres.jpg",
+         "id": ""
+        },
+        "personas_photo_alt": "Félix Amez",
+        "personas_name": "Félix Amez",
+        "personas_role": "D.N. España",
+        "personas_linkedin": {
+         "url": "https://www.linkedin.com/in/felix-amez-bdm-pm/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       {
+        "_id": "c540043",
+        "personas_photo": {
+         "url": "tema:assets/images/empresa/persona-andres.jpg",
+         "id": ""
+        },
+        "personas_photo_alt": "Jairo Criollo",
+        "personas_name": "Jairo Criollo",
+        "personas_role": "D.N. EE. UU.",
+        "personas_linkedin": {
+         "url": "https://www.linkedin.com/in/jcriollo/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       {
+        "_id": "c540044",
+        "personas_photo": {
+         "url": "tema:assets/images/empresa/persona-andres.jpg",
+         "id": ""
+        },
+        "personas_photo_alt": "José Cordero",
+        "personas_name": "José Cordero",
+        "personas_role": "D.N. Latinoamérica",
+        "personas_linkedin": {
+         "url": "https://www.linkedin.com/in/jose-cordero-ramon-992558146/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       }
+      ],
+      "equipo_cta_enlace": {
+       "url": "#",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "equipo_cta": "Conectar"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c540056",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c540055",
+     "elType": "widget",
+     "widgetType": "fs-emp-logos",
+     "isInner": false,
+     "settings": {
+      "logos_text": "Empresas que<br><strong>ya confían en Isigenere</strong>",
+      "marquee_logo_filas": [
+       {
+        "_id": "c540047",
+        "marquee_logo": {
+         "url": "tema:assets/images/empresa/logos/whitepine.png",
+         "id": ""
+        },
+        "marquee_logo_alt": "White Pine Renewables",
+        "marquee_logo_atributos": " decoding=\"async\" class=\"fs-emp-marquee__logo\" style=\"--h:45.7px;--hm:36px\""
+       },
+       {
+        "_id": "c540048",
+        "marquee_logo": {
+         "url": "tema:assets/images/empresa/logos/edp.png",
+         "id": ""
+        },
+        "marquee_logo_alt": "EDP",
+        "marquee_logo_atributos": " decoding=\"async\" class=\"fs-emp-marquee__logo\" style=\"--h:37.5px;--hm:36px\""
+       },
+       {
+        "_id": "c540049",
+        "marquee_logo": {
+         "url": "tema:assets/images/empresa/logos/edf.png",
+         "id": ""
+        },
+        "marquee_logo_alt": "EDF",
+        "marquee_logo_atributos": " decoding=\"async\" class=\"fs-emp-marquee__logo\" style=\"--h:47.3px;--hm:36px\""
+       },
+       {
+        "_id": "c54004a",
+        "marquee_logo": {
+         "url": "tema:assets/images/empresa/logos/acciona.png",
+         "id": ""
+        },
+        "marquee_logo_alt": "Acciona",
+        "marquee_logo_atributos": " decoding=\"async\" class=\"fs-emp-marquee__logo\" style=\"--h:49.8px;--hm:36px\""
+       },
+       {
+        "_id": "c54004b",
+        "marquee_logo": {
+         "url": "tema:assets/images/empresa/logos/canal-isabel-ii.png",
+         "id": ""
+        },
+        "marquee_logo_alt": "Canal de Isabel II",
+        "marquee_logo_atributos": " decoding=\"async\" class=\"fs-emp-marquee__logo\" style=\"--h:56.3px;--hm:36px\""
+       },
+       {
+        "_id": "c54004c",
+        "marquee_logo": {
+         "url": "tema:assets/images/empresa/logos/perpetum.png",
+         "id": ""
+        },
+        "marquee_logo_alt": "PerPetum Energy",
+        "marquee_logo_atributos": " decoding=\"async\" class=\"fs-emp-marquee__logo\" style=\"--h:26.9px;--hm:25.5px\""
+       },
+       {
+        "_id": "c54004d",
+        "marquee_logo": {
+         "url": "tema:assets/images/empresa/logos/mexens.png",
+         "id": ""
+        },
+        "marquee_logo_alt": "Mexens",
+        "marquee_logo_atributos": " decoding=\"async\" class=\"fs-emp-marquee__logo\" style=\"--h:22px;--hm:19.2px\""
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "c540058",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "fs-sin-espacios"
+   },
+   "elements": [
+    {
+     "id": "c540057",
+     "elType": "widget",
+     "widgetType": "fs-form-estudio",
+     "isInner": false,
+     "settings": {
+      "variante": ""
+     },
+     "elements": []
+    }
+   ]
+  }
+ ]
+}

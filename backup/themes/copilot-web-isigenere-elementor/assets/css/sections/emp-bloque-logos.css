@@ -1,0 +1,39 @@
+/* Logos en bucle (Compañía) — RECETAS 9. Figma Empresa 1131:34804: logos con gap 37.5 centrados en vertical; los
+   fundidos de los lados (1131:34820, 38 de ancho, y 1131:34829, 42) son 5 degradados blanco → transparente apilados:
+   la opacidad del logo sigue t^5 → máscara con esos pasos. Mobile 1389:2910: gap 28, fundidos de 14 (uno solo, lineal).
+   La velocidad no está en Figma (gap): 30 s por vuelta, editable. */
+
+.fs-emp-marquee {
+  position: relative;
+  overflow: hidden;
+}
+/* Fundidos de los lados: capas blancas encima (antes mask-image: en Safari / iOS la máscara con la cinta animada dejaba
+   la caja vacía, ISE-044). Desktop 38 y 42 de ancho con la curva t^5 de Figma; mobile 14, lineal. */
+.fs-emp-marquee::before,
+.fs-emp-marquee::after { content: ''; position: absolute; z-index: 1; top: 0; bottom: 0; pointer-events: none; }
+.fs-emp-marquee::before { left: 0; width: 38px; background: linear-gradient(to right, #fff 0, #fff 19px, rgba(255, 255, 255, 0.97) 19px, rgba(255, 255, 255, 0.83) 26.6px, rgba(255, 255, 255, 0.67) 30.4px, rgba(255, 255, 255, 0.41) 34.2px, rgba(255, 255, 255, 0) 38px); }
+.fs-emp-marquee::after { right: 0; width: 42px; background: linear-gradient(to left, #fff 0, #fff 21px, rgba(255, 255, 255, 0.97) 21px, rgba(255, 255, 255, 0.83) 29.4px, rgba(255, 255, 255, 0.67) 33.6px, rgba(255, 255, 255, 0.41) 37.8px, rgba(255, 255, 255, 0) 42px); }
+.fs-emp-marquee__track {
+  display: flex;
+  width: max-content;
+  height: 100%;
+  animation: fs-emp-marquee var(--d, 30s) linear infinite;
+  will-change: transform;
+}
+.fs-emp-marquee__half { display: flex; flex-shrink: 0; align-items: center; gap: 37.5px; padding-right: 37.5px; }
+.fs-emp-marquee__logo { display: block; flex-shrink: 0; width: auto; height: var(--h, 40px); max-width: none; }
+@keyframes fs-emp-marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .fs-emp-marquee__track { animation: none; } }
+
+@media screen and (max-width: 749px) {
+  .fs-emp-marquee::before { width: 14px; background: linear-gradient(to right, #fff, rgba(255, 255, 255, 0)); }
+  .fs-emp-marquee::after { width: 14px; background: linear-gradient(to left, #fff, rgba(255, 255, 255, 0)); }
+  .fs-emp-marquee__half { gap: 28px; padding-right: 28px; }
+  .fs-emp-marquee__logo { height: var(--hm, 36px); }
+}
+
+/* Elementor (adaptación): `.elementor img { height: auto }` (frontend.min.css, 0,1,1) le gana a la clase sola del logo. */
+.elementor .fs-emp-marquee__logo { height: var(--h, 40px); }
+@media (max-width: 749px) {
+  .elementor .fs-emp-marquee__logo { height: var(--hm, 36px); }
+}
