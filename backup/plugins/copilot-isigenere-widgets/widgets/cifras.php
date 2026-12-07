@@ -32,7 +32,7 @@ class FS_Widget_Cifras extends FS_Widget_Base {
 		return array(
 			'titulo',
 			'titulo_destacado',
-			'items' => array( 'campos' => array( 'numero', 'etiqueta' ), 'filas' => 'fijas' ),
+			'items' => array( 'campos' => array( 'numero', 'etiqueta' ), 'filas' => 'libres' ),
 		);
 	}
 

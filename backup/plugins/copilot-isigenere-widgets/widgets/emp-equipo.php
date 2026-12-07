@@ -20,6 +20,11 @@ class FS_Widget_Emp_Equipo extends FS_Widget_Plantilla {
 		return 'Compañía · emp-equipo';
 	}
 
+	/** Listas libres: emp-bloque-personas.css reparte cualquier cantidad de tarjetas (de a 5 por fila). */
+	protected static function listas_libres(): array {
+		return array( 'personas_card_filas', 'personas_card_filas_2' );
+	}
+
 	protected static function definicion(): array {
 		return array(
 			'equipo_title' => array( 'html', 'Equipo título' ),

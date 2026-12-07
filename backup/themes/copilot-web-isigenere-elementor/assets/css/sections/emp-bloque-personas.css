@@ -3,13 +3,17 @@
    Tarjeta 204×321: foto circular 204 · nombre 600 18/22 tracking -0.42 #57A232 (línea en +220) · cargo 400 16/20
    #706F6F (en +244, caja 206 / 184) · LinkedIn 18 #57A232 en +303. */
 
+/* Lista libre: las tarjetas van de a 5 por fila (las que sobran, centradas debajo). Con 5, el gap de 22.5 (20 en negocio)
+   reparte las 5 de 204 exactamente en 1110 (1100), igual que el space-between de Figma. */
 .fs-emp-personas {
   display: flex;
-  justify-content: space-between;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px 22.5px;
   width: 1110px;
   max-width: calc(100% - 32px);
 }
-.fs-emp-personas--negocio { width: 1100px; }
+.fs-emp-personas--negocio { width: 1100px; column-gap: 20px; }
 /* Márgenes con 2 clases: el layout "flow" de WordPress pone margin-block-start 0 a los hijos directos */
 .fs-section .fs-emp-personas { margin: 42.5px auto 0; }
 .fs-section .fs-emp-personas--negocio { margin-top: 37.5px; }

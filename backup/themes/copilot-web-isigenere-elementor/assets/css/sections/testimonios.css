@@ -73,7 +73,10 @@
   .fs-cert-marquee .fs-certificaciones__logo--appa { width: 211.45px; height: 57.5px; }
   .fs-cert-marquee .fs-certificaciones__logo--sgs { width: 77.42px; height: 94.3px; }
   .fs-cert-marquee .fs-certificaciones__logo--fotoplat { width: 243px; height: 60px; } /* ISE-047: logo 600×148 */
+  /* Logo nuevo (lista libre, sin variante): 60 de alto y el ancho que dé su proporción */
+  .fs-cert-marquee .fs-certificaciones__logo--auto { width: auto; height: 60px; }
 }
+.fs-cert-marquee .fs-certificaciones__logo--auto img { width: auto; max-width: none; height: 100%; }
 
 /* Mobile — Figma Home Mobile 1131:29755 (390×766.3): padding 0/20/40, gap 20; carrusel (blocks/testimonios-carrusel)
    con flechas debajo; certificaciones en caja 350 con borde 1 verde y radio 20, padding 20, gap 20:
@@ -112,6 +115,7 @@
   .fs-certificaciones__logo--appa { width: 125.3px; height: 34.1px; }
   .fs-certificaciones__logo--sgs { width: 46.8px; height: 57px; }
   .fs-certificaciones__logo--fotoplat { width: 146px; height: 36px; }
+  .fs-certificaciones__logo--auto { width: auto; height: 36px; }
 }
 
 /* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------

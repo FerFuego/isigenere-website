@@ -22,6 +22,11 @@ class FS_Widget_Emp_Logos extends FS_Widget_Plantilla {
 		return 'Compañía · emp-logos';
 	}
 
+	/** Lista libre: la cinta acepta cualquier cantidad; un logo nuevo (sin atributos) toma la clase y el alto por defecto. */
+	protected static function listas_libres(): array {
+		return array( 'marquee_logo_filas' );
+	}
+
 	protected static function definicion(): array {
 		return array(
 			'logos_text' => array( 'html', 'Logos texto' ),
@@ -42,8 +47,8 @@ class FS_Widget_Emp_Logos extends FS_Widget_Plantilla {
 
 <div style="--d:30s" class="fs-emp-marquee wp-block-copilot-web-isigenere-emp-logos">
 	<div class="fs-emp-marquee__track">
-		<div class="fs-emp-marquee__half">{{#marquee_logo_filas}}<img{{d:marquee_logo_atributos}} src="{{src:marquee_logo}}" alt="{{a:marquee_logo_alt}}">{{,}}{{/marquee_logo_filas}}</div>
-		<div class="fs-emp-marquee__half" aria-hidden="true">{{#marquee_logo_filas}}<img{{d:marquee_logo_atributos}} src="{{src:marquee_logo}}" alt="" data-alt="{{a:marquee_logo_alt}}">{{,}}{{/marquee_logo_filas}}</div>
+		<div class="fs-emp-marquee__half">{{#marquee_logo_filas}}<img class="fs-emp-marquee__logo"{{d:marquee_logo_atributos}} src="{{src:marquee_logo}}" alt="{{a:marquee_logo_alt}}">{{,}}{{/marquee_logo_filas}}</div>
+		<div class="fs-emp-marquee__half" aria-hidden="true">{{#marquee_logo_filas}}<img class="fs-emp-marquee__logo"{{d:marquee_logo_atributos}} src="{{src:marquee_logo}}" alt="" data-alt="{{a:marquee_logo_alt}}">{{,}}{{/marquee_logo_filas}}</div>
 	</div>
 </div>
 </div>

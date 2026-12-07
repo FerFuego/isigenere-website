@@ -28,7 +28,7 @@ class FS_Widget_Testimonios extends FS_Widget_Base {
 			'intro',
 			'testimonios'    => array( 'campos' => array( 'cita', 'nombre', 'cargo', 'empresa', 'enlace' ), 'filas' => 'libres' ),
 			'cert_titulo',
-			'certificaciones' => array( 'campos' => array( 'logo', 'nombre' ), 'filas' => 'fijas' ),
+			'certificaciones' => array( 'campos' => array( 'logo', 'nombre' ), 'filas' => 'libres' ),
 		);
 	}
 
@@ -102,7 +102,7 @@ class FS_Widget_Testimonios extends FS_Widget_Base {
 		<?php foreach ( array( false, true ) as $fs_copia ) : ?>
 			<div class="fs-emp-marquee__half"<?php echo $fs_copia ? ' aria-hidden="true"' : ''; ?>>
 				<?php foreach ( (array) $s['certificaciones'] as $c ) : ?>
-					<?php echo self::figura( 'fs-certificaciones__logo fs-certificaciones__logo--' . ( $c['clase'] ?? '' ), $c['logo'] ?? array(), $fs_copia ? '' : ( $c['nombre'] ?? '' ) ); ?>
+					<?php echo self::figura( 'fs-certificaciones__logo fs-certificaciones__logo--' . ( ! empty( $c['clase'] ) ? $c['clase'] : 'auto' ), $c['logo'] ?? array(), $fs_copia ? '' : ( $c['nombre'] ?? '' ) ); ?>
 				<?php endforeach; ?>
 			</div>
 		<?php endforeach; ?>
