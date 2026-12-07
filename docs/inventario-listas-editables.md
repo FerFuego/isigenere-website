@@ -3,6 +3,16 @@
 Fecha: 2026-12-07. Fuente: copia local `backup/plugins/copilot-isigenere-widgets` y `backup/themes/copilot-web-isigenere-elementor`
 (hay que confirmar que coincide con producción antes del paso 1).
 
+## Estado
+
+| Paso | Estado | Fecha |
+|---|---|---|
+| 0. Preparación | Hecho. La copia local estaba desactualizada (formularios.php, widget-base.php, antispam.php, plugin principal y proyectos-destacados.php difieren); no hay WordPress local. Usuario de prueba `fs-test-editor` (id 7, Editor). | 2026-12-07 |
+| 1. Editor sin confusión | En producción: `listas_libres()` en las plantillas; administradores del cliente en modo 'listas'; rótulo y botones por lista. Agencia = `superadmin` y `Agency-Isigenere` (opción `fs_usuarios_agencia`). | 2026-12-07 |
+| 2. Cifras, certificaciones, equipo y logos de Compañía | En producción: libres. Sin cambios visuales con el contenido actual (comparación al píxel en 1440 y 390). | 2026-12-07 |
+| 3. Servicios (Inicio y página Servicios) | En producción: tarjetas de Inicio, pestañas y filas de Servicios libres. Fila nueva: id automático desde su etiqueta; pestaña con enlace vacío apunta a la fila del mismo orden. Anclas existentes sin cambios. Los 4 ítems de cada fila siguen siendo campos fijos. | 2026-12-07 |
+| 4 a 6 | Pendientes | |
+
 ## Cómo leer este inventario
 
 - **Fija:** el Editor no puede agregar ni quitar filas, solo editar sus textos e imágenes. Un Administrador sí puede, y es ahí donde se rompe el diseño.

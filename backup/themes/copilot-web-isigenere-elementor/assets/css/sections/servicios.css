@@ -142,6 +142,19 @@
   .fs-servicios__cta .wp-block-button__link { width: 100%; font-size: 14px; letter-spacing: 0.3px; }
 }
 
+/* Lista libre (desktop): con otra cantidad que 4 cards, la fila se centra y las que no entran (más de 4) pasan a una
+   segunda fila; la franja verde deja de tener alto fijo (71 abajo, como arriba). Con 4, todo lo de arriba tal cual. */
+@media screen and (min-width: 750px) {
+  .fs-servicios:not(:has(> .fs-servicios__cards > .fs-servicios__card:nth-child(4):last-child)) { height: auto; padding-bottom: 71px; }
+  .fs-servicios .fs-servicios__cards:not(:has(> .fs-servicios__card:nth-child(4):last-child)) {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 20px;
+    max-width: 1278.7px;
+    margin: 39.5px auto 0;
+  }
+}
+
 /* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------
    motion.js marca el contenedor de cards (.fs-servicios__cards); él queda quieto y las cards entran con zoom
    (.94 → 1), escalonadas 110 ms, cuando el contenedor entra en pantalla. */
@@ -156,3 +169,4 @@ html.fs-anim .fs-servicios__cards.fs-reveal.in > .fs-servicios__card { opacity: 
 .fs-servicios__card:nth-child(2) { --fs-card: 1; }
 .fs-servicios__card:nth-child(3) { --fs-card: 2; }
 .fs-servicios__card:nth-child(4) { --fs-card: 3; }
+.fs-servicios__card:nth-child(n+5) { --fs-card: 4; }

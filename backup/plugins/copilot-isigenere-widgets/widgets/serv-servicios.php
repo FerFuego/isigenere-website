@@ -20,6 +20,62 @@ class FS_Widget_Serv_Servicios extends FS_Widget_Plantilla {
 		return 'Servicios · serv-servicios';
 	}
 
+	/**
+	 * Listas libres: se pueden añadir servicios (una fila + una pestaña). serv-servicios.css reparte cualquier cantidad de
+	 * pestañas y alterna las filas; render() completa lo que una fila nueva no trae (clase e id) y enlaza sola la pestaña.
+	 */
+	protected static function listas_libres(): array {
+		return array( 'tab_filas', 'row_filas' );
+	}
+
+	/**
+	 * Fila nueva (sin atributos de diseño): clase fs-serv-row e id sacado de su etiqueta o título (único en la sección).
+	 * Pestaña sin enlace: apunta a la fila del mismo orden. Las filas existentes conservan su id (anclas de siempre).
+	 */
+	protected function render() {
+		ob_start();
+		parent::render();
+		$html = (string) ob_get_clean();
+		$s    = $this->get_settings_for_display();
+		$rows = array_values( (array) ( $s['row_filas'] ?? array() ) );
+		$ids  = array();
+		$i    = 0;
+		$html = preg_replace_callback(
+			'#<div( id="([^"]*)"[^>]*)?>(?=\s*<figure class="wp-block-image size-full fs-serv-row__img")#',
+			static function ( $m ) use ( &$ids, &$i, $rows ) {
+				$fila = (array) ( $rows[ $i ] ?? array() );
+				++$i;
+				if ( ! empty( $m[2] ) ) {
+					$ids[] = $m[2];
+					return $m[0];
+				}
+				if ( ! empty( $m[1] ) ) { // atributos escritos a mano sin id: se respetan tal cual
+					$ids[] = '';
+					return $m[0];
+				}
+				$base = sanitize_title( wp_strip_all_tags( (string) ( $fila['eyebrow_label'] ?? '' ) ?: (string) ( $fila['row_title'] ?? '' ) ) ) ?: 'servicio-' . $i;
+				$id   = $base;
+				for ( $n = 2; in_array( $id, $ids, true ); $n++ ) {
+					$id = $base . '-' . $n;
+				}
+				$ids[] = $id;
+				return '<div id="' . esc_attr( $id ) . '" class="wp-block-group fs-serv-row is-layout-flow wp-block-group-is-layout-flow">';
+			},
+			$html
+		);
+		$t    = 0;
+		$html = preg_replace_callback(
+			'#<p class="fs-serv-tab__title"><a href="([^"]*)">#',
+			static function ( $m ) use ( &$t, $ids ) {
+				$id = $ids[ $t ] ?? '';
+				++$t;
+				return ( '' === $m[1] && '' !== $id ) ? '<p class="fs-serv-tab__title"><a href="#' . esc_attr( $id ) . '">' : $m[0];
+			},
+			$html
+		);
+		echo $html; // phpcs:ignore WordPress.Security.EscapeOutput -- ya escapado por la plantilla y arriba
+	}
+
 	protected static function definicion(): array {
 		return array(
 			'tab_filas' => array( 'lista', 'Pestaña (lista)', array(

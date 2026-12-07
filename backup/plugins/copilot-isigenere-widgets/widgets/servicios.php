@@ -25,7 +25,7 @@ class FS_Widget_Servicios extends FS_Widget_Base {
 		return array(
 			'titulo',
 			'intro',
-			'cards' => array( 'campos' => array( 'foto', 'titulo', 'texto' ), 'filas' => 'fijas' ),
+			'cards' => array( 'campos' => array( 'foto', 'titulo', 'texto' ), 'filas' => 'libres' ),
 			'boton_texto',
 			'boton_enlace',
 		);
