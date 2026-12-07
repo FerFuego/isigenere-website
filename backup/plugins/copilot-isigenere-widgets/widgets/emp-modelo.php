@@ -20,6 +20,11 @@ class FS_Widget_Emp_Modelo extends FS_Widget_Plantilla {
 		return 'Compañía · emp-modelo';
 	}
 
+	/** Listas libres: la lista crece hacia abajo. */
+	protected static function listas_libres(): array {
+		return array( 'modelo_list_li_filas' );
+	}
+
 	protected static function definicion(): array {
 		return array(
 			'modelo_title' => array( 'text', 'Modelo título' ),

@@ -20,6 +20,11 @@ class FS_Widget_Emp_Ecosistema extends FS_Widget_Plantilla {
 		return 'Compañía · emp-ecosistema';
 	}
 
+	/** Listas libres: las listas de los roles crecen (las tarjetas tienen alto mínimo, no fijo); las etiquetas del triángulo siguen fijas. */
+	protected static function listas_libres(): array {
+		return array( 'ecosistema_rol_list_li_filas', 'ecosistema_rol_list_li_filas_2', 'ecosistema_rol_list_li_filas_3' );
+	}
+
 	protected static function definicion(): array {
 		return array(
 			'ecosistema_title' => array( 'html', 'Ecosistema título' ),

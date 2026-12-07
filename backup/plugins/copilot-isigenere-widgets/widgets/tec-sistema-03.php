@@ -20,6 +20,11 @@ class FS_Widget_Tec_Sistema_03 extends FS_Widget_Plantilla {
 		return 'Tecnología · tec-sistema-03';
 	}
 
+	/** Listas libres: grilla de 2 columnas: los documentos de más forman filas nuevas (los elementos siguen fijos). */
+	protected static function listas_libres(): array {
+		return array( 'doc_filas' );
+	}
+
 	protected static function definicion(): array {
 		return array(
 			'eyebrow_pill' => array( 'text', 'Antetítulo píldora' ),

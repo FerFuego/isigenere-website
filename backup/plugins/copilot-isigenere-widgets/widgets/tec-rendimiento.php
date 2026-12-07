@@ -20,6 +20,11 @@ class FS_Widget_Tec_Rendimiento extends FS_Widget_Plantilla {
 		return 'Tecnología · tec-rendimiento';
 	}
 
+	/** Listas libres: los chips se acomodan en líneas (las 2 cifras siguen fijas). */
+	protected static function listas_libres(): array {
+		return array( 'chip_filas' );
+	}
+
 	protected static function definicion(): array {
 		return array(
 			'rendimiento_foto' => array( 'imagen', 'Rendimiento foto (imagen)' ),

@@ -20,6 +20,11 @@ class FS_Widget_Tec_Anclaje extends FS_Widget_Plantilla {
 		return 'Tecnología · tec-anclaje';
 	}
 
+	/** Listas libres: grilla de 2 columnas: los ítems de más forman filas nuevas. */
+	protected static function listas_libres(): array {
+		return array( 'anclaje_item_filas', 'anclaje_item_filas_2' );
+	}
+
 	protected static function definicion(): array {
 		return array(
 			'anclaje_title' => array( 'html', 'Anclaje título' ),

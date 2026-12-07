@@ -11,7 +11,8 @@ Fecha: 2026-12-07. Fuente: copia local `backup/plugins/copilot-isigenere-widgets
 | 1. Editor sin confusión | En producción: `listas_libres()` en las plantillas; administradores del cliente en modo 'listas'; rótulo y botones por lista. Agencia = `superadmin` y `Agency-Isigenere` (opción `fs_usuarios_agencia`). | 2026-12-07 |
 | 2. Cifras, certificaciones, equipo y logos de Compañía | En producción: libres. Sin cambios visuales con el contenido actual (comparación al píxel en 1440 y 390). | 2026-12-07 |
 | 3. Servicios (Inicio y página Servicios) | En producción: tarjetas de Inicio, pestañas y filas de Servicios libres. Fila nueva: id automático desde su etiqueta; pestaña con enlace vacío apunta a la fila del mismo orden. Anclas existentes sin cambios. Los 4 ítems de cada fila siguen siendo campos fijos. | 2026-12-07 |
-| 4 a 6 | Pendientes | |
+| 4. Listas simples | En producción: puntos de emp-decisiones y emp-modelo, 3 listas de roles de emp-ecosistema (tarjetas con min-height 340), chips de tec-rendimiento y tec-integra, ítems de tec-anclaje (×2), documentos de tec-sistema-03. Pasan al paso 5: cifras de emp-decisiones, tec-rendimiento y tec-aporta, etiquetas de apl-superficies. icon_list nativo: no se usa en ninguna página. | 2026-12-07 |
+| 5 y 6 | Pendientes | |
 
 ## Cómo leer este inventario
 

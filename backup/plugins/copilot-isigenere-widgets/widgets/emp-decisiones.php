@@ -20,6 +20,11 @@ class FS_Widget_Emp_Decisiones extends FS_Widget_Plantilla {
 		return 'Compañía · emp-decisiones';
 	}
 
+	/** Listas libres: la lista de puntos crece hacia abajo (las cifras 2×2 siguen fijas). */
+	protected static function listas_libres(): array {
+		return array( 'decisiones_list_li_filas' );
+	}
+
 	protected static function definicion(): array {
 		return array(
 			'decisiones_title' => array( 'html', 'Decisiones título' ),

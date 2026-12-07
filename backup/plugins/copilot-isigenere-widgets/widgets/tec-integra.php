@@ -20,6 +20,11 @@ class FS_Widget_Tec_Integra extends FS_Widget_Plantilla {
 		return 'Tecnología · tec-integra';
 	}
 
+	/** Listas libres: las etiquetas se acomodan en líneas. */
+	protected static function listas_libres(): array {
+		return array( 'chip_filas' );
+	}
+
 	protected static function definicion(): array {
 		return array(
 			'integra_bg' => array( 'imagen', 'Integra fondo (imagen)' ),
