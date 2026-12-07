@@ -12,7 +12,8 @@
  *       {{t:clave}} texto · {{h:clave}} texto con negrita/br/links · {{a:clave}} atributo (alt) · {{src:clave}} imagen
  *       · {{href:clave}} enlace · {{d:clave}} atributos de diseño (crudos, no editables) · {{tema:ruta}} archivo del tema
  *       · {{#lista}} fila {{,}} separador {{/lista}} repeater (las claves de adentro son de la fila).
- * Las listas son de filas fijas (el diseño depende de la cantidad); lo editable sale solo de definicion().
+ * Las listas son de filas fijas (el diseño depende de la cantidad) salvo las que el widget nombre en listas_libres(),
+ * cuando su CSS ya no depende de cuántas filas haya; lo editable sale solo de definicion().
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -25,6 +26,14 @@ abstract class FS_Widget_Plantilla extends FS_Widget_Base {
 	/** HTML de la sección con marcadores (ver arriba). */
 	abstract protected static function plantilla(): string;
 
+	/**
+	 * Listas (ids de definicion()) que admiten añadir, quitar y reordenar filas. Una lista entra acá recién cuando el CSS
+	 * de la sección funciona con cualquier cantidad de filas y sus campos 'diseno' tienen un valor por defecto.
+	 */
+	protected static function listas_libres(): array {
+		return array();
+	}
+
 	public function get_icon() {
 		return 'eicon-section';
 	}
@@ -35,7 +44,7 @@ abstract class FS_Widget_Plantilla extends FS_Widget_Base {
 			if ( 'lista' === $def[0] ) {
 				$campos = array_keys( array_filter( $def[2], static fn( $d ) => 'diseno' !== $d[0] ) );
 				if ( $campos ) {
-					$out[ $id ] = array( 'campos' => $campos, 'filas' => 'fijas' );
+					$out[ $id ] = array( 'campos' => $campos, 'filas' => in_array( $id, static::listas_libres(), true ) ? 'libres' : 'fijas' );
 				}
 			} elseif ( 'diseno' !== $def[0] ) {
 				$out[] = $id;

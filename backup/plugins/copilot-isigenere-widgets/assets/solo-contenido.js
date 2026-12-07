@@ -7,15 +7,22 @@
  *   Site Settings y Navegador. Filas de repeaters: solo en los que la lista blanca marca 'libres'.
  * - Cambios de ajustes: solo claves de la lista blanca (fsSoloContenido.editable, de includes/editable.php).
  * - Panel: sin pestañas Estilo/Avanzado; en Contenido, solo los controles editables (y sus secciones).
+ *
+ * Modo 'listas' (administradores del cliente, no de la agencia): editor completo; solo las listas fijas de los widgets
+ * propios quedan sin Añadir/Duplicar/Eliminar/Reordenar (botones ocultos y comandos bloqueados). En los dos modos cada
+ * lista fija lleva un rótulo que lo explica.
  */
 /* global $e, elementor, fsSoloContenido */
 ( () => {
 	const mapa = ( window.fsSoloContenido && window.fsSoloContenido.editable ) || {};
+	const modo = ( window.fsSoloContenido && window.fsSoloContenido.modo ) || 'contenido';
 	const LOG = ( ...a ) => window.console && console.info( '[solo contenido]', ...a );
 
 	// Lista blanca normalizada: tipo → { simples: Set, repeaters: { clave: { campos: Set, libres } } }
 	const reglas = ( tipo ) => {
 		const r = { simples: new Set(), repeaters: {} };
+		// Modo 'listas': solo cuentan los widgets propios (los nativos de Elementor quedan como siempre para el admin)
+		if ( modo === 'listas' && ! String( tipo ).startsWith( 'fs-' ) ) return r;
 		Object.entries( mapa[ tipo ] || {} ).forEach( ( [ k, v ] ) => {
 			if ( typeof v === 'string' ) r.simples.add( v );
 			else r.repeaters[ k ] = { campos: new Set( v.campos || [] ), libres: v.filas === 'libres' };
@@ -63,14 +70,16 @@
 			}
 			$e.hooks.registerDataDependency( new FsSoloContenido() );
 		};
-		BLOQUEADOS.forEach( ( c, i ) => hook( c, 'b' + i, () => false ) );
 		REPEATER.forEach( ( c, i ) => hook( c, 'r' + i, ( args ) => {
 			const cs = args.containers || ( args.container ? [ args.container ] : [] );
 			return cs.length > 0 && cs.every( ( c2 ) => {
 				const rp = reglas( tipoDe( c2 ) ).repeaters[ args.name ];
-				return rp && rp.libres;
+				// Editor: solo las listas declaradas libres. Admin del cliente: todo salvo las listas fijas declaradas.
+				return modo === 'listas' ? ! rp || rp.libres : !! ( rp && rp.libres );
 			} );
 		} ) );
+		if ( modo === 'listas' ) return;
+		BLOQUEADOS.forEach( ( c, i ) => hook( c, 'b' + i, () => false ) );
 		AJUSTES.forEach( ( c, i ) => hook( c, 's' + i, ( args ) => {
 			const cs = args.containers || ( args.container ? [ args.container ] : [] );
 			const claves = Object.keys( args.settings || {} );
@@ -85,17 +94,33 @@
 	const panel = ( panelView, model ) => {
 		const tipo = model.get( 'widgetType' ) || model.get( 'elType' );
 		const r = reglas( tipo );
-		const controles = ( elementor.getElementData( model ) || {} ).controls || {};
-		const visibles = new Set( [ ...r.simples, ...Object.keys( r.repeaters ) ] );
-		Object.values( r.repeaters ).forEach( ( x ) => x.campos.forEach( ( c ) => visibles.add( c ) ) );
-		[ ...visibles ].forEach( ( k ) => controles[ k ] && controles[ k ].section && visibles.add( controles[ k ].section ) );
-		const libres = Object.values( r.repeaters ).some( ( x ) => x.libres );
-		const no = [ ...visibles ].map( ( k ) => `:not(.elementor-control-${ CSS.escape( k ) })` ).join( '' );
-		estilo.textContent = [
-			`#elementor-controls .elementor-control${ no } { display: none !important; }`,
-			libres ? '' : '#elementor-controls .elementor-repeater-add, #elementor-controls .elementor-repeater-tool-remove, #elementor-controls .elementor-repeater-tool-duplicate, #elementor-controls .elementor-repeater-row-handle-sortable { display: none !important; }',
-			visibles.size ? '' : '#elementor-panel-page-editor::before { content: "Esta parte es de diseño: no tiene contenido para editar. Elegí un texto, una imagen o un botón."; display: block; padding: 20px; font-size: 13px; line-height: 1.5; }',
-		].join( '\n' );
+		const ajustes = model.get( 'settings' );
+		const css = [];
+		// Cada lista fija, por separado (un widget puede tener una libre y otra fija): sin botones de filas y con rótulo
+		Object.entries( r.repeaters ).forEach( ( [ k, x ] ) => {
+			if ( x.libres ) return;
+			const sel = `#elementor-controls .elementor-control-${ CSS.escape( k ) }`;
+			const filas = ajustes && ajustes.get( k );
+			const n = filas && filas.length ? ` (${ filas.length } elementos)` : '';
+			const texto = `Lista fija${ n }: se editan los textos e imágenes de cada elemento. El número y el orden los marca el diseño de la sección; para cambiarlos, contactar con la agencia.`;
+			css.push(
+				[ '.elementor-repeater-add', '.elementor-repeater-tool-remove', '.elementor-repeater-tool-duplicate', '.elementor-repeater-row-handle-sortable' ]
+					.map( ( b ) => `${ sel } ${ b }` ).join( ', ' ) + ' { display: none !important; }',
+				`${ sel } > .elementor-control-content::after { content: ${ JSON.stringify( texto ) }; display: block; margin-top: 10px; padding: 8px 10px; border: 1px solid #d5e6cb; border-radius: 4px; background: #f3f8ef; color: #3f444b; font-size: 11px; line-height: 1.5; }`
+			);
+		} );
+		if ( modo === 'contenido' ) {
+			const controles = ( elementor.getElementData( model ) || {} ).controls || {};
+			const visibles = new Set( [ ...r.simples, ...Object.keys( r.repeaters ) ] );
+			Object.values( r.repeaters ).forEach( ( x ) => x.campos.forEach( ( c ) => visibles.add( c ) ) );
+			[ ...visibles ].forEach( ( k ) => controles[ k ] && controles[ k ].section && visibles.add( controles[ k ].section ) );
+			const no = [ ...visibles ].map( ( k ) => `:not(.elementor-control-${ CSS.escape( k ) })` ).join( '' );
+			css.push( `#elementor-controls .elementor-control${ no } { display: none !important; }` );
+			if ( ! visibles.size ) {
+				css.push( '#elementor-panel-page-editor::before { content: "Esta parte es de diseño: no tiene contenido para editar. Elige un texto, una imagen o un botón."; display: block; padding: 20px; font-size: 13px; line-height: 1.5; }' );
+			}
+		}
+		estilo.textContent = css.join( '\n' );
 	};
 
 	// Barra superior: los botones que no van se ocultan por su etiqueta, también traducida (la barra es React, sin ids)
@@ -115,9 +140,9 @@
 		if ( iniciado ) return;
 		iniciado = true;
 		registrar();
-		barra();
+		if ( modo === 'contenido' ) barra();
 		[ 'widget', 'container', 'section', 'column' ].forEach( ( t ) => elementor.hooks.addAction( 'panel/open_editor/' + t, panel ) );
-		LOG( 'activo' );
+		LOG( 'activo, modo', modo );
 	};
 	// El script va después de editor.js: elementor y $e ya existen (si no, se espera el evento de jQuery de Elementor)
 	if ( window.elementor && window.$e && $e.hooks ) iniciar();

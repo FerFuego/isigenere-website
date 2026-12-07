@@ -22,6 +22,18 @@ function fs_puede_disenar(): bool {
 	return current_user_can( 'edit_theme_options' );
 }
 
+/**
+ * ¿Es un usuario de la agencia? (los que montan y diseñan páginas). Solo ellos usan Elementor sin ninguna ayuda.
+ * Los administradores del cliente tienen el editor completo, pero en las listas fijas de los widgets propios no ven
+ * Añadir/Duplicar/Eliminar/Reordenar y esos comandos se bloquean (el CSS de esas secciones depende de la cantidad de
+ * filas). Lista ampliable con la opción o el filtro 'fs_usuarios_agencia' (user_login).
+ */
+function fs_es_agencia(): bool {
+	$user   = wp_get_current_user();
+	$logins = (array) apply_filters( 'fs_usuarios_agencia', (array) get_option( 'fs_usuarios_agencia', array( 'superadmin', 'Agency-Isigenere' ) ) );
+	return $user->exists() && in_array( $user->user_login, $logins, true );
+}
+
 // ---------- 1. Candado en el servidor ----------
 
 add_filter(
@@ -159,12 +171,20 @@ add_filter(
 add_action(
 	'elementor/editor/after_enqueue_scripts',
 	static function () {
-		if ( fs_puede_disenar() ) {
+		if ( fs_puede_disenar() && fs_es_agencia() ) {
 			return;
 		}
+		// 'contenido' = rol Editor (editor recortado); 'listas' = administrador del cliente (solo listas fijas protegidas)
 		$ver = FS_WIDGETS_VERSION . '-' . filemtime( FS_WIDGETS_DIR . '/assets/solo-contenido.js' );
 		wp_enqueue_script( 'fs-solo-contenido', FS_WIDGETS_URL . 'assets/solo-contenido.js', array( 'elementor-editor' ), $ver, true );
-		wp_localize_script( 'fs-solo-contenido', 'fsSoloContenido', array( 'editable' => fs_editable_map() ) );
+		wp_localize_script(
+			'fs-solo-contenido',
+			'fsSoloContenido',
+			array(
+				'editable' => fs_editable_map(),
+				'modo'     => fs_puede_disenar() ? 'listas' : 'contenido',
+			)
+		);
 	}
 );
 add_action(
