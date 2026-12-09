@@ -81,6 +81,8 @@ abstract class FS_Widget_Base extends \Elementor\Widget_Base {
 				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::SELECT, 'options' => $opciones );
 			case 'select2':
 				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::SELECT2, 'options' => $opciones, 'label_block' => true );
+			case 'aviso': // texto de ayuda en el panel (sin valor); $label es el HTML del aviso
+				return array( 'type' => \Elementor\Controls_Manager::RAW_HTML, 'raw' => $label, 'content_classes' => 'elementor-panel-alert elementor-panel-alert-info' );
 			default: // 'text', 'diseno'
 				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::TEXT, 'label_block' => true );
 		}
@@ -155,6 +157,28 @@ abstract class FS_Widget_Base extends \Elementor\Widget_Base {
 	protected static function boton( string $base, $texto, $link ): string {
 		return '<div class="wp-block-buttons ' . esc_attr( $base ) . '__actions is-layout-flex wp-block-buttons-is-layout-flex">' . "\n"
 			. '<div class="wp-block-button ' . esc_attr( $base ) . '__cta"><a class="wp-block-button__link wp-element-button" href="' . self::href( $link ) . '">' . self::txt( $texto ) . "</a></div>\n</div>";
+	}
+
+	// ---------- Fichas de proyecto: texto del enlace "Ver caso →" (tema: fs_proy_enlace_txt(), inc/proy.php) ----------
+
+	/** Aviso del panel de los widgets con fichas de proyecto: dónde se edita lo que no está en el widget. */
+	protected static function aviso_fichas( bool $con_seleccion = false ): string {
+		$admin = esc_url( admin_url( 'themes.php?page=fs-header-footer' ) );
+		$proys = esc_url( admin_url( 'edit.php?post_type=proyecto' ) );
+		return ( $con_seleccion ? '' : 'Las fichas salen de <a href="' . $proys . '" target="_blank">Proyectos</a> (campo "Posición en Proyectos destacados" de cada proyecto). ' )
+			. 'Los datos de cada ficha (foto, país, año, potencia…) se editan en <a href="' . $proys . '" target="_blank">Proyectos</a>. '
+			. 'El texto del enlace ("Ver caso →" / "See project →") se cambia para todo el sitio en <a href="' . $admin . '" target="_blank">Apariencia &gt; Header y Footer &gt; Proyectos</a>.';
+	}
+
+	/** Texto visible del enlace de las fichas (con flecha). */
+	protected static function enlace_fichas_txt( bool $is_en ): string {
+		return function_exists( 'fs_proy_enlace_txt' ) ? fs_proy_enlace_txt( $is_en ? 'en' : 'es' ) : ( $is_en ? 'See project →' : 'Ver caso →' );
+	}
+
+	/** aria-label del enlace de una ficha: "<texto sin flecha>: <proyecto>". */
+	protected static function enlace_fichas_label( bool $is_en, string $titulo ): string {
+		$txt = function_exists( 'fs_proy_enlace_label' ) ? fs_proy_enlace_label( $is_en ? 'en' : 'es' ) : ( $is_en ? 'See project' : 'Ver caso' );
+		return $txt . ': ' . $titulo;
 	}
 
 	/** URL de un archivo del tema activo (íconos fijos del diseño). */

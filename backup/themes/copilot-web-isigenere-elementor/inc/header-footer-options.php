@@ -294,6 +294,18 @@ function fs_hf_fields_schema( string $lang ): array {
 				),
 			),
 		),
+		'proyectos' => array(
+			'title'  => 'Proyectos',
+			'fields' => array(
+				array(
+					'key'         => 'proy_enlace_texto',
+					'label'       => 'Fichas de proyecto — Texto del enlace',
+					'type'        => 'text',
+					'placeholder' => $is_en ? 'See project →' : 'Ver caso →',
+					'help'        => 'Se aplica a todas las fichas de proyecto del idioma: carrusel de Inicio, Proyectos destacados, listado de Proyectos y "Otros proyectos" de cada ficha. Incluye la flecha (→) si la quieres.',
+				),
+			),
+		),
 	);
 }
 
@@ -382,7 +394,7 @@ function fs_hf_render_admin_page(): void {
 	?>
 	<div class="wrap">
 		<h1>Header y Footer</h1>
-		<p>Edita los textos, enlaces, menú e imágenes de la cabecera y el pie de página para cada idioma. Los campos vacíos conservan el valor por defecto del tema.</p>
+		<p>Edita los textos, enlaces, menú e imágenes de la cabecera y el pie de página, y los textos comunes de las fichas de proyecto, para cada idioma. Los campos vacíos conservan el valor por defecto del tema.</p>
 
 		<?php if ( $updated ) : ?>
 			<div class="notice notice-success is-dismissible"><p>Configuración guardada para <?php echo 'en' === $lang ? 'Inglés (EN)' : 'Español (ES)'; ?>.</p></div>

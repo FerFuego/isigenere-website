@@ -42,7 +42,7 @@ $fs_uri   = static fn( $path ) => esc_url( get_theme_file_uri( $path ) );
 				<?php if ( '' !== $fs_p['potencia'] ) : ?>
 					<p class="fs-pdet-card__power"><span class="fs-count"><?php echo esc_html( $fs_p['potencia'] ); ?></span> <?php echo esc_html( $fs_p['unidad'] ); ?></p>
 				<?php endif; ?>
-				<a class="fs-pdet-card__link" href="<?php echo esc_url( $fs_p['url'] ); ?>" aria-label="<?php echo esc_attr( ( $fs_is_en ? 'See project: ' : 'Ver caso: ' ) . $fs_p['title'] ); ?>"><img src="<?php echo $fs_uri( 'assets/icons/ver-caso.svg' ); ?>" width="112" height="14" alt=""><span class="fs-pdet-card__link-txt" aria-hidden="true"><?php echo esc_html( $fs_is_en ? 'See project →' : 'Ver caso →' ); ?></span></a>
+				<a class="fs-pdet-card__link" href="<?php echo esc_url( $fs_p['url'] ); ?>" aria-label="<?php echo esc_attr( fs_proy_enlace_label() . ': ' . $fs_p['title'] ); ?>"><img src="<?php echo $fs_uri( 'assets/icons/ver-caso.svg' ); ?>" width="112" height="14" alt=""><span class="fs-pdet-card__link-txt" aria-hidden="true"><?php echo esc_html( fs_proy_enlace_txt() ); ?></span></a>
 			</article>
 		<?php endforeach; ?>
 	</div>

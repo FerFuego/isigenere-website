@@ -361,6 +361,24 @@ function fs_proy_txt( $text ) {
 	return str_replace( '-', '&#45;', esc_html( $text ) );
 }
 
+/**
+ * Texto del enlace de las fichas de proyecto ("Ver caso →" / "See project →"). Un solo lugar por idioma para todo el
+ * sitio: Apariencia > Header y Footer > Proyectos (opción proy_enlace_texto). Vacío = el texto por defecto del idioma.
+ * Lo usan el carrusel de Inicio, Proyectos destacados, el listado de Proyectos y "Otros proyectos" de cada ficha.
+ */
+function fs_proy_enlace_txt( string $lang = '' ): string {
+	if ( '' === $lang ) {
+		$lang = fs_idioma_actual();
+	}
+	$def = 'en' === $lang ? 'See project →' : 'Ver caso →';
+	return function_exists( 'fs_hf_opt' ) ? fs_hf_opt( 'proy_enlace_texto', $def, $lang ) : $def;
+}
+
+/** El mismo texto sin la flecha, para el aria-label del enlace ("Ver caso: <proyecto>"): el nombre accesible coincide con lo que se lee. */
+function fs_proy_enlace_label( string $lang = '' ): string {
+	return trim( str_replace( '→', '', fs_proy_enlace_txt( $lang ) ) );
+}
+
 /** Rango de potencia del filtro (Figma 1131:33852: menos de 1 MW · entre 1 y 5 MW · más de 5 MW). */
 function fs_proy_rango( $kw ) {
 	if ( $kw < 1000 ) {

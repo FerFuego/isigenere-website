@@ -67,9 +67,8 @@
 .fs-cto-oficinas__mapa img { display: block; width: 100%; height: 340px; border-radius: 20px; object-fit: cover; }
 /* Google Maps embebido (ISE-042): mismo tamaño y radio que la imagen */
 .fs-cto-oficinas__mapa iframe { display: block; width: 100%; height: 340px; border: 0; border-radius: 20px; }
-/* "Cómo llegar →": abre Google Maps con la dirección; SemiBold 14/20 verde, subrayado */
+/* "Cómo llegar →": abre Google Maps con la dirección; SemiBold 14/20 (color y subrayado: enlaces con flecha, base.css) */
 .fs-cto-oficinas .fs-cto-oficinas__oficina .fs-cto-oficinas__como { grid-column: 1 / -1; grid-row: 6; margin-top: 12px; font-weight: 600; font-size: 14px; line-height: 20px; }
-.fs-cto-oficinas__como a { color: #57a232; text-decoration: underline; text-underline-position: from-font; }
 
 /* Dirección 1131:35553: rótulo SemiBold 12/18 #57A232 + gap 6 + dirección Regular 16/24 */
 .fs-cto-oficinas .fs-cto-oficinas__oficina .fs-cto-oficinas__etiqueta {

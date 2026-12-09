@@ -266,3 +266,29 @@ form.fs-footer__form .fs-form-respuesta.is-error {
     line-height: 16px;
   }
 }
+
+/* ---------- Enlaces con flecha: formato único de todo el sitio (ES/EN) ----------
+   "Más información →" (Tecnología, cuerpos de agua de Inicio), "Ver caso →" / "See project →" (carruseles de Inicio y
+   Proyectos, listado de Proyectos, "Otros proyectos" de la ficha) y "Cómo llegar →" (Contacto).
+   ÚNICO lugar para cambiar su formato: las tres variables de abajo. Las hojas de cada sección ya no declaran color ni
+   subrayado de estos enlaces; solo su tipografía (tamaño, peso, mayúsculas), que Figma define distinta en cada bloque.
+   :root:root sube la especificidad (0,3,1) por encima de las reglas de sección que quitan el subrayado a los links
+   (tec-comun.css, 0,2,1) y de las de mobile. Un enlace con flecha nuevo se suma a la lista del selector. */
+:root {
+  --fs-enlace-color: #57a232;
+  --fs-enlace-subrayado: underline;          /* none = sin subrayar */
+  --fs-enlace-subrayado-pos: from-font;      /* distancia del subrayado: la que trae la fuente */
+}
+:root:root :is(
+  .fs-tec-sistemas__link a,
+  .fs-cuerpos__link a,
+  .fs-pcar__link-txt,
+  .fs-proy-dcar__link-txt,
+  .fs-pdet-card__link-txt,
+  .fs-proy-lis__link,
+  .fs-cto-oficinas__como a
+) {
+  color: var(--fs-enlace-color);
+  text-decoration-line: var(--fs-enlace-subrayado);
+  text-underline-position: var(--fs-enlace-subrayado-pos);
+}

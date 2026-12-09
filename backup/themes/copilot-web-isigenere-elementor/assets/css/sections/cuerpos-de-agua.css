@@ -94,7 +94,7 @@
   text-transform: uppercase;
   white-space: nowrap;
 }
-.fs-cuerpos__link a { color: #57a232; text-decoration: underline; text-underline-position: from-font; }
+/* Color y subrayado del link: formato único de enlaces con flecha (base.css) */
 
 /* Valores de cada card tal como están en Figma (no son parejos) */
 .fs-cuerpos__card:nth-child(1) .fs-cuerpos__badge { width: 146.146px; }
@@ -126,7 +126,6 @@
   .fs-cuerpos .fs-cuerpos__card-title { width: auto; }
   .fs-cuerpos .fs-cuerpos__card:nth-child(n) .fs-cuerpos__text { width: auto; font-size: 15px; line-height: 21px; }
   .fs-cuerpos .fs-cuerpos__link { letter-spacing: 1.6px; }
-  .fs-cuerpos__link a { text-decoration: none; }
 }
 
 /* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------

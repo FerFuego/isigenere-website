@@ -122,8 +122,6 @@
   line-height: 19px;
   letter-spacing: 1.65px;
   text-transform: uppercase;
-  text-decoration: underline;
-  color: #57a232;
 }
 .fs-section .fs-pcar__link { text-decoration: none; }
 
@@ -174,7 +172,6 @@
     line-height: 19px;
     letter-spacing: 1.65px;
     text-transform: uppercase;
-    color: #57a232;
   }
   .fs-pcar__prev,
   .fs-pcar__next { position: static; width: 40px; height: 40px; background: url(../../icons/flecha-mobile-izq.svg) center / 40px 40px no-repeat; }

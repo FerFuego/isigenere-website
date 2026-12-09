@@ -24,11 +24,16 @@ class FS_Widget_Proy_Destacados extends FS_Widget_Base {
 	}
 
 	public static function editable(): array {
-		return array( 'titulo' );
+		return array( 'aviso_fichas', 'titulo' );
 	}
 
 	protected function register_controls() {
-		$this->campos( array( 'titulo' => array( 'html', 'Título' ) ) );
+		$this->campos(
+			array(
+				'aviso_fichas' => array( 'aviso', self::aviso_fichas() ),
+				'titulo'       => array( 'html', 'Título' ),
+			)
+		);
 	}
 
 	protected function render() {
@@ -66,7 +71,7 @@ class FS_Widget_Proy_Destacados extends FS_Widget_Base {
 			<?php if ( '' !== $p['potencia'] ) : ?>
 			<p class="fs-proy-dcar__power"><span class="fs-count"><?php echo esc_html( $p['potencia'] ); ?></span> <?php echo esc_html( $p['unidad'] ); ?></p>
 			<?php endif; ?>
-			<a class="fs-proy-dcar__link" href="<?php echo esc_url( $p['url'] ); ?>" aria-label="<?php echo esc_attr( ( $is_en ? 'See project: ' : 'Ver caso: ' ) . $p['title'] ); ?>"><img decoding="async" src="<?php echo self::tema( 'assets/icons/ver-caso.svg' ); ?>" width="112" height="14" alt=""><span class="fs-proy-dcar__link-txt" aria-hidden="true"><?php echo esc_html( $is_en ? 'See project →' : 'Ver caso →' ); ?></span></a>
+			<a class="fs-proy-dcar__link" href="<?php echo esc_url( $p['url'] ); ?>" aria-label="<?php echo esc_attr( self::enlace_fichas_label( $is_en, $p['title'] ) ); ?>"><img decoding="async" src="<?php echo self::tema( 'assets/icons/ver-caso.svg' ); ?>" width="112" height="14" alt=""><span class="fs-proy-dcar__link-txt" aria-hidden="true"><?php echo esc_html( self::enlace_fichas_txt( $is_en ) ); ?></span></a>
 		</article>
 		<?php endforeach; ?>
 	</div>
