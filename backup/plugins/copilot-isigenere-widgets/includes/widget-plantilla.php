@@ -9,7 +9,7 @@
  *   - definicion(): los campos (mismo formato que FS_Widget_Base::campos()); los de tipo 'diseno' (atributos que cambian
  *     de fila en fila: clases de estado, ids de ancla, variables CSS) no los edita el rol Editor.
  *   - plantilla(): el HTML de la sección con marcadores:
- *       {{t:clave}} texto · {{h:clave}} texto con negrita/br/links · {{a:clave}} atributo (alt) · {{src:clave}} imagen
+ *       {{t:clave}} texto (admite <strong>/<br>) · {{h:clave}} texto con negrita/br/links · {{a:clave}} atributo (alt) · {{src:clave}} imagen
  *       · {{href:clave}} enlace · {{d:clave}} atributos de diseño (crudos, no editables) · {{tema:ruta}} archivo del tema
  *       · {{#lista}} fila {{,}} separador {{/lista}} repeater (las claves de adentro son de la fila).
  * Las listas son de filas fijas (el diseño depende de la cantidad) salvo las que el widget nombre en listas_libres(),
@@ -88,7 +88,7 @@ abstract class FS_Widget_Plantilla extends FS_Widget_Base {
 						$out = self::html( $x );
 						break;
 					case 'a':
-						$out = esc_attr( (string) $x );
+						$out = esc_attr( wp_strip_all_tags( (string) $x ) ); // un <br>/<strong> del texto no llega al atributo
 						break;
 					case 'src':
 						$out = self::src( $x );

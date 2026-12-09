@@ -78,7 +78,7 @@ class FS_Widget_Cto_Oficinas extends FS_Widget_Base {
 <p class="fs-cto-oficinas__nombre"><?php echo self::txt( $o['nombre'] ?? '' ); ?></p>
 <?php $fs_q = trim( (string) ( $o['mapa_busqueda'] ?? '' ) ) ?: self::consulta_mapa( $o['direccion'] ?? '' ); // ISE-043: la búsqueda propia gana ?>
 <?php if ( $fs_q ) : ?>
-<?php $fs_map_title = $is_en ? 'Map: ' . ( $o['nombre'] ?? '' ) . ' office' : 'Mapa: oficina de ' . ( $o['nombre'] ?? '' ); ?>
+<?php $fs_ofi_nombre = wp_strip_all_tags( (string) ( $o['nombre'] ?? '' ) ); $fs_map_title = $is_en ? 'Map: ' . $fs_ofi_nombre . ' office' : 'Mapa: oficina de ' . $fs_ofi_nombre; ?>
 <figure class="wp-block-image fs-cto-oficinas__mapa fs-cto-oficinas__mapa--gmaps"><iframe src="<?php echo esc_url( 'https://maps.google.com/maps?q=' . rawurlencode( $fs_q ) . '&z=15&output=embed' ); ?>" title="<?php echo esc_attr( $fs_map_title ); ?>" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></figure>
 <?php else : ?>
 <?php echo self::figura( 'fs-cto-oficinas__mapa', $o['mapa'] ?? '', $o['mapa_alt'] ?? '' ); ?>
@@ -86,7 +86,7 @@ class FS_Widget_Cto_Oficinas extends FS_Widget_Base {
 <p class="fs-cto-oficinas__etiqueta"><?php echo self::txt( $o['etiqueta'] ?? '' ); ?></p>
 <p class="fs-cto-oficinas__direccion"><?php echo self::html( $o['direccion'] ?? '' ); ?></p>
 <?php if ( $fs_q ) : ?>
-<p class="fs-cto-oficinas__como"><a href="<?php echo esc_url( 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode( $fs_q ) ); ?>" target="_blank" rel="noopener"><?php echo esc_html( $txt_map ); ?></a></p>
+<p class="fs-cto-oficinas__como"><a href="<?php echo esc_url( 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode( $fs_q ) ); ?>" target="_blank" rel="noopener"><?php echo self::txt( $txt_map ); ?></a></p>
 <?php endif; ?>
 </div>
 		<?php endforeach; ?>

@@ -95,12 +95,12 @@ class FS_Widget_Cifras extends FS_Widget_Base {
 		$s = $this->get_settings_for_display();
 		?>
 <section class="fs-section fs-cifras">
-	<h2 class="fs-cifras__title"><?php echo esc_html( $s['titulo'] ); ?><br><strong><?php echo esc_html( $s['titulo_destacado'] ); ?></strong></h2>
+	<h2 class="fs-cifras__title"><?php echo self::txt( $s['titulo'] ); ?><br><strong><?php echo self::txt( $s['titulo_destacado'] ); ?></strong></h2>
 	<div class="fs-cifras__items">
 		<?php foreach ( (array) $s['items'] as $item ) : ?>
 		<div class="fs-cifras__item">
-			<p class="fs-cifras__num"><?php echo esc_html( $item['numero'] ?? '' ); ?></p>
-			<p class="fs-cifras__label"><?php echo esc_html( $item['etiqueta'] ?? '' ); ?></p>
+			<p class="fs-cifras__num"><?php echo self::txt( $item['numero'] ?? '' ); ?></p>
+			<p class="fs-cifras__label"><?php echo self::txt( $item['etiqueta'] ?? '' ); ?></p>
 		</div>
 		<?php endforeach; ?>
 	</div>

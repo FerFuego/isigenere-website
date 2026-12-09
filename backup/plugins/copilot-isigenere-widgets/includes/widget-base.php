@@ -83,7 +83,15 @@ abstract class FS_Widget_Base extends \Elementor\Widget_Base {
 				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::SELECT2, 'options' => $opciones, 'label_block' => true );
 			case 'aviso': // texto de ayuda en el panel (sin valor); $label es el HTML del aviso
 				return array( 'type' => \Elementor\Controls_Manager::RAW_HTML, 'raw' => $label, 'content_classes' => 'elementor-panel-alert elementor-panel-alert-info' );
-			default: // 'text', 'diseno'
+			case 'text':
+				$c = array( 'label' => $label, 'type' => \Elementor\Controls_Manager::TEXT, 'label_block' => true );
+				// Sin la ayuda en los campos que no son texto visible: textos alternativos, URLs, búsqueda de Google Maps,
+				// texto de ayuda de un buscador (van en atributos o en una URL) y listas separadas por coma (filtros).
+				if ( ! preg_match( '/alternativo|URL|Google Maps|texto de ayuda|separados por coma/i', $label ) ) {
+					$c['description'] = 'Admite &lt;strong&gt;negrita&lt;/strong&gt; y &lt;br&gt; (salto de línea).';
+				}
+				return $c;
+			default: // 'diseno'
 				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::TEXT, 'label_block' => true );
 		}
 	}
@@ -117,9 +125,28 @@ abstract class FS_Widget_Base extends \Elementor\Widget_Base {
 		$this->end_controls_section();
 	}
 
-	/** Texto plano, escapado. */
+	/**
+	 * Etiquetas permitidas en los campos de texto simple ('text'): negrita y salto de línea, para que el cliente pueda usar
+	 * <strong> y <br> en cualquier texto de los widgets, no solo en los campos 'html'. Sin links ni atributos: esos siguen
+	 * siendo solo de los campos 'html'.
+	 */
+	public static function kses_texto(): array {
+		return array(
+			'strong' => array(),
+			'b'      => array(),
+			'em'     => array(),
+			'i'      => array(),
+			'br'     => array(),
+		);
+	}
+
+	/**
+	 * Texto de un campo simple: escapado salvo <strong>, <b>, <em>, <i> y <br> (kses_texto). wp_kses convierte < y >
+	 * sueltos en entidades y normaliza los &, así que un texto sin etiquetas sale igual que con esc_html.
+	 * Solo para contenido de elementos: en atributos se usa esc_attr ({{a:}}).
+	 */
 	protected static function txt( $v ): string {
-		return esc_html( (string) $v );
+		return wp_kses( (string) $v, self::kses_texto() );
 	}
 
 	/** Texto con formato en línea (kses_inline). */
