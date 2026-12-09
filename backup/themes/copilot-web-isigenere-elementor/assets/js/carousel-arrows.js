@@ -52,7 +52,7 @@ const fsWireArrows = ( track, prev, next ) => {
 	};
 	// Si quedó sobre una copia, a la original equivalente (sin animación; la diferencia es exacta: no cambia la imagen)
 	const normalizar = () => {
-		if ( ! conCopias() || tocando ) return;
+		if ( ! conCopias() || tocando || animando ) return;
 		const c0 = track.children[ 0 ].offsetLeft;
 		let cerca = track.children[ 0 ];
 		[ ...track.children ].forEach( ( c ) => {
@@ -62,11 +62,47 @@ const fsWireArrows = ( track, prev, next ) => {
 		const orig = originales[ +cerca.dataset.fsI ];
 		track.style.scrollSnapType = 'none';
 		track.scrollLeft += orig.offsetLeft - cerca.offsetLeft;
-		requestAnimationFrame( () => { track.style.scrollSnapType = ''; } );
+		requestAnimationFrame( () => { if ( ! animando ) track.style.scrollSnapType = ''; } );
 	};
 	let tocando = false;
 	let quieto = 0;
-	track.addEventListener( 'touchstart', () => { tocando = true; }, { passive: true } );
+	// Paso animado propio en mobile (ISE-046). Con scrollTo({ behavior: 'smooth' }) Safari de iPhone deja la animación
+	// nativa con una cola larga sin eventos de scroll: el salto de la copia a la original caía dentro de esa animación y
+	// WebKit lo animaba, y se veía la fila correr hacia atrás hasta la primera card. Animando acá (rAF, snap apagado)
+	// se sabe cuándo termina el paso, y el salto se hace recién entonces, sin ninguna animación nativa en curso.
+	let animando = false;
+	let anim = 0;
+	let animDestino = 0;
+	const finAnim = () => {
+		cancelAnimationFrame( anim );
+		animando = false;
+		normalizar();
+		requestAnimationFrame( () => { if ( ! animando ) track.style.scrollSnapType = ''; } );
+	};
+	const deslizar = ( hasta ) => {
+		const desde = track.scrollLeft;
+		animDestino = hasta;
+		animando = true;
+		track.style.scrollSnapType = 'none';
+		if ( reduce || Math.abs( hasta - desde ) < 1 ) {
+			track.scrollLeft = hasta;
+			finAnim();
+			return;
+		}
+		const t0 = performance.now();
+		const dur = 450;
+		const paso = ( t ) => {
+			const p = Math.min( 1, ( t - t0 ) / dur );
+			track.scrollLeft = desde + ( hasta - desde ) * ( 1 - Math.pow( 1 - p, 3 ) ); // ease-out cúbico
+			if ( p < 1 ) anim = requestAnimationFrame( paso );
+			else finAnim();
+		};
+		anim = requestAnimationFrame( paso );
+	};
+	track.addEventListener( 'touchstart', () => {
+		tocando = true;
+		if ( animando ) { cancelAnimationFrame( anim ); animando = false; track.style.scrollSnapType = ''; }
+	}, { passive: true } );
 	track.addEventListener( 'touchend', () => { tocando = false; clearTimeout( quieto ); quieto = setTimeout( normalizar, 200 ); }, { passive: true } );
 	track.addEventListener( 'scroll', () => { clearTimeout( quieto ); quieto = setTimeout( normalizar, 200 ); }, { passive: true } );
 	const segunAncho = () => {
@@ -75,6 +111,17 @@ const fsWireArrows = ( track, prev, next ) => {
 	};
 	let snapTimer = 0;
 	const go = ( dir ) => {
+		if ( conCopias() ) {
+			// Clic con un paso en curso: se completa al instante y se sigue desde ahí. Antes de calcular, siempre sobre las
+			// originales: así hay una card a cada lado (las copias) y nunca se llega al borde de la fila.
+			if ( animando ) {
+				cancelAnimationFrame( anim );
+				track.scrollLeft = animDestino;
+				animando = false;
+			}
+			track.style.scrollSnapType = 'none';
+			normalizar();
+		}
 		const s = step();
 		const max = track.scrollWidth - track.clientWidth;
 		let x = track.scrollLeft;
@@ -98,7 +145,7 @@ const fsWireArrows = ( track, prev, next ) => {
 		const k = Math.max( 0, Math.min( offs.length - 1, i + dir ) );
 		let destino = Math.max( 0, Math.min( track.scrollWidth - track.clientWidth, offs[ k ] ) );
 		if ( conCopias() ) {
-			track.scrollTo( { left: destino, behavior: beh } ); // siempre hay card al lado (copias); sin tocar el DOM
+			deslizar( destino ); // siempre hay card al lado (copias); sin tocar el DOM
 			return;
 		}
 		requestAnimationFrame( () => {
