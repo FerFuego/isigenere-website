@@ -316,6 +316,21 @@ class FS_Walker_Footer extends Walker_Nav_Menu {
 
 /** Renderiza el menú del header (desktop o mobile) desde wp_nav_menu con fallback localizado. */
 function fs_render_header_menu( bool $mobile = false ): void {
+	$selected_menu = function_exists( 'fs_hf_opt' ) ? absint( fs_hf_opt( 'header_menu_id', '' ) ) : 0;
+	if ( $selected_menu > 0 && wp_get_nav_menu_object( $selected_menu ) ) {
+		wp_nav_menu(
+			array(
+				'menu'        => $selected_menu,
+				'container'   => false,
+				'items_wrap'  => '<ul>%3$s</ul>',
+				'depth'       => 2,
+				'walker'      => $mobile ? new FS_Walker_Header_Mobile() : new FS_Walker_Header_Desktop(),
+				'fallback_cb' => false,
+			)
+		);
+		return;
+	}
+
 	if ( has_nav_menu( 'header-principal' ) ) {
 		wp_nav_menu(
 			array(

@@ -79,6 +79,8 @@ abstract class FS_Widget_Base extends \Elementor\Widget_Base {
 				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::URL, 'options' => false, 'label_block' => true );
 			case 'select':
 				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::SELECT, 'options' => $opciones );
+			case 'select2':
+				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::SELECT2, 'options' => $opciones, 'label_block' => true );
 			default: // 'text', 'diseno'
 				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::TEXT, 'label_block' => true );
 		}
@@ -96,15 +98,16 @@ abstract class FS_Widget_Base extends \Elementor\Widget_Base {
 				foreach ( $def[2] as $sub => $subdef ) {
 					$rep->add_control( $sub, $this->control_de( $subdef[0], $subdef[1], $subdef[2] ?? array() ) );
 				}
-				$this->add_control(
-					$id,
-					array(
-						'label'       => $def[1],
-						'type'        => \Elementor\Controls_Manager::REPEATER,
-						'fields'      => $rep->get_controls(),
-						'title_field' => $def[3] ?? '{{{ ' . array_key_first( $def[2] ) . ' }}}',
-					)
+				$rep_args = array(
+					'label'       => $def[1],
+					'type'        => \Elementor\Controls_Manager::REPEATER,
+					'fields'      => $rep->get_controls(),
+					'title_field' => $def[3] ?? '{{{ ' . array_key_first( $def[2] ) . ' }}}',
 				);
+				if ( ! empty( $def[4] ) && is_array( $def[4] ) ) {
+					$rep_args['default'] = $def[4];
+				}
+				$this->add_control( $id, $rep_args );
 			} else {
 				$this->add_control( $id, $this->control_de( $def[0], $def[1], $def[2] ?? array() ) );
 			}

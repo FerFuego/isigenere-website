@@ -45,7 +45,8 @@ function fs_pdet_coordenadas( $post_id ) {
 /*
  * Mapa de ubicación (ISE-045, pedido de la clienta): la imagen fija del bloque "Ubicación" (grupo .fs-pdet-mapa del
  * contenido) se reemplaza al mostrar la ficha por un mapa de Google en vista satélite con la ubicación marcada, si el
- * proyecto tiene coordenadas (panel "Ficha técnica y galería"). Sin coordenadas queda la imagen.
+ * proyecto tiene coordenadas (panel "Ficha técnica y galería"). Sin coordenadas (o mal escritas) el bloque entero no se
+ * muestra: la imagen del bloque es solo una reserva para el editor (assets/images/proyectos/fichas/mapa-sin-coordenadas.svg).
  */
 add_filter(
 	'render_block_core/group',
@@ -55,11 +56,16 @@ add_filter(
 		}
 		$c = fs_pdet_coordenadas( get_queried_object_id() );
 		if ( ! $c ) {
-			return $html;
+			return ''; // Sin coordenadas válidas no hay mapa: se oculta el bloque UBICACIÓN en vez de mostrar la reserva
 		}
 		$src    = 'https://maps.google.com/maps?q=' . rawurlencode( $c[0] . ',' . $c[1] ) . '&t=k&z=16&hl=es&output=embed';
 		$iframe = '<div class="fs-pdet-mapa__map"><iframe src="' . esc_url( $src ) . '" title="' . esc_attr( 'Ubicación de ' . get_the_title( get_queried_object_id() ) ) . '" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>';
-		return preg_replace( '#<figure class="wp-block-image[^"]*">.*?</figure>#s', $iframe, $html, 1 );
+		$out = preg_replace( '#<figure class="wp-block-image[^"]*">.*?</figure>#s', $iframe, $html, 1, $n );
+		if ( ! $n ) {
+			// Bloque sin imagen (p. ej. proyecto nuevo con la imagen vacía): el mapa va al principio del grupo
+			$out = preg_replace( '#^(\s*<div[^>]*>)#', '$1' . $iframe, $html, 1 );
+		}
+		return $out;
 	},
 	10,
 	2
@@ -133,7 +139,14 @@ add_filter(
 					'layout'    => array( 'type' => 'default' ),
 				),
 				array(
-					array( 'core/image', array( 'sizeSlug' => 'large' ) ),
+					array(
+						'core/image',
+						array(
+							'sizeSlug' => 'large',
+							'url'      => get_theme_file_uri( 'assets/images/proyectos/fichas/mapa-sin-coordenadas.svg' ),
+							'alt'      => 'Mapa pendiente: añade las coordenadas del proyecto',
+						)
+					),
 					array( 'core/paragraph', array( 'className' => 'fs-pdet-etiqueta', 'content' => 'UBICACIÓN' ) ),
 				),
 			),

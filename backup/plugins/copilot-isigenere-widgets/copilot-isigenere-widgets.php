@@ -20,6 +20,7 @@ require_once __DIR__ . '/includes/solo-contenido.php';
 require_once __DIR__ . '/includes/editor-html.php';
 require_once __DIR__ . '/includes/paises.php';
 require_once __DIR__ . '/includes/legal.php';
+require_once __DIR__ . '/includes/antispam.php';
 require_once __DIR__ . '/includes/formularios.php';
 
 /**

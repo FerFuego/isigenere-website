@@ -870,7 +870,7 @@ add_action(
 			'fsFormsConfig',
 			array(
 				'endpoint' => esc_url_raw( rest_url( 'isigenere/v1/submit' ) ),
-				'nonce'    => wp_create_nonce( 'fs_form_submit' ),
+				'tk'       => fs_as_token(), // Token firmado antispam (ver includes/antispam.php)
 				'i18n'     => array(
 					'sending'   => 'Enviando...',
 					'ok_ev'     => 'Hemos recibido tu solicitud de Estudio de Viabilidad. Nuestro equipo de ingeniería te responderá en menos de 48 horas.',
@@ -952,20 +952,12 @@ function fs_forms_handle_rest_submit( \WP_REST_Request $request ): \WP_REST_Resp
 		return new \WP_REST_Response( array( 'ok' => true, 'message' => 'Enviado.' ), 200 );
 	}
 
-	// Rate limit básico por IP (máx 12 envíos cada 5 min)
-	$ip      = sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0' ) );
-	$rl_key  = 'fs_rl_' . md5( $ip );
-	$rl_hits = (int) get_transient( $rl_key );
-	if ( $rl_hits > 12 ) {
-		return new \WP_REST_Response(
-			array(
-				'ok'      => false,
-				'message' => 'Demasiados intentos seguidos. Por favor espera unos minutos.',
-			),
-			429
-		);
+	// Antispam capa 1: solo se aceptan envíos hechos desde el propio dominio (Origin / Referer)
+	if ( 'foreign' === fs_as_origin_status() ) {
+		return new \WP_REST_Response( array( 'ok' => false, 'message' => 'Origen no permitido.' ), 403 );
 	}
-	set_transient( $rl_key, $rl_hits + 1, 5 * MINUTE_IN_SECONDS );
+
+	$ip = sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0' ) );
 
 	$form_type = sanitize_key( (string) $request->get_param( 'form_type' ) );
 	$perfil    = sanitize_key( (string) $request->get_param( 'perfil' ) );
@@ -975,6 +967,17 @@ function fs_forms_handle_rest_submit( \WP_REST_Request $request ): \WP_REST_Resp
 	$tipos = fs_forms_tipos();
 	if ( ! isset( $tipos[ $form_type ] ) ) {
 		return new \WP_REST_Response( array( 'ok' => false, 'message' => 'Tipo de formulario no reconocido.' ), 400 );
+	}
+
+	// Antispam capa 1: rate limit (3 envíos / 10 min por IP y formulario, 10 / hora por IP)
+	if ( fs_as_rate_limited( $ip, $form_type ) ) {
+		return new \WP_REST_Response(
+			array(
+				'ok'      => false,
+				'message' => 'Demasiados intentos seguidos. Por favor espera unos minutos.',
+			),
+			429
+		);
 	}
 
 	// Recolección y sanitización de campos
@@ -1008,11 +1011,28 @@ function fs_forms_handle_rest_submit( \WP_REST_Request $request ): \WP_REST_Resp
 
 	$nombre_completo = trim( $nombre_apellido ?: ( $nombre . ' ' . $apellidos ) );
 
+	// Antispam capa 1 + 2: puntuación. Si supera el umbral, el lead se guarda en cuarentena (fs_spam)
+	// sin email, webhook, Reach ni guardado de CV.
+	$antispam = fs_as_evaluate(
+		$request,
+		array(
+			'nombre'          => $nombre,
+			'apellidos'       => $apellidos,
+			'nombre_apellido' => $nombre_apellido,
+			'compania'        => $compania,
+			'cargo'           => $cargo,
+		),
+		$mensaje,
+		$email,
+		$ip
+	);
+	$es_spam  = $antispam['spam'];
+
 	// Gestión segura del archivo CV en PDF (para Contacto — Candidatos)
 	$cv_url  = '';
 	$cv_path = '';
 	$files   = $request->get_file_params();
-	if ( 'contacto_candidatos' === $form_type && ! empty( $files['cv']['tmp_name'] ) ) {
+	if ( ! $es_spam && 'contacto_candidatos' === $form_type && ! empty( $files['cv']['tmp_name'] ) ) {
 		$file = $files['cv'];
 		if ( ! empty( $file['error'] ) ) {
 			return new \WP_REST_Response( array( 'ok' => false, 'message' => 'Error al recibir el archivo PDF.' ), 422 );
@@ -1144,7 +1164,7 @@ function fs_forms_handle_rest_submit( \WP_REST_Request $request ): \WP_REST_Resp
 	$lead_id    = wp_insert_post(
 		array(
 			'post_type'   => 'fs_lead',
-			'post_status' => 'publish',
+			'post_status' => $es_spam ? 'fs_spam' : 'publish',
 			'post_title'  => $lead_title,
 		)
 	);
@@ -1164,6 +1184,21 @@ function fs_forms_handle_rest_submit( \WP_REST_Request $request ): \WP_REST_Resp
 			update_post_meta( $lead_id, '_fs_cv_url', $cv_url );
 			update_post_meta( $lead_id, '_fs_cv_path', $cv_path );
 		}
+		update_post_meta( $lead_id, '_fs_spam_score', $antispam['score'] );
+		update_post_meta( $lead_id, '_fs_spam_reasons', $antispam['reasons'] );
+	}
+
+	// Cuarentena: respuesta idéntica a un envío correcto (no se le revela al bot), sin notificaciones.
+	if ( $es_spam ) {
+		return new \WP_REST_Response(
+			array(
+				'ok'        => true,
+				'lead_id'   => 0,
+				'mail_sent' => true,
+				'form_type' => $form_type,
+			),
+			200
+		);
 	}
 
 	// 2. Enviar notificación por correo

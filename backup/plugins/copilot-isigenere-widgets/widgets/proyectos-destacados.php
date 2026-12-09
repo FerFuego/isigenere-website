@@ -11,22 +11,6 @@ defined( 'ABSPATH' ) || exit;
 
 class FS_Widget_Proyectos_Destacados extends FS_Widget_Base {
 
-	const BANDERAS = array(
-		''             => '(sin bandera)',
-		'alemania'     => 'Alemania',
-		'chile'        => 'Chile',
-		'colombia'     => 'Colombia',
-		'ecuador'      => 'Ecuador',
-		'espana'       => 'España',
-		'francia'      => 'Francia',
-		'israel'       => 'Israel',
-		'kenia'        => 'Kenia',
-		'paises-bajos' => 'Países Bajos',
-		'portugal'     => 'Portugal',
-		'seychelles'   => 'Seychelles',
-		'usa'          => 'Estados Unidos',
-	);
-
 	public function get_name() {
 		return 'fs-proyectos-destacados';
 	}
@@ -43,10 +27,86 @@ class FS_Widget_Proyectos_Destacados extends FS_Widget_Base {
 		return array(
 			'titulo',
 			'intro',
-			'proyectos' => array( 'campos' => array( 'foto', 'bandera', 'etiqueta', 'titulo', 'anio', 'tipo', 'uso', 'potencia', 'unidad', 'enlace' ), 'filas' => 'libres' ),
+			'proyectos' => array( 'campos' => array( 'proyecto_id' ), 'filas' => 'libres' ),
 			'boton_texto',
 			'boton_enlace',
 		);
+	}
+
+	/**
+	 * Opciones para el selector con buscador: todos los proyectos publicados (ES/EN).
+	 *
+	 * @return array<string, string>
+	 */
+	private static function opciones_proyectos(): array {
+		$opts  = array( '' => '— Seleccionar proyecto —' );
+		$posts = get_posts(
+			array(
+				'post_type'        => 'proyecto',
+				'post_status'      => 'publish',
+				'posts_per_page'   => -1,
+				'orderby'          => array( 'menu_order' => 'ASC', 'title' => 'ASC' ),
+				'lang'             => '',
+				'suppress_filters' => false,
+			)
+		);
+		foreach ( $posts as $post ) {
+			$plang = function_exists( 'pll_get_post_language' ) ? strtoupper( (string) pll_get_post_language( $post->ID, 'slug' ) ) : '';
+			$pref  = $plang ? '[' . $plang . '] ' : '';
+			$opts[ (string) $post->ID ] = $pref . $post->post_title;
+		}
+		return $opts;
+	}
+
+	/**
+	 * Devuelve hasta $limit proyectos destacados (fs_proy_destacado > 0) en el idioma indicado,
+	 * completando con los siguientes proyectos publicados si hay menos de $limit destacados.
+	 *
+	 * @return WP_Post[]
+	 */
+	private static function proyectos_por_defecto( string $lang = '', int $limit = 5 ): array {
+		if ( '' === $lang ) {
+			$lang = function_exists( 'fs_idioma_actual' ) ? fs_idioma_actual() : 'es';
+		}
+		$destacados = get_posts(
+			array(
+				'post_type'        => 'proyecto',
+				'post_status'      => 'publish',
+				'posts_per_page'   => $limit,
+				'meta_key'         => 'fs_proy_destacado', // phpcs:ignore WordPress.DB.SlowDBQuery
+				'meta_value'       => 0, // phpcs:ignore WordPress.DB.SlowDBQuery
+				'meta_compare'     => '>',
+				'meta_type'        => 'NUMERIC',
+				'orderby'          => array( 'meta_value_num' => 'ASC', 'menu_order' => 'ASC' ),
+				'lang'             => $lang,
+				'suppress_filters' => false,
+			)
+		);
+		if ( count( $destacados ) >= $limit ) {
+			return $destacados;
+		}
+		$ids_excluidos = array_map( static fn( $p ) => $p->ID, $destacados );
+		$restantes     = get_posts(
+			array(
+				'post_type'        => 'proyecto',
+				'post_status'      => 'publish',
+				'posts_per_page'   => $limit - count( $destacados ),
+				'post__not_in'     => $ids_excluidos,
+				'orderby'          => array( 'menu_order' => 'ASC', 'title' => 'ASC' ),
+				'lang'             => $lang,
+				'suppress_filters' => false,
+			)
+		);
+		return array_merge( $destacados, $restantes );
+	}
+
+	/** Filas por defecto del repeater (los 5 destacados del idioma actual). */
+	private static function default_repeater_items(): array {
+		$items = array();
+		foreach ( self::proyectos_por_defecto( '', 5 ) as $post ) {
+			$items[] = array( 'proyecto_id' => (string) $post->ID );
+		}
+		return $items;
 	}
 
 	protected function register_controls() {
@@ -58,18 +118,10 @@ class FS_Widget_Proyectos_Destacados extends FS_Widget_Base {
 					'lista',
 					'Proyectos',
 					array(
-						'foto'     => array( 'imagen', 'Foto' ),
-						'bandera'  => array( 'select', 'Bandera', self::BANDERAS ),
-						'etiqueta' => array( 'text', 'Etiqueta' ),
-						'titulo'   => array( 'text', 'Título' ),
-						'anio'     => array( 'text', 'Año' ),
-						'tipo'     => array( 'text', 'Tipo de cuerpo de agua' ),
-						'uso'      => array( 'text', 'Uso' ),
-						'potencia' => array( 'text', 'Potencia (número; se anima)' ),
-						'unidad'   => array( 'text', 'Unidad' ),
-						'enlace'   => array( 'enlace', 'Enlace "Ver caso"' ),
+						'proyecto_id' => array( 'select2', 'Proyecto', self::opciones_proyectos() ),
 					),
-					'{{{ titulo }}}',
+					'Proyecto #{{{ proyecto_id }}}',
+					self::default_repeater_items(),
 				),
 				'boton_texto'  => array( 'text', 'Botón: texto' ),
 				'boton_enlace' => array( 'enlace', 'Botón: enlace' ),
@@ -81,7 +133,34 @@ class FS_Widget_Proyectos_Destacados extends FS_Widget_Base {
 		$s     = $this->get_settings_for_display();
 		$lang  = function_exists( 'fs_idioma_actual' ) ? fs_idioma_actual() : 'es';
 		$is_en = ( 'en' === $lang );
-		$tr    = static fn( $v ) => function_exists( 'fs_proy_traducir_meta' ) ? fs_proy_traducir_meta( (string) $v, $lang ) : (string) $v;
+
+		$posts = array();
+		$seen  = array();
+		foreach ( (array) ( $s['proyectos'] ?? array() ) as $item ) {
+			$pid = isset( $item['proyecto_id'] ) ? (int) $item['proyecto_id'] : 0;
+			if ( $pid <= 0 ) {
+				continue;
+			}
+			if ( function_exists( 'pll_get_post' ) ) {
+				$tr_id = (int) pll_get_post( $pid, $lang );
+				if ( $tr_id > 0 ) {
+					$pid = $tr_id;
+				}
+			}
+			if ( isset( $seen[ $pid ] ) ) {
+				continue;
+			}
+			$post = get_post( $pid );
+			if ( $post && 'proyecto' === $post->post_type && 'publish' === $post->post_status ) {
+				$seen[ $pid ] = true;
+				$posts[]      = $post;
+			}
+		}
+
+		// Fallback automatico si la instancia aun tiene datos legacy sin proyecto_id o el repeater vacio.
+		if ( empty( $posts ) ) {
+			$posts = self::proyectos_por_defecto( $lang, 5 );
+		}
 		?>
 <section class="wp-block-group alignfull fs-section fs-proyectos is-layout-flow wp-block-group-is-layout-flow">
 <h2 class="wp-block-heading fs-proyectos__title"><?php echo self::html( $s['titulo'] ); ?></h2>
@@ -89,25 +168,31 @@ class FS_Widget_Proyectos_Destacados extends FS_Widget_Base {
 <div class="fs-pcar wp-block-copilot-web-isigenere-proyectos-carrusel" data-fs-carousel="">
 	<button type="button" class="fs-pcar__prev" data-prev aria-label="<?php echo esc_attr( $is_en ? 'Previous projects' : 'Proyectos anteriores' ); ?>"><img decoding="async" src="<?php echo self::tema( 'assets/icons/flecha-izq.svg' ); ?>" width="40" height="38" alt=""></button>
 	<div class="fs-pcar__track" data-track>
-		<?php foreach ( (array) $s['proyectos'] as $p ) : ?>
+		<?php
+		foreach ( $posts as $post ) :
+			$p = function_exists( 'fs_proy_card' ) ? fs_proy_card( $post ) : array();
+			if ( empty( $p ) ) {
+				continue;
+			}
+			?>
 			<article class="fs-pcar__card">
 				<div class="fs-pcar__foto">
-					<img src="<?php echo self::src( $p['foto'] ?? array() ); ?>" alt="" loading="lazy">
+					<?php echo function_exists( 'fs_proy_foto' ) ? fs_proy_foto( $p, 'medium_large' ) : ''; // phpcs:ignore WordPress.Security.EscapeOutput ?>
 				</div>
 				<div class="fs-pcar__chips">
-					<?php if ( ! empty( $p['bandera'] ) && isset( self::BANDERAS[ $p['bandera'] ] ) ) : ?>
-						<img class="fs-pcar__flag" src="<?php echo self::tema( 'assets/icons/banderas/' . $p['bandera'] . '.svg' ); ?>" width="29" height="29" alt="">
+					<?php if ( ! empty( $p['flag'] ) ) : ?>
+						<img class="fs-pcar__flag" src="<?php echo esc_url( $p['flag'] ); ?>" width="29" height="29" alt="<?php echo esc_attr( $p['pais'] ); ?>">
 					<?php endif; ?>
-					<?php if ( ! empty( $p['etiqueta'] ) ) : ?>
-						<span class="fs-pcar__tag"><?php echo self::txt( $tr( $p['etiqueta'] ) ); ?></span>
+					<?php if ( ! empty( $p['sector'] ) ) : ?>
+						<span class="fs-pcar__tag"><?php echo esc_html( $p['sector'] ); ?></span>
 					<?php endif; ?>
 				</div>
-				<h3 class="fs-pcar__title"><?php echo str_replace( '-', '&#45;', self::txt( $p['titulo'] ?? '' ) ); ?></h3>
-				<p class="fs-pcar__meta"><?php echo self::txt( $p['anio'] ?? '' ); ?><br><?php echo self::txt( $tr( $p['tipo'] ?? '' ) ); ?><br><?php echo self::txt( $tr( $p['uso'] ?? '' ) ); ?></p>
-				<?php if ( ! empty( $p['potencia'] ) ) : ?>
-					<p class="fs-pcar__power"><span><?php echo self::txt( $p['potencia'] ); ?></span> <?php echo self::txt( $p['unidad'] ?? '' ); ?></p>
+				<h3 class="fs-pcar__title"><?php echo function_exists( 'fs_proy_txt' ) ? fs_proy_txt( $p['title'] ) : esc_html( $p['title'] ); // phpcs:ignore WordPress.Security.EscapeOutput ?></h3>
+				<p class="fs-pcar__meta"><?php echo esc_html( $p['anio'] ); ?><br><?php echo esc_html( $p['cuerpo'] ); ?><br><?php echo esc_html( $p['uso'] ); ?></p>
+				<?php if ( '' !== $p['potencia'] ) : ?>
+					<p class="fs-pcar__power"><span><?php echo esc_html( $p['potencia'] ); ?></span> <?php echo esc_html( $p['unidad'] ); ?></p>
 				<?php endif; ?>
-				<a class="fs-pcar__link" href="<?php echo self::href( $p['enlace'] ?? '' ); ?>" aria-label="<?php echo esc_attr( ( $is_en ? 'See project: ' : 'Ver caso: ' ) . ( $p['titulo'] ?? '' ) ); ?>"><img decoding="async" src="<?php echo self::tema( 'assets/icons/ver-caso.svg' ); ?>" width="112" height="14" alt=""><span class="fs-pcar__link-txt" aria-hidden="true"><?php echo esc_html( $is_en ? 'See project →' : 'Ver caso →' ); ?></span></a>
+				<a class="fs-pcar__link" href="<?php echo esc_url( $p['url'] ); ?>" aria-label="<?php echo esc_attr( ( $is_en ? 'See project: ' : 'Ver caso: ' ) . $p['title'] ); ?>"><img decoding="async" src="<?php echo self::tema( 'assets/icons/ver-caso.svg' ); ?>" width="112" height="14" alt=""><span class="fs-pcar__link-txt" aria-hidden="true"><?php echo esc_html( $is_en ? 'See project →' : 'Ver caso →' ); ?></span></a>
 			</article>
 		<?php endforeach; ?>
 	</div>

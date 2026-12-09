@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="830" viewBox="0 0 1260 830" role="img" aria-label="Mapa pendiente: añade las coordenadas del proyecto">
+  <!-- Reserva del bloque UBICACIÓN de la ficha de proyecto. Solo se ve en el editor: en la web, con coordenadas se muestra
+       el mapa de Google y sin coordenadas el bloque se oculta (inc/pdet.php). -->
+  <rect width="1260" height="830" fill="#eef3ea"/>
+  <g stroke="#d6e3cc" stroke-width="2">
+    <path d="M0 207h1260M0 415h1260M0 622h1260M315 0v830M630 0v830M945 0v830"/>
+  </g>
+  <g transform="translate(630 330)">
+    <path d="M0-80c-44 0-80 35-80 79 0 60 80 141 80 141S80 59 80-1c0-44-36-79-80-79z" fill="#57a232"/>
+    <circle cy="-4" r="30" fill="#eef3ea"/>
+  </g>
+  <text x="630" y="545" text-anchor="middle" font-family="Montserrat, Arial, Helvetica, sans-serif" font-size="44" font-weight="600" fill="#2e6b12">Mapa pendiente</text>
+  <text x="630" y="605" text-anchor="middle" font-family="Montserrat, Arial, Helvetica, sans-serif" font-size="28" fill="#4a5a42">Añade las coordenadas en «Ficha técnica y galería»</text>
+  <text x="630" y="650" text-anchor="middle" font-family="Montserrat, Arial, Helvetica, sans-serif" font-size="28" fill="#4a5a42">y se mostrará el mapa de Google</text>
+</svg>

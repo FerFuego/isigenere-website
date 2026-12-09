@@ -129,6 +129,7 @@
 
 	forms.forEach( ( form ) => {
 		form.noValidate = true;
+		const cargadoEn = Date.now(); // Antispam: tiempo mínimo de llenado (fs_t)
 		form.querySelectorAll( 'textarea' ).forEach( ( ta ) => {
 			if ( ta.defaultValue ) ta.dataset.valorInicial = ta.defaultValue;
 			crecer( ta );
@@ -168,6 +169,16 @@
 			el.addEventListener( 'invalid', () => { revisar( el ); mostrar( el ); } );
 			revisar( el );
 		} );
+
+		// Antispam: honeypot invisible para humanos (fuera de pantalla, no tabulable, oculto a lectores de pantalla).
+		// Se inyecta después de recolectar `campos`, así la validación nunca lo toca.
+		if ( ! form.querySelector( '[name="fs_website_hp"]' ) ) {
+			const hp = document.createElement( 'div' );
+			hp.setAttribute( 'aria-hidden', 'true' );
+			hp.style.cssText = 'position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important;';
+			hp.innerHTML = '<label>Website <input type="text" name="fs_website_hp" value="" tabindex="-1" autocomplete="off"></label>';
+			form.appendChild( hp );
+		}
 
 		form.addEventListener( 'submit', async ( e ) => {
 			e.preventDefault();
@@ -215,6 +226,8 @@
 				const fd = new FormData( form );
 				fd.append( 'form_type', tipo );
 				fd.append( 'page_url', window.location.href );
+				fd.append( 'fs_tk', cfg.tk || '' );
+				fd.append( 'fs_t', String( Date.now() - cargadoEn ) );
 
 				const [ res ] = await Promise.all( [
 					fetch( endpoint, {

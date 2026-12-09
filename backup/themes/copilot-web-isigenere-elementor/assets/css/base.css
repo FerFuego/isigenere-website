@@ -133,7 +133,16 @@ form .fs-con-error { position: relative; margin-bottom: calc(var(--fs-error-h, 1
 }
 form .fs-con-error :is(input:not([type="checkbox"]), select) { border-bottom-color: #c62828; }
 form .fs-con-error textarea, form .fs-ev__textarea.fs-con-error { border-color: #c62828; }
-form.fs-pdet-ct__form .fs-campo-error, form.fs-footer__form .fs-campo-error { color: #fff; font-weight: 600; }
+/* Fondos verdes (Ficha de Proyecto y Newsletter): mismo rojo que el resto de formularios, sobre etiqueta blanca
+   para que se lea sobre el verde (rojo directo sobre #57a232 no tiene contraste ni es apto para daltonismo) */
+form.fs-pdet-ct__form .fs-campo-error, form.fs-footer__form .fs-campo-error {
+  color: #c62828;
+  font-weight: 600;
+  background: #fff;
+  right: auto;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
 form.fs-pdet-ct__form .fs-con-error :is(input:not([type="checkbox"]), textarea),
 form.fs-footer__form .fs-con-error input:not([type="checkbox"]) { border-color: #fff; border-bottom-width: 2px; }
 /* Footer desktop: escenario de posiciones fijas (footer.css) — avisos más compactos para que, con los tres a la vez,
