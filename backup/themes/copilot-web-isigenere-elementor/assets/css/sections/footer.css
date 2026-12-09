@@ -171,7 +171,7 @@
   .fs-footer__info-legal { position: static; width: auto; margin-top: 20px; }
   .fs-footer__legal span { width: auto; }
   .fs-footer__legal input { flex: 0 0 20px; width: 20px; height: 20px; }
-  .fs-footer__submit { width: 100%; margin-top: 20px; font-size: 14px; letter-spacing: 0.3px; }
+  .fs-footer__submit { width: 100%; margin-top: 20px; font-size: var(--fs-btn-fs-m); letter-spacing: 0.28px; }
 
   .fs-footer .fs-footer__divider { width: auto; margin-top: 40px; }
 

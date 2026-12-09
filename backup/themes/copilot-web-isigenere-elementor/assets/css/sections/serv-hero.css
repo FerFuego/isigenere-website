@@ -120,5 +120,5 @@
   .fs-serv-hero__text { max-width: none; margin-top: 20px; font-size: 17px; line-height: 23px; }
   .fs-serv-hero__ctas { margin-top: 20px; }
   .fs-serv-hero__cta { width: 100%; }
-  .fs-serv-hero__cta .wp-block-button__link { width: 100%; font-size: 14px; }
+  .fs-serv-hero__cta .wp-block-button__link { width: 100%; font-size: var(--fs-btn-fs-m); }
 }

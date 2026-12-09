@@ -31,8 +31,8 @@
 /* Carrusel: cards en y=4402 (40px después de la bajada) */
 .fs-proyectos .fs-pcar { margin-top: 40px; }
 
-/* Botón 340×54 en (570, 4847), mismo estilo que los botones verdes */
-.fs-proyectos .fs-proyectos__actions { margin: 20px 0 0 max(16px, calc(50% - 150px)); }
+/* Botón 340×54 centrado, 40 bajo el carrusel, mismo estilo que los botones verdes */
+.fs-proyectos .fs-proyectos__actions { justify-content: center; margin: 40px 0 0; } /* botones centrados: 40 arriba (igual en todas las secciones) */
 .fs-proyectos__cta .wp-block-button__link {
   display: flex;
   align-items: center;
@@ -62,7 +62,7 @@
   .fs-proyectos .fs-pcar { margin-top: 20px; }
   .fs-proyectos .fs-proyectos__actions { margin: 40px 0 0; } /* ISE-045: 40 bajo las flechas del carrusel (20 arriba de ellas), en todos los carruseles */
   .fs-proyectos__cta { width: 100%; }
-  .fs-proyectos__cta .wp-block-button__link { width: 100%; font-size: 14px; letter-spacing: 0.3px; }
+  .fs-proyectos__cta .wp-block-button__link { width: 100%; font-size: var(--fs-btn-fs-m); letter-spacing: 0.28px; }
 }
 
 /* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------

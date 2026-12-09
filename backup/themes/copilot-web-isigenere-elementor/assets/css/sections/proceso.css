@@ -116,7 +116,7 @@
   .fs-proceso__paso:nth-child(1) .fs-proceso__paso-text { padding-left: 0; }
   .fs-proceso__actions { margin-top: 20px; }
   .fs-proceso__cta { width: 100%; }
-  .fs-proceso__cta .wp-block-button__link { width: 100%; font-size: 14px; letter-spacing: 0.3px; }
+  .fs-proceso__cta .wp-block-button__link { width: 100%; font-size: var(--fs-btn-fs-m); letter-spacing: 0.28px; }
 }
 
 /* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------

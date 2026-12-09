@@ -105,5 +105,5 @@
   .fs-tec-hero .fs-tec-hero__text { max-width: none; margin-top: 0; font-size: 17px; line-height: 23px; }
   .fs-tec-hero .fs-tec-hero__ctas { width: 100%; margin-top: 0; }
   .fs-tec-hero .fs-tec-hero__cta { width: 100%; }
-  .fs-tec-hero .fs-tec-hero__cta .wp-block-button__link { width: 100%; font-size: 14px; }
+  .fs-tec-hero .fs-tec-hero__cta .wp-block-button__link { width: 100%; font-size: var(--fs-btn-fs-m); }
 }

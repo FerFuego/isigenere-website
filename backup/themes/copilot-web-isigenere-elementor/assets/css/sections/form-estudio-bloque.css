@@ -247,8 +247,10 @@
 .fs-ev__legal input:checked { background: #57a232 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M4.5 8.8l2.6 2.6 5.4-5.4' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 17px no-repeat; border-color: #57a232; }
 .fs-ev__legal a { color: #57a232; text-decoration: underline; text-underline-position: from-font; }
 
-/* Botón 340×54 verde */
+/* Botón 340×54 verde, centrado en el formulario y a 40px de las casillas (gap 12 + 28), como el resto de los botones */
 .fs-ev__submit {
+  align-self: center;
+  margin-top: 28px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -301,7 +303,7 @@
   .fs-ev__textarea textarea { height: 190px; padding: 0; resize: vertical; font-size: 16px; line-height: 22px; } /* ISE-045: 16 px (con menos, iOS hace zoom al tocar y no vuelve); el alto crece con el texto (formularios.js) */
   .fs-ev__obligatorios { line-height: 17px; }
   .fs-ev__legal input { flex: 0 0 20px; width: 20px; height: 20px; }
-  .fs-ev__submit { width: 100%; padding: 0 8px; font-size: 14px; letter-spacing: 0.3px; }
+  .fs-ev__submit { width: 100%; margin-top: 4px; padding: 0 8px; font-size: var(--fs-btn-fs-m); letter-spacing: 0; } /* 20 de las casillas (gap 16 + 4); sin tracking: el texto entra a 16px en 390 */
 }
 
 /* ISE-045: en pantallas táctiles (iPad incluido) el mensaje va a 16 px: con menos, iOS hace zoom al tocarlo y no vuelve */

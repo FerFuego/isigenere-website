@@ -7,6 +7,10 @@ body { margin: 0; background: #fff; color: #706f6f; font-family: var(--wp--prese
 img, svg, video { max-width: 100%; height: auto; }
 .fs-section { position: relative; }
 
+/* Texto de los botones en mobile: 16px como en desktop (antes 14: se veía chico para un botón de 54 de alto). En
+   pantallas de menos de 390 baja con el ancho para que los textos largos entren en una línea (14px a 340; a 390 ya son 16). */
+:root { --fs-btn-fs-m: min(16px, 4.11vw); }
+
 /* Elementor: las secciones del diseño no usan los espaciados por defecto de contenedores y widgets (el kit los pone en 0;
    esto cubre lo que el kit no alcanza) */
 .e-con.fs-section, .e-con.fs-sin-espacios { --padding-top: 0px; --padding-right: 0px; --padding-bottom: 0px; --padding-left: 0px; --gap: 0px 0px; --row-gap: 0px; --column-gap: 0px; }

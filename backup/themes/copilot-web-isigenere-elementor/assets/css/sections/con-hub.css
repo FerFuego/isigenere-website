@@ -163,7 +163,7 @@
   .fs-con-hub__card--docs .fs-con-hub__card-title { max-width: 280px; }
   .fs-con-hub__card-text { width: auto; margin: 16px 0; font-size: 15px; line-height: 21px; }
   .fs-con-hub__cta { width: 100%; }
-  .fs-con-hub__cta .wp-block-button__link { width: 100%; padding: 0 8px; font-size: 14px; }
+  .fs-con-hub__cta .wp-block-button__link { width: 100%; padding: 0 8px; font-size: var(--fs-btn-fs-m); }
 }
 
 /* ---------- Animación (capa común: motion.css; marcas: assets/js/conocimiento/anim.js) ----------

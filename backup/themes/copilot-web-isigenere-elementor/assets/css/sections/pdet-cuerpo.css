@@ -317,7 +317,7 @@ p.fs-pdet-etiqueta {
   .fs-pdet-ct__legal span { flex: 1 1 auto; }
   .wp-block-group.fs-pdet-sec .fs-pdet-titulo { max-width: none; }
   .wp-block-group.fs-pdet-mapa > p.fs-pdet-etiqueta { padding-right: 10px; padding-left: 10px; }
-  .fs-pdet-ct__submit { width: 100%; margin: 16px 0 0; border-color: #fff; font-size: 14px; }
+  .fs-pdet-ct__submit { width: 100%; margin: 16px 0 0; border-color: #fff; font-size: var(--fs-btn-fs-m); }
 }
 
 /* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------

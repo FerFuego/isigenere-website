@@ -428,5 +428,5 @@
   .fs-serv-servicios .fs-serv-row__ctas,
   .fs-serv-servicios .fs-serv-row:nth-child(n) .fs-serv-row__ctas { margin: 20px 0 0; }
   .fs-serv-row__cta { width: 100%; }
-  .fs-serv-row__cta .wp-block-button__link { width: 100%; font-size: 14px; }
+  .fs-serv-row__cta .wp-block-button__link { width: 100%; font-size: var(--fs-btn-fs-m); }
 }

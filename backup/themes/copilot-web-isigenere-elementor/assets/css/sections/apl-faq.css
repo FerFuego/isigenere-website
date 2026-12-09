@@ -12,7 +12,7 @@
 .fs-faq.fs-apl-faq .fs-faq__lista { margin: 38.5px auto 0; }
 
 /* Botón 340×54 centrado en y=5883 (34 después de la lista) */
-.fs-faq.fs-apl-faq .fs-faq__actions { margin: 34px 0 0 max(0px, calc(50% - 170px)); }
+.fs-faq.fs-apl-faq .fs-faq__actions { justify-content: center; margin: 40px 0 0; }
 
 /* Mobile — Figma Aplicaciones Mobile 1131:42414 (390×1176): igual que la Home mobile (padding 40/20, gap 20) */
 @media screen and (max-width: 749px) {

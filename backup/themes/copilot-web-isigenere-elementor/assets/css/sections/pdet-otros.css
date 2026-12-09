@@ -116,7 +116,7 @@
   box-sizing: border-box;
   width: 340px;
   height: 54px;
-  margin: 40px 0 0 max(16px, calc(50% - 145px));
+  margin: 40px auto 0; /* centrado, 40 arriba */
   border: 1px solid #fff;
   border-radius: 100px;
   background: #57a232;
@@ -174,7 +174,7 @@
     letter-spacing: 1.65px;
     text-transform: uppercase;
   }
-  .fs-pdet-otros__btn { width: 100%; margin: 20px 0 0; font-size: 14px; letter-spacing: 0.28px; }
+  .fs-pdet-otros__btn { width: 100%; margin: 20px 0 0; font-size: var(--fs-btn-fs-m); letter-spacing: 0.28px; }
 }
 
 /* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------

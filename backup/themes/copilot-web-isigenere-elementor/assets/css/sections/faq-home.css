@@ -60,8 +60,8 @@
 }
 .fs-faq__item summary + .fs-faq__answer { margin-top: 14px; }
 
-/* Botón 340×54 en (537, 7295.67), 33.5 después de la lista */
-.fs-faq .fs-faq__actions { margin: 33.5px 0 0 max(0px, calc(50% - 183px)); }
+/* Botón 340×54 centrado, 40 después de la lista */
+.fs-faq .fs-faq__actions { justify-content: center; margin: 40px 0 0; } /* botones centrados: 40 arriba (igual en todas las secciones) */
 .fs-faq__cta .wp-block-button__link {
   display: flex;
   align-items: center;
@@ -106,5 +106,5 @@
   .fs-faq__item summary + .fs-faq__answer { margin-top: 12px; }
   .fs-faq .fs-faq__actions { margin: 20px 0 0; }
   .fs-faq__cta { width: 100%; }
-  .fs-faq__cta .wp-block-button__link { width: 100%; font-size: 14px; letter-spacing: 0.3px; }
+  .fs-faq__cta .wp-block-button__link { width: 100%; font-size: var(--fs-btn-fs-m); letter-spacing: 0.28px; }
 }

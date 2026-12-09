@@ -121,5 +121,5 @@
   .fs-proy-hero__text { max-width: none; margin-top: 20px; font-size: 17px; line-height: 23px; }
   .fs-proy-hero__actions { margin-top: 20px; }
   .fs-proy-hero__cta { width: 100%; }
-  .fs-proy-hero__cta .wp-block-button__link { width: 100%; padding: 0 8px; font-size: 14px; letter-spacing: 0.3px; }
+  .fs-proy-hero__cta .wp-block-button__link { width: 100%; padding: 0 8px; font-size: var(--fs-btn-fs-m); letter-spacing: 0.28px; }
 }

@@ -85,8 +85,8 @@
 /* Texto 400 16/20 blanco (caja 79 en y=+265 → línea +264.5) */
 .fs-apl-fases .fs-apl-fases__text { margin-top: 9.5px; font-size: 16px; line-height: 20px; }
 
-/* Botón 340×54 centrado en y=+392: blanco con borde blanco, texto #57A232 400 16/20 mayúsculas, tracking 0.28 */
-.fs-apl-fases .fs-apl-fases__actions { justify-content: center; margin: 47.5px 0 0; }
+/* Botón 340×54 centrado, 40 bajo el texto: blanco con borde blanco, texto #57A232 400 16/20 mayúsculas, tracking 0.28 */
+.fs-apl-fases .fs-apl-fases__actions { justify-content: center; margin: 40px 0 0; } /* botones centrados: 40 arriba (igual en todas las secciones) */
 .fs-apl-fases__cta .wp-block-button__link {
   display: flex;
   align-items: center;
@@ -121,7 +121,7 @@
   .fs-apl-fases .fs-apl-fases__text { margin-top: 12px; font-size: 15px; line-height: 21px; }
   .fs-apl-fases .fs-apl-fases__actions { margin-top: 20px; }
   .fs-apl-fases__cta { width: 100%; }
-  .fs-apl-fases__cta .wp-block-button__link { width: 100%; font-size: 14px; }
+  .fs-apl-fases__cta .wp-block-button__link { width: 100%; font-size: var(--fs-btn-fs-m); }
 }
 
 /* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------

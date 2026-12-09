@@ -59,7 +59,15 @@ html { scroll-padding-top: var(--fs-header-h, 0px); }
 .fs-nav__social:hover, .fs-footer__social:hover, .fs-mnav__pie a[aria-label]:hover { translate: 0 -2px; rotate: -6deg; }
 
 /* ---------- Botones (motion.js agrega .fs-btn-fx; .fs-btn-fx--claro si el fondo es blanco) ----------
-   Relleno verde oscuro de izquierda a derecha, sube 2px con sombra y aparece una flecha. */
+   Relleno verde oscuro de izquierda a derecha, sube 2px con sombra y aparece una flecha.
+   Relleno: el ::before tiene la forma exacta del botón y se descubre con clip-path (inset con radio), sin escalarlo.
+   Antes se escalaba en X: la punta redondeada se deformaba y, mientras duraba el efecto, asomaban en las esquinas el
+   fondo y el borde blanco del botón (Safari además no recorta el overflow redondeado durante una transición).
+   Flecha: ícono SVG (máscara pintada con currentColor), no el carácter "→": Montserrat (subset latin) no lo trae y
+   cada navegador lo dibujaba con su fuente de sistema (tamaño y altura distintos). Mide 0.9em × 0.6em y queda centrada
+   con las mayúsculas: en flex por align-self; en línea por vertical-align (base de la caja a 0.05em de la línea base).
+   flex: none para que en un botón flex de ancho fijo con el texto justo (Solicitar Estudio de Viabilidad) la flecha
+   no se encoja a 0. */
 .fs-btn-fx {
   position: relative;
   overflow: hidden;
@@ -73,33 +81,37 @@ html { scroll-padding-top: var(--fs-header-h, 0px); }
   z-index: -1;
   border-radius: inherit;
   background: var(--fs-verde-osc);
-  scale: 0 1;
-  transform-origin: left;
-  transition: scale .5s var(--fs-ease);
+  clip-path: inset(0 100% 0 0 round 999px);
+  transition: clip-path .5s var(--fs-ease);
 }
 .fs-btn-fx--claro::before { background: var(--fs-verde-suave); }
 .fs-btn-fx::after {
-  content: '→';
-  vertical-align: top; /* sin esto la flecha baja el texto del botón unos px */
+  content: '';
+  flex: none;
+  align-self: center;
   display: inline-block;
-  max-width: 0;
-  overflow: hidden;
+  width: 0;
+  height: .6em;
+  vertical-align: .05em;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 10'%3E%3Cpath d='M1 5h12.5M9.5 1l4 4-4 4' fill='none' stroke='%23000' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") left center / .9em .6em no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 10'%3E%3Cpath d='M1 5h12.5M9.5 1l4 4-4 4' fill='none' stroke='%23000' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") left center / .9em .6em no-repeat;
   opacity: 0;
   translate: -8px 0;
-  transition: max-width .35s var(--fs-ease), margin .35s var(--fs-ease), opacity .35s var(--fs-ease), translate .35s var(--fs-ease);
+  transition: width .35s var(--fs-ease), margin .35s var(--fs-ease), opacity .35s var(--fs-ease), translate .35s var(--fs-ease);
 }
 /* El hover solo con mouse (hover: hover): en pantallas táctiles el navegador deja el botón tocado en :hover y el efecto
    quedaba activo (ISE-043). Con teclado, :focus-visible. */
 @media (hover: hover) {
   .fs-btn-fx:hover { translate: 0 -2px; box-shadow: 0 12px 26px -10px rgba(52, 104, 25, .55); }
-  .fs-btn-fx:hover::before { scale: 1 1; }
-  .fs-btn-fx:hover::after { max-width: 1.2em; margin-left: 10px; opacity: 1; translate: 0 0; }
+  .fs-btn-fx:hover::before { clip-path: inset(0 0 0 0 round 999px); }
+  .fs-btn-fx:hover::after { width: .9em; margin-left: 10px; opacity: 1; translate: 0 0; }
   .fs-link-fx:hover .fs-flecha { translate: 5px 0; }
   .fs-link-fx--sub:hover { background-size: 100% 1px; }
 }
 .fs-btn-fx:focus-visible { translate: 0 -2px; box-shadow: 0 12px 26px -10px rgba(52, 104, 25, .55); }
-.fs-btn-fx:focus-visible::before { scale: 1 1; }
-.fs-btn-fx:focus-visible::after { max-width: 1.2em; margin-left: 10px; opacity: 1; translate: 0 0; }
+.fs-btn-fx:focus-visible::before { clip-path: inset(0 0 0 0 round 999px); }
+.fs-btn-fx:focus-visible::after { width: .9em; margin-left: 10px; opacity: 1; translate: 0 0; }
 .fs-btn-fx:active { translate: 0 0; scale: .98; }
 
 /* ---------- Flechas de carrusel: crecen al pasar el mouse ---------- */

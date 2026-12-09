@@ -202,7 +202,7 @@
   .fs-apl-entornos__list li::before { top: 0; left: 0; }
   .fs-apl-entornos .fs-apl-entornos__actions { width: 100%; margin-left: 0; }
   .fs-apl-entornos__cta { width: 100%; }
-  .fs-apl-entornos__cta .wp-block-button__link { width: 100%; font-size: 14px; }
+  .fs-apl-entornos__cta .wp-block-button__link { width: 100%; font-size: var(--fs-btn-fs-m); }
 }
 
 /* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------

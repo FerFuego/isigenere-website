@@ -315,8 +315,8 @@
   .fs-cto-contacto__legal input { flex-basis: 20px; width: 20px; height: 20px; border-radius: 4px; }
   .fs-cto-contacto__legal input:checked { background-size: 20px; }
   .fs-cto-contacto__legal a { text-decoration: none; }
-  /* Botón 1131:44296: 308×54, radio 100, borde 1 blanco, texto 14/20 */
-  .fs-cto-contacto__submit { width: 100%; padding: 0 8px; border: 1px solid #fff; border-radius: 100px; font-size: 14px; }
+  /* Botón 1131:44296: 308×54, radio 100, borde 1 blanco, texto 16/20 (como desktop; ver --fs-btn-fs-m en base.css) */
+  .fs-cto-contacto__submit { width: 100%; padding: 0 8px; border: 1px solid #fff; border-radius: 100px; font-size: var(--fs-btn-fs-m); }
 }
 
 /* ===== Animación e interacción (capa común: assets/css/motion.css + motion.js; marcas: assets/js/cto/anim.js) =====
@@ -357,6 +357,4 @@ html.fs-anim .fs-cto-cambio .fs-cto-contacto__tab.is-active::after { transform-o
 .fs-cto-contacto__redes a:hover,
 .fs-cto-contacto__redes a:focus-visible { translate: 0 -2px; rotate: -6deg; }
 
-/* Botón: efecto .fs-btn-fx (motion.css). La flecha (::after inline-block con overflow hidden) tiene la línea base en
-   su borde inferior y agranda la línea: bajaba el texto 5px (2.5 en mobile). Arriba, no mueve nada. */
-.fs-cto-contacto__submit.fs-btn-fx::after { vertical-align: top; }
+/* Botón: efecto .fs-btn-fx (motion.css). La flecha es un ícono de 0.6em alineado en motion.css: no agranda la línea. */

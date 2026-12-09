@@ -62,7 +62,7 @@
   .fs-emp-equipo__intro { margin-top: 20px; font-size: 17px; line-height: 23px; }
   .fs-emp-equipo__ctas { margin-top: 20px; }
   .fs-emp-equipo__cta { width: 100%; }
-  .fs-emp-equipo__cta .wp-block-button__link { width: 100%; padding: 0 8px; border: 1px solid #fff; border-radius: 100px; font-size: 14px; }
+  .fs-emp-equipo__cta .wp-block-button__link { width: 100%; padding: 0 8px; border: 1px solid #fff; border-radius: 100px; font-size: var(--fs-btn-fs-m); }
 }
 
 /* ---------- Animación e interacción (capa común: motion.css; marcas: assets/js/emp/anim.js) ----------

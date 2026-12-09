@@ -88,8 +88,8 @@
   line-height: 18px;
 }
 
-/* Botón blanco 340×54 en (547.48, 3997.07), texto verde 16/20 mayúsculas tracking 0.28 */
-.fs-servicios .fs-servicios__actions { margin: 40px 0 0 max(0px, calc(50% - 172.52px)); }
+/* Botón blanco 340×54 centrado, 40 bajo las cards, texto verde 16/20 mayúsculas tracking 0.28 */
+.fs-servicios .fs-servicios__actions { justify-content: center; margin: 40px 0 0; } /* botones centrados: 40 arriba (igual en todas las secciones) */
 .fs-servicios__cta .wp-block-button__link {
   display: flex;
   align-items: center;
@@ -139,7 +139,7 @@
   .fs-servicios .fs-servicios__text { font-size: 15px; line-height: 21px; }
   .fs-servicios .fs-servicios__actions { margin: 40px 0 0; } /* ISE-045: 40 bajo las flechas del carrusel (20 arriba de ellas), en todos los carruseles */
   .fs-servicios__cta { width: 100%; }
-  .fs-servicios__cta .wp-block-button__link { width: 100%; font-size: 14px; letter-spacing: 0.3px; }
+  .fs-servicios__cta .wp-block-button__link { width: 100%; font-size: var(--fs-btn-fs-m); letter-spacing: 0.28px; }
 }
 
 /* Lista libre (desktop): con otra cantidad que 4 cards, la fila se centra y las que no entran (más de 4) pasan a una

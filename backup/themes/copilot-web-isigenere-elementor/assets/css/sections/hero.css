@@ -144,7 +144,7 @@
   .fs-hero__text { max-width: none; font-size: 17px; line-height: 23px; }
   /* Botón al ancho (350×54), texto 14/20 tracking 0.3 */
   .fs-hero__cta { width: 100%; }
-  .fs-hero__cta .wp-block-button__link { width: 100%; font-size: 14px; letter-spacing: 0.3px; }
+  .fs-hero__cta .wp-block-button__link { width: 100%; font-size: var(--fs-btn-fs-m); letter-spacing: 0.28px; }
   /* Línea 350×1 a 20px del botón; "Confían…" 500 15/21 (caja 308) a 20px de la línea */
   .fs-hero__clients { max-width: 308px; font-size: 15px; line-height: 21px; }
   .fs-hero__clients::before { width: 100%; }
