@@ -57,7 +57,7 @@
 	// ---------- Botones ----------
 	const esBlanco = ( c ) => /^rgba?\(\s*255,\s*255,\s*255(,\s*1)?\s*\)$/.test( c );
 	document.querySelectorAll( '.wp-block-button__link, .elementor-button, .fs-ev__submit, .fs-footer__submit, .fs-nav__cta, .fs-mnav__cta, .fs-btn-fx' ).forEach( ( b ) => {
-		if ( b.closest( '.fs-no-fx' ) ) return;
+		if ( b.closest( '.fs-no-fx' ) || b.classList.contains( 'is-inactivo' ) ) return; // inactivo: sin efecto (base.css, punto 22)
 		b.classList.add( 'fs-btn-fx' );
 		if ( esBlanco( getComputedStyle( b ).backgroundColor ) ) b.classList.add( 'fs-btn-fx--claro' );
 	} );

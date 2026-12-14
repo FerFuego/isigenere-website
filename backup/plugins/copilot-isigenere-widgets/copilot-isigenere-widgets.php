@@ -22,6 +22,7 @@ require_once __DIR__ . '/includes/paises.php';
 require_once __DIR__ . '/includes/legal.php';
 require_once __DIR__ . '/includes/antispam.php';
 require_once __DIR__ . '/includes/formularios.php';
+require_once __DIR__ . '/includes/botones-inactivos.php';
 
 /**
  * Widgets: cada archivo de widgets/ define una clase FS_Widget_<Nombre> (extiende \Elementor\Widget_Base) y se registra

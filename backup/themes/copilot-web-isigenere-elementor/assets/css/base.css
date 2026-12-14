@@ -297,6 +297,25 @@ form.fs-footer__form .fs-form-respuesta.is-error {
   }
 }
 
+/* ---------- Botón inactivo: formato único de todo el sitio (punto 22) ----------
+   Un botón cuyo enlace está vacío o es "#" (por ejemplo "PRÓXIMAMENTE") sale como <span class="… is-inactivo"
+   aria-disabled="true"> (plugin: includes/botones-inactivos.php). Gris, sin efecto de hover ni clic; mantiene forma y
+   tamaño de su botón. :root:root (0,4,0) gana a las reglas de cada sección (fondo verde, borde blanco). Para cambiar el
+   aspecto en todo el sitio: solo estas variables. */
+:root {
+  --fs-btn-inactivo-fondo: #f2f2f2;
+  --fs-btn-inactivo-borde: #ccd1c9;
+  --fs-btn-inactivo-texto: #8c8c8b;
+}
+:root:root .wp-block-button__link.is-inactivo {
+  border-color: var(--fs-btn-inactivo-borde);
+  background: var(--fs-btn-inactivo-fondo);
+  color: var(--fs-btn-inactivo-texto);
+  box-shadow: none;
+  cursor: default;
+  pointer-events: none;
+}
+
 /* ---------- Enlaces con flecha: formato único de todo el sitio (ES/EN) ----------
    "Más información →" (Tecnología, cuerpos de agua de Inicio), "Ver caso →" / "See project →" (carruseles de Inicio y
    Proyectos, listado de Proyectos, "Otros proyectos" de la ficha) y "Cómo llegar →" (Contacto).

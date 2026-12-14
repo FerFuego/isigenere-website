@@ -76,7 +76,7 @@ abstract class FS_Widget_Base extends \Elementor\Widget_Base {
 			case 'imagen':
 				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::MEDIA );
 			case 'enlace':
-				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::URL, 'options' => false, 'label_block' => true );
+				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::URL, 'options' => false, 'label_block' => true, 'description' => 'En un botón: vacío o con # se muestra inactivo (gris, sin clic), por ejemplo para "Próximamente".' );
 			case 'select':
 				return array( 'label' => $label, 'type' => \Elementor\Controls_Manager::SELECT, 'options' => $opciones );
 			case 'select2':
