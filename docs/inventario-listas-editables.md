@@ -75,6 +75,7 @@ Los `nth-child` que solo escalonan la animación de entrada no cuentan como depe
 | emp-historia | títulos e ítems del carrusel | fija | B | cuatro listas que tienen que coincidir entre sí |
 | emp-socio | tarjetas | fija | B | clase modificadora por tarjeta y 11 reglas |
 | emp-mvv | pestañas | fija | C | ids y aria enlazados con los paneles |
+| emp-mvv | tarjetas de cada pestaña (mision_cards, vision_cards, valores_cards) | libre (local 2026-12-14) | B | antes 28 campos sueltos; ícono por select |
 
 ### Tecnología
 

@@ -429,36 +429,98 @@
        }
       ],
       "tabs_lead": "Diseñar, desarrollar y suministrar soluciones de energía solar flotante que transforman superficies de agua en fuentes de energía limpia, facilitando decisiones informadas y certeras mediante documentación clara y criterio técnico experto.",
-      "tabs_card_title": "Soluciones a medida",
-      "tabs_card_text": "Adaptamos cada sistema al cuerpo de agua, su entorno y las necesidades del proyecto.",
-      "tabs_card_title_2": "Rigor en cada fase",
-      "tabs_card_text_2": "Sustentamos las decisiones en cálculos, criterios de ingeniería y documentación sólida.",
-      "tabs_card_title_3": "Decisiones informadas",
-      "tabs_card_text_3": "Información clara y estructurada para que clientes y socios evalúen opciones con seguridad.",
-      "tabs_card_title_4": "Criterio experto",
-      "tabs_card_text_4": "Somos el interlocutor técnico que explica, justifica y ajusta según evoluciona el proyecto.",
+      "mision_cards": [
+       {
+        "_id": "e56c999",
+        "icono": "lapiz",
+        "titulo": "Soluciones a medida",
+        "texto": "Adaptamos cada sistema al cuerpo de agua, su entorno y las necesidades del proyecto."
+       },
+       {
+        "_id": "0a0a39a",
+        "icono": "escudo",
+        "titulo": "Rigor en cada fase",
+        "texto": "Sustentamos las decisiones en cálculos, criterios de ingeniería y documentación sólida."
+       },
+       {
+        "_id": "5a36470",
+        "icono": "documento",
+        "titulo": "Decisiones informadas",
+        "texto": "Información clara y estructurada para que clientes y socios evalúen opciones con seguridad."
+       },
+       {
+        "_id": "69e9aa8",
+        "icono": "personas",
+        "titulo": "Criterio experto",
+        "texto": "Somos el interlocutor técnico que explica, justifica y ajusta según evoluciona el proyecto."
+       }
+      ],
       "tabs_lead_2": "Impulsar la adopción global de la energía solar flotante como solución clave para la transición energética, manteniendo nuestra esencia: ingeniería rigurosa, relaciones humanas sólidas y creatividad aplicada.",
-      "tabs_card_title_5": "Expansión del solar flotante",
-      "tabs_card_text_5": "Proyectos que demuestran su viabilidad, seguridad y eficiencia en distintos contextos y países.",
-      "tabs_card_title_6": "Referencia en rigor y claridad",
-      "tabs_card_text_6": "Aportamos mucho más que sistemas flotantes: también explicamos y documentamos con precisión.",
-      "tabs_card_title_7": "Relaciones a largo plazo",
-      "tabs_card_text_7": "Colaboración continua con clientes y socios, más allá de proyectos puntuales.",
-      "tabs_card_title_8": "Creatividad responsable",
-      "tabs_card_text_8": "Innovamos sin renunciar a la seguridad, la sostenibilidad y la fiabilidad técnica.",
+      "vision_cards": [
+       {
+        "_id": "1fa8335",
+        "icono": "globo",
+        "titulo": "Expansión del solar flotante",
+        "texto": "Proyectos que demuestran su viabilidad, seguridad y eficiencia en distintos contextos y países."
+       },
+       {
+        "_id": "6833d3f",
+        "icono": "medalla",
+        "titulo": "Referencia en rigor y claridad",
+        "texto": "Aportamos mucho más que sistemas flotantes: también explicamos y documentamos con precisión."
+       },
+       {
+        "_id": "085927d",
+        "icono": "enlace",
+        "titulo": "Relaciones a largo plazo",
+        "texto": "Colaboración continua con clientes y socios, más allá de proyectos puntuales."
+       },
+       {
+        "_id": "3ed47bd",
+        "icono": "bombilla",
+        "titulo": "Creatividad responsable",
+        "texto": "Innovamos sin renunciar a la seguridad, la sostenibilidad y la fiabilidad técnica."
+       }
+      ],
       "tabs_lead_3": "Nuestra brújula diaria: describen cómo trabajamos, cómo resolvemos los desafíos y cómo nos relacionamos con clientes y socios.",
-      "tabs_card_title_9": "Innovación aplicada",
-      "tabs_card_text_9": "Mejora continua con propósito, con novedades tecnológicas útiles y eficientes.",
-      "tabs_card_title_10": "Excelencia técnica",
-      "tabs_card_text_10": "Sistemas seguros, robustos y adaptados a cada entorno, con el máximo rigor y precisión.",
-      "tabs_card_title_11": "Fiabilidad",
-      "tabs_card_text_11": "Cumplimos lo que prometemos: soluciones duraderas y decisiones responsables.",
-      "tabs_card_title_12": "Colaboración y transparencia",
-      "tabs_card_text_12": "Relaciones sólidas basadas en la confianza, el respeto y el intercambio de conocimiento.",
-      "tabs_card_title_13": "Acompañamiento experto",
-      "tabs_card_text_13": "Experiencia, criterio técnico y cercanía en cada fase del proyecto.",
-      "tabs_card_title_14": "Compromiso sostenible",
-      "tabs_card_text_14": "Energía limpia aprovechando superficies de agua de forma responsable."
+      "valores_cards": [
+       {
+        "_id": "f338ea5",
+        "icono": "bombilla",
+        "titulo": "Innovación aplicada",
+        "texto": "Mejora continua con propósito, con novedades tecnológicas útiles y eficientes."
+       },
+       {
+        "_id": "f61e1a2",
+        "icono": "escudo",
+        "titulo": "Excelencia técnica",
+        "texto": "Sistemas seguros, robustos y adaptados a cada entorno, con el máximo rigor y precisión."
+       },
+       {
+        "_id": "57ffec8",
+        "icono": "check",
+        "titulo": "Fiabilidad",
+        "texto": "Cumplimos lo que prometemos: soluciones duraderas y decisiones responsables."
+       },
+       {
+        "_id": "1bef67b",
+        "icono": "enlace",
+        "titulo": "Colaboración y transparencia",
+        "texto": "Relaciones sólidas basadas en la confianza, el respeto y el intercambio de conocimiento."
+       },
+       {
+        "_id": "4369d0a",
+        "icono": "personas",
+        "titulo": "Acompañamiento experto",
+        "texto": "Experiencia, criterio técnico y cercanía en cada fase del proyecto."
+       },
+       {
+        "_id": "fb8ada1",
+        "icono": "hoja",
+        "titulo": "Compromiso sostenible",
+        "texto": "Energía limpia aprovechando superficies de agua de forma responsable."
+       }
+      ]
      },
      "elements": []
     }

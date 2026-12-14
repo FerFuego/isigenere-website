@@ -46,11 +46,13 @@
 
 /* Interlineados "automáticos" de Figma (24.38, 21.94, 19.5, 18.3): las cajas miden un entero por línea (72 = 3 × 24,
    22, 60 = 3 × 20, 54 = 3 × 18) → se usa ese entero */
+/* Listas libres: con más de 4 tarjetas (4 × 283 + 3 × 40 = 1252) pasan a otra fila, centrada, a 32 como en Valores */
 .fs-emp-tabs__cards {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: flex-start;
-  gap: 40px;
+  gap: 32px 40px;
   margin-top: 20px;
 }
 .fs-emp-tabs__card {
@@ -92,7 +94,7 @@
 .fs-emp-tabs__panel--3 .fs-emp-tabs__lead { max-width: 891px; margin-top: 44px; }
 .fs-emp-tabs__panel--3 .fs-emp-tabs__cards {
   display: grid;
-  grid-template-columns: repeat(3, 390.67px);
+  grid-template-columns: repeat(3, 390.67px); /* cualquier cantidad: filas de 3 */
   gap: 32px 40px;
   margin-top: 40px;
 }
