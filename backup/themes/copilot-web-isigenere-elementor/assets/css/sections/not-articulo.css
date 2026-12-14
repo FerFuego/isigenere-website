@@ -16,7 +16,7 @@
 .fs-not-cab__crumbs {
   margin: 0 0 0 max(16px, calc(50% - 529px));
   font-weight: 400;
-  font-size: 16px;
+  font-size: var(--fs-migas-fs); /* base.css (punto 11) */
   line-height: 24px;
   word-spacing: 0.85px;
   color: #706f6f;
@@ -203,7 +203,7 @@
   .fs-not-cab__crumbs {
     overflow: hidden;
     margin: 0;
-    font-size: 13px;
+    font-size: var(--fs-migas-fs-m);
     line-height: 19px;
     word-spacing: 3.6px;
     white-space: nowrap;

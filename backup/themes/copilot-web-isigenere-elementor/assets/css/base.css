@@ -11,6 +11,12 @@ img, svg, video { max-width: 100%; height: auto; }
    pantallas de menos de 390 baja con el ancho para que los textos largos entren en una línea (14px a 340; a 390 ya son 16). */
 :root { --fs-btn-fs-m: min(16px, 4.11vw); }
 
+/* Migas de pan (punto 11 de la tabla de Ana): un solo tamaño para todas (ficha de proyecto, Documentos, Noticias y
+   noticia). Jerarquía: van por debajo del menú (14px, 500) y del cuerpo; mismo tamaño que el menú en desktop y 13 en
+   mobile, con la página actual en 700. El alto de línea de cada bloque no cambia (los títulos quedan donde estaban).
+   Para cambiar el tamaño en todo el sitio, solo estas dos variables. */
+:root { --fs-migas-fs: 14px; --fs-migas-fs-m: 13px; }
+
 /* Elementor: las secciones del diseño no usan los espaciados por defecto de contenedores y widgets (el kit los pone en 0;
    esto cubre lo que el kit no alcanza) */
 .e-con.fs-section, .e-con.fs-sin-espacios { --padding-top: 0px; --padding-right: 0px; --padding-bottom: 0px; --padding-left: 0px; --gap: 0px 0px; --row-gap: 0px; --column-gap: 0px; }

@@ -17,7 +17,7 @@
 .fs-not-listado__crumbs {
   margin: 0 0 0 max(16px, calc(50% - 532px));
   font-weight: 400;
-  font-size: 16px;
+  font-size: var(--fs-migas-fs); /* base.css (punto 11) */
   line-height: 24px;
   word-spacing: 0.85px;
   color: #706f6f;
@@ -265,7 +265,7 @@
    0/14/0/16, texto 12/17 y chevron 8×4 a 20 del texto. Destacada 1131:44772 y lista 1131:44780 (gap 40). */
 @media screen and (max-width: 749px) {
   .fs-section.fs-not-listado { padding: 24px 20px 40px; }
-  .fs-not-listado__crumbs { margin: 0; font-size: 13px; line-height: 19px; word-spacing: 3.6px; }
+  .fs-not-listado__crumbs { margin: 0; font-size: var(--fs-migas-fs-m); line-height: 19px; word-spacing: 3.6px; }
   .fs-section.fs-not-listado .fs-not-listado__title { margin: 20px 0 0; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
   .fs-section.fs-not-listado .fs-not-listado__text { max-width: none; margin-top: 20px; font-size: 17px; line-height: 23px; }
 

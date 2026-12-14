@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "backup/themes/copilot-web-isigenere-elementor/assets/css/sections/not-articulo.css"
+        ],
+        "createdAt": "2026-12-14T13:32:04.314Z",
+        "reason": "Claude triage: border-left on .fs-not-cuerpo blockquote is the conventional pull-quote marker in article body, predates session (initial commit), not a card accent"
+      }
+    ]
+  }
+}

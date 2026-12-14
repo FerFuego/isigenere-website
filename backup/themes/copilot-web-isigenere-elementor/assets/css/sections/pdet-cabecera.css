@@ -20,7 +20,7 @@
 .fs-pdet-cab__migas {
   margin: 0;
   font-weight: 400;
-  font-size: 16px;
+  font-size: var(--fs-migas-fs); /* base.css (punto 11) */
   line-height: 24px;
   color: #706f6f;
 }
@@ -176,7 +176,7 @@
 @media screen and (max-width: 749px) {
   .fs-section.fs-pdet { padding-top: 24px; }
   .fs-pdet-cab { width: auto; max-width: none; margin: 0 20px; }
-  .fs-pdet-cab__migas { font-size: 13px; line-height: 19px; }
+  .fs-pdet-cab__migas { font-size: var(--fs-migas-fs-m); line-height: 19px; }
   .fs-pdet-cab__sep { position: static; width: auto; height: auto; margin: 0; vertical-align: baseline; background: none; }
   .fs-pdet-cab__sep::before { content: "\00a0\00a0›\00a0\00a0"; }
   .fs-pdet-cab__migas a:nth-of-type(1),

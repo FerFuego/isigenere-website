@@ -17,7 +17,7 @@
 .fs-doc-listado__crumbs {
   margin: 0 0 0 max(16px, calc(50% - 532px));
   font-weight: 400;
-  font-size: 16px;
+  font-size: var(--fs-migas-fs); /* base.css (punto 11) */
   line-height: 24px;
   word-spacing: 0.85px;
   color: #706f6f;
@@ -59,7 +59,7 @@
    título 700 32/36 tracking -1.46 centrado, bajada 17/23 centrada. */
 @media screen and (max-width: 749px) {
   .fs-doc-listado { padding: 24px 20px 40px; }
-  .fs-doc-listado__crumbs { margin: 0; font-size: 13px; line-height: 19px; word-spacing: 3.6px; }
+  .fs-doc-listado__crumbs { margin: 0; font-size: var(--fs-migas-fs-m); line-height: 19px; word-spacing: 3.6px; }
   .fs-doc-listado__crumbs strong { margin-left: 0; }
   .fs-doc-listado__title { width: auto; margin: 20px 0 0; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
   .fs-doc-listado__text { width: auto; margin: 20px 0 0; font-size: 17px; line-height: 23px; }
