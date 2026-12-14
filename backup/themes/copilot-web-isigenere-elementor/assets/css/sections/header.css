@@ -32,8 +32,11 @@
 .fs-nav__logo { flex-shrink: 0; line-height: 0; }
 .fs-nav__logo img { display: block; width: 169px; height: 64px; }
 
-/* Menú: centrado en el espacio libre entre el logo y las acciones (pedido del cliente; en Figma arrancaba en x=355),
-   con 24px mínimos a cada lado; Montserrat 500 14/16 #706F6F.
+/* Menú: centrado respecto de la pantalla (punto 19 de la tabla de Ana; antes se centraba en el hueco entre logo y
+   acciones, y como las acciones son más anchas que el logo quedaba 75px a la izquierda). Grilla de 3 columnas: las de
+   los costados reparten el sobrante en partes iguales (1fr) pero nunca bajan de su contenido (max-content), así el menú
+   queda centrado en la pantalla cuando entra (desde ~1505px) y, en pantallas más angostas, lo más cerca posible del
+   centro sin pisar el logo ni las acciones (24px mínimos a cada lado). Montserrat 500 14/16 #706F6F.
    Cada ítem es una caja de ancho fijo de Figma (--w, más ancha que el texto) separada 10px;
    Contacto y Conocimiento centrados en su caja. La flecha de Conocimiento va 5px después del texto (ISE-042; en Figma,
    0.87 después de la caja: quedaba pegada). */
@@ -42,6 +45,12 @@
    71.1 % del alto del logo (91/128 en el PNG). Con el logo de 64 el menú baja 10.5; con el header achicado (logo de 53,
    motion.css) baja 6.6. */
 .fs-nav__menu { margin-inline: auto; translate: 0 8.9px; }
+@media screen and (min-width: 1200px) {
+  .fs-nav { display: grid; grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr); }
+  .fs-nav__logo { justify-self: start; }
+  .fs-nav__menu { margin-inline: 0; justify-self: center; }
+  .fs-nav__actions { justify-self: end; }
+}
 .fs-nav__menu ul { display: flex; margin: 0; padding: 0; list-style: none; }
 .fs-nav__menu > ul { gap: clamp(12px, 1.25vw, 18px); }
 .fs-nav__menu li { position: relative; flex: 0 0 auto; }
