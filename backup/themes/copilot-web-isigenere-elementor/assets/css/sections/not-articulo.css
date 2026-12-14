@@ -21,7 +21,7 @@
   word-spacing: 0.85px;
   color: #706f6f;
 }
-.fs-not-cab__crumbs a { color: inherit; text-decoration: none; }
+/* Color, subrayado y hover de los enlaces: base.css (migas de pan, punto 12) */
 .fs-not-cab__crumbs strong { font-weight: 700; word-spacing: normal; } /* el word-spacing es para los separadores › */
 /* Las cajas de Figma son más anchas que los textos: "Noticias" en x=379 y el título acortado en x=466 (chevron en 457) */
 .fs-not-cab__crumbs a:nth-of-type(3) { margin-left: 2px; }

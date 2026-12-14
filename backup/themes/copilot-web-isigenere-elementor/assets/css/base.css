@@ -15,7 +15,27 @@ img, svg, video { max-width: 100%; height: auto; }
    noticia). Jerarquía: van por debajo del menú (14px, 500) y del cuerpo; mismo tamaño que el menú en desktop y 13 en
    mobile, con la página actual en 700. El alto de línea de cada bloque no cambia (los títulos quedan donde estaban).
    Para cambiar el tamaño en todo el sitio, solo estas dos variables. */
-:root { --fs-migas-fs: 14px; --fs-migas-fs-m: 13px; }
+:root {
+  --fs-migas-fs: 14px;
+  --fs-migas-fs-m: 13px;
+  /* Punto 12: los enlaces de las migas tienen que verse como enlaces. Gris del texto + subrayado en reposo (no compiten
+     con el título), verde de los enlaces del sitio al pasar el mouse o con foco de teclado. La página actual (<strong>)
+     no es enlace: negrita, sin subrayado. */
+  --fs-migas-enlace-color: #706f6f;
+  --fs-migas-enlace-hover: #57a232;          /* mismo verde que --fs-enlace-color */
+  --fs-migas-enlace-subrayado: underline;    /* none = sin subrayar */
+}
+/* :root:root (0,3,1) gana a las reglas de cada sección y a la de bloques-wp.css. Migas nuevas: sumar su clase acá. */
+:root:root :is(.fs-pdet-cab__migas, .fs-doc-listado__crumbs, .fs-not-listado__crumbs, .fs-not-cab__crumbs) a {
+  color: var(--fs-migas-enlace-color);
+  text-decoration-line: var(--fs-migas-enlace-subrayado);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color .2s;
+}
+:root:root :is(.fs-pdet-cab__migas, .fs-doc-listado__crumbs, .fs-not-listado__crumbs, .fs-not-cab__crumbs) a:is(:hover, :focus-visible) {
+  color: var(--fs-migas-enlace-hover);
+}
 
 /* Elementor: las secciones del diseño no usan los espaciados por defecto de contenedores y widgets (el kit los pone en 0;
    esto cubre lo que el kit no alcanza) */

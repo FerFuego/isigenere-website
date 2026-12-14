@@ -22,7 +22,7 @@
   word-spacing: 0.85px;
   color: #706f6f;
 }
-.fs-doc-listado__crumbs a { color: inherit; text-decoration: none; }
+/* Color, subrayado y hover de los enlaces: base.css (migas de pan, punto 12) */
 .fs-doc-listado__crumbs strong { margin-left: 2px; font-weight: 700; } /* "Conocimiento" mide 113 en caja de 116: "Documentos" en x=376 */
 
 /* Título 1131:30046: 700 50/54 tracking -2.28 #57A232, centrado en caja 605 (x=421); caja 38 en y=217 → línea en 209 */
