@@ -109,9 +109,14 @@
 }
 
 /* Logos en y≈647, separados 40px; tamaño y desplazamiento vertical de cada uno = Figma */
-.fs-hero__logos { display: flex; align-items: flex-start; gap: 40px; margin-top: 31.95px; }
+/* Lista libre: con más logos de los que caben, pasan a otra línea (20px entre líneas) */
+.fs-hero__logos { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 20px 40px; margin-top: 31.95px; }
 .fs-hero__logo { flex: 0 0 auto; margin: 0; }
-.fs-hero__logo img { display: block; width: 100%; height: 100%; }
+/* contain: un logo con otra proporción que la caja de su variante no se deforma */
+.fs-hero__logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+/* Logo nuevo (sin variante): 40 de alto y el ancho que dé su proporción */
+.fs-hero__logo--auto { width: auto; height: 40px; }
+.fs-hero__logo--auto img { width: auto; max-width: none; }
 .fs-hero__logo--whitepine { width: 127.579px; height: 34.924px; }
 /* primer hijo: WordPress le anula el margen con :root :where(.is-layout-flow) > :first-child (0,2,0) → PROBLEMAS D19 */
 .fs-hero .fs-hero__logos > .fs-hero__logo--whitepine { margin-top: 5.7px; }
@@ -149,12 +154,15 @@
   .fs-hero__clients { max-width: 308px; font-size: 15px; line-height: 21px; }
   .fs-hero__clients::before { width: 100%; }
   /* Logos repartidos en 350 (SPACE_BETWEEN, gap 12), centrados en una fila de 32.6 */
-  .fs-hero__logos { justify-content: space-between; align-items: center; gap: 12px; height: 32.6px; margin-top: 20px; }
+  /* column-gap 10: los 4 originales suman 313.1 + 3×12 = 350.1 y con 12 pasarían a 2 líneas; space-between los deja
+     igual (~12.3 entre ellos). Con más logos, otra línea a 12px. */
+  .fs-hero__logos { justify-content: space-between; align-items: center; gap: 12px 10px; min-height: 32.6px; margin-top: 20px; }
   .fs-hero .fs-hero__logos > .fs-hero__logo { margin-top: 0; }
   .fs-hero__logo--whitepine { width: 96.6px; height: 26.4px; }
   .fs-hero__logo--edf { width: 72.5px; height: 30.8px; }
   .fs-hero__logo--edp { width: 72.5px; height: 26.7px; }
   .fs-hero__logo--acciona { width: 72.5px; height: 32.6px; }
+  .fs-hero__logo--auto { height: 30px; }
 }
 
 /* ---------- Animación (capa común en motion.css; prototipo aprobado 2026-10-15) ----------

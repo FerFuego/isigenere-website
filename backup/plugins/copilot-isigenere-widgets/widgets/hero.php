@@ -2,7 +2,8 @@
 /**
  * Hero de la Home (Figma 1131:31801 franja 03 / mobile 1131:29583) — widget de sección. Markup = pattern "hero" del sitio
  * de referencia (tema: assets/css/sections/hero.css; motion.js lo toma como hero: entrada escalonada y foto con zoom).
- * Editable: foto, video, título, bajada, botón, "Confían…" y los 4 logos (imagen y nombre; el tamaño de cada logo es diseño).
+ * Editable: foto, video, título, bajada, botón, "Confían…" y los logos (lista libre: imagen y nombre; los 4 originales
+ * conservan su tamaño de Figma por su variante; un logo nuevo, sin variante, sale con alto fijo y ancho proporcional).
  * Video de fondo (ISE-044): solo en escritorio y sin "reducir movimiento" (hero-video.js lo carga); en mobile y mientras
  * carga se ve la foto, que es su portada.
  */
@@ -33,7 +34,7 @@ class FS_Widget_Hero extends FS_Widget_Base {
 			'boton_texto',
 			'boton_enlace',
 			'clientes',
-			'logos' => array( 'campos' => array( 'logo', 'nombre' ), 'filas' => 'fijas' ),
+			'logos' => array( 'campos' => array( 'logo', 'nombre' ), 'filas' => 'libres' ),
 		);
 	}
 
@@ -81,7 +82,7 @@ if ( $fs_video ) :
 <p class="fs-hero__clients"><?php echo self::txt( $s['clientes'] ); ?></p>
 <div class="wp-block-group fs-hero__logos is-layout-flow wp-block-group-is-layout-flow">
 <?php foreach ( (array) $s['logos'] as $l ) : ?>
-<?php echo self::figura( 'fs-hero__logo fs-hero__logo--' . ( $l['clase'] ?? '' ), $l['logo'] ?? array(), $l['nombre'] ?? '' ); ?>
+<?php echo self::figura( 'fs-hero__logo fs-hero__logo--' . sanitize_html_class( trim( (string) ( $l['clase'] ?? '' ) ) ?: 'auto' ), $l['logo'] ?? array(), $l['nombre'] ?? '' ); ?>
 <?php endforeach; ?>
 </div>
 </div>

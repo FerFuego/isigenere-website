@@ -32,7 +32,7 @@ Los `nth-child` que solo escalonan la animación de entrada no cuentan como depe
 
 | Sección (widget) | Lista | Hoy | Dificultad | Qué depende de la cantidad |
 |---|---|---|---|---|
-| hero | logos | fija | B | logos posicionados |
+| hero | logos | libre (prod 2026-12-14) | B | los 4 originales conservan tamaño por variante; uno nuevo sale `--auto` (40 alto desktop / 30 mobile); la fila pasa a otra línea |
 | cifras | items | fija | **A/B** | ancho fijo por posición (199/70/98/132 px) y grilla 2×2 en móvil |
 | proceso | pasos | fija | B | ancho por paso y numeración por `nth-child` |
 | tecnologia | claves | fija | B | grilla de 2 columnas fija y padding por posición |
