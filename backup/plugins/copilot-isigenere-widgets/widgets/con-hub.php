@@ -1,8 +1,8 @@
 <?php
 /**
- * Conocimiento — Accesos (página Conocimiento: migas, título, bajada y dos tarjetas) — widget de sección. Markup = pattern
+ * Conocimiento — Accesos (página Conocimiento: título, bajada y dos tarjetas; sin migas de pan, punto 9) — widget de sección. Markup = pattern
  * "con-hub" de la referencia (tema: assets/css/sections/con-hub.css; íconos de las tarjetas por CSS, según la variante
- * docs/blog; animación: assets/js/conocimiento/anim.js + motion.js). Editable: migas, título, bajada y título, texto y
+ * docs/blog; animación: assets/js/conocimiento/anim.js + motion.js). Editable: título, bajada y título, texto y
  * botón de cada tarjeta (dos tarjetas fijas: el diseño es de dos columnas con ícono propio).
  */
 
@@ -24,7 +24,6 @@ class FS_Widget_Con_Hub extends FS_Widget_Base {
 
 	public static function editable(): array {
 		return array(
-			'migas',
 			'titulo',
 			'texto',
 			'tarjetas' => array( 'campos' => array( 'titulo', 'texto', 'boton_texto', 'boton_enlace' ), 'filas' => 'fijas' ),
@@ -34,7 +33,6 @@ class FS_Widget_Con_Hub extends FS_Widget_Base {
 	protected function register_controls() {
 		$this->campos(
 			array(
-				'migas'    => array( 'html', 'Migas (links y negrita)' ),
 				'titulo'   => array( 'html', 'Título' ),
 				'texto'    => array( 'text', 'Bajada' ),
 				'tarjetas' => array(
@@ -57,7 +55,6 @@ class FS_Widget_Con_Hub extends FS_Widget_Base {
 		$s = $this->get_settings_for_display();
 		?>
 <section class="wp-block-group alignfull fs-section fs-con-hub is-layout-flow wp-block-group-is-layout-flow">
-<p class="fs-con-hub__crumbs"><?php echo self::html( $s['migas'] ); ?></p>
 <h1 class="wp-block-heading fs-con-hub__title"><?php echo self::html( $s['titulo'] ); ?></h1>
 <p class="fs-con-hub__text"><?php echo self::txt( $s['texto'] ); ?></p>
 <div class="wp-block-group fs-con-hub__cards is-layout-flow wp-block-group-is-layout-flow">

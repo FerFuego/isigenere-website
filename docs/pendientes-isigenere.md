@@ -24,7 +24,7 @@ Leyenda: `[x]` resuelto en código (falta avisar/verificar en prod) · `[~]` par
 - [x] **6. Enlaces Más información / Learn more.** Formato único en `base.css` (commit `6b829d5`). Falta responder: un solo formato para todos los enlaces con flecha.
 - [ ] **7. Ancho de títulos y párrafos de un contenedor.** Hoy es CSS por bloque. Proponer un control en el widget o una variable global en lugar de hojas que pisen CSS.
 - [x] **8. Esquinas del botón del hero al hacer hover.** Relleno con `clip-path` sin artefactos (commit `5ba9c75`). Verificar en Home.
-- [ ] **9. Quitar migas de pan** en Proyectos y Conocimiento; dejarlas en fichas, Documentos, Noticias y páginas anidadas.
+- [x] **9. Quitar migas de pan** en Proyectos y Conocimiento; dejarlas en fichas, Documentos, Noticias y páginas anidadas. Se quitó el campo y el markup de `proy-hero` y `con-hub` (plugin), su CSS y la clave en `elementor/paginas/{proyectos,conocimiento}.json`. El título de Conocimiento conserva su posición (margen +24 desktop / +19 mobile); el hero de Proyectos sigue centrado en la foto. Fichas (`pdet-cabecera`), Documentos, Noticias y noticia individual no cambian. Subido a prod el 2026-12-14 y verificado en ES y EN. Falta comunicarlo a Ana.
 - [ ] **10. Listas fijas a libres.** Hecho: cifras, certificaciones, servicios, equipo, logos de Compañía, Compañía y Tecnología. Pendiente: logos del hero de Inicio (`hero.php`, `filas => fijas`), Misión/Visión/Valores (`emp-mvv`) y el resto de los pasos 5 y 6 de `docs/inventario-listas-editables.md`.
 - [ ] **11. Tamaño de las migas de pan.** Hoy 16px vs 14px del menú (`pdet-cabecera.css`, `header.css`). Definir jerarquía.
 - [ ] **12. Migas de pan sin aspecto de enlace** (gris, sin subrayado) y documento de estándares de componentes.

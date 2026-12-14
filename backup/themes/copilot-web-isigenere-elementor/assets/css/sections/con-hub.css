@@ -11,24 +11,12 @@
   color: #706f6f;
 }
 
-/* Migas 1131:30419: "Inicio" 400 16/24 (caja x=187) · chevron 4×7 #706F6F (x=236) · "Conocimiento" 700 (x=245) */
-.fs-con-hub__crumbs {
-  margin: 0 0 0 max(16px, calc(50% - 533px));
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 24px;
-  word-spacing: 0.85px; /* "Conocimiento" en x=245 (los espacios de " › " suman lo que separa el chevron de las cajas) */
-  color: #706f6f;
-}
-.fs-con-hub__crumbs a { color: inherit; text-decoration: none; }
-.fs-con-hub__crumbs strong { font-weight: 700; }
-
 /* Título 1131:30424: 50/54 tracking -2.28, centrado en caja 637 (x=402); "+18 años de criterio técnico" 400 #706F6F,
    "a tu disposición." 700 #57A232. Caja 105 en y=199 con 2 líneas (108) → 1.ª línea en 197.5 */
 .fs-con-hub__title {
   box-sizing: border-box;
   width: 637px;
-  margin: 17.5px 0 0 max(16px, calc(50% - 318px));
+  margin: 41.5px 0 0 max(16px, calc(50% - 318px)); /* sin migas (punto 9): 17.5 + las 24 de su línea, el título queda en su lugar */
   font-weight: 400;
   font-size: 50px;
   line-height: 54px;
@@ -151,8 +139,7 @@
    300×54 con texto 14/20 tracking 0.28. */
 @media screen and (max-width: 749px) {
   .fs-con-hub { padding: 24px 20px 40px; }
-  .fs-con-hub__crumbs { margin: 0; font-size: 13px; line-height: 19px; word-spacing: 3.6px; }
-  .fs-con-hub__title { width: auto; margin: 20px 0 0; font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
+  .fs-con-hub__title { width: auto; margin: 39px 0 0; /* 20 + las 19 de las migas que ya no están */ font-size: 32px; line-height: 36px; letter-spacing: 0 /* ISE-045: titulares sin tracking negativo, pedido de la clienta */; }
   .fs-con-hub__text { width: auto; margin: 20px 0 0; font-size: 17px; line-height: 23px; }
   .fs-con-hub__cards { grid-template-columns: 100%; gap: 20px; width: auto; margin: 20px 0 0; }
   .fs-con-hub__card { min-height: 0; padding: 28px 24px 24px; }
@@ -167,7 +154,7 @@
 }
 
 /* ---------- Animación (capa común: motion.css; marcas: assets/js/conocimiento/anim.js) ----------
-   Migas, título y bajada suben escalonados; después, las tarjetas entran con zoom (.94 → 1) y el círculo del ícono
+   Título y bajada suben escalonados; después, las tarjetas entran con zoom (.94 → 1) y el círculo del ícono
    aparece con rebote (.4 → 1) cuando entra su tarjeta, como los íconos de Compañía. Solo opacity/scale: sin medidas nuevas. */
 html.fs-anim .fs-con-hub__card.fs-reveal::before {
   opacity: 0;
