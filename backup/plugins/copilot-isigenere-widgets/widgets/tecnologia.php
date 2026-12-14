@@ -28,7 +28,7 @@ class FS_Widget_Tecnologia extends FS_Widget_Base {
 			'logo_alt',
 			'titulo',
 			'intro',
-			'claves' => array( 'campos' => array( 'titulo', 'texto' ), 'filas' => 'fijas' ),
+			'claves' => array( 'campos' => array( 'titulo', 'texto' ), 'filas' => 'libres' ),
 		);
 	}
 

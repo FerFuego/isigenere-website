@@ -35,10 +35,12 @@
   margin-top: 48px;
   text-align: left;
 }
-.fs-proceso__paso:nth-child(1) { flex: 0 0 252px; }
-.fs-proceso__paso:nth-child(2) { flex: 0 0 268px; }
-.fs-proceso__paso:nth-child(3) { flex: 0 0 247px; }
-.fs-proceso__paso:nth-child(4) { flex: 0 0 257px; }
+/* Lista libre: los 4 de Figma conservan su ancho; un paso nuevo arranca en 252. Con más pasos de los que caben se
+   achican todos a la vez (flex-shrink), sin pasar a otra línea: la línea punteada sigue uniendo los círculos. */
+.fs-proceso__paso { flex: 0 1 252px; min-width: 0; }
+.fs-proceso__paso:nth-child(2) { flex-basis: 268px; }
+.fs-proceso__paso:nth-child(3) { flex-basis: 247px; }
+.fs-proceso__paso:nth-child(4) { flex-basis: 257px; }
 
 /* Número: círculo 48 blanco, borde 1px #57A232; Montserrat 500 18/23 verde */
 .fs-proceso .fs-proceso__num {
@@ -134,23 +136,26 @@ html.fs-anim .fs-proceso .fs-proceso__num.fs-reveal.in { scale: none; }
   .fs-proceso__paso:nth-child(2) { --fs-paso: 1; }
   .fs-proceso__paso:nth-child(3) { --fs-paso: 2; }
   .fs-proceso__paso:nth-child(4) { --fs-paso: 3; }
+  .fs-proceso__paso:nth-child(5) { --fs-paso: 4; }
+  .fs-proceso__paso:nth-child(n+6) { --fs-paso: 5; }
   html.fs-anim .fs-proceso__paso > .fs-reveal:not(.fs-proceso__num) { transition-delay: calc(var(--fs-paso, 0) * 110ms); }
 
-  /* Línea: del centro del círculo 01 (x 178+24) al del 04 (252+268+247 + 3 gaps de 20 = 827); centro en y=24 */
-  .fs-proceso__pasos { position: relative; }
+  /* Línea: un tramo por paso, del centro de su círculo (y=24) al del siguiente (su ancho + el gap de 20); el último no
+     tiene. Con los 4 de Figma: 272 + 288 + 267 = 827, del círculo 01 al 04. Los tramos se dibujan uno tras otro. */
+  .fs-proceso__paso { position: relative; }
   .fs-proceso .fs-proceso__num { position: relative; z-index: 1; }
-  .fs-proceso__pasos::before {
+  .fs-proceso__paso:not(:last-child)::after {
     content: '';
     position: absolute;
     top: 24px;
-    left: calc(50% - 518px);
-    width: 827px;
+    left: 24px;
+    width: calc(100% + 20px);
     height: 1px;
     background: linear-gradient(90deg, #57a232 50%, transparent 0) 0 0 / 8px 1px repeat-x;
     opacity: .5;
     transform-origin: left;
-    transition: scale 1.4s var(--fs-ease) .2s;
+    transition: scale .45s linear calc(.2s + var(--fs-paso, 0) * .45s);
     pointer-events: none;
   }
-  html.fs-anim .fs-proceso__pasos:has(.fs-reveal):not(:has(.fs-reveal.in))::before { scale: 0 1; }
+  html.fs-anim .fs-proceso__pasos:has(.fs-reveal):not(:has(.fs-reveal.in)) .fs-proceso__paso::after { scale: 0 1; }
 }

@@ -34,9 +34,9 @@ Los `nth-child` que solo escalonan la animación de entrada no cuentan como depe
 |---|---|---|---|---|
 | hero | logos | libre (prod 2026-12-14) | B | los 4 originales conservan tamaño por variante; uno nuevo sale `--auto` (40 alto desktop / 30 mobile); la fila pasa a otra línea |
 | cifras | items | fija | **A/B** | ancho fijo por posición (199/70/98/132 px) y grilla 2×2 en móvil |
-| proceso | pasos | fija | B | ancho por paso y numeración por `nth-child` |
-| tecnologia | claves | fija | B | grilla de 2 columnas fija y padding por posición |
-| cuerpos | cards | fija | B | badge, título y texto con top y ancho absolutos por tarjeta |
+| proceso | pasos | libre (local 2026-12-14) | B | flex-shrink sin wrap; línea punteada por tramos (un tramo por paso) |
+| tecnologia | claves | libre (local 2026-12-14) | B | grilla 2 col con filas minmax(128, auto); padding por defecto para las nuevas |
+| cuerpos | cards | libre (local 2026-12-14) | B | desktop: 5.ª en adelante en otra fila (gap 40); valores por defecto para la card nueva; mobile carrusel |
 | servicios | cards | fija | **B** | cada tarjeta con posiciones absolutas; fila de 4 de 312 px |
 | testimonios | certificaciones | fija | **A** | cinta en movimiento; el tamaño del logo sale de una clase oculta (unef/spr/appa/sgs) |
 | testimonios | testimonios | libre | | |
@@ -75,7 +75,7 @@ Los `nth-child` que solo escalonan la animación de entrada no cuentan como depe
 | emp-historia | títulos e ítems del carrusel | fija | B | cuatro listas que tienen que coincidir entre sí |
 | emp-socio | tarjetas | fija | B | clase modificadora por tarjeta y 11 reglas |
 | emp-mvv | pestañas | fija | C | ids y aria enlazados con los paneles |
-| emp-mvv | tarjetas de cada pestaña (mision_cards, vision_cards, valores_cards) | libre (local 2026-12-14) | B | antes 28 campos sueltos; ícono por select |
+| emp-mvv | tarjetas de cada pestaña (mision_cards, vision_cards, valores_cards) | libre (prod 2026-12-14) | B | antes 28 campos sueltos (migrados); ícono por select |
 
 ### Tecnología
 

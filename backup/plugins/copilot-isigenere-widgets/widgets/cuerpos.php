@@ -25,7 +25,7 @@ class FS_Widget_Cuerpos extends FS_Widget_Base {
 		return array(
 			'titulo',
 			'intro',
-			'cards' => array( 'campos' => array( 'foto', 'etiqueta', 'titulo', 'texto', 'link_texto', 'link' ), 'filas' => 'fijas' ),
+			'cards' => array( 'campos' => array( 'foto', 'etiqueta', 'titulo', 'texto', 'link_texto', 'link' ), 'filas' => 'libres' ),
 		);
 	}
 

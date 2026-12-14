@@ -24,7 +24,7 @@ class FS_Widget_Proceso extends FS_Widget_Base {
 		return array(
 			'titulo',
 			'intro',
-			'pasos' => array( 'campos' => array( 'numero', 'titulo', 'texto' ), 'filas' => 'fijas' ),
+			'pasos' => array( 'campos' => array( 'numero', 'titulo', 'texto' ), 'filas' => 'libres' ),
 			'boton_texto',
 			'boton_enlace',
 		);

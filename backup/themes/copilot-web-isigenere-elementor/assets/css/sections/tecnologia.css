@@ -42,7 +42,7 @@
 .fs-tecno .fs-tecno__features {
   display: grid;
   grid-template-columns: 325px 316px;
-  grid-auto-rows: 128px;
+  grid-auto-rows: minmax(128px, auto); /* lista libre: una fila con más texto crece en lugar de pisar la siguiente */
   row-gap: 10px;
   margin-top: 10px;
 }
@@ -73,6 +73,9 @@
   line-height: 20px;
   color: #706f6f;
 }
+/* Lista libre: una característica nueva (5.ª en adelante) toma el desplazamiento de la 1.ª/4.ª y el ancho de texto de la 2.ª */
+.fs-tecno .fs-tecno__features > .fs-tecno__feature { padding: 8.58px 0 0 12px; }
+.fs-tecno .fs-tecno__feature .fs-tecno__feature-text { margin: 8.08px 0 0; max-width: 304px; }
 /* Desplazamientos de cada una tal como están en Figma (no son parejos):
    título (padding) y texto (margen, ancho) */
 .fs-tecno .fs-tecno__features > .fs-tecno__feature:nth-child(1) { padding: 8.58px 0 0 12px; }
@@ -115,6 +118,8 @@ html.fs-anim .fs-tecno__intro > .fs-reveal { transition-delay: calc((var(--fs-i,
   .fs-tecno__feature:nth-child(2) { --fs-pilar: 1; }
   .fs-tecno__feature:nth-child(3) { --fs-pilar: 2; }
   .fs-tecno__feature:nth-child(4) { --fs-pilar: 3; }
+  .fs-tecno__feature:nth-child(5) { --fs-pilar: 4; }
+  .fs-tecno__feature:nth-child(n+6) { --fs-pilar: 5; }
   html.fs-anim .fs-tecno__feature > .fs-reveal { transition-delay: calc((var(--fs-pilar, 0) + var(--fs-i, 0)) * 110ms); }
   .fs-tecno__feature::before { transform-origin: top; transition: scale .9s var(--fs-ease) calc(var(--fs-pilar, 0) * 110ms + .2s); }
   html.fs-anim .fs-tecno__feature:has(.fs-reveal):not(:has(.fs-reveal.in))::before { scale: 1 0; }
