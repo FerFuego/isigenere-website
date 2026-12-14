@@ -8,12 +8,14 @@
 		'politica-de-cookies',
 		'condiciones-de-uso',
 		'condiciones-de-descarga',
+		'condiciones-de-descarga-de-documentos', // slug real de la página (ID 194)
 		'aviso-legal',
 		'apoyo-institucional',
 		'privacy-policy',
 		'cookie-policy',
 		'terms-of-use',
 		'download-terms',
+		'document-download-terms-and-conditions', // slug real de la página EN (ID 2607)
 		'legal-notice',
 		'institutional-support',
 	];

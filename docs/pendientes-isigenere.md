@@ -1,0 +1,43 @@
+# Pendientes Isigenere (tabla de Ana)
+
+Fecha: 2026-12-11. Estado verificado contra el repo (`backup/themes/copilot-web-isigenere-elementor` y
+`backup/plugins/copilot-isigenere-widgets`) y los commits hasta `5ba9c75`. Falta confirmar en producción.
+
+Leyenda: `[x]` resuelto en código (falta avisar/verificar en prod) · `[~]` parcial o falta responder · `[ ]` pendiente.
+
+## Pedido general (cierre de la web)
+
+- [ ] Guía: dónde están definidos los componentes (botones, enlaces, etiquetas, iconos, cajas, imágenes) y cómo modificarlos.
+- [ ] Llevar la mayor cantidad posible de contenido a Elementor / reducir módulos prediseñados.
+- [ ] Guía: ubicación del contenido en código y módulos prediseñados, con un ejemplo de modificación.
+- [ ] Guía: dónde están definidos los estilos de texto (H1, H2, H3, párrafo) y cómo modificarlos.
+- [ ] Guía: formularios (campos, mensajes de error, mensaje de envío correcto).
+- [ ] Responder en la tabla de Ana, punto por punto.
+
+## Puntos de la tabla
+
+- [x] **1. Logo Isigenere editable.** Ya existe en Apariencia > Header y Footer: `header_logo_desktop`, `header_logo_mobile`, `footer_logo` (`inc/header-footer-options.php`). Falta comunicarlo.
+- [x] **2. Imagen de Apoyo Institucional del footer editable.** `footer_image_desktop`, `footer_image_mobile`, link y aria-label en Apariencia > Header y Footer. Falta comunicarlo.
+- [~] **3. Bloques repetidos vinculados.** Proyectos unificados (CPT Proyectos). Falta responder "¿cuál es ese lugar?" y relevar aplicaciones y servicios.
+- [~] **4. Enlace "Ver caso / See project".** Texto editable por idioma (`fs_proy_enlace_txt`, commit `6b829d5`). Falta responder por la URL: es el enlace permanente (slug) de cada proyecto.
+- [x] **5. "Condiciones de descarga" no abre en nueva ventana.** Causa: `assets/js/enlaces-pestana.js` compara el slug exacto y tenía `condiciones-de-descarga` / `download-terms`, pero las páginas reales son `condiciones-de-descarga-de-documentos` (194) y `document-download-terms-and-conditions` (2607). Se agregaron ambos slugs. Cubre el aviso de Documentación y el menú POLÍTICAS del footer. Subido a prod el 2026-12-14 (`ver=1797254687`). Falta comunicarlo a Ana.
+- [x] **6. Enlaces Más información / Learn more.** Formato único en `base.css` (commit `6b829d5`). Falta responder: un solo formato para todos los enlaces con flecha.
+- [ ] **7. Ancho de títulos y párrafos de un contenedor.** Hoy es CSS por bloque. Proponer un control en el widget o una variable global en lugar de hojas que pisen CSS.
+- [x] **8. Esquinas del botón del hero al hacer hover.** Relleno con `clip-path` sin artefactos (commit `5ba9c75`). Verificar en Home.
+- [ ] **9. Quitar migas de pan** en Proyectos y Conocimiento; dejarlas en fichas, Documentos, Noticias y páginas anidadas.
+- [ ] **10. Listas fijas a libres.** Hecho: cifras, certificaciones, servicios, equipo, logos de Compañía, Compañía y Tecnología. Pendiente: logos del hero de Inicio (`hero.php`, `filas => fijas`), Misión/Visión/Valores (`emp-mvv`) y el resto de los pasos 5 y 6 de `docs/inventario-listas-editables.md`.
+- [ ] **11. Tamaño de las migas de pan.** Hoy 16px vs 14px del menú (`pdet-cabecera.css`, `header.css`). Definir jerarquía.
+- [ ] **12. Migas de pan sin aspecto de enlace** (gris, sin subrayado) y documento de estándares de componentes.
+- [x] **13. Cifras de Isifloating (250 kg) desalineadas.** Misma grilla que las 3 columnas (`tec-aporta.css`, commit `b36c8a2`).
+- [x] **14. Texto de botones más chico en mobile.** 16px como desktop (`--fs-btn-fs-m`, commit `5ba9c75`).
+- [x] **15. Flecha de botones distinta por navegador y botón SOLICITAR ESTUDIO DE VIABILIDAD.** Flecha SVG igual en todos los navegadores y `flex: none` en ese botón (commit `5ba9c75`). Falta responder: se ajustó el efecto actual; en mobile no hay hover, por eso no se ve la flecha.
+- [x] **16. Posición y separación de botones.** Centrados y a 40px del bloque superior (Proyectos destacados, FAQ, 3 fases, formulario) (commit `5ba9c75`).
+- [x] **17. Negrita y salto de línea en todos los textos.** `<strong>`, `<b>`, `<em>`, `<i>`, `<br>` en todos los campos de texto (commit `b36c8a2`).
+- [~] **18. Carruseles mobile con salto al volver al inicio.** Corregido en `carousel-arrows.js` (commit `e3f0ca5`, 9/12). Verificar en producción si Ana lo revisó antes del deploy.
+- [ ] **19. Menú principal no centrado respecto a la pantalla** (`.fs-nav__menu { margin-inline: auto }` lo centra en su caja, `header.css`).
+- [~] **20. Criterio unificado de imágenes.** Hecho; falta responder cuál es el criterio (encuadre centrado, `object-fit: cover`) y si el hero usa otro.
+- [x] **21. Mapa de Ubicación sin coordenadas.** Sin coordenadas el bloque entero no se muestra (`inc/pdet.php`). Falta comunicarlo.
+- [ ] **22. CTA "PRÓXIMAMENTE" de Noticias sigue verde.** Darle estilo inactivo y explicar cómo poner contenido inactivo.
+- [~] **23. Captcha en formularios.** Hoy hay antispam propio (honeypot, token HMAC, tiempo mínimo, rate limit, puntuación; `includes/antispam.php`), sin captcha visible. Decidir si se suma Cloudflare Turnstile o se explica la capa actual.
+- [ ] **24. Quitar el "&" de la imagen de logos Isigenere y Seaflex.**
+- [ ] **25. Tecnología, Sistema 03 (Soporte equipo eléctrico): texto que desborda las 4 cajas** al estrechar la pantalla (`tec-sistema-03.css`).
