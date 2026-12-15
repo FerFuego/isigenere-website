@@ -1,0 +1,2946 @@
+[
+ {
+  "id": "075d7d7",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-emp-hero",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "5459e61",
+    "elType": "widget",
+    "settings": {
+     "image": {
+      "id": 124,
+      "url": "https://www.isigenere.com/wp-content/uploads/2026/11/compania-aguilas-1.webp"
+     },
+     "image_size": "full",
+     "_css_classes": "fs-emp-hero__bg"
+    },
+    "elements": [],
+    "widgetType": "image"
+   },
+   {
+    "id": "50b04d4",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-emp-hero__content"
+    },
+    "elements": [
+     {
+      "id": "13c3589",
+      "elType": "widget",
+      "settings": {
+       "title": "<strong>Pioneros</strong> en <br>solar flotante <br><strong>desde 2008</strong>",
+       "header_size": "h1",
+       "_css_classes": "fs-emp-hero__title"
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "2772569",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>Desarrollamos sistemas flotantes a medida basados en tecnología Isifloating, propia y patentada. Generamos proyectos seguros, eficientes y sostenibles.</p>",
+       "_css_classes": "fs-emp-hero__text"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "be97032",
+      "elType": "widget",
+      "settings": {
+       "text": "OBTENER ESTUDIO INICIAL",
+       "link": {
+        "url": "#estudio-viabilidad",
+        "is_external": "",
+        "nofollow": "",
+        "custom_attributes": ""
+       },
+       "_css_classes": "fs-emp-hero__cta"
+      },
+      "elements": [],
+      "widgetType": "button"
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "6ba3903",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-emp-decisiones",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "837c60c",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-emp-decisiones__inner"
+    },
+    "elements": [
+     {
+      "id": "b43b83e",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-decisiones__col"
+      },
+      "elements": [
+       {
+        "id": "885190c",
+        "elType": "widget",
+        "settings": {
+         "title": "Decisiones informadas.<br><strong>Proyectos que perduran.</strong>",
+         "header_size": "h2",
+         "_css_classes": "fs-emp-decisiones__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "101a29b",
+        "elType": "widget",
+        "settings": {
+         "editor": "<ul><li>Recomendamos en base a <strong>datos rigurosos y análisis propios</strong>.</li><li>Aportamos información <strong>precisa, verificable y útil</strong> desde el primer día.</li><li>Facilitamos la toma de <strong>decisiones rápidas y certeras</strong>.</li><li>Desarrollamos proyectos <strong>seguros, robustos y duraderos</strong>.</li></ul>",
+         "_css_classes": "fs-emp-decisiones__list"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "6f1f7f4",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-decisiones__kpis"
+      },
+      "elements": [
+       {
+        "id": "d2eef04",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-decisiones__kpi"
+        },
+        "elements": [
+         {
+          "id": "4a7f84d",
+          "elType": "widget",
+          "settings": {
+           "title": "+100",
+           "header_size": "p",
+           "_css_classes": "fs-emp-decisiones__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "fc35412",
+          "elType": "widget",
+          "settings": {
+           "title": "Proyectos desplegados",
+           "header_size": "p",
+           "_css_classes": "fs-emp-decisiones__label"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "1594ed1",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-decisiones__kpi"
+        },
+        "elements": [
+         {
+          "id": "bf90086",
+          "elType": "widget",
+          "settings": {
+           "title": "+18",
+           "header_size": "p",
+           "_css_classes": "fs-emp-decisiones__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "438a9b6",
+          "elType": "widget",
+          "settings": {
+           "title": "Años operativos",
+           "header_size": "p",
+           "_css_classes": "fs-emp-decisiones__label"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "d284ee0",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-decisiones__kpi"
+        },
+        "elements": [
+         {
+          "id": "d0f0825",
+          "elType": "widget",
+          "settings": {
+           "title": "5",
+           "header_size": "p",
+           "_css_classes": "fs-emp-decisiones__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "ab98b6e",
+          "elType": "widget",
+          "settings": {
+           "title": "Continentes",
+           "header_size": "p",
+           "_css_classes": "fs-emp-decisiones__label"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "c54e3a9",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-decisiones__kpi"
+        },
+        "elements": [
+         {
+          "id": "d699407",
+          "elType": "widget",
+          "settings": {
+           "title": "16",
+           "header_size": "p",
+           "_css_classes": "fs-emp-decisiones__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "d747d76",
+          "elType": "widget",
+          "settings": {
+           "title": "Países",
+           "header_size": "p",
+           "_css_classes": "fs-emp-decisiones__label"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "5c5b53e",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-emp-ecosistema",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "a3ba0a2",
+    "elType": "widget",
+    "settings": {
+     "title": "<strong>Un ecosistema que alinea intereses</strong> para acelerar la solar flotante",
+     "header_size": "h2",
+     "_css_classes": "fs-emp-ecosistema__title"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "52fc563",
+    "elType": "widget",
+    "settings": {
+     "editor": "<p>En Isigenere trabajamos con un modelo de colaboración en el que cada actor aporta lo que mejor sabe hacer.</p>",
+     "_css_classes": "fs-emp-ecosistema__intro"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   },
+   {
+    "id": "760fd8e",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-emp-ecosistema__tri"
+    },
+    "elements": [
+     {
+      "id": "d4ecc9f",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-ecosistema__stage"
+      },
+      "elements": [
+       {
+        "id": "2b8232a",
+        "elType": "widget",
+        "settings": {
+         "title": "Isigenere",
+         "header_size": "p",
+         "_css_classes": "fs-emp-ecosistema__tag fs-emp-ecosistema__tag--isigenere"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "3bfd305",
+        "elType": "widget",
+        "settings": {
+         "title": "EPC, ingeniería y fabricantes",
+         "header_size": "p",
+         "_css_classes": "fs-emp-ecosistema__tag fs-emp-ecosistema__tag--epc"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "f09be79",
+        "elType": "widget",
+        "settings": {
+         "title": "Banca, fondos y desarrolladores",
+         "header_size": "p",
+         "_css_classes": "fs-emp-ecosistema__tag fs-emp-ecosistema__tag--banca"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "2af8983",
+        "elType": "widget",
+        "settings": {
+         "title": "Cliente final",
+         "header_size": "p",
+         "_css_classes": "fs-emp-ecosistema__tag fs-emp-ecosistema__tag--cliente"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "e7309ce",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-emp-ecosistema__roles"
+    },
+    "elements": [
+     {
+      "id": "6a4c26e",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-ecosistema__rol fs-emp-ecosistema__rol--epc"
+      },
+      "elements": [
+       {
+        "id": "126e79e",
+        "elType": "widget",
+        "settings": {
+         "title": "EPC, ingeniería y fabricantes",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-ecosistema__rol-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "17b3368",
+        "elType": "widget",
+        "settings": {
+         "editor": "<ul><li>Mantienen la relación con el cliente final.</li><li>Ejecutan la instalación de la planta completa y responden con garantías globales.</li><li>Lideran el diseño eléctrico y el suministro de paneles, inversores y cableado.</li></ul>",
+         "_css_classes": "fs-emp-ecosistema__rol-list"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "7437fbb",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-ecosistema__rol fs-emp-ecosistema__rol--isigenere"
+      },
+      "elements": [
+       {
+        "id": "1911ca3",
+        "elType": "widget",
+        "settings": {
+         "title": "Isigenere",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-ecosistema__rol-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "962c0af",
+        "elType": "widget",
+        "settings": {
+         "editor": "<ul><li>Apoyo experto continuo para la toma de decisiones.</li><li>Soporte técnico desde el primer día.</li><li>Recomendaciones fundamentadas.</li><li>Datos rigurosos y análisis propio.</li><li>Documentación técnica clara y detallada.</li><li>Tecnología flotante propia y patentada.</li><li>Fabricación del sistema flotante.</li></ul>",
+         "_css_classes": "fs-emp-ecosistema__rol-list"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "3194113",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-ecosistema__rol fs-emp-ecosistema__rol--banca"
+      },
+      "elements": [
+       {
+        "id": "35fe4b1",
+        "elType": "widget",
+        "settings": {
+         "title": "Banca, fondos y desarrolladores",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-ecosistema__rol-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "2109125",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Aportan la relación comercial y los mecanismos de financiación que hacen posible la ejecución del proyecto:</p>",
+         "_css_classes": "fs-emp-ecosistema__rol-text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "bd2e673",
+        "elType": "widget",
+        "settings": {
+         "editor": "<ul><li>PPA</li><li>Renting</li><li>Subvenciones</li><li>Otras fórmulas</li></ul>",
+         "_css_classes": "fs-emp-ecosistema__rol-list"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "123d0c9",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-emp-modelo",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "6e603cb",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-emp-modelo__inner"
+    },
+    "elements": [
+     {
+      "id": "20be7af",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-modelo__col"
+      },
+      "elements": [
+       {
+        "id": "8ef716d",
+        "elType": "widget",
+        "settings": {
+         "title": "Un modelo en el que ganamos todos",
+         "header_size": "h2",
+         "_css_classes": "fs-emp-modelo__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "a413000",
+        "elType": "widget",
+        "settings": {
+         "editor": "<ul><li>Menos riesgo</li><li>Plazos más cortos</li><li>Solución completa y consolidada</li></ul>",
+         "_css_classes": "fs-emp-modelo__list"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "769c169",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-modelo__cita"
+      },
+      "elements": [
+       {
+        "id": "5ae718d",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Cuando los intereses de todos los participantes están alineados, el proyecto fluye. Ese es el papel que ocupamos en la cadena de valor de la energía solar flotante.</p>",
+         "_css_classes": "fs-emp-modelo__quote"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "1ca658e",
+        "elType": "widget",
+        "settings": {
+         "title": "Andrés Franco, CEO de Isigenere",
+         "header_size": "p",
+         "_css_classes": "fs-emp-modelo__author"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "5a4b84a",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-emp-historia",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "836bed0",
+    "elType": "widget",
+    "settings": {
+     "title": "Casi 20 años <strong>mejorando nuestra tecnología</strong>",
+     "header_size": "h2",
+     "_css_classes": "fs-emp-historia__title"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "8bfa767",
+    "elType": "widget",
+    "settings": {
+     "editor": "<p>Filosofía Kaizen, mejora continua desde el primer día: seis versiones del producto con un mismo objetivo, hacerlo más seguro, más duradero y más eficiente.</p>",
+     "_css_classes": "fs-emp-historia__intro"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   },
+   {
+    "id": "3736826",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-emp-hcar"
+    },
+    "elements": [
+     {
+      "id": "ec386fc",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-hcar__track"
+      },
+      "elements": [
+       {
+        "id": "1191b06",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-hcar__item"
+        },
+        "elements": [
+         {
+          "id": "96baae6",
+          "elType": "widget",
+          "settings": {
+           "title": "<span>2008</span>",
+           "header_size": "p",
+           "_css_classes": "fs-emp-hcar__year"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "9e250ec",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-hcar__titles"
+          },
+          "elements": [
+           {
+            "id": "63c2a1e",
+            "elType": "widget",
+            "settings": {
+             "title": "Fundación de Isigenere:",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "8cb9431",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Pioneros en solar flotante a nivel mundial con la primera versión de Isifloating patentada.</p>",
+           "_css_classes": "fs-emp-hcar__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "962662d",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-hcar__item"
+        },
+        "elements": [
+         {
+          "id": "f88e598",
+          "elType": "widget",
+          "settings": {
+           "title": "<span>2009</span>",
+           "header_size": "p",
+           "_css_classes": "fs-emp-hcar__year"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "cc6087a",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-hcar__titles"
+          },
+          "elements": [
+           {
+            "id": "351f84e",
+            "elType": "widget",
+            "settings": {
+             "title": "Primer proyecto con tecnología Isifloating:",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "c285f62",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Lanzamiento de la primera planta solar flotante con tecnología Isifloating de venta de energía a la red en Agost (España). Hoy sigue en operación continua.</p>",
+           "_css_classes": "fs-emp-hcar__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "d07854d",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-hcar__item"
+        },
+        "elements": [
+         {
+          "id": "2b71d37",
+          "elType": "widget",
+          "settings": {
+           "title": "<span>2015</span>",
+           "header_size": "p",
+           "_css_classes": "fs-emp-hcar__year"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "dfdb7fa",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-hcar__titles"
+          },
+          "elements": [
+           {
+            "id": "63b7628",
+            "elType": "widget",
+            "settings": {
+             "title": "Isifloating 2.0:",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "d04f2c6",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Fabricación por termoconformado, uso exclusivo de plástico en la estructura, inclinación 5º que mejora el rendimiento aerodinámico, inclusión de conexión entre flotadores que aumenta la resistencia mecánica.</p>",
+           "_css_classes": "fs-emp-hcar__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "d415d10",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-hcar__item"
+        },
+        "elements": [
+         {
+          "id": "b0bc8d1",
+          "elType": "widget",
+          "settings": {
+           "title": "<span>2017</span>",
+           "header_size": "p",
+           "_css_classes": "fs-emp-hcar__year"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "c4b90c0",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-hcar__titles"
+          },
+          "elements": [
+           {
+            "id": "dbce88d",
+            "elType": "widget",
+            "settings": {
+             "title": "Isifloating 3.0:",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "3daaf30",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Soporte para paneles de mayor tamaño, flotador apilable que reduce costes logísticos, incorpora HDPE para uniones, tornillos y tuercas.</p>",
+           "_css_classes": "fs-emp-hcar__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "e8f26bb",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-hcar__item"
+        },
+        "elements": [
+         {
+          "id": "21af276",
+          "elType": "widget",
+          "settings": {
+           "title": "<span>2019</span>",
+           "header_size": "p",
+           "_css_classes": "fs-emp-hcar__year"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "0698f20",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-hcar__titles"
+          },
+          "elements": [
+           {
+            "id": "497d03a",
+            "elType": "widget",
+            "settings": {
+             "title": "Primer proyecto internacional en Leyda, Chile, sobre una gran balsa de riego.",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "471a3bf",
+            "elType": "widget",
+            "settings": {
+             "title": "Isifloating 4.0:",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "513aed3",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Fabricación por inyección más precisa, mayor espesor en zonas críticas, etiquetado de flotadores para agilizar el montaje, flotadores de pasillo que facilita O&amp;M e incorpora conectores de PA6 y fibra de vidrio, pantalanes para reducir fatiga y tamaño de ola.</p>",
+           "_css_classes": "fs-emp-hcar__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "4c07919",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-hcar__item"
+        },
+        "elements": [
+         {
+          "id": "2cc43e2",
+          "elType": "widget",
+          "settings": {
+           "title": "<span>2020</span>",
+           "header_size": "p",
+           "_css_classes": "fs-emp-hcar__year"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "1766e10",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-hcar__titles"
+          },
+          "elements": [
+           {
+            "id": "0fec81c",
+            "elType": "widget",
+            "settings": {
+             "title": "Proyecto en un gran embalse en España para Acciona (Sierra Brava).",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "e2f714e",
+            "elType": "widget",
+            "settings": {
+             "title": "Primeros proyectos internacionales en Europa:",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "ed09f56",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>En Alemania sobre una cantera activa.<br> En Holanda sobre una balsa de riego.</p>",
+           "_css_classes": "fs-emp-hcar__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "ff5c264",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-hcar__item"
+        },
+        "elements": [
+         {
+          "id": "c035437",
+          "elType": "widget",
+          "settings": {
+           "title": "<span>2021</span>",
+           "header_size": "p",
+           "_css_classes": "fs-emp-hcar__year"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "261ec31",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-hcar__titles"
+          },
+          "elements": [
+           {
+            "id": "f51e37d",
+            "elType": "widget",
+            "settings": {
+             "title": "Desarrollo de nueva fórmula para fabricar flotadores: más ligeros y con menor huella CO₂.",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "016b664",
+            "elType": "widget",
+            "settings": {
+             "title": "Primer proyecto en un cuerpo de agua salada en Holanda: lago de agua reclamada al mar.",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "6b1cc46",
+            "elType": "widget",
+            "settings": {
+             "title": "Primeros proyectos en Asia y en África:",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "fa7d3c0",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>En Israel en balsa de tratamiento de agua.<br> En Kenia sobre una balsa de riego con vida acuática.</p>",
+           "_css_classes": "fs-emp-hcar__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "a5f1791",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-hcar__item"
+        },
+        "elements": [
+         {
+          "id": "8c1029c",
+          "elType": "widget",
+          "settings": {
+           "title": "<span>2022</span>",
+           "header_size": "p",
+           "_css_classes": "fs-emp-hcar__year"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "98f25fc",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-hcar__titles"
+          },
+          "elements": [
+           {
+            "id": "e122c0c",
+            "elType": "widget",
+            "settings": {
+             "title": "Isifloating 5.0:",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "889824d",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Soporte para paneles de mayor tamaño, flotadores secundarios de mayor flotabilidad, varios sistemas de fijación de panel.</p>",
+           "_css_classes": "fs-emp-hcar__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "38c6dfe",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-hcar__item"
+        },
+        "elements": [
+         {
+          "id": "a8a1cdd",
+          "elType": "widget",
+          "settings": {
+           "title": "<span>2023</span>",
+           "header_size": "p",
+           "_css_classes": "fs-emp-hcar__year"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "0925a7f",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-hcar__titles"
+          },
+          "elements": [
+           {
+            "id": "69565a4",
+            "elType": "widget",
+            "settings": {
+             "title": "Proyecto Alqueva premiado por su innovación: EUSEW 2023:",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "a2fa52f",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>La mayor planta solar flotante híbrida con hidroeléctrica y almacenamiento de Europa. Galardonado por la Comisión Europea en la categoría de Innovación de los European Sustainable Energy Awards.</p>",
+           "_css_classes": "fs-emp-hcar__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "cd52059",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-hcar__item"
+        },
+        "elements": [
+         {
+          "id": "b4e872b",
+          "elType": "widget",
+          "settings": {
+           "title": "<span>2024</span>",
+           "header_size": "p",
+           "_css_classes": "fs-emp-hcar__year"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "9279c3f",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-hcar__titles"
+          },
+          "elements": [
+           {
+            "id": "dd43430",
+            "elType": "widget",
+            "settings": {
+             "title": "Primer proyecto en balsa de acuicultura:",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "d295c98",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>En Ecuador, sobre una camaronera.</p>",
+           "_css_classes": "fs-emp-hcar__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "1b8bfc4",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-hcar__item"
+        },
+        "elements": [
+         {
+          "id": "8296a56",
+          "elType": "widget",
+          "settings": {
+           "title": "<span>2025</span>",
+           "header_size": "p",
+           "_css_classes": "fs-emp-hcar__year"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "cff81d5",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-hcar__titles"
+          },
+          "elements": [
+           {
+            "id": "1dec412",
+            "elType": "widget",
+            "settings": {
+             "title": "Firmamos el proyecto Nº 100.",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "c15b37b",
+            "elType": "widget",
+            "settings": {
+             "title": "Isifloating 6.0:",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "fc1907f",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Soporte para paneles de mayor dimensión, optimización del sistema de pantalanes introduciendo soporte para centros de transformación, nuevos flotadores Snow para zonas con alta carga de nieve.</p>",
+           "_css_classes": "fs-emp-hcar__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "ead4b8a",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-hcar__item"
+        },
+        "elements": [
+         {
+          "id": "9729d30",
+          "elType": "widget",
+          "settings": {
+           "title": "<span>2026</span>",
+           "header_size": "p",
+           "_css_classes": "fs-emp-hcar__year"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "9129eb1",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-hcar__titles"
+          },
+          "elements": [
+           {
+            "id": "5a43228",
+            "elType": "widget",
+            "settings": {
+             "title": "Primer proyecto NearShore en Seychelles, sobre una bahía protegida.",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "e770008",
+            "elType": "widget",
+            "settings": {
+             "title": "Proyecto de mayor envergadura de EE.UU.:",
+             "header_size": "h3",
+             "_css_classes": "fs-emp-hcar__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "9a69b45",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Ubicado en Pleasanton sobre dos canteras inundadas, conectada a red, es la mayor planta solar flotante desplegada en EE.UU.</p>",
+           "_css_classes": "fs-emp-hcar__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "484dc9e",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-emp-socio",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "aaa040b",
+    "elType": "widget",
+    "settings": {
+     "title": "Por qué somos <strong>tu socio técnico de confianza</strong>",
+     "header_size": "h2",
+     "_css_classes": "fs-emp-socio__title"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "d3af4e6",
+    "elType": "widget",
+    "settings": {
+     "editor": "<p>Nos implicamos en cada fase del proyecto aportando nuestra experiencia, conocimiento y tecnología desde las etapas iniciales del proyecto y durante toda su vida útil.</p>",
+     "_css_classes": "fs-emp-socio__intro"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   },
+   {
+    "id": "fee9c13",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-emp-socio__cards"
+    },
+    "elements": [
+     {
+      "id": "4af1497",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-socio__card fs-emp-socio__card--tecnologia"
+      },
+      "elements": [
+       {
+        "id": "1c60674",
+        "elType": "widget",
+        "settings": {
+         "title": "Tecnología innovadora probada",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-socio__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "8c7d44b",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Nuestra tecnología patentada, en continua mejora.<br>Incorporamos novedades tecnológicas útiles, eficientes y sostenibles.<br>Desarrollamos proyectos seguros, robustos y duraderos.<br>Aplicamos el control de calidad con rigor, precisión y solvencia.</p>",
+         "_css_classes": "fs-emp-socio__card-text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "b121cb4",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-socio__card fs-emp-socio__card--especializacion"
+      },
+      "elements": [
+       {
+        "id": "4a18a2e",
+        "elType": "widget",
+        "settings": {
+         "title": "Especialización en solar flotante",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-socio__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "c4a61c2",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Nos dedicamos en exclusiva a sistemas solares flotantes.<br>Somos reconocidos como expertos a nivel internacional.<br>Aportamos valor real a nuestros clientes optimizando los proyectos.<br>Impulsamos el avance de la energía solar flotante.</p>",
+         "_css_classes": "fs-emp-socio__card-text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "7708c4a",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-socio__card fs-emp-socio__card--ingenieria"
+      },
+      "elements": [
+       {
+        "id": "c040c90",
+        "elType": "widget",
+        "settings": {
+         "title": "Ingeniería rigurosa y documentada",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-socio__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "29bf36c",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Diseñamos soluciones sólidas, argumentadas y verificables.<br>Facilitamos decisiones informadas y certeras.<br>Partimos de datos precisos y rigurosos.<br>Analizamos todas las variables necesarias y argumentamos cada detalle.</p>",
+         "_css_classes": "fs-emp-socio__card-text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "1d48972",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-socio__card fs-emp-socio__card--acompanamiento"
+      },
+      "elements": [
+       {
+        "id": "db8309e",
+        "elType": "widget",
+        "settings": {
+         "title": "Acompañamiento experto y cercano",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-socio__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "d25a3bb",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Damos soporte técnico en cada fase del proyecto.<br>Combinamos solvencia técnica con un equipo accesible y comprometido.<br>Construimos relaciones a largo plazo basadas en la confianza y el respeto.<br>Creamos un ecosistema de compañías especializado en hacer realidad proyectos solares flotantes.</p>",
+         "_css_classes": "fs-emp-socio__card-text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "a9d5ad7",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-emp-mvv",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "6da8188",
+    "elType": "widget",
+    "settings": {
+     "title": "<strong>Qué</strong> nos mueve, a <strong>dónde</strong> vamos<br>y <strong>cómo</strong> trabajamos",
+     "header_size": "h2",
+     "_css_classes": "fs-emp-mvv__title"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "25ed997",
+    "elType": "widget",
+    "settings": {
+     "tabs": [
+      {
+       "_id": "7dbac28",
+       "tab_title": "Misión"
+      },
+      {
+       "_id": "e558504",
+       "tab_title": "Visión"
+      },
+      {
+       "_id": "dd68185",
+       "tab_title": "Valores"
+      }
+     ],
+     "breakpoint_selector": "none",
+     "tabs_justify_horizontal": "center",
+     "_css_classes": "fs-emp-tabs"
+    },
+    "elements": [
+     {
+      "id": "5cf2012",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-tabs__panel fs-emp-tabs__panel--1"
+      },
+      "elements": [
+       {
+        "id": "e7ca04c",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Diseñar, desarrollar y suministrar soluciones de energía solar flotante que transforman superficies de agua en fuentes de energía limpia, facilitando decisiones informadas y certeras mediante documentación clara y criterio técnico experto.</p>",
+         "_css_classes": "fs-emp-tabs__lead"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "15464f2",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-tabs__cards"
+        },
+        "elements": [
+         {
+          "id": "e339e04",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3659,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-lapiz.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Soluciones a medida",
+           "description_text": "Adaptamos cada sistema al cuerpo de agua, su entorno y las necesidades del proyecto.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         },
+         {
+          "id": "c91125f",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3660,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-escudo.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Rigor en cada fase",
+           "description_text": "Sustentamos las decisiones en cálculos, criterios de ingeniería y documentación sólida.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         },
+         {
+          "id": "5052611",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3661,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-documento.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Decisiones informadas",
+           "description_text": "Información clara y estructurada para que clientes y socios evalúen opciones con seguridad.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         },
+         {
+          "id": "5b73b72",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3662,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-personas.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Criterio experto",
+           "description_text": "Somos el interlocutor técnico que explica, justifica y ajusta según evoluciona el proyecto.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "eb13016",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-tabs__panel fs-emp-tabs__panel--2"
+      },
+      "elements": [
+       {
+        "id": "270f5f3",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Impulsar la adopción global de la energía solar flotante como solución clave para la transición energética, manteniendo nuestra esencia: ingeniería rigurosa, relaciones humanas sólidas y creatividad aplicada.</p>",
+         "_css_classes": "fs-emp-tabs__lead"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "8761f1a",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-tabs__cards"
+        },
+        "elements": [
+         {
+          "id": "4d0229c",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3663,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-globo.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Expansión del solar flotante",
+           "description_text": "Proyectos que demuestran su viabilidad, seguridad y eficiencia en distintos contextos y países.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         },
+         {
+          "id": "04aded6",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3664,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-medalla.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Referencia en rigor y claridad",
+           "description_text": "Aportamos mucho más que sistemas flotantes: también explicamos y documentamos con precisión.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         },
+         {
+          "id": "21b4bb7",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3665,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-enlace.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Relaciones a largo plazo",
+           "description_text": "Colaboración continua con clientes y socios, más allá de proyectos puntuales.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         },
+         {
+          "id": "64fa43d",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3666,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-bombilla.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Creatividad responsable",
+           "description_text": "Innovamos sin renunciar a la seguridad, la sostenibilidad y la fiabilidad técnica.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "38c40ac",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-tabs__panel fs-emp-tabs__panel--3"
+      },
+      "elements": [
+       {
+        "id": "d6a038a",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Nuestra brújula diaria: describen cómo trabajamos, cómo resolvemos los desafíos y cómo nos relacionamos con clientes y socios.</p>",
+         "_css_classes": "fs-emp-tabs__lead"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "79acf13",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-tabs__cards"
+        },
+        "elements": [
+         {
+          "id": "1d1b0ec",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3666,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-bombilla.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Innovación aplicada",
+           "description_text": "Mejora continua con propósito, con novedades tecnológicas útiles y eficientes.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         },
+         {
+          "id": "f910e67",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3660,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-escudo.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Excelencia técnica",
+           "description_text": "Sistemas seguros, robustos y adaptados a cada entorno, con el máximo rigor y precisión.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         },
+         {
+          "id": "7456029",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3667,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-check.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Fiabilidad",
+           "description_text": "Cumplimos lo que prometemos: soluciones duraderas y decisiones responsables.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         },
+         {
+          "id": "bf2c591",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3665,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-enlace.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Colaboración y transparencia",
+           "description_text": "Relaciones sólidas basadas en la confianza, el respeto y el intercambio de conocimiento.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         },
+         {
+          "id": "88e6098",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3662,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-personas.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Acompañamiento experto",
+           "description_text": "Experiencia, criterio técnico y cercanía en cada fase del proyecto.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         },
+         {
+          "id": "ef38359",
+          "elType": "widget",
+          "settings": {
+           "selected_icon": {
+            "value": {
+             "id": 3668,
+             "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-mvv-hoja.svg"
+            },
+            "library": "svg"
+           },
+           "title_text": "Compromiso sostenible",
+           "description_text": "Energía limpia aprovechando superficies de agua de forma responsable.",
+           "title_size": "h3",
+           "position": "top",
+           "_css_classes": "fs-emp-tabs__card"
+          },
+          "elements": [],
+          "widgetType": "icon-box"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "widgetType": "nested-tabs"
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "a12893a",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-emp-equipo",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "e87307b",
+    "elType": "widget",
+    "settings": {
+     "title": "Nuestro <strong>equipo directivo</strong>",
+     "header_size": "h2",
+     "_css_classes": "fs-emp-equipo__title"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "e6323f2",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-emp-personas fs-emp-personas--directivos"
+    },
+    "elements": [
+     {
+      "id": "3b3fca4",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-personas__card"
+      },
+      "elements": [
+       {
+        "id": "77dda3f",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 125,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/andres-franco-circulo-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-emp-personas__photo"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "c553db6",
+        "elType": "widget",
+        "settings": {
+         "title": "Andrés Franco",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-personas__name"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "276814a",
+        "elType": "widget",
+        "settings": {
+         "title": "CEO",
+         "header_size": "p",
+         "_css_classes": "fs-emp-personas__role"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "1e8b1e0",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3670,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-linkedin.svg"
+         },
+         "image_size": "full",
+         "link_to": "custom",
+         "link": {
+          "url": "https://www.linkedin.com/in/andres-franco/",
+          "is_external": "on",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-emp-personas__in"
+        },
+        "elements": [],
+        "widgetType": "image"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "5c140e9",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-personas__card"
+      },
+      "elements": [
+       {
+        "id": "ba71a83",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 126,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/diego-de-cardenas-circulo-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-emp-personas__photo"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "805fddd",
+        "elType": "widget",
+        "settings": {
+         "title": "Diego de Cárdenas",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-personas__name"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "93ece6b",
+        "elType": "widget",
+        "settings": {
+         "title": "COO",
+         "header_size": "p",
+         "_css_classes": "fs-emp-personas__role"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "a265361",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3670,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-linkedin.svg"
+         },
+         "image_size": "full",
+         "link_to": "custom",
+         "link": {
+          "url": "https://www.linkedin.com/in/diego-de-c%C3%A1rdenas/",
+          "is_external": "on",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-emp-personas__in"
+        },
+        "elements": [],
+        "widgetType": "image"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "747dd48",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-personas__card"
+      },
+      "elements": [
+       {
+        "id": "3019672",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 127,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/emili-pons-circulo-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-emp-personas__photo"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "fb64d08",
+        "elType": "widget",
+        "settings": {
+         "title": "Emilio Pons",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-personas__name"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "340888c",
+        "elType": "widget",
+        "settings": {
+         "title": "Director de Ingeniería y Desarrollo",
+         "header_size": "p",
+         "_css_classes": "fs-emp-personas__role"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "096299e",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3670,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-linkedin.svg"
+         },
+         "image_size": "full",
+         "link_to": "custom",
+         "link": {
+          "url": "https://www.linkedin.com/in/emilioponspuig/",
+          "is_external": "on",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-emp-personas__in"
+        },
+        "elements": [],
+        "widgetType": "image"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "0f42501",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-personas__card"
+      },
+      "elements": [
+       {
+        "id": "a9b5792",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 128,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/armando-acosta-circulo-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-emp-personas__photo"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "3956b68",
+        "elType": "widget",
+        "settings": {
+         "title": "Armando Acosta",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-personas__name"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "4a596d9",
+        "elType": "widget",
+        "settings": {
+         "title": "Director de Producción y Logística",
+         "header_size": "p",
+         "_css_classes": "fs-emp-personas__role"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "f5ed8f5",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3670,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-linkedin.svg"
+         },
+         "image_size": "full",
+         "link_to": "custom",
+         "link": {
+          "url": "https://www.linkedin.com/in/armando-acosta-21583767/",
+          "is_external": "on",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-emp-personas__in"
+        },
+        "elements": [],
+        "widgetType": "image"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "e5edc2e",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-personas__card"
+      },
+      "elements": [
+       {
+        "id": "cfd9a81",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 129,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/oscar-rodriguez-circulo-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-emp-personas__photo"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "7c11594",
+        "elType": "widget",
+        "settings": {
+         "title": "Oscar Rodríguez",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-personas__name"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "c4e78f6",
+        "elType": "widget",
+        "settings": {
+         "title": "CFO",
+         "header_size": "p",
+         "_css_classes": "fs-emp-personas__role"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "084dc81",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3670,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-linkedin.svg"
+         },
+         "image_size": "full",
+         "link_to": "custom",
+         "link": {
+          "url": "https://www.linkedin.com/in/oscar-rodriguez-682223/",
+          "is_external": "on",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-emp-personas__in"
+        },
+        "elements": [],
+        "widgetType": "image"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "f3f1f2f",
+    "elType": "widget",
+    "settings": {
+     "editor": "<p>Conecta con nuestro equipo de <strong>Desarrollo de Negocio</strong> y descubre cómo <strong>impulsar tu proyecto solar flotante.</strong></p>",
+     "_css_classes": "fs-emp-equipo__intro"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   },
+   {
+    "id": "ef78368",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-emp-personas fs-emp-personas--negocio"
+    },
+    "elements": [
+     {
+      "id": "8a7865b",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-personas__card"
+      },
+      "elements": [
+       {
+        "id": "ba96d27",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 130,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/adrian-pinole-circulo-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-emp-personas__photo"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "6289148",
+        "elType": "widget",
+        "settings": {
+         "title": "Adrián Piñole",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-personas__name"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "b00d8d1",
+        "elType": "widget",
+        "settings": {
+         "title": "Europa Central y del Norte",
+         "header_size": "p",
+         "_css_classes": "fs-emp-personas__role"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "d1f5ed3",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3670,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-linkedin.svg"
+         },
+         "image_size": "full",
+         "link_to": "custom",
+         "link": {
+          "url": "https://www.linkedin.com/in/adri%C3%A1n-pi%C3%B1ole-campos-b79aab5a/",
+          "is_external": "on",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-emp-personas__in"
+        },
+        "elements": [],
+        "widgetType": "image"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "13f15f2",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-personas__card"
+      },
+      "elements": [
+       {
+        "id": "d785160",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 131,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/damaso-silva-circulo-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-emp-personas__photo"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "51cacac",
+        "elType": "widget",
+        "settings": {
+         "title": "Dâmaso Silva",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-personas__name"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "08661f5",
+        "elType": "widget",
+        "settings": {
+         "title": "Portugal e Italia",
+         "header_size": "p",
+         "_css_classes": "fs-emp-personas__role"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "7c6771b",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3670,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-linkedin.svg"
+         },
+         "image_size": "full",
+         "link_to": "custom",
+         "link": {
+          "url": "https://www.linkedin.com/in/d%C3%A2maso-silva-64476126/",
+          "is_external": "on",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-emp-personas__in"
+        },
+        "elements": [],
+        "widgetType": "image"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "9aab16f",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-personas__card"
+      },
+      "elements": [
+       {
+        "id": "51efc99",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 132,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/felix-amez-circulo-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-emp-personas__photo"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "9756540",
+        "elType": "widget",
+        "settings": {
+         "title": "Félix Amez",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-personas__name"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "653ea3e",
+        "elType": "widget",
+        "settings": {
+         "title": "España",
+         "header_size": "p",
+         "_css_classes": "fs-emp-personas__role"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "a4a3776",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3670,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-linkedin.svg"
+         },
+         "image_size": "full",
+         "link_to": "custom",
+         "link": {
+          "url": "https://www.linkedin.com/in/felix-amez-bdm-pm/",
+          "is_external": "on",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-emp-personas__in"
+        },
+        "elements": [],
+        "widgetType": "image"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "dcebd68",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-personas__card"
+      },
+      "elements": [
+       {
+        "id": "f1ba7c6",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 133,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/jairo-criollo-circulo-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-emp-personas__photo"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "ea52f91",
+        "elType": "widget",
+        "settings": {
+         "title": "Jairo Criollo",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-personas__name"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "bf3cc0f",
+        "elType": "widget",
+        "settings": {
+         "title": "EE. UU.",
+         "header_size": "p",
+         "_css_classes": "fs-emp-personas__role"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "11888bc",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3670,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-linkedin.svg"
+         },
+         "image_size": "full",
+         "link_to": "custom",
+         "link": {
+          "url": "https://www.linkedin.com/in/jcriollo/",
+          "is_external": "on",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-emp-personas__in"
+        },
+        "elements": [],
+        "widgetType": "image"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "a9daefa",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-personas__card"
+      },
+      "elements": [
+       {
+        "id": "ea1a2ce",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 134,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/jose-cordero-ramon-circulo-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-emp-personas__photo"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "8635093",
+        "elType": "widget",
+        "settings": {
+         "title": "José Cordero",
+         "header_size": "h3",
+         "_css_classes": "fs-emp-personas__name"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "fb1d6fb",
+        "elType": "widget",
+        "settings": {
+         "title": "Latinoamérica",
+         "header_size": "p",
+         "_css_classes": "fs-emp-personas__role"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "46f7240",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3670,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/emp-linkedin.svg"
+         },
+         "image_size": "full",
+         "link_to": "custom",
+         "link": {
+          "url": "https://www.linkedin.com/in/jose-cordero-ramon-992558146/",
+          "is_external": "on",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-emp-personas__in"
+        },
+        "elements": [],
+        "widgetType": "image"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "b05a2bf",
+    "elType": "widget",
+    "settings": {
+     "text": "Conectar",
+     "link": {
+      "url": "/contacto/",
+      "is_external": "",
+      "nofollow": "",
+      "custom_attributes": ""
+     },
+     "_css_classes": "fs-emp-equipo__ctas fs-emp-equipo__cta"
+    },
+    "elements": [],
+    "widgetType": "button"
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "08748a5",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-emp-logos",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "13031ff",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-emp-logos__inner"
+    },
+    "elements": [
+     {
+      "id": "e477e24",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>Empresas que<br><strong>ya confían en Isigenere</strong></p>",
+       "_css_classes": "fs-emp-logos__text"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "78182dd",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-emp-marquee"
+      },
+      "elements": [
+       {
+        "id": "ff5e97f",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-emp-marquee__track"
+        },
+        "elements": [
+         {
+          "id": "c8c26ab",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-emp-marquee__half"
+          },
+          "elements": [
+           {
+            "id": "f522981",
+            "elType": "widget",
+            "settings": {
+             "image": {
+              "id": 135,
+              "url": "https://www.isigenere.com/wp-content/uploads/2026/11/whitepine-1.png"
+             },
+             "image_size": "full",
+             "_css_classes": "fs-emp-marquee__logo",
+             "height": {
+              "unit": "px",
+              "size": 45.7,
+              "sizes": []
+             },
+             "height_mobile": {
+              "unit": "px",
+              "size": 36.0,
+              "sizes": []
+             }
+            },
+            "elements": [],
+            "widgetType": "image"
+           },
+           {
+            "id": "93f40c4",
+            "elType": "widget",
+            "settings": {
+             "image": {
+              "id": 136,
+              "url": "https://www.isigenere.com/wp-content/uploads/2026/11/edp-1.png"
+             },
+             "image_size": "full",
+             "_css_classes": "fs-emp-marquee__logo",
+             "height": {
+              "unit": "px",
+              "size": 37.5,
+              "sizes": []
+             },
+             "height_mobile": {
+              "unit": "px",
+              "size": 36.0,
+              "sizes": []
+             }
+            },
+            "elements": [],
+            "widgetType": "image"
+           },
+           {
+            "id": "6d96a81",
+            "elType": "widget",
+            "settings": {
+             "image": {
+              "id": 137,
+              "url": "https://www.isigenere.com/wp-content/uploads/2026/11/edf-1.png"
+             },
+             "image_size": "full",
+             "_css_classes": "fs-emp-marquee__logo",
+             "height": {
+              "unit": "px",
+              "size": 47.3,
+              "sizes": []
+             },
+             "height_mobile": {
+              "unit": "px",
+              "size": 36.0,
+              "sizes": []
+             }
+            },
+            "elements": [],
+            "widgetType": "image"
+           },
+           {
+            "id": "d79152c",
+            "elType": "widget",
+            "settings": {
+             "image": {
+              "id": 138,
+              "url": "https://www.isigenere.com/wp-content/uploads/2026/11/acciona-1.png"
+             },
+             "image_size": "full",
+             "_css_classes": "fs-emp-marquee__logo",
+             "height": {
+              "unit": "px",
+              "size": 49.8,
+              "sizes": []
+             },
+             "height_mobile": {
+              "unit": "px",
+              "size": 36.0,
+              "sizes": []
+             }
+            },
+            "elements": [],
+            "widgetType": "image"
+           },
+           {
+            "id": "4ad5bc6",
+            "elType": "widget",
+            "settings": {
+             "image": {
+              "id": 139,
+              "url": "https://www.isigenere.com/wp-content/uploads/2026/11/canal-isabel-ii.png"
+             },
+             "image_size": "full",
+             "_css_classes": "fs-emp-marquee__logo",
+             "height": {
+              "unit": "px",
+              "size": 56.3,
+              "sizes": []
+             },
+             "height_mobile": {
+              "unit": "px",
+              "size": 36.0,
+              "sizes": []
+             }
+            },
+            "elements": [],
+            "widgetType": "image"
+           },
+           {
+            "id": "de26688",
+            "elType": "widget",
+            "settings": {
+             "image": {
+              "id": 140,
+              "url": "https://www.isigenere.com/wp-content/uploads/2026/11/perpetum.png"
+             },
+             "image_size": "full",
+             "_css_classes": "fs-emp-marquee__logo",
+             "height": {
+              "unit": "px",
+              "size": 26.9,
+              "sizes": []
+             },
+             "height_mobile": {
+              "unit": "px",
+              "size": 25.5,
+              "sizes": []
+             }
+            },
+            "elements": [],
+            "widgetType": "image"
+           },
+           {
+            "id": "5401d34",
+            "elType": "widget",
+            "settings": {
+             "image": {
+              "id": 141,
+              "url": "https://www.isigenere.com/wp-content/uploads/2026/11/mexens.png"
+             },
+             "image_size": "full",
+             "_css_classes": "fs-emp-marquee__logo",
+             "height": {
+              "unit": "px",
+              "size": 22.0,
+              "sizes": []
+             },
+             "height_mobile": {
+              "unit": "px",
+              "size": 19.2,
+              "sizes": []
+             }
+            },
+            "elements": [],
+            "widgetType": "image"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "fe2887c",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios"
+  },
+  "elements": [
+   {
+    "id": "c4198b0",
+    "elType": "widget",
+    "settings": [],
+    "elements": [],
+    "widgetType": "fs-form-estudio"
+   }
+  ],
+  "isInner": false
+ }
+]

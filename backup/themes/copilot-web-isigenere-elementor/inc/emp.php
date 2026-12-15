@@ -10,7 +10,9 @@ defined( 'ABSPATH' ) || exit;
 add_action(
 	'wp_enqueue_scripts',
 	static function () {
-		foreach ( array( 'anim', 'historia', 'mvv' ) as $name ) {
+		// nativo: Compañía con widgets nativos de Elementor (piloto opción B, assets/css/sections/emp-nativo.css). Va ANTES
+		// de historia.js: le arma al carrusel nativo los atributos y botones que historia.js busca.
+		foreach ( array( 'anim', 'nativo', 'historia', 'mvv' ) as $name ) {
 			if ( 'anim' === $name && function_exists( 'fs_es_vista_previa_elementor' ) && fs_es_vista_previa_elementor() ) {
 				continue; // en la vista previa del editor motion.js no corre (inc/apo.php)
 			}

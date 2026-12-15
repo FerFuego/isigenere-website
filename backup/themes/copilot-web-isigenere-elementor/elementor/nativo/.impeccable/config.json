@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "backup/themes/copilot-web-isigenere-elementor/assets/css/sections/emp-nativo.css"
+        ],
+        "createdAt": "2026-12-15T18:56:27.439Z",
+        "reason": "Claude: L535 es espejo generado de emp-modelo.css (borde de la cita del diseño Figma de la página real); emp-nativo.css debe replicarlo idéntico"
+      }
+    ]
+  }
+}
