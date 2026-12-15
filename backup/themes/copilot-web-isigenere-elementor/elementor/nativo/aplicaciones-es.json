@@ -1,0 +1,1787 @@
+[
+ {
+  "id": "41238f8",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-apl-hero",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "0510120",
+    "elType": "widget",
+    "settings": {
+     "image": {
+      "id": 145,
+      "url": "https://www.isigenere.com/wp-content/uploads/2026/11/aplicaciones-torrelaguna-1.webp"
+     },
+     "image_size": "full",
+     "_css_classes": "fs-apl-hero__bg"
+    },
+    "elements": [],
+    "widgetType": "image"
+   },
+   {
+    "id": "6211562",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-apl-hero__content"
+    },
+    "elements": [
+     {
+      "id": "0ad2e03",
+      "elType": "widget",
+      "settings": {
+       "title": "Tu cuerpo de agua.<br><strong>Tu activo energético</strong>",
+       "header_size": "h1",
+       "_css_classes": "fs-apl-hero__title"
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "97daef5",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>Isifloating funciona en balsas de riego, embalses, canteras inundadas y balsas industriales, aportando fiabilidad y durabilidad a tu planta solar flotante.<br>Tecnología probada. Proyectos reales.</p>",
+       "_css_classes": "fs-apl-hero__text"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "0ea62ca",
+      "elType": "widget",
+      "settings": {
+       "text": "OBTENER ESTUDIO INICIAL",
+       "link": {
+        "url": "#estudio-viabilidad",
+        "is_external": "",
+        "nofollow": "",
+        "custom_attributes": ""
+       },
+       "_css_classes": "fs-apl-hero__actions fs-apl-hero__cta"
+      },
+      "elements": [],
+      "widgetType": "button"
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "232d19b",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-apl-entornos",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "8e2bcb4",
+    "elType": "widget",
+    "settings": {
+     "title": "Cada entorno,<br><strong>una respuesta técnica</strong>",
+     "header_size": "h2",
+     "_css_classes": "fs-apl-entornos__title"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "a0cade5",
+    "elType": "widget",
+    "settings": {
+     "editor": "<p>El análisis previo determina nuestro diseño. Calculamos cada proyecto con los datos reales de viento, oleaje, batimetría que nos suministras para maximizar su vida útil.</p>",
+     "_css_classes": "fs-apl-entornos__intro"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   },
+   {
+    "id": "948bdc5",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-serv-tabs fs-apl-entornos__tabs fs-no-reveal"
+    },
+    "elements": [
+     {
+      "id": "9c4f8ee",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-serv-tabs__bar"
+      },
+      "elements": [
+       {
+        "id": "dd89fc1",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-tab"
+        },
+        "elements": [
+         {
+          "id": "95e404a",
+          "elType": "widget",
+          "settings": {
+           "title": "01",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "7bf471d",
+          "elType": "widget",
+          "settings": {
+           "title": "Balsas",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__title",
+           "link": {
+            "url": "#balsas",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "4567cf2",
+          "elType": "widget",
+          "settings": {
+           "title": "Poco oleaje, más superficie de agua.",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__text"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "07ed818",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-tab"
+        },
+        "elements": [
+         {
+          "id": "e6b5a46",
+          "elType": "widget",
+          "settings": {
+           "title": "02",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "00170f5",
+          "elType": "widget",
+          "settings": {
+           "title": "Embalses y lagos",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__title",
+           "link": {
+            "url": "#embalses-y-lagos",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "0d073f4",
+          "elType": "widget",
+          "settings": {
+           "title": "Gran variación de nivel, oleaje y viento.",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__text"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "e040b4d",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-tab"
+        },
+        "elements": [
+         {
+          "id": "5e1f05b",
+          "elType": "widget",
+          "settings": {
+           "title": "03",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "52ebbfc",
+          "elType": "widget",
+          "settings": {
+           "title": "Canteras y minas",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__title",
+           "link": {
+            "url": "#canteras-y-minas",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "2e26650",
+          "elType": "widget",
+          "settings": {
+           "title": "Fuente de energía limpia y estable.",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__text"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "e390b9d",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-tab"
+        },
+        "elements": [
+         {
+          "id": "4e8e864",
+          "elType": "widget",
+          "settings": {
+           "title": "04",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "8b72cb7",
+          "elType": "widget",
+          "settings": {
+           "title": "Singulares",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__title",
+           "link": {
+            "url": "#singulares",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "a7d6b07",
+          "elType": "widget",
+          "settings": {
+           "title": "Soluciones para entornos diferentes.",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__text"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "ef5c87d",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-apl-entornos__rows"
+    },
+    "elements": [
+     {
+      "id": "cb80536",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-entornos__row",
+       "_element_id": "balsas"
+      },
+      "elements": [
+       {
+        "id": "93793fd",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 146,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a2-balsas-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-entornos__img"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "a2e2548",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-entornos__body"
+        },
+        "elements": [
+         {
+          "id": "e530e47",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-apl-entornos__badge fs-reveal"
+          },
+          "elements": [
+           {
+            "id": "5920347",
+            "elType": "widget",
+            "settings": {
+             "title": "01",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__num"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "4638226",
+            "elType": "widget",
+            "settings": {
+             "title": "Balsas",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__label"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "cf3850a",
+          "elType": "widget",
+          "settings": {
+           "title": "Poco oleaje. Instalaciones que abarcan más superficie de agua.",
+           "header_size": "h3",
+           "_css_classes": "fs-apl-entornos__heading fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "ed4c6d0",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Comunidades de regantes, cooperativas agrícolas, centros de datos, gestores de agua y desarrolladores que transforman sus balsas en activos valiosos:</p>",
+           "_css_classes": "fs-apl-entornos__text fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "e4593fc",
+          "elType": "widget",
+          "settings": {
+           "editor": "<ul><li>Anclajes exteriores para balsas con geomembrana.</li><li>Amarres de gran recorrido para variación de nivel.</li><li>Máxima ocupación de superficie gracias a la ausencia de oleaje fuerte.</li><li>Posibilidad de posarse en el fondo de la balsa o en los taludes incluso de balsas irregulares.</li></ul>",
+           "_css_classes": "fs-apl-entornos__list fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "fb0de70",
+          "elType": "widget",
+          "settings": {
+           "text": "OBTENER UN ESTUDIO INICIAL",
+           "link": {
+            "url": "#estudio-viabilidad",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           },
+           "_css_classes": "fs-apl-entornos__actions fs-apl-entornos__cta fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "button"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "418a9d1",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-entornos__row",
+       "_element_id": "embalses-y-lagos"
+      },
+      "elements": [
+       {
+        "id": "228b3b9",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 147,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a3-embalses-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-entornos__img"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "7da6eae",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-entornos__body"
+        },
+        "elements": [
+         {
+          "id": "71f9629",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-apl-entornos__badge fs-reveal"
+          },
+          "elements": [
+           {
+            "id": "184f6db",
+            "elType": "widget",
+            "settings": {
+             "title": "02",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__num"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "c77aed3",
+            "elType": "widget",
+            "settings": {
+             "title": "Embalses y lagos",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__label"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "44fcb3e",
+          "elType": "widget",
+          "settings": {
+           "title": "Gran variación de nivel, oleaje y viento. Operación estable.",
+           "header_size": "h3",
+           "_css_classes": "fs-apl-entornos__heading fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "6116ef0",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Utilities y grandes eléctricas con hidroeléctricas, administraciones hidrográficas, gestores de presas y abastecimiento, IPPs y desarrolladores a gran escala que rentabilizan sus recursos.</p>",
+           "_css_classes": "fs-apl-entornos__text fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "e4d2ab4",
+          "elType": "widget",
+          "settings": {
+           "editor": "<ul><li>Amarre elástico para variaciones notables de nivel.</li><li>Rompeolas perimetrales que reducen fatiga por fetch.</li><li>Estructura de islas independientes, fácil de instalar por fases.</li><li>Integración con infraestructura hidráulica existente.</li></ul>",
+           "_css_classes": "fs-apl-entornos__list fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "a8ab110",
+          "elType": "widget",
+          "settings": {
+           "text": "OBTENER UN ESTUDIO INICIAL",
+           "link": {
+            "url": "#estudio-viabilidad",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           },
+           "_css_classes": "fs-apl-entornos__actions fs-apl-entornos__cta fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "button"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "e9ad729",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-entornos__row",
+       "_element_id": "canteras-y-minas"
+      },
+      "elements": [
+       {
+        "id": "1935ebc",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 148,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a4-canteras-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-entornos__img"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "4e5e2f4",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-entornos__body"
+        },
+        "elements": [
+         {
+          "id": "7abb612",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-apl-entornos__badge fs-reveal"
+          },
+          "elements": [
+           {
+            "id": "c312157",
+            "elType": "widget",
+            "settings": {
+             "title": "03",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__num"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "4aac398",
+            "elType": "widget",
+            "settings": {
+             "title": "Canteras y minas",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__label"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "1b746cc",
+          "elType": "widget",
+          "settings": {
+           "title": "Canteras inactivas. Fuente de energía limpia y estable.",
+           "header_size": "h3",
+           "_css_classes": "fs-apl-entornos__heading fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "bb929af",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Empresas de áridos, cemento y minería; gestores de canteras en explotación o restauración; industria pesada con autoconsumo elevado; desarrolladores que buscan suelo y agua antropizados.</p>",
+           "_css_classes": "fs-apl-entornos__text fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "2db9e46",
+          "elType": "widget",
+          "settings": {
+           "editor": "<ul><li>Anclaje a talud rocoso por su fondo irregular y profundidad.</li><li>Amarres que absorben el desnivel de agua por vaciado o incremento.</li><li>Batimetría y análisis geotécnico de taludes para ubicación segura.</li><li>Convivencia con actividad minera.</li></ul>",
+           "_css_classes": "fs-apl-entornos__list fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "72909e5",
+          "elType": "widget",
+          "settings": {
+           "text": "OBTENER UN ESTUDIO INICIAL",
+           "link": {
+            "url": "#estudio-viabilidad",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           },
+           "_css_classes": "fs-apl-entornos__actions fs-apl-entornos__cta fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "button"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "37b5f68",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-entornos__row",
+       "_element_id": "singulares"
+      },
+      "elements": [
+       {
+        "id": "973adbd",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 149,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a5-singulares-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-entornos__img"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "0fff578",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-entornos__body"
+        },
+        "elements": [
+         {
+          "id": "645311f",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-apl-entornos__badge fs-reveal"
+          },
+          "elements": [
+           {
+            "id": "f403928",
+            "elType": "widget",
+            "settings": {
+             "title": "04",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__num"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "f6ad746",
+            "elType": "widget",
+            "settings": {
+             "title": "Singulares",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__label"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "ee3c0f3",
+          "elType": "widget",
+          "settings": {
+           "title": "Soluciones específicas para entornos diferentes.",
+           "header_size": "h3",
+           "_css_classes": "fs-apl-entornos__heading fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "f7f084e",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Acuicultura y camaroneras, utilities e IPPs en proyectos nearshore, administraciones insulares y territorios con escasez de suelo, gestores de canales y balsas industriales con aguas de proceso.</p>",
+           "_css_classes": "fs-apl-entornos__text fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "ff925e7",
+          "elType": "widget",
+          "settings": {
+           "editor": "<ul><li>Estructuras y amarres verificados frente a ola, corriente y marea.</li><li>Sombreo que mejora el cultivo y regula temperatura del agua.</li><li>Compatibilidad con aguas salinas o residuales.</li><li>Soluciones lineales para grandes canales.</li></ul>",
+           "_css_classes": "fs-apl-entornos__list fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "e69e3c0",
+          "elType": "widget",
+          "settings": {
+           "text": "OBTENER UN ESTUDIO INICIAL",
+           "link": {
+            "url": "#estudio-viabilidad",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           },
+           "_css_classes": "fs-apl-entornos__actions fs-apl-entornos__cta fs-reveal"
+          },
+          "elements": [],
+          "widgetType": "button"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "34ec51b",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-apl-superficies",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "1a6b8b0",
+    "elType": "widget",
+    "settings": {
+     "title": "Una tecnología <strong>diseñada para superficies de agua</strong>",
+     "header_size": "h2",
+     "_css_classes": "fs-apl-superficies__title"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "cff64fb",
+    "elType": "widget",
+    "settings": {
+     "editor": "<p>Cada cuerpo de agua es único. La solución técnica de Isigenere también. Nuestra tecnología Isifloating se adapta con soluciones específicas para cada uno.</p>",
+     "_css_classes": "fs-apl-superficies__intro"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   },
+   {
+    "id": "b21343a",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-apl-superficies__cards"
+    },
+    "elements": [
+     {
+      "id": "def4596",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-superficies__card"
+      },
+      "elements": [
+       {
+        "id": "baf0ed5",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3313,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/Isigenere_A6_Balsa.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-superficies__img"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "d5f6e4e",
+        "elType": "widget",
+        "settings": {
+         "title": "Balsas",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-superficies__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "0d03e20",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Cuerpos de agua artificiales de uso agrícola o industrial, con nivel variable y sin oleaje relevante.</p>",
+         "_css_classes": "fs-apl-superficies__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "1ba87a2",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-superficies__tags"
+        },
+        "elements": [
+         {
+          "id": "dd12b79",
+          "elType": "widget",
+          "settings": {
+           "title": "Ahorro energía",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "655dbf4",
+          "elType": "widget",
+          "settings": {
+           "title": "Menos evaporación",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "90159ec",
+          "elType": "widget",
+          "settings": {
+           "title": "Libera suelo productivo",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "b62143a",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-superficies__card"
+      },
+      "elements": [
+       {
+        "id": "20cd280",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 151,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a7-embalses-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-superficies__img"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "fc430df",
+        "elType": "widget",
+        "settings": {
+         "title": "Embalses y lagos",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-superficies__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "c62cc2c",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Grandes superficies naturales o reguladas por presas con profundidad elevada, oleaje por fetch o variaciones de nivel importantes.</p>",
+         "_css_classes": "fs-apl-superficies__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "75cfa31",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-superficies__tags"
+        },
+        "elements": [
+         {
+          "id": "a99f59b",
+          "elType": "widget",
+          "settings": {
+           "title": "Escalable",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "4251b62",
+          "elType": "widget",
+          "settings": {
+           "title": "Bancable",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "d426c73",
+          "elType": "widget",
+          "settings": {
+           "title": "Hibridación",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "5a7eef7",
+          "elType": "widget",
+          "settings": {
+           "title": "Objetivos ESG",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "10e7dd2",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-superficies__card"
+      },
+      "elements": [
+       {
+        "id": "52dba80",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 152,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a9-singulares-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-superficies__img"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "10a4bc5",
+        "elType": "widget",
+        "settings": {
+         "title": "Canteras y minas",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-superficies__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "623dcd7",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Cavidades de gran profundidad con taludes rocosos y fondo irregular, con variaciones de nivel condicionadas por bombeo o llenado por lluvia.</p>",
+         "_css_classes": "fs-apl-superficies__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "9ba36af",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-superficies__tags"
+        },
+        "elements": [
+         {
+          "id": "97f9de8",
+          "elType": "widget",
+          "settings": {
+           "title": "Anclaje a roca",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "d8fbfba",
+          "elType": "widget",
+          "settings": {
+           "title": "Optimiza activos",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "1211fdb",
+          "elType": "widget",
+          "settings": {
+           "title": "Crecimiento por fases",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "04c2a07",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-superficies__card"
+      },
+      "elements": [
+       {
+        "id": "228a81c",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 153,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a8-canteras-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-superficies__img"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "8eaf3d9",
+        "elType": "widget",
+        "settings": {
+         "title": "Singulares",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-superficies__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "a52dbf3",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Grandes canales para acuicultura, nearshore protegido o balsas con residuos de procesos industriales.</p>",
+         "_css_classes": "fs-apl-superficies__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "a5731ca",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-superficies__tags"
+        },
+        "elements": [
+         {
+          "id": "4afa4d9",
+          "elType": "widget",
+          "settings": {
+           "title": "Entornos corrosivos",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "88ad1d6",
+          "elType": "widget",
+          "settings": {
+           "title": "Marea y oleaje",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "778125c",
+          "elType": "widget",
+          "settings": {
+           "title": "Mejora de productividad",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "8c6a2b5",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-apl-usos",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "cde6101",
+    "elType": "widget",
+    "settings": {
+     "title": "<strong>¿Para qué usas</strong><br> tu cuerpo de agua?",
+     "header_size": "h2",
+     "_css_classes": "fs-apl-usos__title"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "a112f34",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-apl-usos__grid"
+    },
+    "elements": [
+     {
+      "id": "8e61872",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-usos__item"
+      },
+      "elements": [
+       {
+        "id": "9325dc1",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3673,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-riego.svg"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-usos__icon"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "ab7f6dc",
+        "elType": "widget",
+        "settings": {
+         "title": "Riego",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-usos__item-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "0dab6c2",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Balsas y canales destinados a proveer de agua a los campos para su explotación agrícola.</p>",
+         "_css_classes": "fs-apl-usos__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "3451134",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-usos__item"
+      },
+      "elements": [
+       {
+        "id": "85ae9f7",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3674,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-hidroelectrica.svg"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-usos__icon"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "17ca89c",
+        "elType": "widget",
+        "settings": {
+         "title": "Hidroeléctrica",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-usos__item-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "0d9f9f6",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Presas, embalses e instalaciones hidroeléctricas que producen energía directamente del agua.</p>",
+         "_css_classes": "fs-apl-usos__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "a38a3a3",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-usos__item"
+      },
+      "elements": [
+       {
+        "id": "b69dfce",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3675,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-gestion-agua.svg"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-usos__icon"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "a3a0bbc",
+        "elType": "widget",
+        "settings": {
+         "title": "Gestión de agua",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-usos__item-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "ae72dd8",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Espacios de retención de agua para asegurar su suministro o tratamiento para su uso final.</p>",
+         "_css_classes": "fs-apl-usos__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "177c269",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-usos__item"
+      },
+      "elements": [
+       {
+        "id": "ec5a1f5",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3676,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-acuicultura.svg"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-usos__icon"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "61e720f",
+        "elType": "widget",
+        "settings": {
+         "title": "Acuicultura",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-usos__item-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "2d1aee1",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Estanques, balsas y depósitos de cultivo de organismos acuáticos en agua dulce o salada.</p>",
+         "_css_classes": "fs-apl-usos__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "9f5c232",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-usos__item"
+      },
+      "elements": [
+       {
+        "id": "17f83d7",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3677,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-proceso-industrial.svg"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-usos__icon"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "99fe146",
+        "elType": "widget",
+        "settings": {
+         "title": "Proceso industrial",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-usos__item-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "87f0fff",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Balsas, depósitos, lagos, canteras, minas y reservorios utilizados para desarrollar una actividad industrial.</p>",
+         "_css_classes": "fs-apl-usos__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "6a1e1a1",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-usos__item"
+      },
+      "elements": [
+       {
+        "id": "f7aecaf",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3678,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-otros-usos.svg"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-usos__icon"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "1707d34",
+        "elType": "widget",
+        "settings": {
+         "title": "Otros usos",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-usos__item-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "66a262e",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Desde cuerpos de agua naturales para uso recreativo hasta lagos artificiales en zonas residenciales.</p>",
+         "_css_classes": "fs-apl-usos__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "bcd8c76",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-apl-fases",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "7ff33bf",
+    "elType": "widget",
+    "settings": {
+     "title": "Del cuerpo de agua al activo, <strong>en tres fases</strong>:",
+     "header_size": "h2",
+     "_css_classes": "fs-apl-fases__title"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "b6124a6",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-apl-fases__steps"
+    },
+    "elements": [
+     {
+      "id": "fe74945",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-fases__step"
+      },
+      "elements": [
+       {
+        "id": "5f5a3fc",
+        "elType": "widget",
+        "settings": {
+         "title": "01",
+         "header_size": "p",
+         "_css_classes": "fs-apl-fases__num fs-reveal"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "2b7237a",
+        "elType": "widget",
+        "settings": {
+         "title": "Ingeniería y diseño",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-fases__step-title fs-reveal"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "ed90fdc",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Estudiamos el cuerpo de agua, la batimetría, el viento, el oleaje, la operación y la regulación para diseñar un sistema flotante específico con tecnología Isifloating.</p>",
+         "_css_classes": "fs-apl-fases__text fs-reveal"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "95b7bf7",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-fases__step"
+      },
+      "elements": [
+       {
+        "id": "7555a18",
+        "elType": "widget",
+        "settings": {
+         "title": "02",
+         "header_size": "p",
+         "_css_classes": "fs-apl-fases__num fs-reveal"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "ec5dd62",
+        "elType": "widget",
+        "settings": {
+         "title": "Fabricación y suministro",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-fases__step-title fs-reveal"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "2c4ef22",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Fabricamos los componentes del sistema flotante y gestionamos su envío, junto con el sistema de anclaje y amarre, al punto de instalación en el plazo acordado.</p>",
+         "_css_classes": "fs-apl-fases__text fs-reveal"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "9e94869",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-fases__step"
+      },
+      "elements": [
+       {
+        "id": "c91146e",
+        "elType": "widget",
+        "settings": {
+         "title": "03",
+         "header_size": "p",
+         "_css_classes": "fs-apl-fases__num fs-reveal"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "4d3c801",
+        "elType": "widget",
+        "settings": {
+         "title": "Soporte técnico y formación",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-fases__step-title fs-reveal"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "2a67cbc",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Acompañamos la instalación y la vida útil del activo con soporte técnico especializado, formación a instaladores y documentación de buenas prácticas en O&M.</p>",
+         "_css_classes": "fs-apl-fases__text fs-reveal"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "e109f03",
+    "elType": "widget",
+    "settings": {
+     "text": "OBTENER UN ESTUDIO INICIAL",
+     "link": {
+      "url": "#estudio-viabilidad",
+      "is_external": "",
+      "nofollow": "",
+      "custom_attributes": ""
+     },
+     "_css_classes": "fs-apl-fases__actions fs-apl-fases__cta"
+    },
+    "elements": [],
+    "widgetType": "button"
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "5cdf4fc",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios"
+  },
+  "elements": [
+   {
+    "id": "b7ae844",
+    "elType": "widget",
+    "settings": {
+     "faq_cta": "RESOLVER OTRAS DUDAS",
+     "faq_cta_enlace": {
+      "custom_attributes": "",
+      "is_external": "",
+      "nofollow": "",
+      "url": "/preguntas-frecuentes/"
+     },
+     "faq_title": "Lo que más <strong>nos preguntan</strong>",
+     "preguntas": [
+      {
+       "_id": "c530020",
+       "faq_id": "fc60006"
+      },
+      {
+       "_id": "c530021",
+       "faq_id": "fc60007"
+      },
+      {
+       "_id": "c530022",
+       "faq_id": "fc60008"
+      },
+      {
+       "_id": "c530024",
+       "faq_id": "fc60009"
+      },
+      {
+       "_id": "c530025",
+       "faq_id": "fc6000a"
+      },
+      {
+       "_id": "c530026",
+       "faq_id": "fc6000b"
+      }
+     ]
+    },
+    "elements": [],
+    "widgetType": "fs-apl-faq"
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "ca9fa4d",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios"
+  },
+  "elements": [
+   {
+    "id": "0d5cd30",
+    "elType": "widget",
+    "settings": {
+     "variante": "pagina"
+    },
+    "elements": [],
+    "widgetType": "fs-form-estudio"
+   }
+  ],
+  "isInner": false
+ }
+]

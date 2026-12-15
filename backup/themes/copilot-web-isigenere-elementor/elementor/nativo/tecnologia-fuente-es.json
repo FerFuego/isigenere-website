@@ -1,0 +1,208 @@
+{
+ "_comentario": "Settings de los widgets fs-tec-* de Tecnología ES (página 156 de prod, _elementor_data al 2026-12-15) para generar-tecnologia.py. Sin los textos de hueco (ph_d / ph_m): ya hay fotos.",
+ "fs-tec-hero": {
+  "hero_bg": {"id": 157, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/tecnologia-alqueva-1.webp"},
+  "hero_logo": {"id": 158, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/logo-isifloating-blanco.png"},
+  "hero_title": "La <strong>tecnología</strong> <br>solar flotante <strong>más <br>segura y fiable</strong>",
+  "hero_text": "Propia y patentada desde 2008. Concebida y diseñada específicamente para instalaciones solares sobre cuerpos de agua.",
+  "hero_cta_enlace": {"url": "#estudio-viabilidad"},
+  "hero_cta": "Solicitar propuesta"
+ },
+ "fs-tec-sistemas": {
+  "sistemas_title": "Una solución que integra <br><strong>tres sistemas</strong>",
+  "sistemas_intro": "La tecnología Isifloating integra tres sistemas diseñados específicamente para el agua, <strong>que trabajan como un único elemento de ingeniería.</strong>",
+  "sistemas_card_filas": [
+   {"sistemas_num": "01", "sistemas_card_title": "Sistema de <br>estructura flotante", "sistemas_text": "Una planta solar flotante es tan fiable como su cimentación.", "sistemas_link_enlace": {"url": "#sistema-01"}, "sistemas_link": "Más información →", "foto": {"id": 159, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t2-estructura-flotante-1.webp"}},
+   {"sistemas_num": "02", "sistemas_card_title": "Sistema de <br>anclaje y amarre", "sistemas_text": "El sistema que mantiene la planta solar flotante en su lugar.", "sistemas_link_enlace": {"url": "#sistema-02"}, "sistemas_link": "Más información →", "foto": {"id": 160, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t3-anclajeamarre-1.webp"}},
+   {"sistemas_num": "03", "sistemas_card_title": "Sistema de <br>soporte de equipos eléctricos", "sistemas_text": "Conducir la energía sobre el agua con seguridad.", "sistemas_link_enlace": {"url": "#sistema-03"}, "sistemas_link": "Más información →", "foto": {"id": 161, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t4-soporte-electrico-1.webp"}}
+  ]
+ },
+ "fs-tec-rendimiento": {
+  "rendimiento_foto": {"id": 162, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t5-rendimiento-1.webp"},
+  "rendimiento_title": "Tecnología Solar Flotante diseñada para un <strong>rendimiento estable, duradero y fiable</strong>",
+  "rendimiento_text": "Desarrollada en 2008 y probada en más de 100 proyectos, nuestra tecnología es específica para responder al reto de transformar cuerpos de agua en espacios aptos y seguros para plantas solares.",
+  "rendimiento_stat_filas": [
+   {"rendimiento_num": "2008", "rendimiento_label": "Año de desarrollo<br>de la tecnología"},
+   {"rendimiento_num": "+100", "rendimiento_label": "Proyectos en los que<br>se ha instalado"}
+  ],
+  "rendimiento_lead": "Concebida para obtener el sistema:",
+  "chips": ["Más seguro", "Fiable", "Fácil de transportar", "Sencillo de instalar", "Resistente a las condiciones climáticas", "Eficiente en mantenimiento", "Competitivo en coste"]
+ },
+ "fs-tec-expertos": {
+  "expertos_title": "Aplicada por <strong>expertos</strong> en cada proyecto",
+  "expertos_intro": "Ingenieros especializados aplican la tecnología Isifloating para proporcionar a nuestros clientes y socios sistemas flotantes robustos y eficientes, desarrollados a medida y basados en:",
+  "expertos_foto": {"id": 163, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t6-expertos.webp"},
+  "cards": [
+   {"mod": "ingenieria", "title": "Ingeniería rigurosa", "text": "Diseñamos soluciones sólidas que facilitan la toma de decisiones informadas y certeras, respaldadas por criterio técnico experto."},
+   {"mod": "evolucion", "title": "Evolución continua", "text": "Aplicamos las lecciones aprendidas desde 2008 y los avances en I+D+i para atender las necesidades de la energía solar flotante presentes y futuras."},
+   {"mod": "documentacion", "title": "Documentación", "text": "Argumentamos cada sistema solar flotante diseñado con documentación clara y detallada que facilita tomar decisiones informadas."},
+   {"mod": "adaptacion", "title": "Adaptación", "text": "Desarrollamos cada proyecto adecuando la solución al entorno y los objetivos, incluyendo instalaciones existentes para una operación híbrida."}
+  ]
+ },
+ "fs-tec-agua": {
+  "agua_title": "Tecnología diseñada para el agua. <strong>Construida para durar.</strong>",
+  "agua_text": "La tecnología Isifloating es una solución de ingeniería concebida desde cero para entornos acuáticos que integra el sistema de estructura flotante, el sistema de anclajes y amarre y sistema de soporte de elementos eléctricos. Está preparada para operar con seguridad en cuerpos de agua durante la vida útil del proyecto.",
+  "tabs": [
+   {"url": "#sistema-01", "tab": "<strong>01</strong> Estructura flotante"},
+   {"url": "#sistema-02", "tab": "<strong>02</strong> Anclaje y amarre"},
+   {"url": "#sistema-03", "tab": "<strong>03</strong> Soporte equipo eléctrico"}
+  ]
+ },
+ "fs-tec-sistema-01": {
+  "eyebrow_pill": "SISTEMA 01",
+  "eyebrow_label": "Estructura flotante",
+  "intro_title": "Una planta solar flotante es tan fiable como <br><strong>su cimentación</strong>",
+  "intro_text": "El diseño de la estructura flotante responde a los retos que plantea el agua: modular, apilable y preparada para operar con seguridad en balsas, embalses, lagos, canteras, explotaciones mineras y otros cuerpos de agua.",
+  "reto_title": "El reto que resuelve nuestra estructura flotante",
+  "reto_text": "Los cuerpos de agua presentan niveles variables, cargas de viento, oleaje, radiación UV, ciclos de temperatura y condiciones químicas específicas. Nuestra estructura considera estos factores desde el inicio para asegurar una correcta operación desde el primer día, con un mantenimiento claramente definido que evita incidencias.",
+  "factores": [
+   ["nivel", "Variación de nivel"],
+   ["viento", "Cargas de viento"],
+   ["oleaje", "Oleaje"],
+   ["uv", "Radiación UV"],
+   ["temperatura", "Ciclos de temperatura"],
+   ["quimicas", "Condiciones químicas"]
+  ]
+ },
+ "fs-tec-componentes": {
+  "componentes_title": "El sistema Isifloating: <strong>componente a componente</strong>",
+  "cards": [
+   {
+    "foto": {"id": 164, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t7-principal.webp"},
+    "eyebrow": "01 · Soporte de módulos fotovoltaicos",
+    "title": "Flotador principal",
+    "text": "Dos flotadores encajables soportan cada panel solar. Crean una superficie cóncava cerrada que distribuye uniformemente las cargas. Este diseño elimina puntos débiles y reduce tensiones estructurales en los componentes y el panel.",
+    "checks": [
+     "<strong>Material: </strong>HDPE virgen aditivado contra UV y antioxidante.",
+     "<strong>Inclinación 5° y parte trasera cerrada: </strong>4,4 veces menos carga de viento que sistemas a 12°.",
+     "<strong>Fabricación por inyección: </strong>espesores 100% consistentes, sin tensiones residuales.",
+     "<strong>Dimensiones optimizadas </strong>para logística en contenedores estándar.",
+     "Apto para <strong>agua potable</strong>."
+    ]
+   },
+   {
+    "foto": {"id": 165, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t8-secundario-1.webp"},
+    "eyebrow": "02 · Pasarelas y corredores de servicio",
+    "title": "Flotador secundario",
+    "text": "Conforman pasarelas principales transitables que permiten acceder a pie a todos los paneles con seguridad. Permiten integrar soportes para bandejas de cables, inversores de string o combiner boxes, y otros elementos de medición.",
+    "checks": [
+     "<strong>Material:</strong> HDPE virgen aditivado contra UV y antioxidante, con superficie antideslizante.",
+     "<strong>Flotabilidad:</strong> 135Kg/m<sup>2</sup>.",
+     "<strong>Canalización </strong>eléctrica<strong> integrada</strong>.",
+     "<strong>Soporte para inversores </strong>string o combiner boxes."
+    ]
+   },
+   {
+    "foto": {"id": 166, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t9-uniones.webp"},
+    "eyebrow": "03 · Conectores y fijaciones",
+    "title": "Sistema de uniones",
+    "text": "Las uniones entre flotadores son flexibles y semirrígidas, por lo que absorben y disipan cargas, evitando la transmisión directa de esfuerzos máximos a la estructura y los flotadores.",
+    "checks": [
+     "<strong>Conectores: </strong>PA6 reforzado con fibra de vidrio.",
+     "<strong>Tornillería: </strong>anticorrosión, sin contacto metálico con el agua.",
+     "<strong>Fijación de paneles: </strong>grapas de aluminio 6063 T6.",
+     "<strong>Instalación sencilla </strong>sin maquinaria especializada."
+    ]
+   }
+  ],
+  "romp": {
+   "foto": {"id": 167, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t10-rompeolas.webp"},
+   "eyebrow": "04 · Protección perimetral",
+   "title": "Rompeolas",
+   "text": "Barreras físicas alrededor de la planta solar flotante, configuradas como pantalanes, que reducen la fatiga de los componentes al actuar como protección ante:",
+   "prots": [
+    ["Olas", "Reduce su altura para disminuir las cargas sobre la estructura y los amarres."],
+    ["Viento", "Lo bloquea, reduciendo la carga directa sobre las filas de módulos del perímetro exterior."],
+    ["Residuos", "Evita la entrada o impacto de objetos flotantes, especialmente en avenidas."]
+   ],
+   "lead": "Características técnicas de los pantalanes",
+   "checks": [
+    "Prefabricados en Hormigón de Muy Alto Rendimiento (UHPC, Ultra High-Performance Concrete).",
+    "Reforzados con fibras, autocompactables y de alta resistencia.",
+    "Interior subdividido en cavidades rellenas de poliestireno expandido."
+   ],
+   "nota": "Los rompeolas son necesarios en cuerpos de agua grandes como embalses y presas. Definimos su dimensionamiento en la ingeniería específica de cada proyecto, en función del fetch del cuerpo de agua, la dirección del viento dominante y la orientación de la planta."
+  }
+ },
+ "fs-tec-integra": {
+  "integra_bg": {"id": 168, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t11-plataforma-1.webp"},
+  "integra_title": "Cómo se integra todo:<br> <strong>la plataforma flotante</strong>",
+  "integra_text": "Flotadores principales, secundarios, uniones y fijaciones forman una matriz modular, escalable y adaptable a cuerpos de agua irregulares. La plataforma es transitable y no requiere grúas ni maquinaria pesada para su instalación.",
+  "chips": ["Modular y escalable", "Transitable", "Sin grúas ni maquinaria pesada"]
+ },
+ "fs-tec-sistema-02": {
+  "eyebrow_pill": "SISTEMA 02",
+  "eyebrow_label": "Anclaje y amarre",
+  "intro_title": "El sistema que mantiene <br><strong>todo en su lugar</strong>",
+  "intro_text": "El viento, las olas y las variaciones del nivel del agua ejercen fuerzas constantes sobre la plataforma. El sistema de anclaje y amarre transforma esas fuerzas en un comportamiento seguro y controlado durante toda la vida útil.",
+  "decision_title": "Una decisión crítica de proyecto",
+  "decision_text": "En solar flotante, la plataforma responde continuamente a su entorno. Un sistema de anclaje y amarre bien dimensionado evita degradaciones que se presentan con el tiempo, reduciendo la fatiga estructural. Por eso es parte integral del diseño de cada proyecto.",
+  "decision_lead": "Acompañamos a nuestros clientes desde el diseño del anclaje y el amarre hasta la construcción.",
+  "pasos": [
+   ["Paso 1", "Restricciones y cargas", "Consideramos las restricciones medioambientales y las cargas para diseñar un sistema robusto."],
+   ["Paso 2", "Equipos y costes", "Analizamos los equipos disponibles y los costes para hacer una instalación eficiente a nivel económico."],
+   ["Paso 3", "Operación y mantenimiento", "Evaluamos la operación y el mantenimiento necesarios para minimizar costes futuros."]
+  ]
+ },
+ "fs-tec-anclaje": {
+  "anclaje_title": "Cada sistema de anclaje y amarre <br><strong>se diseña a medida</strong>",
+  "checks": [
+   "El anclaje y el diseño de la planta flotante son decisiones interdependientes: no se puede dimensionar uno sin el otro.",
+   "Partimos siempre de las condiciones reales del emplazamiento: batimetría, geotecnia, oleaje, viento y variación del nivel del agua.",
+   "Calculamos el sistema conforme a Eurocódigo, prácticas marítimas recomendadas y JIPs de DNV, junto con la normativa local aplicable.",
+   "<strong>El resultado es un sistema de anclaje y amarre único para tu cuerpo de agua, dimensionado para toda la vida útil del activo.</strong>"
+  ],
+  "boxes": [
+   ["Tipos de anclaje", ["Anclajes a exterior", "Anclajes a fondo", "Anclajes a paredes", "Anclajes híbridos"]],
+   ["Opciones de anclaje", ["Pilotes", "Anclajes de tornillo", "Anclajes de placa", "Anclajes químicos", "Muertos de hormigón"]]
+  ]
+ },
+ "fs-tec-amarre": {
+  "amarre_eyebrow": "Nuestra solución de referencia",
+  "amarre_title": "Amarre elástico",
+  "amarre_text": "Los amarres elásticos absorben cargas máximas y suavizan la respuesta de la plataforma. La alianza estratégica entre Isigenere y Seaflex facilita integrar ambas tecnologías en una solución única para cada proyecto.",
+  "amarre_isigenere": {"id": 169, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/logo-isigenere.png"},
+  "amarre_seaflex": {"id": 170, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/seaflex.png"}
+ },
+ "fs-tec-sistema-03": {
+  "eyebrow_pill": "SISTEMA 03",
+  "eyebrow_label": "Soporte equipo eléctrico",
+  "intro_title": "Conducir la energía sobre el agua <strong>con seguridad</strong>",
+  "intro_text": "La infraestructura eléctrica opera sobre una plataforma en constante movimiento. Nuestro sistema integra bandejas de cables, soporte de inversores de string/combiner boxes y soporte de transformadores como un conjunto de ingeniería diseñado para el entorno acuático.",
+  "elems": [
+   {"foto": {"id": 171, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t12-bandejas-1.webp"}, "num": "01", "title": "Bandejas de cables y canalización integrada", "text": "Los flotadores secundarios incluyen soportes para bandejas y tubos, permitiendo recorridos accesibles, seguros y adaptados al movimiento de la plataforma."},
+   {"foto": {"id": 172, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t13-inversores-1.webp"}, "num": "02", "title": "Soporte de inversores y combiner boxes", "text": "Posiciones dedicadas para inversores string y combiner boxes, y elementos metálicos que integran estos equipos a la plataforma flotante."},
+   {"foto": {"id": 173, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t14-transformadores-1.webp"}, "num": "03", "title": "Soporte de transformadores", "text": "Pantalanes prefabricados en Hormigón de Muy Alto Rendimiento (UHPC, Ultra High-Performance Concrete) reforzados con fibras, autocompactables y de alta resistencia."},
+   {"foto": {"id": 174, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t15-transicion-1.webp"}, "num": "04", "title": "De la plataforma a la orilla: la transición eléctrica", "text": "Boyas, tramos flexibles y conductos protegen el cable en su recorrido desde la plataforma en movimiento hasta la infraestructura fija de la orilla."}
+  ],
+  "integrado_title": "Diseño integrado del sistema eléctrico",
+  "integrado_text": "El soporte eléctrico se diseña como parte de la ingeniería del proyecto, coordinado con la estructura flotante, el sistema de anclaje y el diseño eléctrico del cliente o EPC.",
+  "integrado_label": "Documentación que entregamos",
+  "docs": ["Planos de disposición", "Plano de canalización eléctrica", "Especificación de componentes", "Guías de instalación"]
+ },
+ "fs-tec-aporta": {
+  "aporta_title": "Qué aporta la tecnología <strong>Isifloating</strong>",
+  "kpis": [
+   ["250 <em>Kg</em>", "de carga soportada por bi-flotador"],
+   ["&gt;25<em> años</em>", "de vida útil de la instalación"],
+   ["5<em> generaciones</em>", "de mejora y lecciones aprendidas desde 2008"]
+  ],
+  "cols": [
+   {"mod": "materiales", "head": "Diseño y materiales", "puntos": [
+    ["Más durabilidad", "El uso exclusivo de HDPE virgen con aditivos UV y antioxidantes maximiza la resistencia del material y prolonga la vida útil de las unidades flotantes."],
+    ["Más flotabilidad", "El diseño bi-flotador 100% HDPE aporta mayor soporte estructural y flotabilidad: 250 kg/panel y 135 kg/m² en pasarelas."],
+    ["Más resistencia a la fatiga", "El sistema de conexión en poliamida/nylon + fibra incrementa la resistencia frente a esfuerzos continuos y cíclicos."]
+   ]},
+   {"mod": "rendimiento", "head": "Rendimiento y durabilidad", "puntos": [
+    ["Más estabilidad", "La inclinación de 5° cerrada en la parte trasera reduce entre 4 y 5 veces la carga de viento sobre el sistema, comparado con sistemas de 12° abiertos."],
+    ["Más potencia pico", "El diseño del sistema y la inclinación de los paneles evita sombras y aumenta la potencia pico por superficie sobre otros sistemas."],
+    ["Más vida útil estructural", "El sistema de amarre elástico reduce las fuerzas máximas y prolonga la durabilidad de la estructura."]
+   ]},
+   {"mod": "instalacion", "head": "Instalación, logística y O&M", "puntos": [
+    ["Más eficiente y sostenible", "Al ser apilable, ocupa 3–4 veces menos, reduciendo coste de transporte, manipulación y almacenaje; y la emisión de CO₂ asociada."],
+    ["Más ahorro en instalación", "Las tasas de montaje son más rápidas gracias al diseño modular y a componentes que no requieren maquinaria compleja."],
+    ["Más rendimiento en O&M", "La mayor estabilidad, flotabilidad y las pasarelas facilitan y hacen más seguro el acceso, reduciendo tiempos y costes de O&M."]
+   ]}
+  ]
+ }
+}

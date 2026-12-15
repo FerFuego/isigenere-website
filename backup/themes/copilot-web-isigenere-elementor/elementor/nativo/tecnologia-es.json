@@ -1,0 +1,3520 @@
+[
+ {
+  "id": "c6cd5c5",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-hero",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "1b2d0f9",
+    "elType": "widget",
+    "settings": {
+     "image": {
+      "id": 157,
+      "url": "https://www.isigenere.com/wp-content/uploads/2026/11/tecnologia-alqueva-1.webp"
+     },
+     "image_size": "full",
+     "_css_classes": "fs-tec-hero__bg"
+    },
+    "elements": [],
+    "widgetType": "image"
+   },
+   {
+    "id": "e25ad17",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-hero__content"
+    },
+    "elements": [
+     {
+      "id": "b07e842",
+      "elType": "widget",
+      "settings": {
+       "image": {
+        "id": 158,
+        "url": "https://www.isigenere.com/wp-content/uploads/2026/11/logo-isifloating-blanco.png"
+       },
+       "image_size": "full",
+       "_css_classes": "fs-tec-hero__logo"
+      },
+      "elements": [],
+      "widgetType": "image"
+     },
+     {
+      "id": "c00c6e7",
+      "elType": "widget",
+      "settings": {
+       "title": "La <strong>tecnología</strong> <br>solar flotante <strong>más <br>segura y fiable</strong>",
+       "header_size": "h1",
+       "_css_classes": "fs-tec-hero__title"
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "1ae8618",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>Propia y patentada desde 2008. Concebida y diseñada específicamente para instalaciones solares sobre cuerpos de agua.</p>",
+       "_css_classes": "fs-tec-hero__text"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "7bc1006",
+      "elType": "widget",
+      "settings": {
+       "text": "Solicitar propuesta",
+       "link": {
+        "url": "#estudio-viabilidad",
+        "is_external": "",
+        "nofollow": "",
+        "custom_attributes": ""
+       },
+       "_css_classes": "fs-tec-hero__ctas fs-tec-hero__cta"
+      },
+      "elements": [],
+      "widgetType": "button"
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "294dc16",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-sistemas",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "6c48fc0",
+    "elType": "widget",
+    "settings": {
+     "title": "Una solución que integra <br><strong>tres sistemas</strong>",
+     "header_size": "h2",
+     "_css_classes": "fs-tec-sistemas__title fs-tec-h2"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "0b38878",
+    "elType": "widget",
+    "settings": {
+     "editor": "<p>La tecnología Isifloating integra tres sistemas diseñados específicamente para el agua, <strong>que trabajan como un único elemento de ingeniería.</strong></p>",
+     "_css_classes": "fs-tec-sistemas__intro"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   },
+   {
+    "id": "3ed7711",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-sistemas__cards"
+    },
+    "elements": [
+     {
+      "id": "2db0547",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-sistemas__card"
+      },
+      "elements": [
+       {
+        "id": "eb62e27",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 159,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t2-estructura-flotante-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-tec-ph fs-tec-ph--foto fs-tec-sistemas__ph"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "887039f",
+        "elType": "widget",
+        "settings": {
+         "title": "01",
+         "header_size": "p",
+         "_css_classes": "fs-tec-sistemas__num"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "f244491",
+        "elType": "widget",
+        "settings": {
+         "title": "Sistema de <br>estructura flotante",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-sistemas__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "d2018af",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Una planta solar flotante es tan fiable como su cimentación.</p>",
+         "_css_classes": "fs-tec-sistemas__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "ce8ab95",
+        "elType": "widget",
+        "settings": {
+         "title": "Más información →",
+         "header_size": "p",
+         "_css_classes": "fs-tec-sistemas__link",
+         "link": {
+          "url": "#sistema-01",
+          "is_external": "",
+          "nofollow": "",
+          "custom_attributes": ""
+         }
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "49fedbc",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-sistemas__card"
+      },
+      "elements": [
+       {
+        "id": "ae788d8",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 160,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t3-anclajeamarre-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-tec-ph fs-tec-ph--foto fs-tec-sistemas__ph"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "11ede32",
+        "elType": "widget",
+        "settings": {
+         "title": "02",
+         "header_size": "p",
+         "_css_classes": "fs-tec-sistemas__num"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "e257351",
+        "elType": "widget",
+        "settings": {
+         "title": "Sistema de <br>anclaje y amarre",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-sistemas__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "f1cab4e",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>El sistema que mantiene la planta solar flotante en su lugar.</p>",
+         "_css_classes": "fs-tec-sistemas__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "2994d87",
+        "elType": "widget",
+        "settings": {
+         "title": "Más información →",
+         "header_size": "p",
+         "_css_classes": "fs-tec-sistemas__link",
+         "link": {
+          "url": "#sistema-02",
+          "is_external": "",
+          "nofollow": "",
+          "custom_attributes": ""
+         }
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "f27f0b5",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-sistemas__card"
+      },
+      "elements": [
+       {
+        "id": "865041e",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 161,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t4-soporte-electrico-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-tec-ph fs-tec-ph--foto fs-tec-sistemas__ph"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "9e199a6",
+        "elType": "widget",
+        "settings": {
+         "title": "03",
+         "header_size": "p",
+         "_css_classes": "fs-tec-sistemas__num"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "7a07062",
+        "elType": "widget",
+        "settings": {
+         "title": "Sistema de <br>soporte de equipos eléctricos",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-sistemas__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "089a32e",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Conducir la energía sobre el agua con seguridad.</p>",
+         "_css_classes": "fs-tec-sistemas__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "2c0f4cf",
+        "elType": "widget",
+        "settings": {
+         "title": "Más información →",
+         "header_size": "p",
+         "_css_classes": "fs-tec-sistemas__link",
+         "link": {
+          "url": "#sistema-03",
+          "is_external": "",
+          "nofollow": "",
+          "custom_attributes": ""
+         }
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "92d9de8",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-rendimiento",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "e242c9c",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-rendimiento__inner"
+    },
+    "elements": [
+     {
+      "id": "77853f9",
+      "elType": "widget",
+      "settings": {
+       "image": {
+        "id": 162,
+        "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t5-rendimiento-1.webp"
+       },
+       "image_size": "full",
+       "_css_classes": "fs-tec-rendimiento__foto"
+      },
+      "elements": [],
+      "widgetType": "image"
+     },
+     {
+      "id": "8de1a39",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-rendimiento__copy"
+      },
+      "elements": [
+       {
+        "id": "86cfad7",
+        "elType": "widget",
+        "settings": {
+         "title": "Tecnología Solar Flotante diseñada para un <strong>rendimiento estable, duradero y fiable</strong>",
+         "header_size": "h2",
+         "_css_classes": "fs-tec-rendimiento__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "24b884c",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Desarrollada en 2008 y probada en más de 100 proyectos, nuestra tecnología es específica para responder al reto de transformar cuerpos de agua en espacios aptos y seguros para plantas solares.</p>",
+         "_css_classes": "fs-tec-rendimiento__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "ce4bb82",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-rendimiento__stats"
+        },
+        "elements": [
+         {
+          "id": "bbe2097",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-tec-rendimiento__stat"
+          },
+          "elements": [
+           {
+            "id": "9c9630c",
+            "elType": "widget",
+            "settings": {
+             "title": "2008",
+             "header_size": "p",
+             "_css_classes": "fs-tec-rendimiento__num"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "0df99da",
+            "elType": "widget",
+            "settings": {
+             "title": "Año de desarrollo<br>de la tecnología",
+             "header_size": "p",
+             "_css_classes": "fs-tec-rendimiento__label"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "d491918",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-tec-rendimiento__stat"
+          },
+          "elements": [
+           {
+            "id": "6786dcd",
+            "elType": "widget",
+            "settings": {
+             "title": "+100",
+             "header_size": "p",
+             "_css_classes": "fs-tec-rendimiento__num"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "ee00498",
+            "elType": "widget",
+            "settings": {
+             "title": "Proyectos en los que<br>se ha instalado",
+             "header_size": "p",
+             "_css_classes": "fs-tec-rendimiento__label"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "1592acb",
+        "elType": "widget",
+        "settings": {
+         "title": "Concebida para obtener el sistema:",
+         "header_size": "p",
+         "_css_classes": "fs-tec-rendimiento__lead"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "1cf3ae8",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-rendimiento__chips"
+        },
+        "elements": [
+         {
+          "id": "0fabe04",
+          "elType": "widget",
+          "settings": {
+           "title": "Más seguro",
+           "header_size": "p",
+           "_css_classes": "fs-tec-chip"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "4f1bd45",
+          "elType": "widget",
+          "settings": {
+           "title": "Fiable",
+           "header_size": "p",
+           "_css_classes": "fs-tec-chip"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "bf6155a",
+          "elType": "widget",
+          "settings": {
+           "title": "Fácil de transportar",
+           "header_size": "p",
+           "_css_classes": "fs-tec-chip"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "b262ba1",
+          "elType": "widget",
+          "settings": {
+           "title": "Sencillo de instalar",
+           "header_size": "p",
+           "_css_classes": "fs-tec-chip"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "930a9ed",
+          "elType": "widget",
+          "settings": {
+           "title": "Resistente a las condiciones climáticas",
+           "header_size": "p",
+           "_css_classes": "fs-tec-chip"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "59462cd",
+          "elType": "widget",
+          "settings": {
+           "title": "Eficiente en mantenimiento",
+           "header_size": "p",
+           "_css_classes": "fs-tec-chip"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "a5936f5",
+          "elType": "widget",
+          "settings": {
+           "title": "Competitivo en coste",
+           "header_size": "p",
+           "_css_classes": "fs-tec-chip"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "db1c902",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-expertos",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "c1670c2",
+    "elType": "widget",
+    "settings": {
+     "title": "Aplicada por <strong>expertos</strong> en cada proyecto",
+     "header_size": "h2",
+     "_css_classes": "fs-tec-expertos__title fs-tec-h2"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "713940d",
+    "elType": "widget",
+    "settings": {
+     "editor": "<p>Ingenieros especializados aplican la tecnología Isifloating para proporcionar a nuestros clientes y socios sistemas flotantes robustos y eficientes, desarrollados a medida y basados en:</p>",
+     "_css_classes": "fs-tec-expertos__intro"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   },
+   {
+    "id": "c107114",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-expertos__row"
+    },
+    "elements": [
+     {
+      "id": "d18ea0a",
+      "elType": "widget",
+      "settings": {
+       "image": {
+        "id": 163,
+        "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t6-expertos.webp"
+       },
+       "image_size": "full",
+       "_css_classes": "fs-tec-expertos__foto"
+      },
+      "elements": [],
+      "widgetType": "image"
+     },
+     {
+      "id": "9f0d902",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-expertos__cards"
+      },
+      "elements": [
+       {
+        "id": "6fe5f66",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-expertos__card fs-tec-expertos__card--ingenieria"
+        },
+        "elements": [
+         {
+          "id": "54de6be",
+          "elType": "widget",
+          "settings": {
+           "title": "Ingeniería rigurosa",
+           "header_size": "h3",
+           "_css_classes": "fs-tec-expertos__card-title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "29beff2",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Diseñamos soluciones sólidas que facilitan la toma de decisiones informadas y certeras, respaldadas por criterio técnico experto.</p>",
+           "_css_classes": "fs-tec-expertos__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "77c308d",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-expertos__card fs-tec-expertos__card--evolucion"
+        },
+        "elements": [
+         {
+          "id": "c5707ff",
+          "elType": "widget",
+          "settings": {
+           "title": "Evolución continua",
+           "header_size": "h3",
+           "_css_classes": "fs-tec-expertos__card-title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "11158f3",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Aplicamos las lecciones aprendidas desde 2008 y los avances en I+D+i para atender las necesidades de la energía solar flotante presentes y futuras.</p>",
+           "_css_classes": "fs-tec-expertos__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "82e0af1",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-expertos__card fs-tec-expertos__card--documentacion"
+        },
+        "elements": [
+         {
+          "id": "4f02e41",
+          "elType": "widget",
+          "settings": {
+           "title": "Documentación",
+           "header_size": "h3",
+           "_css_classes": "fs-tec-expertos__card-title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "bf06db3",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Argumentamos cada sistema solar flotante diseñado con documentación clara y detallada que facilita tomar decisiones informadas.</p>",
+           "_css_classes": "fs-tec-expertos__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "7276635",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-expertos__card fs-tec-expertos__card--adaptacion"
+        },
+        "elements": [
+         {
+          "id": "d88b3c1",
+          "elType": "widget",
+          "settings": {
+           "title": "Adaptación",
+           "header_size": "h3",
+           "_css_classes": "fs-tec-expertos__card-title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "7f4b4b5",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Desarrollamos cada proyecto adecuando la solución al entorno y los objetivos, incluyendo instalaciones existentes para una operación híbrida.</p>",
+           "_css_classes": "fs-tec-expertos__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "de8e7be",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-agua",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "4340ae1",
+    "elType": "widget",
+    "settings": {
+     "title": "Tecnología diseñada para el agua. <strong>Construida para durar.</strong>",
+     "header_size": "h2",
+     "_css_classes": "fs-tec-agua__title fs-tec-h2"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "f71538c",
+    "elType": "widget",
+    "settings": {
+     "editor": "<p>La tecnología Isifloating es una solución de ingeniería concebida desde cero para entornos acuáticos que integra el sistema de estructura flotante, el sistema de anclajes y amarre y sistema de soporte de elementos eléctricos. Está preparada para operar con seguridad en cuerpos de agua durante la vida útil del proyecto.</p>",
+     "_css_classes": "fs-tec-agua__text"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   },
+   {
+    "id": "d0d0938",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-subnav"
+    },
+    "elements": [
+     {
+      "id": "86f14a2",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-subnav__tabs"
+      },
+      "elements": [
+       {
+        "id": "6f1c2b7",
+        "elType": "widget",
+        "settings": {
+         "title": "<strong>01</strong> Estructura flotante",
+         "header_size": "p",
+         "_css_classes": "fs-tec-tab",
+         "link": {
+          "url": "#sistema-01",
+          "is_external": "",
+          "nofollow": "",
+          "custom_attributes": ""
+         }
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "733b5b6",
+        "elType": "widget",
+        "settings": {
+         "title": "<strong>02</strong> Anclaje y amarre",
+         "header_size": "p",
+         "_css_classes": "fs-tec-tab",
+         "link": {
+          "url": "#sistema-02",
+          "is_external": "",
+          "nofollow": "",
+          "custom_attributes": ""
+         }
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "a299971",
+        "elType": "widget",
+        "settings": {
+         "title": "<strong>03</strong> Soporte equipo eléctrico",
+         "header_size": "p",
+         "_css_classes": "fs-tec-tab",
+         "link": {
+          "url": "#sistema-03",
+          "is_external": "",
+          "nofollow": "",
+          "custom_attributes": ""
+         }
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "1a828fd",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-sistema-01",
+   "html_tag": "section",
+   "_element_id": "sistema-01"
+  },
+  "elements": [
+   {
+    "id": "25c991f",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-intro"
+    },
+    "elements": [
+     {
+      "id": "fb0a8db",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-intro__head"
+      },
+      "elements": [
+       {
+        "id": "029f33a",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-eyebrow"
+        },
+        "elements": [
+         {
+          "id": "a23f26f",
+          "elType": "widget",
+          "settings": {
+           "title": "SISTEMA 01",
+           "header_size": "p",
+           "_css_classes": "fs-tec-eyebrow__pill"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "c1d9ab8",
+          "elType": "widget",
+          "settings": {
+           "title": "Estructura flotante",
+           "header_size": "p",
+           "_css_classes": "fs-tec-eyebrow__label"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "d926185",
+        "elType": "widget",
+        "settings": {
+         "title": "Una planta solar flotante es tan fiable como <br><strong>su cimentación</strong>",
+         "header_size": "h2",
+         "_css_classes": "fs-tec-intro__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "c30c10e",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>El diseño de la estructura flotante responde a los retos que plantea el agua: modular, apilable y preparada para operar con seguridad en balsas, embalses, lagos, canteras, explotaciones mineras y otros cuerpos de agua.</p>",
+       "_css_classes": "fs-tec-intro__text"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "bafa13f",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-reto"
+    },
+    "elements": [
+     {
+      "id": "5b12320",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-reto__copy"
+      },
+      "elements": [
+       {
+        "id": "32dbc74",
+        "elType": "widget",
+        "settings": {
+         "title": "El reto que resuelve nuestra estructura flotante",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-reto__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "5d3a1a1",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Los cuerpos de agua presentan niveles variables, cargas de viento, oleaje, radiación UV, ciclos de temperatura y condiciones químicas específicas. Nuestra estructura considera estos factores desde el inicio para asegurar una correcta operación desde el primer día, con un mantenimiento claramente definido que evita incidencias.</p>",
+         "_css_classes": "fs-tec-reto__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "7a15faf",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-reto__factores"
+      },
+      "elements": [
+       {
+        "id": "380a447",
+        "elType": "widget",
+        "settings": {
+         "title": "Variación de nivel",
+         "header_size": "p",
+         "_css_classes": "fs-tec-factor fs-tec-factor--nivel"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "0e87d21",
+        "elType": "widget",
+        "settings": {
+         "title": "Cargas de viento",
+         "header_size": "p",
+         "_css_classes": "fs-tec-factor fs-tec-factor--viento"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "9e19e81",
+        "elType": "widget",
+        "settings": {
+         "title": "Oleaje",
+         "header_size": "p",
+         "_css_classes": "fs-tec-factor fs-tec-factor--oleaje"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "685749d",
+        "elType": "widget",
+        "settings": {
+         "title": "Radiación UV",
+         "header_size": "p",
+         "_css_classes": "fs-tec-factor fs-tec-factor--uv"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "41d61c7",
+        "elType": "widget",
+        "settings": {
+         "title": "Ciclos de temperatura",
+         "header_size": "p",
+         "_css_classes": "fs-tec-factor fs-tec-factor--temperatura"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "857bdee",
+        "elType": "widget",
+        "settings": {
+         "title": "Condiciones químicas",
+         "header_size": "p",
+         "_css_classes": "fs-tec-factor fs-tec-factor--quimicas"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "723e878",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-componentes",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "f2ffec4",
+    "elType": "widget",
+    "settings": {
+     "title": "El sistema Isifloating: <strong>componente a componente</strong>",
+     "header_size": "h2",
+     "_css_classes": "fs-tec-componentes__title"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "06397d3",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-comp__cards"
+    },
+    "elements": [
+     {
+      "id": "ea74937",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-comp__card"
+      },
+      "elements": [
+       {
+        "id": "ffda575",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 164,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t7-principal.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-tec-ph fs-tec-ph--foto fs-tec-comp__ph"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "0902680",
+        "elType": "widget",
+        "settings": {
+         "title": "01 · Soporte de módulos fotovoltaicos",
+         "header_size": "p",
+         "_css_classes": "fs-tec-comp__eyebrow"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "a516f5b",
+        "elType": "widget",
+        "settings": {
+         "title": "Flotador principal",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-comp__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "1f6c166",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Dos flotadores encajables soportan cada panel solar. Crean una superficie cóncava cerrada que distribuye uniformemente las cargas. Este diseño elimina puntos débiles y reduce tensiones estructurales en los componentes y el panel.</p>",
+         "_css_classes": "fs-tec-comp__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "255ab6f",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-checks fs-tec-comp__specs"
+        },
+        "elements": [
+         {
+          "id": "69caa8d",
+          "elType": "widget",
+          "settings": {
+           "title": "<strong>Material: </strong>HDPE virgen aditivado contra UV y antioxidante.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "1843f55",
+          "elType": "widget",
+          "settings": {
+           "title": "<strong>Inclinación 5° y parte trasera cerrada: </strong>4,4 veces menos carga de viento que sistemas a 12°.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "46d4703",
+          "elType": "widget",
+          "settings": {
+           "title": "<strong>Fabricación por inyección: </strong>espesores 100% consistentes, sin tensiones residuales.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "0c4db93",
+          "elType": "widget",
+          "settings": {
+           "title": "<strong>Dimensiones optimizadas </strong>para logística en contenedores estándar.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "0f58220",
+          "elType": "widget",
+          "settings": {
+           "title": "Apto para <strong>agua potable</strong>.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "cbf47e1",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-comp__card"
+      },
+      "elements": [
+       {
+        "id": "d927d23",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 165,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t8-secundario-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-tec-ph fs-tec-ph--foto fs-tec-comp__ph"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "c9a5537",
+        "elType": "widget",
+        "settings": {
+         "title": "02 · Pasarelas y corredores de servicio",
+         "header_size": "p",
+         "_css_classes": "fs-tec-comp__eyebrow"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "e8a4e90",
+        "elType": "widget",
+        "settings": {
+         "title": "Flotador secundario",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-comp__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "0d35cd5",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Conforman pasarelas principales transitables que permiten acceder a pie a todos los paneles con seguridad. Permiten integrar soportes para bandejas de cables, inversores de string o combiner boxes, y otros elementos de medición.</p>",
+         "_css_classes": "fs-tec-comp__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "926f7fc",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-checks fs-tec-comp__specs"
+        },
+        "elements": [
+         {
+          "id": "02bb907",
+          "elType": "widget",
+          "settings": {
+           "title": "<strong>Material:</strong> HDPE virgen aditivado contra UV y antioxidante, con superficie antideslizante.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "8662af7",
+          "elType": "widget",
+          "settings": {
+           "title": "<strong>Flotabilidad:</strong> 135Kg/m<sup>2</sup>.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "3e8975c",
+          "elType": "widget",
+          "settings": {
+           "title": "<strong>Canalización </strong>eléctrica<strong> integrada</strong>.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "9c46c88",
+          "elType": "widget",
+          "settings": {
+           "title": "<strong>Soporte para inversores </strong>string o combiner boxes.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "c3ce7d4",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-comp__card"
+      },
+      "elements": [
+       {
+        "id": "f3535e7",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 166,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t9-uniones.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-tec-ph fs-tec-ph--foto fs-tec-comp__ph"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "98b318b",
+        "elType": "widget",
+        "settings": {
+         "title": "03 · Conectores y fijaciones",
+         "header_size": "p",
+         "_css_classes": "fs-tec-comp__eyebrow"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "9c00db0",
+        "elType": "widget",
+        "settings": {
+         "title": "Sistema de uniones",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-comp__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "995dfa0",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Las uniones entre flotadores son flexibles y semirrígidas, por lo que absorben y disipan cargas, evitando la transmisión directa de esfuerzos máximos a la estructura y los flotadores.</p>",
+         "_css_classes": "fs-tec-comp__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "9960617",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-checks fs-tec-comp__specs"
+        },
+        "elements": [
+         {
+          "id": "732899e",
+          "elType": "widget",
+          "settings": {
+           "title": "<strong>Conectores: </strong>PA6 reforzado con fibra de vidrio.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "bc77e26",
+          "elType": "widget",
+          "settings": {
+           "title": "<strong>Tornillería: </strong>anticorrosión, sin contacto metálico con el agua.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "00ff14a",
+          "elType": "widget",
+          "settings": {
+           "title": "<strong>Fijación de paneles: </strong>grapas de aluminio 6063 T6.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "a2e4931",
+          "elType": "widget",
+          "settings": {
+           "title": "<strong>Instalación sencilla </strong>sin maquinaria especializada.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "664db18",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-romp"
+    },
+    "elements": [
+     {
+      "id": "de13901",
+      "elType": "widget",
+      "settings": {
+       "image": {
+        "id": 167,
+        "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t10-rompeolas.webp"
+       },
+       "image_size": "full",
+       "_css_classes": "fs-tec-ph fs-tec-ph--foto fs-tec-romp__ph"
+      },
+      "elements": [],
+      "widgetType": "image"
+     },
+     {
+      "id": "7b79b7f",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-romp__copy"
+      },
+      "elements": [
+       {
+        "id": "b151d85",
+        "elType": "widget",
+        "settings": {
+         "title": "04 · Protección perimetral",
+         "header_size": "p",
+         "_css_classes": "fs-tec-comp__eyebrow"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "604319a",
+        "elType": "widget",
+        "settings": {
+         "title": "Rompeolas",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-comp__card-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "0a34117",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Barreras físicas alrededor de la planta solar flotante, configuradas como pantalanes, que reducen la fatiga de los componentes al actuar como protección ante:</p>",
+         "_css_classes": "fs-tec-romp__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "d1365c1",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-romp__prots"
+        },
+        "elements": [
+         {
+          "id": "1829d12",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-tec-romp__prot"
+          },
+          "elements": [
+           {
+            "id": "59af113",
+            "elType": "widget",
+            "settings": {
+             "title": "Olas",
+             "header_size": "h4",
+             "_css_classes": "fs-tec-romp__prot-title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "e0d31eb",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Reduce su altura para disminuir las cargas sobre la estructura y los amarres.</p>",
+             "_css_classes": "fs-tec-romp__prot-text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "0caf103",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-tec-romp__prot"
+          },
+          "elements": [
+           {
+            "id": "b85d4cb",
+            "elType": "widget",
+            "settings": {
+             "title": "Viento",
+             "header_size": "h4",
+             "_css_classes": "fs-tec-romp__prot-title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "cfa2dc3",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Lo bloquea, reduciendo la carga directa sobre las filas de módulos del perímetro exterior.</p>",
+             "_css_classes": "fs-tec-romp__prot-text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "637206f",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-tec-romp__prot"
+          },
+          "elements": [
+           {
+            "id": "c64c7dd",
+            "elType": "widget",
+            "settings": {
+             "title": "Residuos",
+             "header_size": "h4",
+             "_css_classes": "fs-tec-romp__prot-title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "6affe83",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Evita la entrada o impacto de objetos flotantes, especialmente en avenidas.</p>",
+             "_css_classes": "fs-tec-romp__prot-text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "1722aaa",
+        "elType": "widget",
+        "settings": {
+         "title": "Características técnicas de los pantalanes",
+         "header_size": "p",
+         "_css_classes": "fs-tec-romp__lead"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "1c4d5f8",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-checks fs-tec-romp__specs"
+        },
+        "elements": [
+         {
+          "id": "03fd6f2",
+          "elType": "widget",
+          "settings": {
+           "title": "Prefabricados en Hormigón de Muy Alto Rendimiento (UHPC, Ultra High-Performance Concrete).",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "7bbec0f",
+          "elType": "widget",
+          "settings": {
+           "title": "Reforzados con fibras, autocompactables y de alta resistencia.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "2fdb4a6",
+          "elType": "widget",
+          "settings": {
+           "title": "Interior subdividido en cavidades rellenas de poliestireno expandido.",
+           "header_size": "p",
+           "_css_classes": "fs-tec-check"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "ae420b9",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Los rompeolas son necesarios en cuerpos de agua grandes como embalses y presas. Definimos su dimensionamiento en la ingeniería específica de cada proyecto, en función del fetch del cuerpo de agua, la dirección del viento dominante y la orientación de la planta.</p>",
+         "_css_classes": "fs-tec-romp__nota"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "da089ee",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-integra",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "2b403ee",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-integra__card"
+    },
+    "elements": [
+     {
+      "id": "bd7ee17",
+      "elType": "widget",
+      "settings": {
+       "image": {
+        "id": 168,
+        "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t11-plataforma-1.webp"
+       },
+       "image_size": "full",
+       "_css_classes": "fs-tec-integra__bg"
+      },
+      "elements": [],
+      "widgetType": "image"
+     },
+     {
+      "id": "ee95206",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-integra__copy"
+      },
+      "elements": [
+       {
+        "id": "7ba3397",
+        "elType": "widget",
+        "settings": {
+         "title": "Cómo se integra todo:<br> <strong>la plataforma flotante</strong>",
+         "header_size": "h2",
+         "_css_classes": "fs-tec-integra__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "6e7a868",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Flotadores principales, secundarios, uniones y fijaciones forman una matriz modular, escalable y adaptable a cuerpos de agua irregulares. La plataforma es transitable y no requiere grúas ni maquinaria pesada para su instalación.</p>",
+         "_css_classes": "fs-tec-integra__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "e886725",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-integra__tags"
+        },
+        "elements": [
+         {
+          "id": "d47a53e",
+          "elType": "widget",
+          "settings": {
+           "title": "Modular y escalable",
+           "header_size": "p",
+           "_css_classes": "fs-tec-chip fs-tec-chip--tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "f68158c",
+          "elType": "widget",
+          "settings": {
+           "title": "Transitable",
+           "header_size": "p",
+           "_css_classes": "fs-tec-chip fs-tec-chip--tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "1d9a9d6",
+          "elType": "widget",
+          "settings": {
+           "title": "Sin grúas ni maquinaria pesada",
+           "header_size": "p",
+           "_css_classes": "fs-tec-chip fs-tec-chip--tag"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "f04af66",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-sistema-02",
+   "html_tag": "section",
+   "_element_id": "sistema-02"
+  },
+  "elements": [
+   {
+    "id": "06fe5bd",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-intro"
+    },
+    "elements": [
+     {
+      "id": "2f86094",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-intro__head"
+      },
+      "elements": [
+       {
+        "id": "4bbbc6f",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-eyebrow"
+        },
+        "elements": [
+         {
+          "id": "f06a0e8",
+          "elType": "widget",
+          "settings": {
+           "title": "SISTEMA 02",
+           "header_size": "p",
+           "_css_classes": "fs-tec-eyebrow__pill"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "ac763ea",
+          "elType": "widget",
+          "settings": {
+           "title": "Anclaje y amarre",
+           "header_size": "p",
+           "_css_classes": "fs-tec-eyebrow__label"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "fdd7f16",
+        "elType": "widget",
+        "settings": {
+         "title": "El sistema que mantiene <br><strong>todo en su lugar</strong>",
+         "header_size": "h2",
+         "_css_classes": "fs-tec-intro__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "d46e618",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>El viento, las olas y las variaciones del nivel del agua ejercen fuerzas constantes sobre la plataforma. El sistema de anclaje y amarre transforma esas fuerzas en un comportamiento seguro y controlado durante toda la vida útil.</p>",
+       "_css_classes": "fs-tec-intro__text"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "786af34",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-decision"
+    },
+    "elements": [
+     {
+      "id": "58bb62c",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-decision__top"
+      },
+      "elements": [
+       {
+        "id": "2a7a88e",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-decision__copy"
+        },
+        "elements": [
+         {
+          "id": "9c3db18",
+          "elType": "widget",
+          "settings": {
+           "title": "Una decisión crítica de proyecto",
+           "header_size": "h3",
+           "_css_classes": "fs-tec-decision__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "286f3fa",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>En solar flotante, la plataforma responde continuamente a su entorno. Un sistema de anclaje y amarre bien dimensionado evita degradaciones que se presentan con el tiempo, reduciendo la fatiga estructural. Por eso es parte integral del diseño de cada proyecto.</p>",
+           "_css_classes": "fs-tec-decision__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "ec60c13",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Acompañamos a nuestros clientes desde el diseño del anclaje y el amarre hasta la construcción.</p>",
+         "_css_classes": "fs-tec-decision__lead"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "d6ab660",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-decision__pasos"
+      },
+      "elements": [
+       {
+        "id": "38e5aba",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-paso"
+        },
+        "elements": [
+         {
+          "id": "8db3a79",
+          "elType": "widget",
+          "settings": {
+           "title": "Paso 1",
+           "header_size": "p",
+           "_css_classes": "fs-tec-paso__pill"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "5b87e63",
+          "elType": "widget",
+          "settings": {
+           "title": "Restricciones y cargas",
+           "header_size": "h4",
+           "_css_classes": "fs-tec-paso__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "f1066fa",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Consideramos las restricciones medioambientales y las cargas para diseñar un sistema robusto.</p>",
+           "_css_classes": "fs-tec-paso__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "a098d69",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-paso"
+        },
+        "elements": [
+         {
+          "id": "b4406d4",
+          "elType": "widget",
+          "settings": {
+           "title": "Paso 2",
+           "header_size": "p",
+           "_css_classes": "fs-tec-paso__pill"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "52d8bb6",
+          "elType": "widget",
+          "settings": {
+           "title": "Equipos y costes",
+           "header_size": "h4",
+           "_css_classes": "fs-tec-paso__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "f45a02a",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Analizamos los equipos disponibles y los costes para hacer una instalación eficiente a nivel económico.</p>",
+           "_css_classes": "fs-tec-paso__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "30249f6",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-paso"
+        },
+        "elements": [
+         {
+          "id": "c8a4aa4",
+          "elType": "widget",
+          "settings": {
+           "title": "Paso 3",
+           "header_size": "p",
+           "_css_classes": "fs-tec-paso__pill"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "7765664",
+          "elType": "widget",
+          "settings": {
+           "title": "Operación y mantenimiento",
+           "header_size": "h4",
+           "_css_classes": "fs-tec-paso__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "af047a1",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Evaluamos la operación y el mantenimiento necesarios para minimizar costes futuros.</p>",
+           "_css_classes": "fs-tec-paso__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "da37772",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-anclaje",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "ccc745d",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-anclaje__copy"
+    },
+    "elements": [
+     {
+      "id": "8b5459f",
+      "elType": "widget",
+      "settings": {
+       "title": "Cada sistema de anclaje y amarre <br><strong>se diseña a medida</strong>",
+       "header_size": "h2",
+       "_css_classes": "fs-tec-anclaje__title"
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "bc236f0",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-checks fs-tec-anclaje__puntos"
+      },
+      "elements": [
+       {
+        "id": "a23877d",
+        "elType": "widget",
+        "settings": {
+         "title": "El anclaje y el diseño de la planta flotante son decisiones interdependientes: no se puede dimensionar uno sin el otro.",
+         "header_size": "p",
+         "_css_classes": "fs-tec-check"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "6ed9ad8",
+        "elType": "widget",
+        "settings": {
+         "title": "Partimos siempre de las condiciones reales del emplazamiento: batimetría, geotecnia, oleaje, viento y variación del nivel del agua.",
+         "header_size": "p",
+         "_css_classes": "fs-tec-check"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "cd2665e",
+        "elType": "widget",
+        "settings": {
+         "title": "Calculamos el sistema conforme a Eurocódigo, prácticas marítimas recomendadas y JIPs de DNV, junto con la normativa local aplicable.",
+         "header_size": "p",
+         "_css_classes": "fs-tec-check"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "11be5ad",
+        "elType": "widget",
+        "settings": {
+         "title": "<strong>El resultado es un sistema de anclaje y amarre único para tu cuerpo de agua, dimensionado para toda la vida útil del activo.</strong>",
+         "header_size": "p",
+         "_css_classes": "fs-tec-check"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "55277f3",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-anclaje__boxes"
+    },
+    "elements": [
+     {
+      "id": "732e36a",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-anclaje__box"
+      },
+      "elements": [
+       {
+        "id": "c51b8e4",
+        "elType": "widget",
+        "settings": {
+         "title": "Tipos de anclaje",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-anclaje__box-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "f77831b",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-anclaje__items"
+        },
+        "elements": [
+         {
+          "id": "181a17c",
+          "elType": "widget",
+          "settings": {
+           "title": "Anclajes a exterior",
+           "header_size": "p",
+           "_css_classes": "fs-tec-anclaje__item"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "f7149f0",
+          "elType": "widget",
+          "settings": {
+           "title": "Anclajes a fondo",
+           "header_size": "p",
+           "_css_classes": "fs-tec-anclaje__item"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "2efeee4",
+          "elType": "widget",
+          "settings": {
+           "title": "Anclajes a paredes",
+           "header_size": "p",
+           "_css_classes": "fs-tec-anclaje__item"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "0f9dc1e",
+          "elType": "widget",
+          "settings": {
+           "title": "Anclajes híbridos",
+           "header_size": "p",
+           "_css_classes": "fs-tec-anclaje__item"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "f007838",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-anclaje__box"
+      },
+      "elements": [
+       {
+        "id": "e31a83d",
+        "elType": "widget",
+        "settings": {
+         "title": "Opciones de anclaje",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-anclaje__box-title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "214172c",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-anclaje__items"
+        },
+        "elements": [
+         {
+          "id": "c4ffa31",
+          "elType": "widget",
+          "settings": {
+           "title": "Pilotes",
+           "header_size": "p",
+           "_css_classes": "fs-tec-anclaje__item"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "0e98d55",
+          "elType": "widget",
+          "settings": {
+           "title": "Anclajes de tornillo",
+           "header_size": "p",
+           "_css_classes": "fs-tec-anclaje__item"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "e911a19",
+          "elType": "widget",
+          "settings": {
+           "title": "Anclajes de placa",
+           "header_size": "p",
+           "_css_classes": "fs-tec-anclaje__item"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "0164417",
+          "elType": "widget",
+          "settings": {
+           "title": "Anclajes químicos",
+           "header_size": "p",
+           "_css_classes": "fs-tec-anclaje__item"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "3b6af21",
+          "elType": "widget",
+          "settings": {
+           "title": "Muertos de hormigón",
+           "header_size": "p",
+           "_css_classes": "fs-tec-anclaje__item"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "978283e",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-amarre",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "133d5d9",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-amarre__card"
+    },
+    "elements": [
+     {
+      "id": "c30d169",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-amarre__copy"
+      },
+      "elements": [
+       {
+        "id": "7a2ba1e",
+        "elType": "widget",
+        "settings": {
+         "title": "Nuestra solución de referencia",
+         "header_size": "p",
+         "_css_classes": "fs-tec-amarre__eyebrow"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "347257e",
+        "elType": "widget",
+        "settings": {
+         "title": "Amarre elástico",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-amarre__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "c4f9740",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Los amarres elásticos absorben cargas máximas y suavizan la respuesta de la plataforma. La alianza estratégica entre Isigenere y Seaflex facilita integrar ambas tecnologías en una solución única para cada proyecto.</p>",
+         "_css_classes": "fs-tec-amarre__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "0224542",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-amarre__logos"
+      },
+      "elements": [
+       {
+        "id": "cc71e81",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 169,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/logo-isigenere.png"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-tec-amarre__isigenere"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "683950d",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 170,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/seaflex.png"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-tec-amarre__seaflex"
+        },
+        "elements": [],
+        "widgetType": "image"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "06d3c00",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-sistema-03",
+   "html_tag": "section",
+   "_element_id": "sistema-03"
+  },
+  "elements": [
+   {
+    "id": "2af0939",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-intro"
+    },
+    "elements": [
+     {
+      "id": "1289392",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-intro__head"
+      },
+      "elements": [
+       {
+        "id": "62256c0",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-eyebrow"
+        },
+        "elements": [
+         {
+          "id": "9fae4d7",
+          "elType": "widget",
+          "settings": {
+           "title": "SISTEMA 03",
+           "header_size": "p",
+           "_css_classes": "fs-tec-eyebrow__pill"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "bc82665",
+          "elType": "widget",
+          "settings": {
+           "title": "Soporte equipo eléctrico",
+           "header_size": "p",
+           "_css_classes": "fs-tec-eyebrow__label"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "614eebe",
+        "elType": "widget",
+        "settings": {
+         "title": "Conducir la energía sobre el agua <strong>con seguridad</strong>",
+         "header_size": "h2",
+         "_css_classes": "fs-tec-intro__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "30a4bd3",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>La infraestructura eléctrica opera sobre una plataforma en constante movimiento. Nuestro sistema integra bandejas de cables, soporte de inversores de string/combiner boxes y soporte de transformadores como un conjunto de ingeniería diseñado para el entorno acuático.</p>",
+       "_css_classes": "fs-tec-intro__text"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "9781f94",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-elems"
+    },
+    "elements": [
+     {
+      "id": "d21621a",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-elem"
+      },
+      "elements": [
+       {
+        "id": "8c6c19f",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 171,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t12-bandejas-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-tec-ph fs-tec-ph--foto fs-tec-elem__ph"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "47bdc65",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-elem__copy"
+        },
+        "elements": [
+         {
+          "id": "f3a3f16",
+          "elType": "widget",
+          "settings": {
+           "title": "01",
+           "header_size": "p",
+           "_css_classes": "fs-tec-elem__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "4606eac",
+          "elType": "widget",
+          "settings": {
+           "title": "Bandejas de cables y canalización integrada",
+           "header_size": "h3",
+           "_css_classes": "fs-tec-elem__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "1b76ad2",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Los flotadores secundarios incluyen soportes para bandejas y tubos, permitiendo recorridos accesibles, seguros y adaptados al movimiento de la plataforma.</p>",
+           "_css_classes": "fs-tec-elem__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "ecf25f8",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-elem"
+      },
+      "elements": [
+       {
+        "id": "d74a320",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 172,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t13-inversores-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-tec-ph fs-tec-ph--foto fs-tec-elem__ph"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "d796cb7",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-elem__copy"
+        },
+        "elements": [
+         {
+          "id": "cf9ff9e",
+          "elType": "widget",
+          "settings": {
+           "title": "02",
+           "header_size": "p",
+           "_css_classes": "fs-tec-elem__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "b3ba982",
+          "elType": "widget",
+          "settings": {
+           "title": "Soporte de inversores y combiner boxes",
+           "header_size": "h3",
+           "_css_classes": "fs-tec-elem__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "0933fe7",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Posiciones dedicadas para inversores string y combiner boxes, y elementos metálicos que integran estos equipos a la plataforma flotante.</p>",
+           "_css_classes": "fs-tec-elem__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "237b1f6",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-elem"
+      },
+      "elements": [
+       {
+        "id": "381258a",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 173,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t14-transformadores-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-tec-ph fs-tec-ph--foto fs-tec-elem__ph"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "136de05",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-elem__copy"
+        },
+        "elements": [
+         {
+          "id": "c417b53",
+          "elType": "widget",
+          "settings": {
+           "title": "03",
+           "header_size": "p",
+           "_css_classes": "fs-tec-elem__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "1cec01e",
+          "elType": "widget",
+          "settings": {
+           "title": "Soporte de transformadores",
+           "header_size": "h3",
+           "_css_classes": "fs-tec-elem__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "aa17f6a",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Pantalanes prefabricados en Hormigón de Muy Alto Rendimiento (UHPC, Ultra High-Performance Concrete) reforzados con fibras, autocompactables y de alta resistencia.</p>",
+           "_css_classes": "fs-tec-elem__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "37e1354",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-elem"
+      },
+      "elements": [
+       {
+        "id": "5593cfb",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 174,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-t15-transicion-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-tec-ph fs-tec-ph--foto fs-tec-elem__ph"
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "536e8ec",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-elem__copy"
+        },
+        "elements": [
+         {
+          "id": "a429239",
+          "elType": "widget",
+          "settings": {
+           "title": "04",
+           "header_size": "p",
+           "_css_classes": "fs-tec-elem__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "1e6c8ab",
+          "elType": "widget",
+          "settings": {
+           "title": "De la plataforma a la orilla: la transición eléctrica",
+           "header_size": "h3",
+           "_css_classes": "fs-tec-elem__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "dd4e6d6",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Boyas, tramos flexibles y conductos protegen el cable en su recorrido desde la plataforma en movimiento hasta la infraestructura fija de la orilla.</p>",
+           "_css_classes": "fs-tec-elem__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "fd0f2cb",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-integrado"
+    },
+    "elements": [
+     {
+      "id": "ab323e1",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-integrado__copy"
+      },
+      "elements": [
+       {
+        "id": "edfe68e",
+        "elType": "widget",
+        "settings": {
+         "title": "Diseño integrado del sistema eléctrico",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-integrado__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "b541446",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>El soporte eléctrico se diseña como parte de la ingeniería del proyecto, coordinado con la estructura flotante, el sistema de anclaje y el diseño eléctrico del cliente o EPC.</p>",
+         "_css_classes": "fs-tec-integrado__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "7bb2935",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-integrado__docs"
+      },
+      "elements": [
+       {
+        "id": "512a4ba",
+        "elType": "widget",
+        "settings": {
+         "title": "Documentación que entregamos",
+         "header_size": "p",
+         "_css_classes": "fs-tec-integrado__label"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "1e5a3c0",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-integrado__grid"
+        },
+        "elements": [
+         {
+          "id": "c045133",
+          "elType": "widget",
+          "settings": {
+           "title": "Planos de disposición",
+           "header_size": "p",
+           "_css_classes": "fs-tec-doc"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "e2acc08",
+          "elType": "widget",
+          "settings": {
+           "title": "Plano de canalización eléctrica",
+           "header_size": "p",
+           "_css_classes": "fs-tec-doc"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "9f5e041",
+          "elType": "widget",
+          "settings": {
+           "title": "Especificación de componentes",
+           "header_size": "p",
+           "_css_classes": "fs-tec-doc"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "2d71ec6",
+          "elType": "widget",
+          "settings": {
+           "title": "Guías de instalación",
+           "header_size": "p",
+           "_css_classes": "fs-tec-doc"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "5cec8b1",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-tec-aporta",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "7d85539",
+    "elType": "widget",
+    "settings": {
+     "title": "Qué aporta la tecnología <strong>Isifloating</strong>",
+     "header_size": "h2",
+     "_css_classes": "fs-tec-aporta__title fs-tec-h2"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "1b8f82c",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-kpis"
+    },
+    "elements": [
+     {
+      "id": "76c81db",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-kpi"
+      },
+      "elements": [
+       {
+        "id": "0d9c461",
+        "elType": "widget",
+        "settings": {
+         "title": "250 <em>Kg</em>",
+         "header_size": "p",
+         "_css_classes": "fs-tec-kpi__num"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "564202c",
+        "elType": "widget",
+        "settings": {
+         "title": "de carga soportada por bi-flotador",
+         "header_size": "p",
+         "_css_classes": "fs-tec-kpi__label"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "6e946f8",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-kpi"
+      },
+      "elements": [
+       {
+        "id": "6bd6d76",
+        "elType": "widget",
+        "settings": {
+         "title": "&gt;25<em> años</em>",
+         "header_size": "p",
+         "_css_classes": "fs-tec-kpi__num"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "1e9c437",
+        "elType": "widget",
+        "settings": {
+         "title": "de vida útil de la instalación",
+         "header_size": "p",
+         "_css_classes": "fs-tec-kpi__label"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "5c2cab0",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-kpi"
+      },
+      "elements": [
+       {
+        "id": "f6347a1",
+        "elType": "widget",
+        "settings": {
+         "title": "5<em> generaciones</em>",
+         "header_size": "p",
+         "_css_classes": "fs-tec-kpi__num"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "59da39a",
+        "elType": "widget",
+        "settings": {
+         "title": "de mejora y lecciones aprendidas desde 2008",
+         "header_size": "p",
+         "_css_classes": "fs-tec-kpi__label"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "70c18ac",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-tec-cols"
+    },
+    "elements": [
+     {
+      "id": "9a733e1",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-col"
+      },
+      "elements": [
+       {
+        "id": "86194ec",
+        "elType": "widget",
+        "settings": {
+         "title": "Diseño y materiales",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-col__head fs-tec-col__head--materiales"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "7890392",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-col__punto"
+        },
+        "elements": [
+         {
+          "id": "1485a2e",
+          "elType": "widget",
+          "settings": {
+           "title": "Más durabilidad",
+           "header_size": "h4",
+           "_css_classes": "fs-tec-col__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "793e727",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>El uso exclusivo de HDPE virgen con aditivos UV y antioxidantes maximiza la resistencia del material y prolonga la vida útil de las unidades flotantes.</p>",
+           "_css_classes": "fs-tec-col__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "4413b17",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-col__punto"
+        },
+        "elements": [
+         {
+          "id": "819f183",
+          "elType": "widget",
+          "settings": {
+           "title": "Más flotabilidad",
+           "header_size": "h4",
+           "_css_classes": "fs-tec-col__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "6034cda",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>El diseño bi-flotador 100% HDPE aporta mayor soporte estructural y flotabilidad: 250 kg/panel y 135 kg/m² en pasarelas.</p>",
+           "_css_classes": "fs-tec-col__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "c848c22",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-col__punto"
+        },
+        "elements": [
+         {
+          "id": "cdbd373",
+          "elType": "widget",
+          "settings": {
+           "title": "Más resistencia a la fatiga",
+           "header_size": "h4",
+           "_css_classes": "fs-tec-col__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "e5ff828",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>El sistema de conexión en poliamida/nylon + fibra incrementa la resistencia frente a esfuerzos continuos y cíclicos.</p>",
+           "_css_classes": "fs-tec-col__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "e988af2",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-col"
+      },
+      "elements": [
+       {
+        "id": "883729a",
+        "elType": "widget",
+        "settings": {
+         "title": "Rendimiento y durabilidad",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-col__head fs-tec-col__head--rendimiento"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "6a6ced4",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-col__punto"
+        },
+        "elements": [
+         {
+          "id": "62ad662",
+          "elType": "widget",
+          "settings": {
+           "title": "Más estabilidad",
+           "header_size": "h4",
+           "_css_classes": "fs-tec-col__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "7b858a7",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>La inclinación de 5° cerrada en la parte trasera reduce entre 4 y 5 veces la carga de viento sobre el sistema, comparado con sistemas de 12° abiertos.</p>",
+           "_css_classes": "fs-tec-col__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "e0135d5",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-col__punto"
+        },
+        "elements": [
+         {
+          "id": "496d3a7",
+          "elType": "widget",
+          "settings": {
+           "title": "Más potencia pico",
+           "header_size": "h4",
+           "_css_classes": "fs-tec-col__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "332bdac",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>El diseño del sistema y la inclinación de los paneles evita sombras y aumenta la potencia pico por superficie sobre otros sistemas.</p>",
+           "_css_classes": "fs-tec-col__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "7c5f750",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-col__punto"
+        },
+        "elements": [
+         {
+          "id": "6b4f396",
+          "elType": "widget",
+          "settings": {
+           "title": "Más vida útil estructural",
+           "header_size": "h4",
+           "_css_classes": "fs-tec-col__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "149ec0d",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>El sistema de amarre elástico reduce las fuerzas máximas y prolonga la durabilidad de la estructura.</p>",
+           "_css_classes": "fs-tec-col__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "80fa359",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-tec-col"
+      },
+      "elements": [
+       {
+        "id": "b802b42",
+        "elType": "widget",
+        "settings": {
+         "title": "Instalación, logística y O&M",
+         "header_size": "h3",
+         "_css_classes": "fs-tec-col__head fs-tec-col__head--instalacion"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "4590758",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-col__punto"
+        },
+        "elements": [
+         {
+          "id": "c8a0a35",
+          "elType": "widget",
+          "settings": {
+           "title": "Más eficiente y sostenible",
+           "header_size": "h4",
+           "_css_classes": "fs-tec-col__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "351d31b",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Al ser apilable, ocupa 3–4 veces menos, reduciendo coste de transporte, manipulación y almacenaje; y la emisión de CO₂ asociada.</p>",
+           "_css_classes": "fs-tec-col__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "4e213b9",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-col__punto"
+        },
+        "elements": [
+         {
+          "id": "910f307",
+          "elType": "widget",
+          "settings": {
+           "title": "Más ahorro en instalación",
+           "header_size": "h4",
+           "_css_classes": "fs-tec-col__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "f518576",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Las tasas de montaje son más rápidas gracias al diseño modular y a componentes que no requieren maquinaria compleja.</p>",
+           "_css_classes": "fs-tec-col__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "9c78f8d",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-tec-col__punto"
+        },
+        "elements": [
+         {
+          "id": "cfa94e1",
+          "elType": "widget",
+          "settings": {
+           "title": "Más rendimiento en O&M",
+           "header_size": "h4",
+           "_css_classes": "fs-tec-col__title"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "3336e82",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>La mayor estabilidad, flotabilidad y las pasarelas facilitan y hacen más seguro el acceso, reduciendo tiempos y costes de O&M.</p>",
+           "_css_classes": "fs-tec-col__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "682fdeb",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios"
+  },
+  "elements": [
+   {
+    "id": "50c754e",
+    "elType": "widget",
+    "settings": {
+     "variante": "pagina"
+    },
+    "elements": [],
+    "widgetType": "fs-form-estudio"
+   }
+  ],
+  "isInner": false
+ }
+]

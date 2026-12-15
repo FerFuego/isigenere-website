@@ -1,0 +1,165 @@
+{
+ "_comentario": "Settings de los widgets fs-apl-* de Aplicaciones ES (página 144 de prod, _elementor_data al 2026-12-15) para generar-aplicaciones.py. _iconos: adjuntos SVG de los usos (3673-3678, subidos el 2026-12-15 desde assets/icons/apl-*.svg).",
+ "_iconos": {
+  "riego": {"id": 3673, "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-riego.svg"},
+  "hidroelectrica": {"id": 3674, "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-hidroelectrica.svg"},
+  "gestion-agua": {"id": 3675, "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-gestion-agua.svg"},
+  "acuicultura": {"id": 3676, "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-acuicultura.svg"},
+  "proceso-industrial": {"id": 3677, "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-proceso-industrial.svg"},
+  "otros-usos": {"id": 3678, "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-otros-usos.svg"}
+ },
+ "fs-apl-hero": {
+  "hero_bg": {"id": 145, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/aplicaciones-torrelaguna-1.webp"},
+  "hero_bg_alt": "Planta solar flotante Isifloating sobre una balsa de riego",
+  "hero_title": "Tu cuerpo de agua.<br><strong>Tu activo energético</strong>",
+  "hero_text": "Isifloating funciona en balsas de riego, embalses, canteras inundadas y balsas industriales, aportando fiabilidad y durabilidad a tu planta solar flotante.<br>Tecnología probada. Proyectos reales.",
+  "hero_cta_enlace": {"url": "#estudio-viabilidad"},
+  "hero_cta": "OBTENER ESTUDIO INICIAL"
+ },
+ "fs-apl-entornos": {
+  "entornos_title": "Cada entorno,<br><strong>una respuesta técnica</strong>",
+  "entornos_intro": "El análisis previo determina nuestro diseño. Calculamos cada proyecto con los datos reales de viento, oleaje, batimetría que nos suministras para maximizar su vida útil.",
+  "entornos_row_filas": [
+   {
+    "id": "balsas",
+    "entornos_img": {"id": 146, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a2-balsas-1.webp"},
+    "entornos_img_alt": "Planta solar flotante: Balsas",
+    "entornos_num": "01",
+    "entornos_label": "Balsas",
+    "entornos_tab_text": "Poco oleaje, más superficie de agua.",
+    "entornos_heading": "Poco oleaje. Instalaciones que abarcan más superficie de agua.",
+    "entornos_text": "Comunidades de regantes, cooperativas agrícolas, centros de datos, gestores de agua y desarrolladores que transforman sus balsas en activos valiosos:",
+    "entornos_list": [
+     "Anclajes exteriores para balsas con geomembrana.",
+     "Amarres de gran recorrido para variación de nivel.",
+     "Máxima ocupación de superficie gracias a la ausencia de oleaje fuerte.",
+     "Posibilidad de posarse en el fondo de la balsa o en los taludes incluso de balsas irregulares."
+    ],
+    "entornos_cta_enlace": {"url": "#estudio-viabilidad"},
+    "entornos_cta": "OBTENER UN ESTUDIO INICIAL"
+   },
+   {
+    "id": "embalses-y-lagos",
+    "entornos_img": {"id": 147, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a3-embalses-1.webp"},
+    "entornos_img_alt": "Planta solar flotante: Embalses y lagos",
+    "entornos_num": "02",
+    "entornos_label": "Embalses y lagos",
+    "entornos_tab_text": "Gran variación de nivel, oleaje y viento.",
+    "entornos_heading": "Gran variación de nivel, oleaje y viento. Operación estable.",
+    "entornos_text": "Utilities y grandes eléctricas con hidroeléctricas, administraciones hidrográficas, gestores de presas y abastecimiento, IPPs y desarrolladores a gran escala que rentabilizan sus recursos.",
+    "entornos_list": [
+     "Amarre elástico para variaciones notables de nivel.",
+     "Rompeolas perimetrales que reducen fatiga por fetch.",
+     "Estructura de islas independientes, fácil de instalar por fases.",
+     "Integración con infraestructura hidráulica existente."
+    ],
+    "entornos_cta_enlace": {"url": "#estudio-viabilidad"},
+    "entornos_cta": "OBTENER UN ESTUDIO INICIAL"
+   },
+   {
+    "id": "canteras-y-minas",
+    "entornos_img": {"id": 148, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a4-canteras-1.webp"},
+    "entornos_img_alt": "Planta solar flotante: Canteras y minas",
+    "entornos_num": "03",
+    "entornos_label": "Canteras y minas",
+    "entornos_tab_text": "Fuente de energía limpia y estable.",
+    "entornos_heading": "Canteras inactivas. Fuente de energía limpia y estable.",
+    "entornos_text": "Empresas de áridos, cemento y minería; gestores de canteras en explotación o restauración; industria pesada con autoconsumo elevado; desarrolladores que buscan suelo y agua antropizados.",
+    "entornos_list": [
+     "Anclaje a talud rocoso por su fondo irregular y profundidad.",
+     "Amarres que absorben el desnivel de agua por vaciado o incremento.",
+     "Batimetría y análisis geotécnico de taludes para ubicación segura.",
+     "Convivencia con actividad minera."
+    ],
+    "entornos_cta_enlace": {"url": "#estudio-viabilidad"},
+    "entornos_cta": "OBTENER UN ESTUDIO INICIAL"
+   },
+   {
+    "id": "singulares",
+    "entornos_img": {"id": 149, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a5-singulares-1.webp"},
+    "entornos_img_alt": "Planta solar flotante: Singulares",
+    "entornos_num": "04",
+    "entornos_label": "Singulares",
+    "entornos_tab_text": "Soluciones para entornos diferentes.",
+    "entornos_heading": "Soluciones específicas para entornos diferentes.",
+    "entornos_text": "Acuicultura y camaroneras, utilities e IPPs en proyectos nearshore, administraciones insulares y territorios con escasez de suelo, gestores de canales y balsas industriales con aguas de proceso.",
+    "entornos_list": [
+     "Estructuras y amarres verificados frente a ola, corriente y marea.",
+     "Sombreo que mejora el cultivo y regula temperatura del agua.",
+     "Compatibilidad con aguas salinas o residuales.",
+     "Soluciones lineales para grandes canales."
+    ],
+    "entornos_cta_enlace": {"url": "#estudio-viabilidad"},
+    "entornos_cta": "OBTENER UN ESTUDIO INICIAL"
+   }
+  ]
+ },
+ "fs-apl-superficies": {
+  "superficies_title": "Una tecnología <strong>diseñada para superficies de agua</strong>",
+  "superficies_intro": "Cada cuerpo de agua es único. La solución técnica de Isigenere también. Nuestra tecnología Isifloating se adapta con soluciones específicas para cada uno.",
+  "superficies_cards": [
+   {
+    "superficies_img": {"id": 3313, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/Isigenere_A6_Balsa.webp"},
+    "superficies_img_alt": "Balsas",
+    "superficies_card_title": "Balsas",
+    "superficies_text": "Cuerpos de agua artificiales de uso agrícola o industrial, con nivel variable y sin oleaje relevante.",
+    "superficies_tags": ["Ahorro energía", "Menos evaporación", "Libera suelo productivo"]
+   },
+   {
+    "superficies_img": {"id": 151, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a7-embalses-1.webp"},
+    "superficies_img_alt": "Embalses y lagos",
+    "superficies_card_title": "Embalses y lagos",
+    "superficies_text": "Grandes superficies naturales o reguladas por presas con profundidad elevada, oleaje por fetch o variaciones de nivel importantes.",
+    "superficies_tags": ["Escalable", "Bancable", "Hibridación", "Objetivos ESG"]
+   },
+   {
+    "superficies_img": {"id": 152, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a9-singulares-1.webp"},
+    "superficies_img_alt": "Canteras y minas",
+    "superficies_card_title": "Canteras y minas",
+    "superficies_text": "Cavidades de gran profundidad con taludes rocosos y fondo irregular, con variaciones de nivel condicionadas por bombeo o llenado por lluvia.",
+    "superficies_tags": ["Anclaje a roca", "Optimiza activos", "Crecimiento por fases"]
+   },
+   {
+    "superficies_img": {"id": 153, "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a8-canteras-1.webp"},
+    "superficies_img_alt": "Singulares",
+    "superficies_card_title": "Singulares",
+    "superficies_text": "Grandes canales para acuicultura, nearshore protegido o balsas con residuos de procesos industriales.",
+    "superficies_tags": ["Entornos corrosivos", "Marea y oleaje", "Mejora de productividad"]
+   }
+  ]
+ },
+ "fs-apl-usos": {
+  "usos_title": "<strong>¿Para qué usas</strong><br> tu cuerpo de agua?",
+  "usos_items": [
+   {"icono": "riego", "usos_item_title": "Riego", "usos_text": "Balsas y canales destinados a proveer de agua a los campos para su explotación agrícola."},
+   {"icono": "hidroelectrica", "usos_item_title": "Hidroeléctrica", "usos_text": "Presas, embalses e instalaciones hidroeléctricas que producen energía directamente del agua."},
+   {"icono": "gestion-agua", "usos_item_title": "Gestión de agua", "usos_text": "Espacios de retención de agua para asegurar su suministro o tratamiento para su uso final."},
+   {"icono": "acuicultura", "usos_item_title": "Acuicultura", "usos_text": "Estanques, balsas y depósitos de cultivo de organismos acuáticos en agua dulce o salada."},
+   {"icono": "proceso-industrial", "usos_item_title": "Proceso industrial", "usos_text": "Balsas, depósitos, lagos, canteras, minas y reservorios utilizados para desarrollar una actividad industrial."},
+   {"icono": "otros-usos", "usos_item_title": "Otros usos", "usos_text": "Desde cuerpos de agua naturales para uso recreativo hasta lagos artificiales en zonas residenciales."}
+  ]
+ },
+ "fs-apl-fases": {
+  "fases_title": "Del cuerpo de agua al activo, <strong>en tres fases</strong>:",
+  "fases_steps": [
+   {"fases_num": "01", "fases_step_title": "Ingeniería y diseño", "fases_text": "Estudiamos el cuerpo de agua, la batimetría, el viento, el oleaje, la operación y la regulación para diseñar un sistema flotante específico con tecnología Isifloating."},
+   {"fases_num": "02", "fases_step_title": "Fabricación y suministro", "fases_text": "Fabricamos los componentes del sistema flotante y gestionamos su envío, junto con el sistema de anclaje y amarre, al punto de instalación en el plazo acordado."},
+   {"fases_num": "03", "fases_step_title": "Soporte técnico y formación", "fases_text": "Acompañamos la instalación y la vida útil del activo con soporte técnico especializado, formación a instaladores y documentación de buenas prácticas en O&M."}
+  ],
+  "fases_cta_enlace": {"url": "#estudio-viabilidad"},
+  "fases_cta": "OBTENER UN ESTUDIO INICIAL"
+ },
+ "fs-apl-faq": {
+  "faq_cta": "RESOLVER OTRAS DUDAS",
+  "faq_cta_enlace": {"custom_attributes": "", "is_external": "", "nofollow": "", "url": "/preguntas-frecuentes/"},
+  "faq_title": "Lo que más <strong>nos preguntan</strong>",
+  "preguntas": [
+   {"_id": "c530020", "faq_id": "fc60006"},
+   {"_id": "c530021", "faq_id": "fc60007"},
+   {"_id": "c530022", "faq_id": "fc60008"},
+   {"_id": "c530024", "faq_id": "fc60009"},
+   {"_id": "c530025", "faq_id": "fc6000a"},
+   {"_id": "c530026", "faq_id": "fc6000b"}
+  ]
+ }
+}

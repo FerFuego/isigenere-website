@@ -1,0 +1,1551 @@
+[
+ {
+  "id": "5552a16",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-serv-hero",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "fe16597",
+    "elType": "widget",
+    "settings": {
+     "image": {
+      "id": 178,
+      "url": "https://www.isigenere.com/wp-content/uploads/2026/11/servicios-drakenrijk-1.webp"
+     },
+     "image_size": "full",
+     "_css_classes": "fs-serv-hero__bg"
+    },
+    "elements": [],
+    "widgetType": "image"
+   },
+   {
+    "id": "abcae69",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-serv-hero__content"
+    },
+    "elements": [
+     {
+      "id": "447a70a",
+      "elType": "widget",
+      "settings": {
+       "title": "Mucho más que<br><strong>suministrar flotadores</strong>",
+       "header_size": "h1",
+       "_css_classes": "fs-serv-hero__title"
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "bd15983",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>Te acompañamos desde el primer análisis hasta y durante la vida útil del activo, Más de 100 plantas en operación en 16 países respaldan cada recomendación.</p>",
+       "_css_classes": "fs-serv-hero__text"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "a1c2f42",
+      "elType": "widget",
+      "settings": {
+       "text": "OBTENER UN ESTUDIO INICIAL",
+       "link": {
+        "url": "#estudio-viabilidad",
+        "is_external": "",
+        "nofollow": "",
+        "custom_attributes": ""
+       },
+       "_css_classes": "fs-serv-hero__ctas fs-serv-hero__cta"
+      },
+      "elements": [],
+      "widgetType": "button"
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "76ccfd6",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-serv-intro",
+   "html_tag": "section",
+   "_element_id": "servicios"
+  },
+  "elements": [
+   {
+    "id": "0277501",
+    "elType": "widget",
+    "settings": {
+     "title": "Todo lo que necesitas para<br><strong>hacer realidad tu proyecto</strong>",
+     "header_size": "h2",
+     "_css_classes": "fs-serv-intro__title"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "c49e04a",
+    "elType": "widget",
+    "settings": {
+     "editor": "<p>Desde la ingeniería inicial hasta el soporte postventa. Trabajamos con EPCs, ingenierías, operadores y propietarios de activos en todas las fases del proyecto, con un equipo dedicado en exclusiva a solar flotante desde 2008.</p>",
+     "_css_classes": "fs-serv-intro__text"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "4051e12",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-serv-servicios",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "98c0e0c",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-serv-tabs fs-no-reveal"
+    },
+    "elements": [
+     {
+      "id": "5d57030",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-serv-tabs__bar"
+      },
+      "elements": [
+       {
+        "id": "14386b5",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-tab"
+        },
+        "elements": [
+         {
+          "id": "20edd0f",
+          "elType": "widget",
+          "settings": {
+           "title": "01",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "4ce08a0",
+          "elType": "widget",
+          "settings": {
+           "title": "Ingeniería y consultoría",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__title",
+           "link": {
+            "url": "#ingenieria-y-consultoria",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "9e94125",
+          "elType": "widget",
+          "settings": {
+           "title": "Análisis, diseño y documentación.",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__text"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "e7790a1",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-tab"
+        },
+        "elements": [
+         {
+          "id": "9a61d97",
+          "elType": "widget",
+          "settings": {
+           "title": "02",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "ff5f135",
+          "elType": "widget",
+          "settings": {
+           "title": "Fabricación y suministro",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__title",
+           "link": {
+            "url": "#fabricacion-y-suministro",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "3f47a96",
+          "elType": "widget",
+          "settings": {
+           "title": "Calidad controlada y entrega puntual.",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__text"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "c8bdd4c",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-tab"
+        },
+        "elements": [
+         {
+          "id": "fd27dd8",
+          "elType": "widget",
+          "settings": {
+           "title": "03",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "f8f697b",
+          "elType": "widget",
+          "settings": {
+           "title": "Formación y soporte en instalación",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__title",
+           "link": {
+            "url": "#formacion-y-soporte",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "e2aa93f",
+          "elType": "widget",
+          "settings": {
+           "title": "Formación certificada y equipo técnico en obra.",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__text"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "7c8c35e",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-tab"
+        },
+        "elements": [
+         {
+          "id": "300a34d",
+          "elType": "widget",
+          "settings": {
+           "title": "04",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "93f66c8",
+          "elType": "widget",
+          "settings": {
+           "title": "O&M y postventa",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__title",
+           "link": {
+            "url": "#om-y-postventa",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "8a5ee02",
+          "elType": "widget",
+          "settings": {
+           "title": "Toda la vida útil del activo.",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__text"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "107a1d9",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-serv-row",
+     "_element_id": "ingenieria-y-consultoria"
+    },
+    "elements": [
+     {
+      "id": "fc34bbc",
+      "elType": "widget",
+      "settings": {
+       "image": {
+        "id": 179,
+        "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-s2-diseno-1.webp"
+       },
+       "image_size": "full",
+       "_css_classes": "fs-serv-row__img"
+      },
+      "elements": [],
+      "widgetType": "image"
+     },
+     {
+      "id": "f30770a",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-serv-row__body"
+      },
+      "elements": [
+       {
+        "id": "062d9a0",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-eyebrow fs-reveal"
+        },
+        "elements": [
+         {
+          "id": "0157d42",
+          "elType": "widget",
+          "settings": {
+           "title": "01",
+           "header_size": "p",
+           "_css_classes": "fs-serv-eyebrow__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "8d83f5d",
+          "elType": "widget",
+          "settings": {
+           "title": "Ingeniería y consultoría",
+           "header_size": "p",
+           "_css_classes": "fs-serv-eyebrow__label"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "eeb845e",
+        "elType": "widget",
+        "settings": {
+         "title": "El proyecto bien diseñado no da sorpresas.",
+         "header_size": "h3",
+         "_css_classes": "fs-serv-row__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "9e5d020",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Analizamos el cuerpo de agua y sus condiciones hidráulicas y climáticas antes de definir el diseño del sistema flotante más adecuado. Calculamos conforme a Eurocódigo, a las prácticas marítimas recomendadas y a las guías de DNV. Optimizamos el conjunto equilibrando el coste de los materiales con las opciones y costes de instalación para maximizar el TCO del proyecto.</p>",
+         "_css_classes": "fs-serv-row__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "34efda6",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-row__items"
+        },
+        "elements": [
+         {
+          "id": "a02e7c6",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "f11107d",
+            "elType": "widget",
+            "settings": {
+             "title": "Análisis de factibilidad",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "3a6ab83",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Estudio técnico del cuerpo de agua con base en la batimetría, topografía, niveles de operación, oleaje, geotecnia y condicionantes regulatorios.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "35a8067",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "d253a50",
+            "elType": "widget",
+            "settings": {
+             "title": "Documentación para bancabilidad",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "8ee18aa",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Memorias de cálculo, informes estructurales y análisis de vida útil del activo, con la trazabilidad normativa que exigen ingenierías, financiadores e inversores.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "d3f12b5",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "efc9fbb",
+            "elType": "widget",
+            "settings": {
+             "title": "Diseño del sistema",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "7c6de52",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Ingeniería de detalle del sistema flotante: layout, cálculo de cargas de viento, ola y corriente, anclajes y amarres, conexionado eléctrico y estructura de accesos.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "4c0a46e",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "2e585a7",
+            "elType": "widget",
+            "settings": {
+             "title": "Documentos para tramitar permisos",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "1f246c3",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Soporte en informes para conseguir los permisos ante Confederaciones Hidrográficas, ayuntamientos y organismos de cuenca. Experiencia en proyectos en 16 países.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "0b8a026",
+        "elType": "widget",
+        "settings": {
+         "text": "Solicitar análisis",
+         "link": {
+          "url": "#estudio-viabilidad",
+          "is_external": "",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-serv-row__ctas fs-serv-row__cta"
+        },
+        "elements": [],
+        "widgetType": "button"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "10b42be",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-serv-row",
+     "_element_id": "fabricacion-y-suministro"
+    },
+    "elements": [
+     {
+      "id": "aa53bf6",
+      "elType": "widget",
+      "settings": {
+       "image": {
+        "id": 180,
+        "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-s3-fabricacion-1.webp"
+       },
+       "image_size": "full",
+       "_css_classes": "fs-serv-row__img"
+      },
+      "elements": [],
+      "widgetType": "image"
+     },
+     {
+      "id": "76f0d42",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-serv-row__body"
+      },
+      "elements": [
+       {
+        "id": "af74228",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-eyebrow fs-reveal"
+        },
+        "elements": [
+         {
+          "id": "a2e997b",
+          "elType": "widget",
+          "settings": {
+           "title": "02",
+           "header_size": "p",
+           "_css_classes": "fs-serv-eyebrow__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "2f6ecd9",
+          "elType": "widget",
+          "settings": {
+           "title": "Fabricación y suministro",
+           "header_size": "p",
+           "_css_classes": "fs-serv-eyebrow__label"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "f663cbf",
+        "elType": "widget",
+        "settings": {
+         "title": "Fabricación propia. Calidad Controlada.",
+         "header_size": "h3",
+         "_css_classes": "fs-serv-row__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "c475f35",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Fabricamos los componentes del sistema Isifloating bajo un riguroso control de calidad propio en nuestras propias líneas de producción, tres a nivel mundial. Esta gestión integral nos permite asegurar plazos, materiales y trazabilidad de cada componente.</p>",
+         "_css_classes": "fs-serv-row__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "460ea3a",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-row__items"
+        },
+        "elements": [
+         {
+          "id": "eab1646",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "4d483b1",
+            "elType": "widget",
+            "settings": {
+             "title": "Sistema Isifloating completo",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "7b0d614",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>En la fabricación podemos integrar la estructura flotante, el sistema de anclajes y amarres, así como los componentes que sirven de soporte para los elementos eléctricos.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "8a6e49b",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "a55448f",
+            "elType": "widget",
+            "settings": {
+             "title": "Control de calidad",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "e5b3e7c",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Proceso riguroso y completo para asegurar la calidad de cada componente, desde los materiales hasta su distribución, con trazabilidad por proyecto y sistema de gestión certificado según ISO 9001.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "1732769",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "8dcd7e9",
+            "elType": "widget",
+            "settings": {
+             "title": "Materiales certificados",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "f66a77c",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Utilizamos HDPE virgen y nuestra propia formulación innovadora que lo combina con corcho natural, desarrollada para responder a los retos de proyectos grandes en embalses. Vida útil mayor a 25 años.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "dffad74",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "dc4f224",
+            "elType": "widget",
+            "settings": {
+             "title": "Logística optimizada",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "b79aea2",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Sistema modular y apilable diseñado para minimizar costes logísticos e impacto de emisiones de CO<sub>2</sub>. Flexibilidad en los INCOTERMS y experiencia en aduanas para envíos internacionales.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "aef6840",
+        "elType": "widget",
+        "settings": {
+         "text": "Solicitar análisis",
+         "link": {
+          "url": "#estudio-viabilidad",
+          "is_external": "",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-serv-row__ctas fs-serv-row__cta"
+        },
+        "elements": [],
+        "widgetType": "button"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "a0c7391",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-serv-row",
+     "_element_id": "formacion-y-soporte"
+    },
+    "elements": [
+     {
+      "id": "2130b58",
+      "elType": "widget",
+      "settings": {
+       "image": {
+        "id": 3345,
+        "url": "https://www.isigenere.com/wp-content/uploads/2026/11/Isigenere_S4_Equipo_Formacion.webp"
+       },
+       "image_size": "full",
+       "_css_classes": "fs-serv-row__img"
+      },
+      "elements": [],
+      "widgetType": "image"
+     },
+     {
+      "id": "1f59ecc",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-serv-row__body"
+      },
+      "elements": [
+       {
+        "id": "c580126",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-eyebrow fs-reveal"
+        },
+        "elements": [
+         {
+          "id": "c351d4f",
+          "elType": "widget",
+          "settings": {
+           "title": "03",
+           "header_size": "p",
+           "_css_classes": "fs-serv-eyebrow__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "d0cfd62",
+          "elType": "widget",
+          "settings": {
+           "title": "Formación y soporte en instalación",
+           "header_size": "p",
+           "_css_classes": "fs-serv-eyebrow__label"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "756caa1",
+        "elType": "widget",
+        "settings": {
+         "title": "El equipo en obra sabe lo que hace.",
+         "header_size": "h3",
+         "_css_classes": "fs-serv-row__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "5a2964f",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>El diseño del sistema Isifloating simplifica y agiliza su instalación, facilitando al personal encargado un aprendizaje rápido y una elevada productividad. Formamos a los instaladores y les damos el soporte necesario para reducir su curva de aprendizaje.</p>",
+         "_css_classes": "fs-serv-row__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "5fb7eb3",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-row__items"
+        },
+        "elements": [
+         {
+          "id": "2f49e41",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "777b266",
+            "elType": "widget",
+            "settings": {
+             "title": "Formación de instaladores",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "98ebbe4",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Formación online y presencial previa, en obra y en nuestras instalaciones (visita a planta Isifloating y revisión de planos). Test de conocimientos para jefes de obra. Certificado de técnico instalador Isifloating.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "bcc2814",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "01fcfe0",
+            "elType": "widget",
+            "settings": {
+             "title": "Apoyo técnico en la puesta en marcha",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "64b8449",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Protocolo de verificación y pruebas de funcionamiento detallado para que el instalador realice su control de calidad y apoyo de Isigenere en la revisión.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "4e3effe",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "27a8b21",
+            "elType": "widget",
+            "settings": {
+             "title": "Asistencia técnica en obra",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "56a6868",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Ingeniero de Isigenere en obra durante las fases críticas de montaje. Resolución de dudas en tiempo real y apoyo remoto continuo según las condiciones que afectan a la planta durante el montaje.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "4e1e771",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "02de0c4",
+            "elType": "widget",
+            "settings": {
+             "title": "Manual de instalación",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "5732216",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Documentación clara de montaje, componentes y herramientas, con buenas prácticas, seguridad y salud, y resolución de problemas. Vídeos demostrativos para que los instaladores accedan 24/7.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "5c15f5e",
+        "elType": "widget",
+        "settings": {
+         "text": "Solicitar análisis",
+         "link": {
+          "url": "#estudio-viabilidad",
+          "is_external": "",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-serv-row__ctas fs-serv-row__cta"
+        },
+        "elements": [],
+        "widgetType": "button"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "0b30dd4",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-serv-row",
+     "_element_id": "om-y-postventa"
+    },
+    "elements": [
+     {
+      "id": "85f58b6",
+      "elType": "widget",
+      "settings": {
+       "image": {
+        "id": 182,
+        "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-s5-postventa-1.webp"
+       },
+       "image_size": "full",
+       "_css_classes": "fs-serv-row__img"
+      },
+      "elements": [],
+      "widgetType": "image"
+     },
+     {
+      "id": "8b66a08",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-serv-row__body"
+      },
+      "elements": [
+       {
+        "id": "8bcad4f",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-eyebrow fs-reveal"
+        },
+        "elements": [
+         {
+          "id": "2f114be",
+          "elType": "widget",
+          "settings": {
+           "title": "04",
+           "header_size": "p",
+           "_css_classes": "fs-serv-eyebrow__num"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "86623ed",
+          "elType": "widget",
+          "settings": {
+           "title": "O&M y postventa",
+           "header_size": "p",
+           "_css_classes": "fs-serv-eyebrow__label"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "dc07bbf",
+        "elType": "widget",
+        "settings": {
+         "title": "Activo productivo durante toda su vida útil.",
+         "header_size": "h3",
+         "_css_classes": "fs-serv-row__title"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "b875840",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Aportamos el soporte técnico que necesites en todo momento, facilitamos documentación clara y detallada, resolvemos tus dudas y valoramos la viabilidad de ampliaciones.</p>",
+         "_css_classes": "fs-serv-row__text"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "721aaf5",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-row__items"
+        },
+        "elements": [
+         {
+          "id": "53edf71",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "814e853",
+            "elType": "widget",
+            "settings": {
+             "title": "Manual de O&M",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "98110d5",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Facilitamos documentación técnica clara y detallada para los trabajos de operación y mantenimiento, con tareas y frecuencias definidas por componente y adaptadas a cada proyecto.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "b6bbb88",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "61429ac",
+            "elType": "widget",
+            "settings": {
+             "title": "Inspecciones periódicas",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "3be734c",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Protocolo de inspección visual y estructural para prevenir incidencias que repercutan en la operación de la planta solar flotante.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "8cef25a",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "2aa034f",
+            "elType": "widget",
+            "settings": {
+             "title": "Soporte técnico continuado",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "de606d7",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Línea de soporte técnico para atender todas tus consultas. Respondemos en menos de 48 horas.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "ace5684",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-serv-item"
+          },
+          "elements": [
+           {
+            "id": "8fbee02",
+            "elType": "widget",
+            "settings": {
+             "title": "Documentación para due diligence",
+             "header_size": "p",
+             "_css_classes": "fs-serv-item__title"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "97ad1f1",
+            "elType": "widget",
+            "settings": {
+             "editor": "<p>Informes técnicos actualizados para posibles auditorías, refinanciación o venta del activo. Historial completo de la instalación.</p>",
+             "_css_classes": "fs-serv-item__text"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "790853d",
+        "elType": "widget",
+        "settings": {
+         "text": "Solicitar información",
+         "link": {
+          "url": "#estudio-viabilidad",
+          "is_external": "",
+          "nofollow": "",
+          "custom_attributes": ""
+         },
+         "_css_classes": "fs-serv-row__ctas fs-serv-row__cta"
+        },
+        "elements": [],
+        "widgetType": "button"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "d814515",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-nat fs-serv-porque",
+   "html_tag": "section"
+  },
+  "elements": [
+   {
+    "id": "8a50476",
+    "elType": "widget",
+    "settings": {
+     "title": "Por qué <strong>Isigenere</strong>",
+     "header_size": "h2",
+     "_css_classes": "fs-serv-porque__title"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "60586ef",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-serv-porque__grid"
+    },
+    "elements": [
+     {
+      "id": "4f45287",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-serv-porque__row"
+      },
+      "elements": [
+       {
+        "id": "48b6a3e",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-motivo fs-reveal fs-reveal--zoom"
+        },
+        "elements": [
+         {
+          "id": "c1ea3b4",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p><strong>+100 proyectos </strong>desarrollados en 16 países avalan nuestra experiencia</p>",
+           "_css_classes": "fs-serv-motivo__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "3e9b682",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-motivo fs-reveal fs-reveal--zoom"
+        },
+        "elements": [
+         {
+          "id": "f5571d2",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p><strong>Ayudamos y acompañamos</strong> a clientes y socios, sin asumir dirección de obra, ni montaje.</p>",
+           "_css_classes": "fs-serv-motivo__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "6da20c1",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-motivo fs-reveal fs-reveal--zoom"
+        },
+        "elements": [
+         {
+          "id": "2faf938",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p><strong>Asesoramos</strong> para <strong>optimizar</strong> el CAPEX y los costes de instalación y mantenimiento.</p>",
+           "_css_classes": "fs-serv-motivo__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "49ed85f",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-serv-porque__row"
+      },
+      "elements": [
+       {
+        "id": "6a77f47",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-motivo fs-reveal fs-reveal--zoom"
+        },
+        "elements": [
+         {
+          "id": "f1b8540",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p><strong>Tecnología propia y patentada</strong> desde 2008.</p>",
+           "_css_classes": "fs-serv-motivo__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "3c0c06b",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-motivo fs-reveal fs-reveal--zoom"
+        },
+        "elements": [
+         {
+          "id": "ed64ca0",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p><strong>Dedicación exclusiva</strong> a solar flotante.</p>",
+           "_css_classes": "fs-serv-motivo__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "33d7897",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-motivo fs-reveal fs-reveal--zoom"
+        },
+        "elements": [
+         {
+          "id": "d7033dc",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Trabajamos con <strong>ingenierías, instaladores y propietarios</strong>.</p>",
+           "_css_classes": "fs-serv-motivo__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "57eb225",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-motivo fs-reveal fs-reveal--zoom"
+        },
+        "elements": [
+         {
+          "id": "08c9c23",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Cálculos según <strong>Eurocódigo y JIPs de DNV</strong>.</p>",
+           "_css_classes": "fs-serv-motivo__text"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "522be8a",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios"
+  },
+  "elements": [
+   {
+    "id": "a430f9e",
+    "elType": "widget",
+    "settings": {
+     "variante": "pagina"
+    },
+    "elements": [],
+    "widgetType": "fs-form-estudio"
+   }
+  ],
+  "isInner": false
+ }
+]

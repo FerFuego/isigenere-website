@@ -51,7 +51,9 @@
 
 	// ---------- Contadores: la cifra va en su propio span (la unidad en <em> no se toca) ----------
 	const contadores = [];
-	$$( 'main .fs-tec-kpi__num, main .fs-tec-rendimiento__num' ).forEach( ( p ) => {
+	$$( 'main .fs-tec-kpi__num, main .fs-tec-rendimiento__num' ).forEach( ( el ) => {
+		// Página nativa (.fs-nat): la clase va en el widget Título y la cifra en su <p class="elementor-heading-title">
+		const p = el.querySelector( ':scope > .elementor-heading-title' ) || el;
 		const t = p.firstChild;
 		if ( ! t || t.nodeType !== 3 ) return;
 		const m = t.nodeValue.match( /^(\s*[^\d\s]*[\d.,]+)/ );

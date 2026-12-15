@@ -20,6 +20,15 @@
         ],
         "createdAt": "2026-12-14T13:59:44.985Z",
         "reason": "Claude triage: Arial Bold on the language selector (ES/EN) is specified in the Figma design, commented in code, predates session"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "backup/themes/copilot-web-isigenere-elementor/assets/css/sections/emp-nativo.css"
+        ],
+        "createdAt": "2026-12-15T19:16:17.841Z",
+        "reason": "Claude triage: L535 is espejo.py's generated mirror of emp-modelo.css (pull-quote border of the live Compania design, same pattern as the not-articulo.css exception); emp-nativo.css must replicate it 1:1"
       }
     ]
   }
