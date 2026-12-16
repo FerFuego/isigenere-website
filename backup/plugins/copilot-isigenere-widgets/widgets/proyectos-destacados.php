@@ -39,7 +39,7 @@ class FS_Widget_Proyectos_Destacados extends FS_Widget_Base {
 	 *
 	 * @return array<string, string>
 	 */
-	private static function opciones_proyectos(): array {
+	protected static function opciones_proyectos(): array {
 		$opts  = array( '' => '— Seleccionar proyecto —' );
 		$posts = get_posts(
 			array(
@@ -65,7 +65,7 @@ class FS_Widget_Proyectos_Destacados extends FS_Widget_Base {
 	 *
 	 * @return WP_Post[]
 	 */
-	private static function proyectos_por_defecto( string $lang = '', int $limit = 5 ): array {
+	protected static function proyectos_por_defecto( string $lang = '', int $limit = 5 ): array {
 		if ( '' === $lang ) {
 			$lang = function_exists( 'fs_idioma_actual' ) ? fs_idioma_actual() : 'es';
 		}
@@ -102,7 +102,7 @@ class FS_Widget_Proyectos_Destacados extends FS_Widget_Base {
 	}
 
 	/** Filas por defecto del repeater (los 5 destacados del idioma actual). */
-	private static function default_repeater_items(): array {
+	protected static function default_repeater_items(): array {
 		$items = array();
 		foreach ( self::proyectos_por_defecto( '', 5 ) as $post ) {
 			$items[] = array( 'proyecto_id' => (string) $post->ID );
@@ -131,14 +131,20 @@ class FS_Widget_Proyectos_Destacados extends FS_Widget_Base {
 		);
 	}
 
-	protected function render() {
-		$s     = $this->get_settings_for_display();
+	/**
+	 * Carrusel de fichas (div .fs-pcar con flechas): lo comparten este widget y fs-proyectos-carrusel (Home nativa).
+	 * Cada fila del repeater trae un proyecto_id; se muestra su traducción al idioma actual (Polylang), sin repetidos ni
+	 * borradores. Sin filas válidas: los destacados del idioma (fs_proy_destacado), completando hasta 5.
+	 *
+	 * @param array $items Filas del repeater "proyectos".
+	 */
+	protected static function carrusel_html( array $items ): string {
 		$lang  = function_exists( 'fs_idioma_actual' ) ? fs_idioma_actual() : 'es';
 		$is_en = ( 'en' === $lang );
 
 		$posts = array();
 		$seen  = array();
-		foreach ( (array) ( $s['proyectos'] ?? array() ) as $item ) {
+		foreach ( $items as $item ) {
 			$pid = isset( $item['proyecto_id'] ) ? (int) $item['proyecto_id'] : 0;
 			if ( $pid <= 0 ) {
 				continue;
@@ -163,10 +169,8 @@ class FS_Widget_Proyectos_Destacados extends FS_Widget_Base {
 		if ( empty( $posts ) ) {
 			$posts = self::proyectos_por_defecto( $lang, 5 );
 		}
+		ob_start();
 		?>
-<section class="wp-block-group alignfull fs-section fs-proyectos is-layout-flow wp-block-group-is-layout-flow">
-<h2 class="wp-block-heading fs-proyectos__title"><?php echo self::html( $s['titulo'] ); ?></h2>
-<p class="fs-proyectos__intro"><?php echo self::html( $s['intro'] ); ?></p>
 <div class="fs-pcar wp-block-copilot-web-isigenere-proyectos-carrusel" data-fs-carousel="">
 	<button type="button" class="fs-pcar__prev" data-prev aria-label="<?php echo esc_attr( $is_en ? 'Previous projects' : 'Proyectos anteriores' ); ?>"><img decoding="async" src="<?php echo self::tema( 'assets/icons/flecha-izq.svg' ); ?>" width="40" height="38" alt=""></button>
 	<div class="fs-pcar__track" data-track>
@@ -200,6 +204,17 @@ class FS_Widget_Proyectos_Destacados extends FS_Widget_Base {
 	</div>
 	<button type="button" class="fs-pcar__next" data-next aria-label="<?php echo esc_attr( $is_en ? 'More projects' : 'Más proyectos' ); ?>"><img decoding="async" src="<?php echo self::tema( 'assets/icons/flecha-der.svg' ); ?>" width="40" height="38" alt=""></button>
 </div>
+		<?php
+		return rtrim( (string) ob_get_clean() ) . "\n";
+	}
+
+	protected function render() {
+		$s = $this->get_settings_for_display();
+		?>
+<section class="wp-block-group alignfull fs-section fs-proyectos is-layout-flow wp-block-group-is-layout-flow">
+<h2 class="wp-block-heading fs-proyectos__title"><?php echo self::html( $s['titulo'] ); ?></h2>
+<p class="fs-proyectos__intro"><?php echo self::html( $s['intro'] ); ?></p>
+<?php echo static::carrusel_html( (array) ( $s['proyectos'] ?? array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 <?php echo self::boton( 'fs-proyectos', $s['boton_texto'], $s['boton_enlace'] ); ?>
 </section>
 		<?php

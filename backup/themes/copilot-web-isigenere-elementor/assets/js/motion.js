@@ -194,6 +194,9 @@
 		return { dec: 0, fin: parseFloat( raw ), sep: ',' };
 	};
 	const contar = ( el ) => {
+		// Widget Título nativo (.fs-nat): la clase va en el widget y la cifra en su <p class="elementor-heading-title">; se
+		// cuenta sobre ese <p> para no borrarlo al reescribir el texto
+		el = el.querySelector( ':scope > .elementor-heading-title' ) || el;
 		if ( el.dataset.fsContado ) return;
 		el.dataset.fsContado = 1;
 		const m = el.textContent.trim().match( /^([^\d]*)([\d.,]+)(.*)$/ );

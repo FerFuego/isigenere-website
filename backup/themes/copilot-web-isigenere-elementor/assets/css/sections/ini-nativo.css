@@ -1,0 +1,472 @@
+/* Inicio (Home) con widgets NATIVOS de Elementor (opción B, 2026-12-16, mismo método que Compañía, Servicios,
+   Aplicaciones y Tecnología). Estructura y contenido en el builder (contenedor, Título, Editor de texto, Botón, Imagen,
+   HTML); el diseño sigue siendo el de las hojas de la Home (hero.css, cifras.css, proceso.css, tecnologia.css,
+   cuerpos-de-agua.css, servicios.css, proyectos-destacados.css, testimonios*.css, porque-sistema-flotante.css): cada
+   contenedor y widget lleva la clase del bloque original y esta hoja adapta lo que cambia con el HTML de Elementor. Todo
+   cuelga de .fs-nat (la Home con widgets propios no cambia). Lo común a todas las páginas nativas (variables flex de los
+   contenedores, textos que heredan la tipografía de la clase, listas) está en emp-nativo.css, bloque "Común".
+   El bloque espejo traduce el botón del diseño (.wp-block-button__link) al del widget Botón (.elementor-button).
+   Siguen siendo widgets propios: el carrusel de proyectos (fichas del CPT), las preguntas frecuentes y el formulario.
+   Fuente: elementor/nativo/generar-inicio.py. JS: ini/nativo.js (flechas de testimonios). */
+
+/* ---------- Botones de sección: el widget Botón (fs-x__actions fs-x__cta) hace de .wp-block-buttons (fila flex) y su
+   .elementor-button del enlace del bloque: lo que el bloque de WordPress le daba y el diseño no repite ---------- */
+
+.elementor .fs-nat.fs-nat .elementor-widget-button[class*="__actions"] { display: flex; flex-wrap: wrap; align-items: center; }
+.elementor .fs-nat.fs-nat .elementor-widget-button .elementor-button {
+  box-sizing: border-box;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+/* ---------- Video del hero: el widget HTML no genera caja; el <video> se posiciona contra la sección ---------- */
+
+.elementor .fs-nat.fs-nat .fs-hero__video-w { display: contents; }
+
+/* Foto del hero: el diseño la hace 101.25% de ancho (desborda y la recorta la sección); Elementor limita los widgets de
+   un contenedor a max-width 100% */
+.elementor .fs-nat.fs-nat .fs-hero__bg.elementor-widget { max-width: none; }
+
+/* ---------- "Por qué importa": la lista es una caja (la clase va en la <ul>, no en el widget) ---------- */
+
+.elementor .fs-nat.fs-nat .elementor-widget-text-editor > ul.fs-porque__lista { display: block; }
+
+/* ---------- "Más información →" de las tarjetas de cuerpos de agua: el color de enlace del sitio (base.css,
+   --fs-enlace-color). widget-heading.min.css les pone color: inherit a los enlaces de un Título con
+   ".elementor-widget-heading .elementor-heading-title[class*=elementor-size-] > a" (0,4,1), más que la regla común de
+   base.css (0,3,1) ---------- */
+
+.elementor .fs-nat.fs-nat .fs-cuerpos__link a { color: var(--fs-enlace-color); }
+
+/* ---------- Intros de dos párrafos (proceso, tecnología, por qué importa): en el diseño los <p> van pegados (margin 0);
+   el "p + p" del bloque Común los separaría ---------- */
+
+.elementor .fs-nat.fs-nat :is(.fs-proceso__intro, .fs-tecno__intro, .fs-porque__intro) p + p { margin-top: 0; }
+
+/* ---------- Espejo del diseño (generado por elementor/nativo/espejo.py: no editar a mano) ---------- */
+/* hero.css */
+.elementor .fs-nat.fs-nat.fs-hero { position: relative; height: clamp(580px, 44.7917vw, 860px); overflow: hidden; border-radius: 0 0 50px 50px; }
+.elementor .fs-nat.fs-nat .fs-hero__bg { position: absolute; top: 0; left: -0.4826%; width: 101.2465%; height: 100%; margin: 0; }
+.elementor .fs-nat.fs-nat .fs-hero__bg img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.elementor .fs-nat.fs-nat .fs-hero__video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .8s; pointer-events: none; }
+.elementor .fs-nat.fs-nat .fs-hero__video.is-playing { opacity: 1; }
+@media screen and (max-width: 749px) {
+.elementor .fs-nat.fs-nat .fs-hero__video { display: none; }
+}
+.elementor .fs-nat.fs-nat.fs-hero::before { content: ''; position: absolute; z-index: 1; top: 0; left: -11px; width: 844.396px; height: 100%; background:
+    linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6)),
+    linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6)); border-bottom-left-radius: 50px; pointer-events: none; }
+.elementor .fs-nat.fs-nat .fs-hero__content { position: relative; z-index: 2; padding: 0 0 0 clamp(16px, 5.5556vw, 80px); }
+.elementor .fs-nat.fs-nat .fs-hero__title { max-width: 694px; margin: 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 50px; line-height: 54px; letter-spacing: 0; color: #fff; }
+.elementor .fs-nat.fs-nat .fs-hero__title strong { font-weight: 700; }
+.elementor .fs-nat.fs-nat .fs-hero__text { max-width: 565px; margin: 20px 0 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 20px; line-height: 24px; color: #fff; }
+.elementor .fs-nat.fs-nat .fs-hero__actions { margin: 20px 0 0; }
+.elementor .fs-nat.fs-nat .fs-hero__cta .elementor-button { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 360px; height: 54px; padding: 0 16px; border: 1px solid #fff; border-radius: 100px; background: #57a232; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; letter-spacing: 0.28px; text-transform: uppercase; color: #fff; }
+.elementor .fs-nat.fs-nat .fs-hero__clients { position: relative; max-width: 583px; margin: 41px 0 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 500; font-size: 17px; line-height: 17.05px; color: #fff; }
+.elementor .fs-nat.fs-nat .fs-hero__clients::before { content: ''; position: absolute; top: -21px; left: 0; width: 546px; max-width: 100%; height: 1px; background: #fff; }
+.elementor .fs-nat.fs-nat .fs-hero__logos { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 20px 40px; margin-top: 31.95px; }
+.elementor .fs-nat.fs-nat .fs-hero__logo { flex: 0 0 auto; margin: 0; }
+.elementor .fs-nat.fs-nat .fs-hero__logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.elementor .fs-nat.fs-nat .fs-hero__logo--whitepine { width: 127.579px; height: 34.924px; }
+.elementor .fs-nat.fs-nat.fs-hero .fs-hero__logos > .fs-hero__logo--whitepine { margin-top: 5.7px; }
+.elementor .fs-nat.fs-nat .fs-hero__logo--edf { width: 95.846px; height: 40.784px; }
+.elementor .fs-nat.fs-nat .fs-hero__logo--edp { width: 95.464px; height: 35.202px; margin-top: 5.7px; }
+.elementor .fs-nat.fs-nat .fs-hero__logo--acciona { width: 96.473px; height: 43.363px; margin-top: 1.54px; }
+@media screen and (min-width: 750px) {
+.elementor .fs-nat.fs-nat.fs-hero { display: flex; flex-direction: column; justify-content: center; }
+}
+@media screen and (max-width: 749px) {
+.elementor .fs-nat.fs-nat .fs-hero__bg img { object-position: 70% 50%; }
+.elementor .fs-nat.fs-nat.fs-hero { height: auto; border-radius: 0; }
+.elementor .fs-nat.fs-nat .fs-hero__bg { left: 0; width: 100%; }
+.elementor .fs-nat.fs-nat.fs-hero::before { left: 0; width: 100%; background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.25)); border-radius: 0; }
+.elementor .fs-nat.fs-nat .fs-hero__content { padding: 40px 20px; }
+.elementor .fs-nat.fs-nat .fs-hero__title { max-width: none; font-size: 32px; line-height: 36px; letter-spacing: 0; }
+.elementor .fs-nat.fs-nat .fs-hero__title br { display: none; }
+.elementor .fs-nat.fs-nat .fs-hero__text { max-width: none; font-size: 17px; line-height: 23px; }
+.elementor .fs-nat.fs-nat .fs-hero__cta { width: 100%; }
+.elementor .fs-nat.fs-nat .fs-hero__cta .elementor-button { width: 100%; font-size: var(--fs-btn-fs-m); letter-spacing: 0.28px; }
+.elementor .fs-nat.fs-nat .fs-hero__clients { max-width: 308px; font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat .fs-hero__clients::before { width: 100%; }
+.elementor .fs-nat.fs-nat .fs-hero__logos { justify-content: space-between; align-items: center; gap: 12px 10px; min-height: 32.6px; margin-top: 20px; }
+.elementor .fs-nat.fs-nat.fs-hero .fs-hero__logos > .fs-hero__logo { margin-top: 0; }
+.elementor .fs-nat.fs-nat .fs-hero__logo--whitepine { width: 96.6px; height: 26.4px; }
+.elementor .fs-nat.fs-nat .fs-hero__logo--edf { width: 72.5px; height: 30.8px; }
+.elementor .fs-nat.fs-nat .fs-hero__logo--edp { width: 72.5px; height: 26.7px; }
+.elementor .fs-nat.fs-nat .fs-hero__logo--acciona { width: 72.5px; height: 32.6px; }
+}
+html.fs-anim .elementor .fs-nat.fs-nat .fs-hero__clients::before { scale: 0 1; transform-origin: left; transition: scale 1.1s var(--fs-ease) .9s; }
+html.fs-anim .elementor .fs-nat.fs-nat.fs-hero.fs-cargado .fs-hero__clients::before { scale: none; }
+/* cifras.css */
+.elementor .fs-nat.fs-nat.fs-hero { z-index: 1; }
+.elementor .fs-nat.fs-nat.fs-cifras { position: relative; z-index: 0; box-sizing: border-box; min-height: 448px; margin-top: -66px; padding: 158px 16px 64px; background: #57a232; color: #fff; }
+.elementor .fs-nat.fs-nat .fs-cifras__title { max-width: 707px; margin: 0 auto; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 38px; line-height: 40px; letter-spacing: 0; text-align: center; color: #fff; }
+.elementor .fs-nat.fs-nat .fs-cifras__title strong { font-weight: 700; }
+.elementor .fs-nat.fs-nat .fs-cifras__items { display: flex; justify-content: center; flex-wrap: wrap; gap: 40px 80px; margin-top: 44px; padding-left: 1px; }
+.elementor .fs-nat.fs-nat .fs-cifras__item { text-align: center; }
+.elementor .fs-nat.fs-nat.fs-cifras .fs-cifras__num { display: flex; align-items: center; justify-content: center; height: 35px; margin: 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 700; font-size: 60px; line-height: 22px; letter-spacing: -0.42px; }
+.elementor .fs-nat.fs-nat.fs-cifras .fs-cifras__label { margin: 16.5px 0 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; white-space: nowrap; }
+.elementor .fs-nat.fs-nat .fs-cifras__item { flex: 0 0 auto; min-width: 70px; }
+.elementor .fs-nat.fs-nat .fs-cifras__item:first-child:nth-last-child(4) { flex: 0 0 199px; }
+.elementor .fs-nat.fs-nat .fs-cifras__item:nth-child(2):nth-last-child(3) { flex: 0 0 70px; }
+.elementor .fs-nat.fs-nat .fs-cifras__item:nth-child(3):nth-last-child(2) { flex: 0 0 98px; }
+.elementor .fs-nat.fs-nat .fs-cifras__item:nth-child(4):last-child { flex: 0 0 132px; }
+@media screen and (max-width: 749px) {
+.elementor .fs-nat.fs-nat.fs-cifras { min-height: 0; margin-top: 0; padding: 40px 20px; }
+.elementor .fs-nat.fs-nat .fs-cifras__title { max-width: none; font-size: 26px; line-height: 30px; letter-spacing: 0; }
+.elementor .fs-nat.fs-nat .fs-cifras__items { display: grid; grid-template-columns: repeat(2, 165px); justify-content: center; column-gap: 20px; row-gap: 24px; margin-top: 20px; padding-left: 0; }
+.elementor .fs-nat.fs-nat .fs-cifras__item:nth-child(n) { flex: none; }
+.elementor .fs-nat.fs-nat.fs-cifras .fs-cifras__num { height: 44px; font-size: 44px; line-height: 44px; letter-spacing: -0.4px; }
+.elementor .fs-nat.fs-nat.fs-cifras .fs-cifras__label { margin-top: 8px; font-size: 15px; line-height: 21px; white-space: normal; }
+}
+html.fs-anim .elementor .fs-nat.fs-nat .fs-cifras__items.fs-reveal { opacity: 1; translate: none; }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-cifras__items.fs-reveal > .fs-cifras__item { opacity: 0; translate: 0 28px; transition: opacity .8s var(--fs-ease), translate .9s var(--fs-ease); transition-delay: calc((var(--fs-i, 0) + var(--fs-cifra, 0)) * 110ms); }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-cifras__items.fs-reveal.in > .fs-cifras__item { opacity: 1; translate: none; }
+.elementor .fs-nat.fs-nat .fs-cifras__item:nth-child(2) { --fs-cifra: 1; }
+.elementor .fs-nat.fs-nat .fs-cifras__item:nth-child(3) { --fs-cifra: 2; }
+.elementor .fs-nat.fs-nat .fs-cifras__item:nth-child(4) { --fs-cifra: 3; }
+.elementor .fs-nat.fs-nat .fs-cifras__item:nth-child(5) { --fs-cifra: 4; }
+.elementor .fs-nat.fs-nat .fs-cifras__item:nth-child(n+6) { --fs-cifra: 5; }
+/* proceso.css */
+.elementor .fs-nat.fs-nat.fs-proceso { padding: 100px 16px 0; text-align: center; }
+.elementor .fs-nat.fs-nat .fs-proceso__title { max-width: 624px; margin: 0 auto; padding-left: 2px; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 38px; line-height: 40px; letter-spacing: 0; color: #706f6f; }
+.elementor .fs-nat.fs-nat .fs-proceso__title strong { font-weight: 700; color: #57a232; }
+.elementor .fs-nat.fs-nat .fs-proceso__intro { max-width: 773px; margin: 30px auto 0; padding-left: 1px; }
+.elementor .fs-nat.fs-nat .fs-proceso__intro p { margin: 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; color: #706f6f; }
+.elementor .fs-nat.fs-nat .fs-proceso__pasos { display: flex; justify-content: center; gap: 20px; margin-top: 48px; text-align: left; }
+.elementor .fs-nat.fs-nat .fs-proceso__paso { flex: 0 1 252px; min-width: 0; }
+.elementor .fs-nat.fs-nat .fs-proceso__paso:nth-child(2) { flex-basis: 268px; }
+.elementor .fs-nat.fs-nat .fs-proceso__paso:nth-child(3) { flex-basis: 247px; }
+.elementor .fs-nat.fs-nat .fs-proceso__paso:nth-child(4) { flex-basis: 257px; }
+.elementor .fs-nat.fs-nat.fs-proceso .fs-proceso__num { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 48px; height: 48px; margin: 0; border: 1px solid #57a232; border-radius: 24px; background: #fff; font-family: var(--wp--preset--font-family--montserrat); font-weight: 500; font-size: 18px; line-height: 23px; color: #57a232; }
+.elementor .fs-nat.fs-nat.fs-proceso .fs-proceso__paso-title { margin: 4px 0 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 600; font-size: 18px; line-height: 22px; letter-spacing: -0.42px; color: #57a232; }
+.elementor .fs-nat.fs-nat.fs-proceso .fs-proceso__paso-text { margin: 2px 0 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; color: #706f6f; }
+.elementor .fs-nat.fs-nat .fs-proceso__paso:nth-child(1) .fs-proceso__paso-text { padding-left: 1px; }
+.elementor .fs-nat.fs-nat .fs-proceso__actions { justify-content: center; margin-top: 40px; }
+.elementor .fs-nat.fs-nat .fs-proceso__cta .elementor-button { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 340px; height: 54px; padding: 0 16px; border: 1px solid #fff; border-radius: 100px; background: #57a232; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; letter-spacing: 0.28px; text-transform: uppercase; color: #fff; }
+@media screen and (max-width: 749px) {
+.elementor .fs-nat.fs-nat.fs-proceso { padding: 40px 20px; }
+.elementor .fs-nat.fs-nat .fs-proceso__title { max-width: none; padding-left: 0; font-size: 26px; line-height: 30px; letter-spacing: 0; }
+.elementor .fs-nat.fs-nat .fs-proceso__intro { max-width: none; margin-top: 20px; padding-left: 0; }
+.elementor .fs-nat.fs-nat .fs-proceso__intro p { font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat .fs-proceso__pasos { flex-direction: column; gap: 20px; margin-top: 20px; }
+.elementor .fs-nat.fs-nat .fs-proceso__paso:nth-child(n) { flex: none; }
+.elementor .fs-nat.fs-nat.fs-proceso .fs-proceso__num { line-height: 22px; }
+.elementor .fs-nat.fs-nat.fs-proceso .fs-proceso__paso-title { margin-top: 12px; }
+.elementor .fs-nat.fs-nat.fs-proceso .fs-proceso__paso-text { margin-top: 12px; font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat .fs-proceso__paso:nth-child(1) .fs-proceso__paso-text { padding-left: 0; }
+.elementor .fs-nat.fs-nat .fs-proceso__actions { margin-top: 20px; }
+.elementor .fs-nat.fs-nat .fs-proceso__cta { width: 100%; }
+.elementor .fs-nat.fs-nat .fs-proceso__cta .elementor-button { width: 100%; font-size: var(--fs-btn-fs-m); letter-spacing: 0.28px; }
+}
+html.fs-anim .elementor .fs-nat.fs-nat.fs-proceso .fs-proceso__num.fs-reveal { translate: none; scale: .4; transition: opacity .4s, scale .6s cubic-bezier(.34, 1.56, .64, 1); transition-delay: calc(var(--fs-paso, 0) * 160ms + .1s); }
+html.fs-anim .elementor .fs-nat.fs-nat.fs-proceso .fs-proceso__num.fs-reveal.in { scale: none; }
+@media screen and (min-width: 750px) {
+.elementor .fs-nat.fs-nat .fs-proceso__paso:nth-child(2) { --fs-paso: 1; }
+.elementor .fs-nat.fs-nat .fs-proceso__paso:nth-child(3) { --fs-paso: 2; }
+.elementor .fs-nat.fs-nat .fs-proceso__paso:nth-child(4) { --fs-paso: 3; }
+.elementor .fs-nat.fs-nat .fs-proceso__paso:nth-child(5) { --fs-paso: 4; }
+.elementor .fs-nat.fs-nat .fs-proceso__paso:nth-child(n+6) { --fs-paso: 5; }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-proceso__paso > .fs-reveal:not(.fs-proceso__num) { transition-delay: calc(var(--fs-paso, 0) * 110ms); }
+.elementor .fs-nat.fs-nat .fs-proceso__paso { position: relative; }
+.elementor .fs-nat.fs-nat.fs-proceso .fs-proceso__num { position: relative; z-index: 1; }
+.elementor .fs-nat.fs-nat .fs-proceso__paso:not(:last-child)::after { content: ''; position: absolute; top: 24px; left: 24px; width: calc(100% + 20px); height: 1px; background: linear-gradient(90deg, #57a232 50%, transparent 0) 0 0 / 8px 1px repeat-x; opacity: .5; transform-origin: left; transition: scale .45s linear calc(.2s + var(--fs-paso, 0) * .45s); pointer-events: none; }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-proceso__pasos:has(.fs-reveal):not(:has(.fs-reveal.in)) .fs-proceso__paso::after { scale: 0 1; }
+}
+/* tecnologia.css */
+.elementor .fs-nat.fs-nat.fs-tecno { padding: 100px 16px 0; }
+.elementor .fs-nat.fs-nat .fs-tecno__inner { display: flex; justify-content: center; gap: 20px; padding-left: 1px; }
+.elementor .fs-nat.fs-nat .fs-tecno__foto { position: relative; flex: 0 0 522px; min-height: 546px; margin: 0; }
+.elementor .fs-nat.fs-nat .fs-tecno__foto img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border-radius: 20px; object-fit: cover; }
+.elementor .fs-nat.fs-nat .fs-tecno__col { flex: 0 0 641px; padding-top: 4px; }
+.elementor .fs-nat.fs-nat .fs-tecno__logo { width: 159px; height: 46px; margin: 0; }
+.elementor .fs-nat.fs-nat .fs-tecno__logo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__title { max-width: 626px; margin: 10px 0 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 38px; line-height: 40px; letter-spacing: 0; color: #706f6f; }
+.elementor .fs-nat.fs-nat .fs-tecno__title strong { font-weight: 700; color: #57a232; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__intro { max-width: 622px; margin-top: 10px; }
+.elementor .fs-nat.fs-nat .fs-tecno__intro p { margin: 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; color: #706f6f; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__features { display: grid; grid-template-columns: 325px 316px; grid-auto-rows: minmax(128px, auto); row-gap: 10px; margin-top: 10px; }
+.elementor .fs-nat.fs-nat .fs-tecno__feature { position: relative; box-sizing: border-box; }
+.elementor .fs-nat.fs-nat .fs-tecno__feature::before { content: ''; position: absolute; top: 0; left: 0; width: 2px; height: 128px; border-radius: 1px; background: #57a232; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__feature-title { margin: 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 700; font-size: 20px; line-height: 21.84px; letter-spacing: -0.42px; color: #57a232; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__feature-text { font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; color: #706f6f; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__features > .fs-tecno__feature { padding: 8.58px 0 0 12px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__feature .fs-tecno__feature-text { margin: 8.08px 0 0; max-width: 304px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__features > .fs-tecno__feature:nth-child(1) { padding: 8.58px 0 0 12px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__features > .fs-tecno__feature:nth-child(2) { padding: 8.08px 0 0 12px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__features > .fs-tecno__feature:nth-child(3) { padding: 3.08px 0 0 16px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__features > .fs-tecno__feature:nth-child(4) { padding: 8.58px 0 0 12px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__feature:nth-child(1) .fs-tecno__feature-text { margin: 10.58px 0 0; max-width: 289px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__feature:nth-child(2) .fs-tecno__feature-text { margin: 8.08px 0 0; max-width: 304px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__feature:nth-child(3) .fs-tecno__feature-text { margin: 12.08px 0 0; max-width: 301px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__feature:nth-child(4) .fs-tecno__feature-text { margin: 6.58px 0 0; max-width: 304px; }
+@media screen and (max-width: 749px) {
+.elementor .fs-nat.fs-nat.fs-tecno { padding: 0 20px 40px; }
+.elementor .fs-nat.fs-nat .fs-tecno__inner { flex-direction: column; gap: 20px; padding-left: 0; }
+.elementor .fs-nat.fs-nat .fs-tecno__foto { flex: none; min-height: 0; height: 366px; }
+.elementor .fs-nat.fs-nat .fs-tecno__col { flex: none; padding-top: 0; }
+.elementor .fs-nat.fs-nat .fs-tecno__logo { width: 110px; height: 32px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__title { max-width: none; margin-top: 20px; font-size: 26px; line-height: 30px; letter-spacing: 0; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__intro { max-width: none; margin-top: 20px; }
+.elementor .fs-nat.fs-nat .fs-tecno__intro p { font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__features { display: flex; flex-direction: column; gap: 20px; margin-top: 20px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__features > .fs-tecno__feature:nth-child(n) { padding: 0; }
+.elementor .fs-nat.fs-nat .fs-tecno__feature::before { content: none; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__feature-title { font-size: 18px; line-height: 22px; }
+.elementor .fs-nat.fs-nat.fs-tecno .fs-tecno__feature:nth-child(n) .fs-tecno__feature-text { max-width: none; margin: 8px 0 0; font-size: 15px; line-height: 21px; }
+}
+html.fs-anim .elementor .fs-nat.fs-nat .fs-tecno__foto.fs-reveal:not(.in) { translate: -36px 0; }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-tecno__logo.fs-reveal:not(.in),
+html.fs-anim .elementor .fs-nat.fs-nat .fs-tecno__title.fs-reveal:not(.in),
+html.fs-anim .elementor .fs-nat.fs-nat .fs-tecno__intro > .fs-reveal:not(.in) { translate: 36px 0; }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-tecno__intro > .fs-reveal { transition-delay: calc((var(--fs-i, 0) + 2) * 110ms); }
+@media screen and (min-width: 750px) {
+.elementor .fs-nat.fs-nat .fs-tecno__feature:nth-child(2) { --fs-pilar: 1; }
+.elementor .fs-nat.fs-nat .fs-tecno__feature:nth-child(3) { --fs-pilar: 2; }
+.elementor .fs-nat.fs-nat .fs-tecno__feature:nth-child(4) { --fs-pilar: 3; }
+.elementor .fs-nat.fs-nat .fs-tecno__feature:nth-child(5) { --fs-pilar: 4; }
+.elementor .fs-nat.fs-nat .fs-tecno__feature:nth-child(n+6) { --fs-pilar: 5; }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-tecno__feature > .fs-reveal { transition-delay: calc((var(--fs-pilar, 0) + var(--fs-i, 0)) * 110ms); }
+.elementor .fs-nat.fs-nat .fs-tecno__feature::before { transform-origin: top; transition: scale .9s var(--fs-ease) calc(var(--fs-pilar, 0) * 110ms + .2s); }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-tecno__feature:has(.fs-reveal):not(:has(.fs-reveal.in))::before { scale: 1 0; }
+}
+/* cuerpos-de-agua.css */
+.elementor .fs-nat.fs-nat.fs-cuerpos { padding: 99px 16px 0; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__title { max-width: 707px; margin: 0 0 0 max(0px, calc(50% - 368px)); font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 38px; line-height: 40px; letter-spacing: 0; text-align: center; color: #706f6f; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__title strong { font-weight: 700; color: #57a232; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__intro { max-width: 607px; margin: 17.5px auto 0; padding-left: 1px; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; text-align: center; color: #706f6f; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__cards { display: flex; flex-wrap: wrap; gap: 40px min(31px, calc((100% - 1200px) / 3)); margin: 39.5px 0 0 max(0px, min(calc(50% - 630px), calc(100% - 1293px))); }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card { position: relative; flex: 0 0 300px; height: 479px; text-align: center; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card > * { position: absolute; left: 50%; margin: 0; transform: translateX(-50%); }
+.elementor .fs-nat.fs-nat .fs-cuerpos__foto { top: 0; width: 300px; height: 300px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__foto img { display: block; width: 100%; height: 100%; border-radius: 20px; object-fit: cover; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__badge { top: 312px; display: flex; align-items: center; justify-content: center; box-sizing: border-box; height: 29.188px; border: 1px solid #57a232; border-radius: 999px; background: #fff; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 12px; line-height: 12px; text-transform: uppercase; white-space: nowrap; color: #57a232; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__card-title { width: 300px; font-family: var(--wp--preset--font-family--montserrat); font-weight: 700; font-size: 18px; line-height: 22px; letter-spacing: -0.42px; color: #706f6f; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__text { font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 18px; color: #706f6f; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__link { top: 461px; font-family: var(--wp--preset--font-family--montserrat); font-weight: 600; font-size: 12px; line-height: 19px; letter-spacing: 1.65px; text-transform: uppercase; white-space: nowrap; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card .fs-cuerpos__badge { padding: 0 16px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card .fs-cuerpos__card-title { top: 353.19px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card .fs-cuerpos__text { top: 385px; width: 242px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(1) .fs-cuerpos__badge { width: 146.146px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(2) .fs-cuerpos__badge { width: 178.998px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(3) .fs-cuerpos__badge { width: 176.852px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(4) .fs-cuerpos__badge { top: 312.5px; width: 198.907px; height: 29px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(1) .fs-cuerpos__card-title { top: 350.19px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(2) .fs-cuerpos__card-title,
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(3) .fs-cuerpos__card-title { top: 353.19px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(4) .fs-cuerpos__card-title { top: 354.16px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(1) .fs-cuerpos__text { top: 379.5px; width: 242px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(2) .fs-cuerpos__text { top: 385px; width: 242px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(3) .fs-cuerpos__text { top: 381px; width: 257px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(4) .fs-cuerpos__text { top: 385.5px; width: 248px; }
+@media screen and (max-width: 749px) {
+.elementor .fs-nat.fs-nat.fs-cuerpos { padding: 0 20px 40px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__title { max-width: none; margin: 0; font-size: 26px; line-height: 30px; letter-spacing: 0; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__intro { max-width: none; margin: 20px 0 0; padding-left: 0; font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__cards { flex-wrap: nowrap; align-items: flex-start; gap: 16px; margin: 20px -20px 0 0; padding-right: 20px; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card { display: flex; flex: 0 0 270px; flex-direction: column; align-items: center; gap: 12px; height: auto; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__card > * { position: static; margin: 0; transform: none; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__foto { width: 270px; height: 270px; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__card:nth-child(n) .fs-cuerpos__badge { width: auto; height: 31px; padding: 6px 12px; line-height: 17px; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__card-title { width: auto; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__card:nth-child(n) .fs-cuerpos__text { width: auto; font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat.fs-cuerpos .fs-cuerpos__link { letter-spacing: 1.6px; }
+}
+html.fs-anim .elementor .fs-nat.fs-nat .fs-cuerpos__cards.fs-reveal { opacity: 1; translate: none; }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-cuerpos__cards.fs-reveal > .fs-cuerpos__card { opacity: 0; scale: .94; transition: opacity .8s var(--fs-ease), scale .9s var(--fs-ease); transition-delay: calc((var(--fs-i, 0) + var(--fs-card, 0)) * 110ms); }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-cuerpos__cards.fs-reveal.in > .fs-cuerpos__card { opacity: 1; scale: none; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(2) { --fs-card: 1; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(3) { --fs-card: 2; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(4) { --fs-card: 3; }
+.elementor .fs-nat.fs-nat .fs-cuerpos__card:nth-child(n+5) { --fs-card: 4; }
+/* servicios.css */
+.elementor .fs-nat.fs-nat.fs-servicios { box-sizing: border-box; height: 827px; margin-top: 100px; padding: 71px 16px 0; background: #57a232; color: #fff; }
+.elementor .fs-nat.fs-nat .fs-servicios__title { max-width: 538px; margin: 0 0 0 max(0px, calc(50% - 281px)); font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 38px; line-height: 40px; letter-spacing: 0; text-align: center; color: #fff; }
+.elementor .fs-nat.fs-nat .fs-servicios__title strong { font-weight: 700; }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__intro { max-width: 775px; margin: 19.5px 0 0 max(0px, calc(50% - 400px)); font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; text-align: center; color: #fff; }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__cards { display: flex; gap: 9.297px; margin: 39.5px 0 0 max(0px, min(calc(50% - 642px), calc(100% - 1278.7px))); }
+.elementor .fs-nat.fs-nat .fs-servicios__card { position: relative; flex: 0 1 312.703px; height: 412.075px; overflow: hidden; border-radius: 20px; }
+.elementor .fs-nat.fs-nat .fs-servicios__card > * { position: absolute; margin: 0; }
+.elementor .fs-nat.fs-nat .fs-servicios__foto { inset: 0; }
+.elementor .fs-nat.fs-nat .fs-servicios__foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.elementor .fs-nat.fs-nat .fs-servicios__card::after { content: ''; position: absolute; right: 0; bottom: 0; left: 0; height: 211.038px; border-radius: 0 0 20px 20px; background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.8)), linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.8)); pointer-events: none; }
+.elementor .fs-nat.fs-nat .fs-servicios__card-title,
+.elementor .fs-nat.fs-nat .fs-servicios__text { z-index: 1; left: 28px; width: 257px; color: #fff; }
+.elementor .fs-nat.fs-nat .fs-servicios__card:first-child .fs-servicios__card-title,
+.elementor .fs-nat.fs-nat .fs-servicios__card:first-child .fs-servicios__text { left: 29px; }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__card-title { top: 218px; font-family: var(--wp--preset--font-family--montserrat); font-weight: 700; font-size: 18px; line-height: 22px; letter-spacing: -0.42px; }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__text { top: 266px; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 18px; }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__actions { justify-content: center; margin: 40px 0 0; }
+.elementor .fs-nat.fs-nat .fs-servicios__cta .elementor-button { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 340px; height: 54px; padding: 0 16px; border: 1px solid #fff; border-radius: 100px; background: #fff; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; letter-spacing: 0.28px; text-transform: uppercase; color: #57a232; }
+@media screen and (max-width: 749px) {
+.elementor .fs-nat.fs-nat.fs-servicios { height: auto; margin-top: 0; padding: 40px 20px; }
+.elementor .fs-nat.fs-nat .fs-servicios__title { max-width: none; margin: 0; font-size: 26px; line-height: 30px; letter-spacing: 0; }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__intro { max-width: none; margin: 20px 0 0; font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__cards { gap: 16px; margin: 20px -20px 0 0; padding: 4px 20px 8px 2px; scroll-padding-left: 2px; }
+.elementor .fs-nat.fs-nat .fs-servicios__card { display: flex; flex: 0 0 280px; flex-direction: column; justify-content: flex-end; gap: 12px; height: 390px; padding: 24px 20px; }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__card > * { position: relative; }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__card > .fs-servicios__foto { position: absolute; inset: 0; }
+.elementor .fs-nat.fs-nat .fs-servicios__card::after { height: 260px; border-radius: 0; background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6) 45%, rgba(0, 0, 0, 0.6)); }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__card:nth-child(n) .fs-servicios__card-title,
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__card:nth-child(n) .fs-servicios__text { top: auto; left: auto; width: auto; }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__text { font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__actions { margin: 40px 0 0; }
+.elementor .fs-nat.fs-nat .fs-servicios__cta { width: 100%; }
+.elementor .fs-nat.fs-nat .fs-servicios__cta .elementor-button { width: 100%; font-size: var(--fs-btn-fs-m); letter-spacing: 0.28px; }
+}
+@media screen and (min-width: 750px) {
+.elementor .fs-nat.fs-nat.fs-servicios:not(:has(> .fs-servicios__cards > .fs-servicios__card:nth-child(4):last-child)) { height: auto; padding-bottom: 71px; }
+.elementor .fs-nat.fs-nat.fs-servicios .fs-servicios__cards:not(:has(> .fs-servicios__card:nth-child(4):last-child)) { flex-wrap: wrap; justify-content: center; row-gap: 20px; max-width: 1278.7px; margin: 39.5px auto 0; }
+}
+html.fs-anim .elementor .fs-nat.fs-nat .fs-servicios__cards.fs-reveal { opacity: 1; translate: none; }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-servicios__cards.fs-reveal > .fs-servicios__card { opacity: 0; scale: .94; transition: opacity .8s var(--fs-ease), scale .9s var(--fs-ease); transition-delay: calc((var(--fs-i, 0) + var(--fs-card, 0)) * 110ms); }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-servicios__cards.fs-reveal.in > .fs-servicios__card { opacity: 1; scale: none; }
+.elementor .fs-nat.fs-nat .fs-servicios__card:nth-child(2) { --fs-card: 1; }
+.elementor .fs-nat.fs-nat .fs-servicios__card:nth-child(3) { --fs-card: 2; }
+.elementor .fs-nat.fs-nat .fs-servicios__card:nth-child(4) { --fs-card: 3; }
+.elementor .fs-nat.fs-nat .fs-servicios__card:nth-child(n+5) { --fs-card: 4; }
+/* proyectos-destacados.css */
+.elementor .fs-nat.fs-nat.fs-proyectos { padding: 100.08px 0 0; }
+.elementor .fs-nat.fs-nat .fs-proyectos__title { max-width: 632px; margin: 0 auto; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 38px; line-height: 40px; letter-spacing: 0; text-align: center; color: #706f6f; }
+.elementor .fs-nat.fs-nat .fs-proyectos__title strong { font-weight: 700; color: #57a232; }
+.elementor .fs-nat.fs-nat.fs-proyectos .fs-proyectos__intro { max-width: 735px; margin: 19.92px 0 0 max(16px, calc(50% - 368px)); font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; text-align: center; color: #706f6f; }
+.elementor .fs-nat.fs-nat.fs-proyectos .fs-pcar { margin-top: 40px; }
+.elementor .fs-nat.fs-nat.fs-proyectos .fs-proyectos__actions { justify-content: center; margin: 40px 0 0; }
+.elementor .fs-nat.fs-nat .fs-proyectos__cta .elementor-button { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 340px; height: 54px; padding: 0 16px; border: 1px solid #fff; border-radius: 100px; background: #57a232; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; letter-spacing: 0.28px; text-transform: uppercase; color: #fff; }
+@media screen and (max-width: 749px) {
+.elementor .fs-nat.fs-nat.fs-proyectos { padding: 40px 20px; }
+.elementor .fs-nat.fs-nat .fs-proyectos__title { max-width: none; font-size: 26px; line-height: 30px; letter-spacing: 0; }
+.elementor .fs-nat.fs-nat.fs-proyectos .fs-proyectos__intro { max-width: none; margin: 20px 0 0; font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat.fs-proyectos .fs-pcar { margin-top: 20px; }
+.elementor .fs-nat.fs-nat.fs-proyectos .fs-proyectos__actions { margin: 40px 0 0; }
+.elementor .fs-nat.fs-nat .fs-proyectos__cta { width: 100%; }
+.elementor .fs-nat.fs-nat .fs-proyectos__cta .elementor-button { width: 100%; font-size: var(--fs-btn-fs-m); letter-spacing: 0.28px; }
+}
+html.fs-anim .elementor .fs-nat.fs-nat.fs-proyectos .fs-pcar__card.fs-reveal:not(.in) { translate: none; scale: .94; }
+html.fs-anim .elementor .fs-nat.fs-nat.fs-proyectos .fs-pcar__card.fs-reveal:nth-child(n+4) { transition-delay: 0s; }
+@media screen and (max-width: 749px) {
+html.fs-anim .elementor .fs-nat.fs-nat.fs-proyectos .fs-pcar__card.fs-reveal:nth-child(n+2) { transition-delay: 0s; }
+}
+/* testimonios.css */
+.elementor .fs-nat.fs-nat.fs-testimonios { padding: 120px 0 0; }
+.elementor .fs-nat.fs-nat .fs-testimonios__title { max-width: 707px; margin: 0 0 0 max(16px, calc(50% - 357px)); font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 38px; line-height: 40px; letter-spacing: 0; text-align: center; color: #706f6f; }
+.elementor .fs-nat.fs-nat .fs-testimonios__title strong { font-weight: 700; color: #57a232; }
+.elementor .fs-nat.fs-nat.fs-testimonios .fs-testimonios__intro { max-width: 471px; margin: 19.58px 0 0 max(16px, calc(50% - 239px)); font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; text-align: center; color: #706f6f; }
+.elementor .fs-nat.fs-nat.fs-testimonios .fs-tcar { margin-top: 40.42px; }
+.elementor .fs-nat.fs-nat.fs-testimonios .fs-certificaciones { position: relative; box-sizing: border-box; height: 139px; margin-top: 96.08px; border-top: 1px solid #57a232; border-bottom: 1px solid #57a232; }
+.elementor .fs-nat.fs-nat .fs-certificaciones > * { position: absolute; margin: 0; }
+.elementor .fs-nat.fs-nat.fs-testimonios .fs-certificaciones__title { top: 36px; left: calc(50% - 532px); width: 278px; font-family: var(--wp--preset--font-family--montserrat); font-weight: 700; font-size: 20px; line-height: 25px; letter-spacing: -1px; color: #57a232; }
+.elementor .fs-nat.fs-nat .fs-certificaciones__logo img { display: block; width: 100%; height: 100%; }
+.elementor .fs-nat.fs-nat .fs-certificaciones__logo--unef { top: 45.5px; left: calc(50% - 200px); width: 195.886px; height: 56px; }
+.elementor .fs-nat.fs-nat .fs-certificaciones__logo--spr { top: 42.5px; left: calc(50% + 48.62px); width: 128.571px; height: 62px; }
+.elementor .fs-nat.fs-nat .fs-certificaciones__logo--appa { top: 48.5px; left: calc(50% + 229.6px); width: 183.871px; height: 50px; }
+.elementor .fs-nat.fs-nat .fs-certificaciones__logo--sgs { top: 32.5px; left: calc(50% + 464.83px); width: 67.319px; height: 82px; }
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-certificaciones__logo { margin: 0; }
+@media screen and (min-width: 750px) {
+.elementor .fs-nat.fs-nat.fs-testimonios .fs-cert-marquee { top: 0; right: calc(50% - 552px); left: calc(50% - 230px); height: 100%; }
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-emp-marquee__half { gap: 80px; padding-right: 80px; }
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-certificaciones__logo { flex-shrink: 0; }
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-certificaciones__logo--unef { width: 225.27px; height: 64.4px; }
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-certificaciones__logo--spr { width: 147.86px; height: 71.3px; }
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-certificaciones__logo--appa { width: 211.45px; height: 57.5px; }
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-certificaciones__logo--sgs { width: 77.42px; height: 94.3px; }
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-certificaciones__logo--fotoplat { width: 243px; height: 60px; }
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-certificaciones__logo--auto { width: auto; height: 60px; }
+}
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-certificaciones__logo--auto img { width: auto; max-width: none; height: 100%; }
+@media screen and (max-width: 749px) {
+.elementor .fs-nat.fs-nat.fs-testimonios { padding: 0 20px 40px; }
+.elementor .fs-nat.fs-nat .fs-testimonios__title { max-width: none; margin: 0; font-size: 26px; line-height: 30px; letter-spacing: 0; }
+.elementor .fs-nat.fs-nat.fs-testimonios .fs-testimonios__intro { max-width: none; margin: 20px 0 0; font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat.fs-testimonios .fs-tcar { margin-top: 20px; }
+.elementor .fs-nat.fs-nat.fs-testimonios .fs-certificaciones { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px 12px; height: auto; margin: 40px -20px 0; padding: 20px; border: 0; border-top: 1px solid #57a232; border-bottom: 1px solid #57a232; border-radius: 0; }
+.elementor .fs-nat.fs-nat.fs-testimonios .fs-certificaciones > * { position: static; }
+.elementor .fs-nat.fs-nat.fs-testimonios .fs-cert-marquee { flex: 0 0 100%; height: 58px; }
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-emp-marquee__half { gap: 40px; padding-right: 40px; }
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-certificaciones__logo { flex-shrink: 0; }
+.elementor .fs-nat.fs-nat.fs-testimonios .fs-certificaciones__title { flex: 0 0 100%; width: auto; font-size: 18px; line-height: 22px; letter-spacing: 0; }
+.elementor .fs-nat.fs-nat .fs-certificaciones__logo--unef { width: 134px; height: 38.3px; }
+.elementor .fs-nat.fs-nat .fs-certificaciones__logo--spr { width: 88.3px; height: 42.6px; }
+.elementor .fs-nat.fs-nat .fs-certificaciones__logo--appa { width: 125.3px; height: 34.1px; }
+.elementor .fs-nat.fs-nat .fs-certificaciones__logo--sgs { width: 46.8px; height: 57px; }
+.elementor .fs-nat.fs-nat .fs-certificaciones__logo--fotoplat { width: 146px; height: 36px; }
+}
+html.fs-anim .elementor .fs-nat.fs-nat.fs-testimonios .fs-tcar__card.fs-reveal:not(.in) { translate: none; scale: .94; }
+html.fs-anim .elementor .fs-nat.fs-nat.fs-testimonios .fs-tcar__card.fs-reveal:nth-child(n+4) { transition-delay: 0s; }
+@media screen and (max-width: 749px) {
+html.fs-anim .elementor .fs-nat.fs-nat.fs-testimonios .fs-tcar__card.fs-reveal:nth-child(n+2) { transition-delay: 0s; }
+}
+html.fs-anim .elementor .fs-nat.fs-nat.fs-testimonios .fs-certificaciones__title.fs-reveal:not(.in) { translate: -36px 0; }
+/* testimonios-carrusel.css */
+.elementor .fs-nat.fs-nat .fs-tcar { position: relative; }
+.elementor .fs-nat.fs-nat .fs-tcar__track { display: flex; gap: 20.5px; width: 1127px; max-width: 100%; margin-left: max(0px, calc(50% - 567px)); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.elementor .fs-nat.fs-nat .fs-tcar__track::-webkit-scrollbar { display: none; }
+.elementor .fs-nat.fs-nat .fs-tcar__card { display: flex; flex: 0 0 362px; flex-direction: column; justify-content: space-between; box-sizing: border-box; height: 321px; margin: 0; padding: 40px 32px 20.92px; border: 1px solid #57a232; border-radius: 20px; background: #fff; color: #706f6f; scroll-snap-align: start; }
+.elementor .fs-nat.fs-nat .fs-tcar__quote { max-width: 286px; margin: 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; }
+.elementor .fs-nat.fs-nat .fs-tcar__autor { display: flex; flex-direction: column; gap: 2px; box-sizing: border-box; height: 66px; padding-top: 13px; border-top: 1px solid #57a232; overflow: hidden; font-family: var(--wp--preset--font-family--montserrat); font-weight: 700; font-size: 14px; line-height: 16px; }
+.elementor .fs-nat.fs-nat .fs-tcar__autor > * { max-width: 225px; }
+.elementor .fs-nat.fs-nat .fs-tcar__empresa { color: inherit; text-decoration: underline; text-underline-position: from-font; }
+@media screen and (max-width: 749px) {
+.elementor .fs-nat.fs-nat .fs-tcar { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 16px; }
+.elementor .fs-nat.fs-nat .fs-tcar__track { order: -1; flex: 0 0 calc(100% + 20px); width: auto; max-width: none; margin: 0 -20px 0 0; padding: 4px 20px 8px 2px; gap: 16px; scroll-padding: 0 0 0 2px; }
+.elementor .fs-nat.fs-nat .fs-tcar__card { flex: 0 0 310px; height: 295px; padding: 28px 24px 24px; }
+.elementor .fs-nat.fs-nat .fs-tcar__quote { max-width: none; font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat .fs-tcar__autor { display: block; height: auto; padding-top: 14px; font-size: 13px; line-height: 19px; }
+.elementor .fs-nat.fs-nat .fs-tcar__autor > * { max-width: none; }
+.elementor .fs-nat.fs-nat .fs-tcar__autor > :first-child { display: block; }
+}
+/* porque-sistema-flotante.css */
+.elementor .fs-nat.fs-nat.fs-porque { box-sizing: border-box; height: 709px; margin-top: 100px; padding-top: 67.09px; background: #57a232; color: #fff; }
+.elementor .fs-nat.fs-nat .fs-porque__inner { display: flex; align-items: flex-start; margin-left: max(16px, calc(50% - 532px)); }
+.elementor .fs-nat.fs-nat .fs-porque__col { flex: 0 0 465px; min-width: 0; padding-top: 11px; }
+.elementor .fs-nat.fs-nat.fs-porque .fs-porque__title { width: 492px; margin: 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 38px; line-height: 40px; letter-spacing: 0; color: #fff; }
+.elementor .fs-nat.fs-nat .fs-porque__title strong { font-weight: 700; }
+.elementor .fs-nat.fs-nat.fs-porque .fs-porque__intro { margin-top: 20px; }
+.elementor .fs-nat.fs-nat .fs-porque__intro p { margin: 0; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 20px; }
+.elementor .fs-nat.fs-nat.fs-porque .fs-porque__lista { margin: 20px 0 0; padding: 0; list-style: none; }
+.elementor .fs-nat.fs-nat .fs-porque__lista li { position: relative; padding-left: 33.14px; font-family: var(--wp--preset--font-family--montserrat); font-weight: 400; font-size: 16px; line-height: 21.28px; }
+.elementor .fs-nat.fs-nat .fs-porque__lista li + li { margin-top: 20px; }
+.elementor .fs-nat.fs-nat .fs-porque__lista li:first-child { max-width: 431.1px; line-height: 20px; }
+.elementor .fs-nat.fs-nat .fs-porque__lista li:nth-child(2) { max-width: 447.07px; }
+.elementor .fs-nat.fs-nat .fs-porque__lista li:nth-child(3) { max-width: 445.84px; }
+.elementor .fs-nat.fs-nat .fs-porque__lista li:nth-child(4) { max-width: 447.07px; }
+.elementor .fs-nat.fs-nat .fs-porque__lista strong { font-weight: 700; }
+.elementor .fs-nat.fs-nat .fs-tic-list li::before { content: ''; position: absolute; top: 0.88px; left: 1px; width: 20px; height: 20px; background: currentColor; -webkit-mask: url('../../icons/tic.svg') center / 20px 20px no-repeat; mask: url('../../icons/tic.svg') center / 20px 20px no-repeat; }
+.elementor .fs-nat.fs-nat.fs-porque .fs-porque__foto { flex: 0 0 526.885px; height: 574.423px; margin: 0 0 0 72.12px; }
+.elementor .fs-nat.fs-nat .fs-porque__foto img { display: block; width: 100%; height: 100%; border-radius: 20px; object-fit: cover; }
+@media screen and (max-width: 749px) {
+.elementor .fs-nat.fs-nat.fs-porque { height: auto; margin-top: 0; padding: 40px 20px; }
+.elementor .fs-nat.fs-nat .fs-porque__inner { flex-direction: column; gap: 20px; margin-left: 0; }
+.elementor .fs-nat.fs-nat .fs-porque__col { flex: none; padding-top: 0; }
+.elementor .fs-nat.fs-nat.fs-porque .fs-porque__title { width: auto; font-size: 26px; line-height: 30px; letter-spacing: 0; }
+.elementor .fs-nat.fs-nat .fs-porque__intro p { font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat .fs-porque__lista li { padding-left: 32px; font-size: 15px; line-height: 21px; }
+.elementor .fs-nat.fs-nat .fs-porque__lista li + li { margin-top: 16px; }
+.elementor .fs-nat.fs-nat .fs-porque__lista li:nth-child(n) { max-width: none; line-height: 21px; }
+.elementor .fs-nat.fs-nat.fs-porque .fs-porque__lista li::before { top: 0; left: 0; }
+.elementor .fs-nat.fs-nat.fs-porque .fs-porque__foto { flex: none; width: 100%; height: 382px; margin: 0; }
+}
+html.fs-anim .elementor .fs-nat.fs-nat .fs-porque__title.fs-reveal:not(.in),
+html.fs-anim .elementor .fs-nat.fs-nat .fs-porque__intro > .fs-reveal:not(.in) { translate: -36px 0; }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-porque__intro > .fs-reveal { transition-delay: calc((var(--fs-i, 0) + 1) * 110ms); }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-porque__foto.fs-reveal:not(.in) { translate: 36px 0; }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-porque__lista.fs-reveal { opacity: 1; translate: none; }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-porque__lista.fs-reveal > li { opacity: 0; translate: -36px 0; transition: opacity .8s var(--fs-ease), translate .9s var(--fs-ease); transition-delay: calc((var(--fs-li, 0) + 3) * 110ms); }
+html.fs-anim .elementor .fs-nat.fs-nat .fs-porque__lista.fs-reveal.in > li { opacity: 1; translate: none; }
+.elementor .fs-nat.fs-nat .fs-porque__lista > li:nth-child(2) { --fs-li: 1; }
+.elementor .fs-nat.fs-nat .fs-porque__lista > li:nth-child(3) { --fs-li: 2; }
+.elementor .fs-nat.fs-nat .fs-porque__lista > li:nth-child(4) { --fs-li: 3; }
+
+/* ---------- Ajustes a mano sobre el espejo (van después: ganan a igual especificidad) ---------- */
+
+/* Certificaciones: el e-con trae width 100% (el margen negativo mobile no ensancha) y el half del
+   marquee es e-con, que ocupaba todo el track en vez de su contenido. */
+.elementor .fs-nat.fs-nat.fs-testimonios .fs-certificaciones { width: auto; }
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-emp-marquee__half { flex: 0 0 auto; width: max-content; max-width: none; }
+/* Los logos son widgets (position: relative en Elementor): el top/left del diseño de escritorio
+   original (pensado para position absolute, hijos directos) los desplazaba dentro del marquee. */
+.elementor .fs-nat.fs-nat .fs-cert-marquee .fs-certificaciones__logo { top: auto; left: auto; }
+/* Carruseles mobile de tarjetas: mismo caso, el margen negativo hasta el borde de pantalla. */
+.elementor .fs-nat.fs-nat:is(.fs-cuerpos, .fs-servicios) .e-con.fs-mcarousel { width: auto; }

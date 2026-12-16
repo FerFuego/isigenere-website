@@ -13,9 +13,14 @@ Uso: python3 espejo.py compania-es.json ../../assets/css/sections [emp] > bloque
      python3 espejo.py servicios-es.json ../../assets/css/sections serv > bloque.css
      python3 espejo.py aplicaciones-es.json ../../assets/css/sections apl > bloque.css
      python3 espejo.py tecnologia-es.json ../../assets/css/sections tec > bloque.css
+     python3 espejo.py inicio-es.json ../../assets/css/sections ini > bloque.css
 El tercer argumento es el prefijo de la página (emp por defecto): lee las hojas <prefijo>-*.css y las clases fs-<prefijo>-*.
 Aplicaciones usa además las pestañas de Servicios (clases fs-serv-tab*): de serv-servicios.css se espeja solo lo que
 nombra a .fs-apl-entornos (la rama ":is(.fs-serv-servicios, .fs-apl-entornos)"); lo genérico ya está en serv-nativo.css.
+Inicio (ini): las clases de la Home no llevan prefijo de página (fs-hero, fs-cifras, fs-proceso…), así que las hojas van
+en una lista (HOJAS) y las clases se reconocen por su raíz exacta (fs-hero, fs-hero__x, fs-hero--x; no fs-hero-in /
+fs-hero-bg, que son de motion.js). En esas hojas el botón del diseño (.wp-block-button__link) es el .elementor-button del
+widget Botón. Las clases que van dentro del HTML de un widget (la <ul> de una lista, el <video> del hero) también cuentan.
 """
 import glob
 import json
@@ -31,11 +36,27 @@ EXCLUIR = {
     'serv': (('serv-hero.css',), ('fs-serv-hero',)),
     'apl': (('apl-hero.css', 'apl-faq.css'), ('fs-apl-hero', 'fs-apl-faq')),
     'tec': ((), ()),  # Tecnología: el hero también se espeja (tec-nativo.css solo agrega el botón)
+    'ini': ((), ()),
 }[PRE]
+# Hojas de la Home (no siguen el patrón <prefijo>-*.css) y raíces de sus clases
+HOJAS = {'ini': ('hero.css', 'cifras.css', 'proceso.css', 'tecnologia.css', 'cuerpos-de-agua.css', 'servicios.css',
+                 'proyectos-destacados.css', 'testimonios.css', 'testimonios-carrusel.css',
+                 'porque-sistema-flotante.css')}.get(PRE)
+RAICES = {'ini': ('fs-hero', 'fs-cifras', 'fs-proceso', 'fs-tecno', 'fs-cuerpos', 'fs-servicios', 'fs-proyectos',
+                  'fs-testimonios', 'fs-tcar', 'fs-certificaciones', 'fs-cert-marquee', 'fs-porque', 'fs-tic-list')}.get(PRE)
+BOTON = {'ini': ('.wp-block-button__link', '.elementor-button')}.get(PRE)
 # Prefijos de clase del diseño que usa la página y hojas extra (hoja, texto que debe aparecer en el selector espejado)
 PREFIJOS = {'apl': ('fs-apl-', 'fs-serv-')}.get(PRE, ('fs-' + PRE + '-',))
 EXTRA = {'apl': (('serv-servicios.css', '.fs-apl-'),)}.get(PRE, ())
 CLASE = '(?:' + '|'.join(re.escape(x) for x in PREFIJOS) + ')'
+if RAICES:
+    PREFIJOS = RAICES
+    CLASE = '(?:' + '|'.join(re.escape(x) for x in RAICES) + r')(?:__[\w-]+|--[\w-]+)?(?![\w-])'
+
+
+def es_del_diseno(c):
+    return re.fullmatch(CLASE, c) is not None if RAICES else c.startswith(PREFIJOS)
+
 
 clases = set()
 arbol = json.load(open(data, encoding='utf-8'))
@@ -46,13 +67,17 @@ def walk(els):
         s = e['settings'] if isinstance(e['settings'], dict) else {}
         clases.update(s.get('_css_classes', '').split())
         clases.update(s.get('css_classes', '').split())
+        for v in s.values():  # clases dentro del HTML de un widget (<ul class="…"> de una lista, <video class="…">)
+            if isinstance(v, str):
+                for m in re.finditer(r'class="([^"]*)"', v):
+                    clases.update(m.group(1).split())
         walk(e['elements'])
 
 
 walk(arbol)
-clases = {c for c in clases if c.startswith(PREFIJOS) and not c.startswith(EXCLUIR[1])}
+clases = {c for c in clases if es_del_diseno(c) and not (EXCLUIR[1] and c.startswith(EXCLUIR[1]))}
 raices = {c for e in arbol if isinstance(e['settings'], dict) for c in e['settings'].get('css_classes', '').split()
-          if c.startswith(PREFIJOS)}
+          if es_del_diseno(c)}
 
 
 def partir(texto, seps):
@@ -144,10 +169,13 @@ def procesar(css, nivel=0, requiere=None):
 
 
 print('/* ---------- Espejo del diseño (generado por elementor/nativo/espejo.py: no editar a mano) ---------- */')
-for path in sorted(glob.glob(os.path.join(css_dir, PRE + '-*.css'))):
+hojas = [os.path.join(css_dir, h) for h in HOJAS] if HOJAS else sorted(glob.glob(os.path.join(css_dir, PRE + '-*.css')))
+for path in hojas:
     if os.path.basename(path) in EXCLUIR[0] or path.endswith('-nativo.css'):
         continue
     css = re.sub(r'/\*.*?\*/', '', open(path, encoding='utf-8').read(), flags=re.S)
+    if BOTON:
+        css = css.replace(BOTON[0], BOTON[1])
     bloque = procesar(css)
     if bloque:
         print('/* %s */' % os.path.basename(path))
