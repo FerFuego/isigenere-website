@@ -1,0 +1,487 @@
+{
+ "_alt": {
+  "157": "Isifloating floating solar plant",
+  "225": "White Pine Renewables",
+  "226": "EDF",
+  "227": "EDP",
+  "228": "Acciona",
+  "229": "Isifloating floating solar plant on a lake",
+  "230": "Isifloating technology",
+  "231": "Ponds",
+  "232": "Reservoirs and lakes",
+  "233": "Quarries and mines",
+  "234": "Special sites",
+  "243": "UNEF – Unión Española Fotovoltaica",
+  "244": "SPR – Asociación Peruana de Energías Renovables",
+  "245": "APPA Renovables",
+  "246": "FOTOPLAT",
+  "247": "SGS – Certificación ISO 9001",
+  "248": "Isifloating floating solar plant on an irrigation pond."
+ },
+ "fs-hero": {
+  "boton_enlace": {
+   "custom_attributes": "",
+   "is_external": "",
+   "nofollow": "",
+   "url": "/en/projects/"
+  },
+  "boton_texto": "SEE PROJECTS IN OPERATION",
+  "clientes": "Trusted by clients who rely on Isigenere and our Isifloating tech:",
+  "foto": {
+   "id": 157,
+   "url": "https://www.isigenere.com/wp-content/uploads/2026/11/tecnologia-alqueva-1.webp",
+   "alt": "",
+   "source": "library",
+   "size": ""
+  },
+  "foto_alt": "Isifloating floating solar plant",
+  "logos": [
+   {
+    "_id": "e3b0001",
+    "clase": "whitepine",
+    "logo": {
+     "id": 225,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/whitepine.png"
+    },
+    "nombre": "White Pine Renewables"
+   },
+   {
+    "_id": "e3b0002",
+    "clase": "edf",
+    "logo": {
+     "id": 226,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/edf.png"
+    },
+    "nombre": "EDF"
+   },
+   {
+    "_id": "e3b0003",
+    "clase": "edp",
+    "logo": {
+     "id": 227,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/edp.png"
+    },
+    "nombre": "EDP"
+   },
+   {
+    "_id": "e3b0004",
+    "clase": "acciona",
+    "logo": {
+     "id": 228,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/acciona.png"
+    },
+    "nombre": "Acciona"
+   }
+  ],
+  "texto": "We apply Isifloating, our own patented technology since 2008, backed by clear and detailed documentation, experience and technical support for clients and partners.",
+  "titulo": "We <strong>turn water</strong> into<br> <strong>safe </strong> environments for<br><strong>floating solar energy</strong>",
+  "video": "https://www.isigenere.com/wp-content/uploads/2026/11/Home_Hero_Web_4.mp4"
+ },
+ "fs-cifras": {
+  "items": [
+   {
+    "_id": "e3b0007",
+    "etiqueta": "Projects developed",
+    "numero": "+100"
+   },
+   {
+    "_id": "e3b0008",
+    "etiqueta": "Countries",
+    "numero": "16"
+   },
+   {
+    "_id": "e3b0009",
+    "etiqueta": "Continents",
+    "numero": "5"
+   },
+   {
+    "_id": "e3b000a",
+    "etiqueta": "Years in operation",
+    "numero": "+18"
+   }
+  ],
+  "titulo": "Real projects.",
+  "titulo_destacado": "Data that proves it."
+ },
+ "fs-proceso": {
+  "boton_enlace": {
+   "custom_attributes": "",
+   "is_external": "",
+   "nofollow": "",
+   "url": "/en/company/"
+  },
+  "boton_texto": "ABOUT OUR COMPANY",
+  "intro": "We provide expert technical support throughout project development so you can make informed decisions that keep real costs under control in the short, medium and long term.\n<strong>In 4 steps we turn water surfaces into reliable energy assets, with no surprises.</strong>",
+  "pasos": [
+   {
+    "_id": "e3b000d",
+    "numero": "01",
+    "texto": "We assess the characteristics of the water body, site-specific reports and your objectives to determine the key factors that define the right system.",
+    "titulo": "We analyze"
+   },
+   {
+    "_id": "e3b000e",
+    "numero": "02",
+    "texto": "We develop the exact, detailed configuration of the right floating solar system for your project, applying our Isifloating technology.",
+    "titulo": "We design"
+   },
+   {
+    "_id": "e3b000f",
+    "numero": "03",
+    "texto": "We manufacture and deliver the components of the floating solar system developed, reducing costs and CO₂ emissions.",
+    "titulo": "We supply"
+   },
+   {
+    "_id": "e3b0010",
+    "numero": "04",
+    "texto": "We train and support installers during the construction of the floating solar plant, and provide guidance documentation and best practices.",
+    "titulo": "We train"
+   }
+  ],
+  "titulo": "Reliability in floating solar starts with the <strong>right technical decisions from day one</strong>"
+ },
+ "fs-tecnologia": {
+  "claves": [
+   {
+    "_id": "e3b0013",
+    "texto": "We design sound solutions that support informed, accurate decision-making, backed by expert technical judgment.",
+    "titulo": "Rigorous engineering"
+   },
+   {
+    "_id": "e3b0014",
+    "texto": "We apply advances in research and development to meet the present and future needs of floating solar.",
+    "titulo": "Continuous evolution"
+   },
+   {
+    "_id": "e3b0015",
+    "texto": "We support every floating solar system we design with clear, detailed documentation that enables informed decisions.",
+    "titulo": "Documentation"
+   },
+   {
+    "_id": "e3b0016",
+    "texto": "We tailor each project to its environment and objectives, including existing facilities for hybrid operation.",
+    "titulo": "Adaptation"
+   }
+  ],
+  "foto": {
+   "id": 229,
+   "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-h2-isifloating-1.webp"
+  },
+  "foto_alt": "Isifloating floating solar plant on a lake",
+  "intro": "Developed in 2008 and proven in more than 100 projects, our technology is specifically designed to meet the challenge of turning water bodies into suitable and safe sites for solar plants.\nApplied by experts to deliver robust solutions based on:",
+  "logo": {
+   "id": 230,
+   "url": "https://www.isigenere.com/wp-content/uploads/2026/11/logo-isifloating.png"
+  },
+  "logo_alt": "Isifloating technology",
+  "titulo": "Floating solar technology designed for  <strong>stable, durable and reliable performance</strong>"
+ },
+ "fs-cuerpos": {
+  "cards": [
+   {
+    "_id": "e3b0019",
+    "etiqueta": "AGRO-INDUSTRIAL",
+    "foto": {
+     "id": 231,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-h3-balsas-1.webp"
+    },
+    "link": {
+     "custom_attributes": "",
+     "is_external": "",
+     "nofollow": "",
+     "url": "/en/applications/#ponds"
+    },
+    "link_texto": "LEARN MORE →",
+    "texto": "Man-made ponds with variable water level, limited waves and agricultural or industrial use.",
+    "titulo": "Ponds"
+   },
+   {
+    "_id": "e3b001a",
+    "etiqueta": "HYDROPOWER",
+    "foto": {
+     "id": 232,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-h4-embalses-1.webp"
+    },
+    "link": {
+     "custom_attributes": "",
+     "is_external": "",
+     "nofollow": "",
+     "url": "/en/applications/#reservoirs-and-lakes"
+    },
+    "link_texto": "LEARN MORE →",
+    "texto": "Large, very deep water surfaces with significant water level fluctuations and wind-generated waves.",
+    "titulo": "Reservoirs and lakes"
+   },
+   {
+    "_id": "e3b001b",
+    "etiqueta": "MINING AND INDUSTRIAL",
+    "foto": {
+     "id": 233,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-h5-canteras-1.webp"
+    },
+    "link": {
+     "custom_attributes": "",
+     "is_external": "",
+     "nofollow": "",
+     "url": "/en/applications/#quarries-and-mines"
+    },
+    "link_texto": "LEARN MORE →",
+    "texto": "Flooded extraction pits with vertical slopes, great depth, irregular bottom and stable water level.",
+    "titulo": "Quarries and mines"
+   },
+   {
+    "_id": "e3b001c",
+    "etiqueta": "NEARSHORE Y ACUICULTURA",
+    "foto": {
+     "id": 234,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-h6-singular-1.webp"
+    },
+    "link": {
+     "custom_attributes": "",
+     "is_external": "",
+     "nofollow": "",
+     "url": "/en/applications/#special-sites"
+    },
+    "link_texto": "LEARN MORE →",
+    "texto": "Located along the coast, in bays, pools and large channels for farming aquatic organisms.",
+    "titulo": "Special sites"
+   }
+  ],
+  "intro": "Our systems adapt to the technical requirements of each water body and its operation.",
+  "titulo": "What type of water body do you <strong>want to turn into an energy asset?</strong>"
+ },
+ "fs-servicios": {
+  "boton_enlace": {
+   "custom_attributes": "",
+   "is_external": "",
+   "nofollow": "",
+   "url": "/en/services/"
+  },
+  "boton_texto": "SEE SERVICES",
+  "cards": [
+   {
+    "_id": "e3b001f",
+    "foto": {
+     "id": 235,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-h7-ingenieria-1.webp"
+    },
+    "texto": "We design sound, well-argued and verifiable solutions for accurate decision-making, backed by clear and detailed documentation.",
+    "titulo": "Rigorous, documented engineering"
+   },
+   {
+    "_id": "e3b0020",
+    "foto": {
+     "id": 236,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-h8-acompanamiento-1.webp"
+    },
+    "texto": "We combine the technical strength of an international floating solar specialist with the closeness of a committed, accessible and involved technical team.",
+    "titulo": "Close, expert support"
+   },
+   {
+    "_id": "e3b0021",
+    "foto": {
+     "id": 237,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-h9-fiabilidad-1.webp"
+    },
+    "texto": "More than 100 projects in operation in 16 countries prove the reliability and durability of the floating solar systems we design and the trust our clients place in us.",
+    "titulo": "Proven reliability"
+   },
+   {
+    "_id": "e3b0022",
+    "foto": {
+     "id": 238,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-h10-ecosistema-1.webp"
+    },
+    "texto": "We build lasting relationships. We create a collaborative knowledge space with specialists in every area of floating solar.",
+    "titulo": "Expert ecosystem"
+   }
+  ],
+  "intro": "We bring expert judgment with transparency and real involvement throughout the project, adding reliability to decision-making. We guarantee a tailored service based on:",
+  "titulo": "Much more than supplying a  <strong>floating solar system</strong>"
+ },
+ "fs-proyectos-destacados": {
+  "boton_enlace": {
+   "custom_attributes": "",
+   "is_external": "",
+   "nofollow": "",
+   "url": "/en/projects/"
+  },
+  "boton_texto": "SEE PROJECTS",
+  "intro": "Featured projects with challenges we have solved through rigorous engineering and a creative approach.",
+  "proyectos": [
+   {
+    "proyecto_id": "2631"
+   },
+   {
+    "proyecto_id": "2641"
+   },
+   {
+    "proyecto_id": "2636"
+   },
+   {
+    "proyecto_id": "2629"
+   }
+  ],
+  "titulo": "Projects already generating <strong>clean, renewable energy</strong>"
+ },
+ "fs-testimonios": {
+  "cert_titulo": "Quality certifications and memberships in industry associations:",
+  "certificaciones": [
+   {
+    "_id": "e3b0034",
+    "clase": "unef",
+    "logo": {
+     "id": 243,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/unef.png"
+    },
+    "nombre": "UNEF – Unión Española Fotovoltaica"
+   },
+   {
+    "_id": "e3b0035",
+    "clase": "spr",
+    "logo": {
+     "id": 244,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/spr.png"
+    },
+    "nombre": "SPR – Asociación Peruana de Energías Renovables"
+   },
+   {
+    "_id": "e3b0036",
+    "clase": "appa",
+    "logo": {
+     "id": 245,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/appa.png"
+    },
+    "nombre": "APPA Renovables"
+   },
+   {
+    "_id": "f739abf",
+    "clase": "fotoplat",
+    "logo": {
+     "id": 246,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/fotoplat-h-logo-asociacion-1.webp"
+    },
+    "nombre": "FOTOPLAT"
+   },
+   {
+    "_id": "e3b0037",
+    "clase": "sgs",
+    "logo": {
+     "id": 247,
+     "url": "https://www.isigenere.com/wp-content/uploads/2026/11/sgs.png"
+    },
+    "nombre": "SGS – Certificación ISO 9001"
+   }
+  ],
+  "intro": "What clients and partners say about Isigenere and our Isifloating technology.",
+  "testimonios": [
+   {
+    "_id": "e3b002b",
+    "cargo": "Maintenance Technician",
+    "cita": "“After 10 years of installing Isifloating, we have not had a single problem with the material, and maintenance has been very easy.”",
+    "empresa": "Valtec Areapro",
+    "nombre": "Francisco Romero"
+   },
+   {
+    "_id": "e3b002c",
+    "cita": "“Isigenere develops innovative technology that supports the large-scale deployment of floating photovoltaics. The company’s professionalism and the quality of its products ensure competitive and sustainable projects.”",
+    "empresa": "Intergia Energía Sostenible",
+    "enlace": "http://intergia.es/",
+    "nombre": "Jesús Yago"
+   },
+   {
+    "_id": "e3b002d",
+    "cargo": "Construction Manager at Greening",
+    "cita": "Isifloating offers higher buoyancy performance than other competitors. In addition, the ease and speed of installation are key aspects for us.”",
+    "nombre": "Rafael García"
+   },
+   {
+    "_id": "e3b002e",
+    "cargo": "Business Development Director",
+    "cita": "“Isigenere develops innovative technology that supports the large-scale deployment of floating photovoltaics. The company’s professionalism and the quality of its products ensure competitive and sustainable projects.”",
+    "empresa": "AMK Energy",
+    "nombre": "Miralem Huseinbasic"
+   },
+   {
+    "_id": "e3b0030",
+    "cita": "“A first-class partner and a great travel companion for floating PV projects.”",
+    "empresa": "Geesol Renovables",
+    "nombre": "Salvador"
+   },
+   {
+    "_id": "e3b0031",
+    "cargo": "Operations Technician",
+    "cita": "“Beyond the product itself, the sound technical response of Isigenere’s staff throughout every phase of project development was key to overcoming the challenges of installing the first floating photovoltaic plant in the Canary Islands.”",
+    "empresa": "BALTEN",
+    "nombre": "Moisés Romero Arias"
+   },
+   {
+    "_id": "e3b0032",
+    "cargo": "Agricultural Engineer",
+    "cita": "“Excellent service and remarkable technical knowledge.”",
+    "empresa": "Lopezagronomo",
+    "nombre": "Francisco de Asís López Fernández"
+   },
+   {
+    "_id": "e3b0033",
+    "cita": "“Congratulations to everyone on their efficiency, professionalism and commitment.”",
+    "empresa": "ACR Energia Renováveis",
+    "nombre": "Diretor Comercial"
+   },
+   {
+    "_id": "e3b002f",
+    "cita": "“Empresa profesional y técnicamente perfecta. Buena atención y respuestas rápidas y fiables.”",
+    "empresa": "VES Renewable",
+    "nombre": "Responsable de Negocio de BESS"
+   }
+  ],
+  "titulo": "The best reflection of our commitment is the voice of those <strong>who know us</strong>"
+ },
+ "fs-porque": {
+  "foto": {
+   "id": 248,
+   "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-h11-importa-1.webp"
+  },
+  "foto_alt": "Isifloating floating solar plant on an irrigation pond.",
+  "intro": "Because it accounts for only 15% of the initial investment, yet it determines 100% of the floating solar plant’s performance and maintenance throughout its service life.\nThat is why its impact should be assessed over a longer time frame:",
+  "puntos": [
+   "<strong>Stability: </strong>our systems adapt to the conditions of each water body, minimizing wear and extending correct operation.",
+   "<strong>Buoyancy:</strong>Isifloating technology maintains its integrity under the most demanding conditions, maximizing plant profitability.",
+   "<strong>Durability:</strong>rigorous quality control in component manufacturing since 2008, preserving system performance over time.",
+   "<strong>Accessibility: </strong>stable perimeter, internal and access walkways with a load capacity of 250 kg, making O&M work easier O&amp;M."
+  ],
+  "titulo": "Why does <strong>the floating system </strong>matter in FPV?"
+ },
+ "fs-faq-home": {
+  "boton_enlace": {
+   "custom_attributes": "",
+   "is_external": "",
+   "nofollow": "",
+   "url": "/en/frequently-asked-questions/"
+  },
+  "boton_texto": "MORE QUESTIONS ANSWERED",
+  "preguntas": [
+   {
+    "_id": "e3b0040",
+    "faq_id": "fc60001"
+   },
+   {
+    "_id": "e3b0041",
+    "faq_id": "fc60002"
+   },
+   {
+    "_id": "e3b0042",
+    "faq_id": "fc60003"
+   },
+   {
+    "_id": "e3b0043",
+    "faq_id": "fc60004"
+   },
+   {
+    "_id": "e3b0044",
+    "faq_id": "fc60005"
+   }
+  ],
+  "titulo": "FAQs"
+ }
+}

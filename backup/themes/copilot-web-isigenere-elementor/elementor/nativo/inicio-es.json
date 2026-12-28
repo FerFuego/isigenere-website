@@ -342,7 +342,8 @@
     "settings": {
      "title": "La fiabilidad en solar flotante comienza con <strong>decisiones técnicas correctas desde el principio</strong>",
      "header_size": "h2",
-     "_css_classes": "fs-proceso__title"
+     "_css_classes": "fs-proceso__title",
+     "_flex_size": "custom"
     },
     "elements": [],
     "widgetType": "heading"
@@ -628,7 +629,20 @@
         "elType": "widget",
         "settings": {
          "editor": "<p>Desarrollada en 2008 y probada en más de 100 proyectos, nuestra tecnología es específica para responder al reto de transformar cuerpos de agua en espacios aptos y seguros para plantas solares.</p><p>Aplicada por expertos para proporcionar soluciones robustas basadas en:</p>",
-         "_css_classes": "fs-tecno__intro"
+         "_css_classes": "fs-tecno__intro",
+         "paragraph_spacing": {
+          "unit": "px",
+          "size": 0,
+          "sizes": []
+         },
+         "_margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         }
         },
         "elements": [],
         "widgetType": "text-editor"
@@ -665,7 +679,12 @@
             "elType": "widget",
             "settings": {
              "editor": "<p>Diseñamos soluciones sólidas que facilitan la toma de decisiones informadas y certeras, respaldadas por criterio técnico experto.</p>",
-             "_css_classes": "fs-tecno__feature-text"
+             "_css_classes": "fs-tecno__feature-text",
+             "column_gap": {
+              "unit": "px",
+              "size": 0,
+              "sizes": []
+             }
             },
             "elements": [],
             "widgetType": "text-editor"
