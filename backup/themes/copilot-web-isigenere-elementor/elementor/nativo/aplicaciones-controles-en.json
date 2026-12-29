@@ -1,0 +1,7046 @@
+[
+ {
+  "id": "41238f8",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-ctl fs-apl-hero",
+   "html_tag": "section",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "3",
+    "left": "0",
+    "isLinked": false
+   },
+   "padding_mobile": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   }
+  },
+  "elements": [
+   {
+    "id": "0510120",
+    "elType": "widget",
+    "settings": {
+     "image": {
+      "id": 145,
+      "url": "https://www.isigenere.com/wp-content/uploads/2026/11/aplicaciones-torrelaguna-1.webp"
+     },
+     "image_size": "full",
+     "_css_classes": "fs-apl-hero__bg",
+     "_border_radius": {
+      "unit": "px",
+      "top": "0",
+      "right": "0",
+      "bottom": "50",
+      "left": "50",
+      "isLinked": false
+     },
+     "_border_radius_mobile": {
+      "unit": "px",
+      "top": "0",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": true
+     },
+     "image_border_radius": {
+      "unit": "px",
+      "top": "0",
+      "right": "0",
+      "bottom": "50",
+      "left": "50",
+      "isLinked": false
+     },
+     "image_border_radius_mobile": {
+      "unit": "px",
+      "top": "0",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": true
+     }
+    },
+    "elements": [],
+    "widgetType": "image"
+   },
+   {
+    "id": "6211562",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-apl-hero__content",
+     "padding": {
+      "unit": "custom",
+      "top": "0px",
+      "right": "0px",
+      "bottom": "0px",
+      "left": "clamp(16px, 5.5556vw, 80px)",
+      "isLinked": false
+     },
+     "padding_mobile": {
+      "unit": "px",
+      "top": "40",
+      "right": "20",
+      "bottom": "40",
+      "left": "20",
+      "isLinked": false
+     },
+     "flex_gap": {
+      "unit": "px",
+      "row": "0",
+      "column": "0",
+      "isLinked": true,
+      "size": 0
+     }
+    },
+    "elements": [
+     {
+      "id": "0ad2e03",
+      "elType": "widget",
+      "settings": {
+       "title": "Your water body<br><strong>Your energy asset</strong>",
+       "header_size": "h1",
+       "_css_classes": "fs-apl-hero__title",
+       "typography_typography": "custom",
+       "typography_font_family": "Montserrat",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 50,
+        "sizes": []
+       },
+       "typography_font_size_mobile": {
+        "unit": "px",
+        "size": 32,
+        "sizes": []
+       },
+       "typography_line_height": {
+        "unit": "px",
+        "size": 54,
+        "sizes": []
+       },
+       "typography_line_height_mobile": {
+        "unit": "px",
+        "size": 36,
+        "sizes": []
+       },
+       "typography_font_weight": "400",
+       "title_color": "#FFFFFF"
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "97daef5",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>Isifloating works on irrigation ponds, reservoirs, flooded quarries and industrial ponds, bringing reliability and durability to your floating solar plant. Proven technology. Real projects.</p>",
+       "_css_classes": "fs-apl-hero__text",
+       "_margin": {
+        "unit": "px",
+        "top": "18",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "_margin_mobile": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "typography_typography": "custom",
+       "typography_font_family": "Montserrat",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 20,
+        "sizes": []
+       },
+       "typography_font_size_mobile": {
+        "unit": "px",
+        "size": 17,
+        "sizes": []
+       },
+       "typography_line_height": {
+        "unit": "px",
+        "size": 24,
+        "sizes": []
+       },
+       "typography_line_height_mobile": {
+        "unit": "px",
+        "size": 23,
+        "sizes": []
+       },
+       "typography_font_weight": "400",
+       "text_color": "#FFFFFF"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "0ea62ca",
+      "elType": "widget",
+      "settings": {
+       "text": "GET AN INITIAL STUDY",
+       "link": {
+        "url": "#estudio-viabilidad",
+        "is_external": "",
+        "nofollow": "",
+        "custom_attributes": ""
+       },
+       "_css_classes": "fs-apl-hero__actions fs-apl-hero__cta",
+       "_margin": {
+        "unit": "px",
+        "top": "19.5",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "_margin_mobile": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "typography_typography": "custom",
+       "typography_font_family": "Montserrat",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 16,
+        "sizes": []
+       },
+       "typography_line_height": {
+        "unit": "px",
+        "size": 20,
+        "sizes": []
+       },
+       "typography_letter_spacing": {
+        "unit": "px",
+        "size": 0.28,
+        "sizes": []
+       },
+       "typography_font_weight": "400",
+       "typography_text_transform": "uppercase",
+       "button_text_color": "#FFFFFF",
+       "background_background": "classic",
+       "background_color": "#57A232",
+       "border_border": "solid",
+       "border_color": "#FFFFFF",
+       "border_width": {
+        "unit": "px",
+        "top": "1",
+        "right": "1",
+        "bottom": "1",
+        "left": "1",
+        "isLinked": true
+       },
+       "border_radius": {
+        "unit": "px",
+        "top": "100",
+        "right": "100",
+        "bottom": "100",
+        "left": "100",
+        "isLinked": true
+       },
+       "text_padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "16",
+        "bottom": "0",
+        "left": "16",
+        "isLinked": false
+       }
+      },
+      "elements": [],
+      "widgetType": "button"
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "232d19b",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-ctl fs-apl-entornos",
+   "html_tag": "section",
+   "padding": {
+    "unit": "px",
+    "top": "97.5",
+    "right": "16",
+    "bottom": "0",
+    "left": "16",
+    "isLinked": false
+   },
+   "padding_mobile": {
+    "unit": "px",
+    "top": "40",
+    "right": "20",
+    "bottom": "40",
+    "left": "20",
+    "isLinked": false
+   }
+  },
+  "elements": [
+   {
+    "id": "8e2bcb4",
+    "elType": "widget",
+    "settings": {
+     "title": "Every environment,<br><strong>a technical response</strong>",
+     "_css_classes": "fs-apl-entornos__title",
+     "_margin": {
+      "unit": "custom",
+      "top": "0px",
+      "right": "auto",
+      "bottom": "0px",
+      "left": "auto",
+      "isLinked": false
+     },
+     "typography_typography": "custom",
+     "typography_font_family": "Montserrat",
+     "typography_font_size": {
+      "unit": "px",
+      "size": 38,
+      "sizes": []
+     },
+     "typography_font_size_mobile": {
+      "unit": "px",
+      "size": 26,
+      "sizes": []
+     },
+     "typography_line_height": {
+      "unit": "px",
+      "size": 40,
+      "sizes": []
+     },
+     "typography_line_height_mobile": {
+      "unit": "px",
+      "size": 30,
+      "sizes": []
+     },
+     "typography_font_weight": "400",
+     "title_color": "#706F6F",
+     "align": "center"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "a0cade5",
+    "elType": "widget",
+    "settings": {
+     "editor": "<p>Prior analysis determines our design. We calculate each project with the actual wind, wave and bathymetry data you provide in order to maximize its service life.</p>",
+     "_css_classes": "fs-apl-entornos__intro",
+     "_margin": {
+      "unit": "custom",
+      "top": "18px",
+      "right": "auto",
+      "bottom": "0px",
+      "left": "auto",
+      "isLinked": false
+     },
+     "_margin_mobile": {
+      "unit": "custom",
+      "top": "20px",
+      "right": "auto",
+      "bottom": "0px",
+      "left": "auto",
+      "isLinked": false
+     },
+     "typography_typography": "custom",
+     "typography_font_family": "Montserrat",
+     "typography_font_size": {
+      "unit": "px",
+      "size": 16,
+      "sizes": []
+     },
+     "typography_font_size_mobile": {
+      "unit": "px",
+      "size": 15,
+      "sizes": []
+     },
+     "typography_line_height": {
+      "unit": "px",
+      "size": 20,
+      "sizes": []
+     },
+     "typography_line_height_mobile": {
+      "unit": "px",
+      "size": 21,
+      "sizes": []
+     },
+     "typography_font_weight": "400",
+     "text_color": "#706F6F",
+     "align": "center"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   },
+   {
+    "id": "948bdc5",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-serv-tabs fs-apl-entornos__tabs fs-no-reveal",
+     "margin": {
+      "unit": "px",
+      "top": "40",
+      "right": "-16",
+      "bottom": "0",
+      "left": "-16",
+      "isLinked": false
+     },
+     "margin_mobile": {
+      "unit": "px",
+      "top": "4",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": false
+     },
+     "padding": {
+      "unit": "px",
+      "top": "4",
+      "right": "0",
+      "bottom": "13",
+      "left": "0",
+      "isLinked": false
+     },
+     "padding_mobile": {
+      "unit": "px",
+      "top": "0",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": true
+     }
+    },
+    "elements": [
+     {
+      "id": "9c4f8ee",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-serv-tabs__bar",
+       "margin": {
+        "unit": "custom",
+        "top": "0px",
+        "right": "auto",
+        "bottom": "0px",
+        "left": "auto",
+        "isLinked": false
+       },
+       "flex_gap": {
+        "unit": "px",
+        "row": "0",
+        "column": "0",
+        "isLinked": true,
+        "size": 0
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "10",
+        "column": "10",
+        "isLinked": true,
+        "size": 10
+       }
+      },
+      "elements": [
+       {
+        "id": "dd89fc1",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-tab",
+         "padding": {
+          "unit": "px",
+          "top": "15",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "padding_mobile": {
+          "unit": "px",
+          "top": "10",
+          "right": "15",
+          "bottom": "11",
+          "left": "15",
+          "isLinked": false
+         },
+         "flex_gap": {
+          "unit": "px",
+          "row": "0",
+          "column": "0",
+          "isLinked": true,
+          "size": 0
+         },
+         "flex_gap_mobile": {
+          "unit": "px",
+          "row": "0",
+          "column": "14",
+          "isLinked": false,
+          "size": 0
+         }
+        },
+        "elements": [
+         {
+          "id": "95e404a",
+          "elType": "widget",
+          "settings": {
+           "title": "01",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__num",
+           "_margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "4",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_radius": {
+            "unit": "custom",
+            "top": "50%",
+            "right": "50%",
+            "bottom": "50%",
+            "left": "50%",
+            "isLinked": false
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 23,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": -0.42,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_font_weight": "500"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "7bf471d",
+          "elType": "widget",
+          "settings": {
+           "title": "Ponds",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__title",
+           "link": {
+            "url": "#balsas",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           },
+           "_margin": {
+            "unit": "px",
+            "top": "8.08",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 21.84,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": -0.42,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_font_weight": "700",
+           "typography_text_transform": "uppercase"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "4567cf2",
+          "elType": "widget",
+          "settings": {
+           "title": "Limited waves, more water surface.",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__text",
+           "_margin": {
+            "unit": "px",
+            "top": "8.08",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 13,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 17,
+            "sizes": []
+           },
+           "typography_font_weight": "400",
+           "title_color": "#706F6F"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "07ed818",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-tab",
+         "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "20",
+          "isLinked": false
+         },
+         "margin_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "padding": {
+          "unit": "px",
+          "top": "15",
+          "right": "0",
+          "bottom": "0",
+          "left": "20",
+          "isLinked": false
+         },
+         "padding_mobile": {
+          "unit": "px",
+          "top": "10",
+          "right": "15",
+          "bottom": "11",
+          "left": "15",
+          "isLinked": false
+         },
+         "flex_gap": {
+          "unit": "px",
+          "row": "0",
+          "column": "0",
+          "isLinked": true,
+          "size": 0
+         },
+         "flex_gap_mobile": {
+          "unit": "px",
+          "row": "0",
+          "column": "14",
+          "isLinked": false,
+          "size": 0
+         }
+        },
+        "elements": [
+         {
+          "id": "e6b5a46",
+          "elType": "widget",
+          "settings": {
+           "title": "02",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__num",
+           "_margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "4",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_radius": {
+            "unit": "custom",
+            "top": "50%",
+            "right": "50%",
+            "bottom": "50%",
+            "left": "50%",
+            "isLinked": false
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 23,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": -0.42,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_font_weight": "500"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "00170f5",
+          "elType": "widget",
+          "settings": {
+           "title": "Reservoirs and lakes",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__title",
+           "link": {
+            "url": "#embalses-y-lagos",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           },
+           "_margin": {
+            "unit": "px",
+            "top": "8.08",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 21.84,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": -0.42,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_font_weight": "700",
+           "typography_text_transform": "uppercase"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "0d073f4",
+          "elType": "widget",
+          "settings": {
+           "title": "Large level variation, waves and wind.",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__text",
+           "_margin": {
+            "unit": "px",
+            "top": "8.08",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 13,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 17,
+            "sizes": []
+           },
+           "typography_font_weight": "400",
+           "title_color": "#706F6F"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "e040b4d",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-tab",
+         "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "20",
+          "isLinked": false
+         },
+         "margin_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "padding": {
+          "unit": "px",
+          "top": "15",
+          "right": "0",
+          "bottom": "0",
+          "left": "20",
+          "isLinked": false
+         },
+         "padding_mobile": {
+          "unit": "px",
+          "top": "10",
+          "right": "15",
+          "bottom": "11",
+          "left": "15",
+          "isLinked": false
+         },
+         "flex_gap": {
+          "unit": "px",
+          "row": "0",
+          "column": "0",
+          "isLinked": true,
+          "size": 0
+         },
+         "flex_gap_mobile": {
+          "unit": "px",
+          "row": "0",
+          "column": "14",
+          "isLinked": false,
+          "size": 0
+         }
+        },
+        "elements": [
+         {
+          "id": "5e1f05b",
+          "elType": "widget",
+          "settings": {
+           "title": "03",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__num",
+           "_margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "4",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_radius": {
+            "unit": "custom",
+            "top": "50%",
+            "right": "50%",
+            "bottom": "50%",
+            "left": "50%",
+            "isLinked": false
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 23,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": -0.42,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_font_weight": "500"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "52ebbfc",
+          "elType": "widget",
+          "settings": {
+           "title": "Quarries and mines",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__title",
+           "link": {
+            "url": "#canteras-y-minas",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           },
+           "_margin": {
+            "unit": "px",
+            "top": "8.08",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 21.84,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": -0.42,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_font_weight": "700",
+           "typography_text_transform": "uppercase"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "2e26650",
+          "elType": "widget",
+          "settings": {
+           "title": "A clean and stable energy source.",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__text",
+           "_margin": {
+            "unit": "px",
+            "top": "8.08",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 13,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 17,
+            "sizes": []
+           },
+           "typography_font_weight": "400",
+           "title_color": "#706F6F"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "e390b9d",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-serv-tab",
+         "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "20",
+          "isLinked": false
+         },
+         "margin_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "padding": {
+          "unit": "px",
+          "top": "15",
+          "right": "0",
+          "bottom": "0",
+          "left": "20",
+          "isLinked": false
+         },
+         "padding_mobile": {
+          "unit": "px",
+          "top": "10",
+          "right": "15",
+          "bottom": "11",
+          "left": "15",
+          "isLinked": false
+         },
+         "flex_gap": {
+          "unit": "px",
+          "row": "0",
+          "column": "0",
+          "isLinked": true,
+          "size": 0
+         },
+         "flex_gap_mobile": {
+          "unit": "px",
+          "row": "0",
+          "column": "14",
+          "isLinked": false,
+          "size": 0
+         }
+        },
+        "elements": [
+         {
+          "id": "4e8e864",
+          "elType": "widget",
+          "settings": {
+           "title": "04",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__num",
+           "_margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "4",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_radius": {
+            "unit": "custom",
+            "top": "50%",
+            "right": "50%",
+            "bottom": "50%",
+            "left": "50%",
+            "isLinked": false
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 23,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": -0.42,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_font_weight": "500"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "8b72cb7",
+          "elType": "widget",
+          "settings": {
+           "title": "Special sites",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__title",
+           "link": {
+            "url": "#singulares",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           },
+           "_margin": {
+            "unit": "px",
+            "top": "8.08",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 21.84,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": -0.42,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_font_weight": "700",
+           "typography_text_transform": "uppercase"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "a7d6b07",
+          "elType": "widget",
+          "settings": {
+           "title": "Solutions for different environments.",
+           "header_size": "p",
+           "_css_classes": "fs-serv-tab__text",
+           "_margin": {
+            "unit": "px",
+            "top": "8.08",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 13,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 17,
+            "sizes": []
+           },
+           "typography_font_weight": "400",
+           "title_color": "#706F6F"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "ef5c87d",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-apl-entornos__rows",
+     "margin": {
+      "unit": "custom",
+      "top": "9px",
+      "right": "auto",
+      "bottom": "0px",
+      "left": "auto",
+      "isLinked": false
+     },
+     "margin_mobile": {
+      "unit": "custom",
+      "top": "20px",
+      "right": "auto",
+      "bottom": "0px",
+      "left": "auto",
+      "isLinked": false
+     },
+     "flex_gap": {
+      "unit": "px",
+      "row": "40",
+      "column": "40",
+      "isLinked": true,
+      "size": 40
+     }
+    },
+    "elements": [
+     {
+      "id": "cb80536",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-entornos__row",
+       "_element_id": "balsas",
+       "flex_gap": {
+        "unit": "px",
+        "row": "20",
+        "column": "20",
+        "isLinked": true,
+        "size": 20
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "16",
+        "column": "16",
+        "isLinked": true,
+        "size": 16
+       }
+      },
+      "elements": [
+       {
+        "id": "93793fd",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 146,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a2-balsas-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-entornos__img",
+         "image_border_radius": {
+          "unit": "px",
+          "top": "20",
+          "right": "20",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "a2e2548",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-entornos__body",
+         "flex_gap": {
+          "unit": "px",
+          "row": "20",
+          "column": "20",
+          "isLinked": true,
+          "size": 20
+         },
+         "flex_gap_mobile": {
+          "unit": "px",
+          "row": "16",
+          "column": "16",
+          "isLinked": true,
+          "size": 16
+         }
+        },
+        "elements": [
+         {
+          "id": "e530e47",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-apl-entornos__badge fs-reveal",
+           "flex_gap": {
+            "unit": "px",
+            "row": "6",
+            "column": "6",
+            "isLinked": true,
+            "size": 6
+           },
+           "flex_gap_mobile": {
+            "unit": "px",
+            "row": "14.4",
+            "column": "14.4",
+            "isLinked": true,
+            "size": 14.4
+           }
+          },
+          "elements": [
+           {
+            "id": "5920347",
+            "elType": "widget",
+            "settings": {
+             "title": "01",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__num",
+             "_border_border": "solid",
+             "_border_color": "#57A232",
+             "_border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+             },
+             "_border_width_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+             },
+             "_border_radius": {
+              "unit": "px",
+              "top": "28",
+              "right": "28",
+              "bottom": "28",
+              "left": "28",
+              "isLinked": true
+             },
+             "_border_radius_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+             },
+             "typography_typography": "custom",
+             "typography_font_family": "Montserrat",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+             },
+             "typography_line_height": {
+              "unit": "px",
+              "size": 13,
+              "sizes": []
+             },
+             "typography_line_height_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+             },
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": 0,
+              "sizes": []
+             },
+             "typography_letter_spacing_mobile": {
+              "unit": "px",
+              "size": 1.65,
+              "sizes": []
+             },
+             "typography_font_weight": "500",
+             "title_color": "#57A232"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "4638226",
+            "elType": "widget",
+            "settings": {
+             "title": "Ponds",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__label",
+             "typography_typography": "custom",
+             "typography_font_family": "Montserrat",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+             },
+             "typography_line_height": {
+              "unit": "px",
+              "size": 17,
+              "sizes": []
+             },
+             "typography_line_height_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+             },
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": -0.42,
+              "sizes": []
+             },
+             "typography_letter_spacing_mobile": {
+              "unit": "px",
+              "size": 1.65,
+              "sizes": []
+             },
+             "typography_font_weight": "700",
+             "typography_text_transform": "uppercase",
+             "title_color": "#57A232"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "cf3850a",
+          "elType": "widget",
+          "settings": {
+           "title": "Limited waves. Installations covering a larger water surface.",
+           "header_size": "h3",
+           "_css_classes": "fs-apl-entornos__heading fs-reveal",
+           "_padding": {
+            "unit": "px",
+            "top": "0.16",
+            "right": "0",
+            "bottom": "0.16",
+            "left": "0",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 21.84,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 22,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": -0.42,
+            "sizes": []
+           },
+           "typography_font_weight": "700",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "ed4c6d0",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Irrigation communities, agricultural cooperatives, data centers, water managers and developers who turn their ponds into valuable assets:</p>",
+           "_css_classes": "fs-apl-entornos__text fs-reveal",
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 21,
+            "sizes": []
+           },
+           "text_color": "#706F6F"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "e4593fc",
+          "elType": "widget",
+          "settings": {
+           "editor": "<ul><li>Shore anchors for geomembrane-lined ponds.</li><li>Long-travel mooring lines for water level variation.</li><li>Maximum surface coverage thanks to the absence of strong waves.</li><li>Ability to rest on the pond bottom or on the slopes, even in irregular ponds.</li></ul>",
+           "_css_classes": "fs-apl-entornos__list fs-reveal",
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 21,
+            "sizes": []
+           },
+           "text_color": "#706F6F"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "fb0de70",
+          "elType": "widget",
+          "settings": {
+           "text": "GET AN INITIAL STUDY",
+           "link": {
+            "url": "#estudio-viabilidad",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           },
+           "_css_classes": "fs-apl-entornos__actions fs-apl-entornos__cta fs-reveal",
+           "_margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "32",
+            "isLinked": false
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "custom",
+            "size": "var(--fs-btn-fs-m)",
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0.28,
+            "sizes": []
+           },
+           "typography_font_weight": "400",
+           "typography_text_transform": "uppercase",
+           "button_text_color": "#FFFFFF",
+           "background_background": "classic",
+           "background_color": "#57A232",
+           "border_border": "solid",
+           "border_color": "#FFFFFF",
+           "border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "border_radius": {
+            "unit": "px",
+            "top": "100",
+            "right": "100",
+            "bottom": "100",
+            "left": "100",
+            "isLinked": true
+           },
+           "text_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "16",
+            "bottom": "0",
+            "left": "16",
+            "isLinked": false
+           }
+          },
+          "elements": [],
+          "widgetType": "button"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "418a9d1",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-entornos__row",
+       "_element_id": "embalses-y-lagos",
+       "flex_gap": {
+        "unit": "px",
+        "row": "20",
+        "column": "20",
+        "isLinked": true,
+        "size": 20
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "16",
+        "column": "16",
+        "isLinked": true,
+        "size": 16
+       }
+      },
+      "elements": [
+       {
+        "id": "228b3b9",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 147,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a3-embalses-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-entornos__img",
+         "image_border_radius": {
+          "unit": "px",
+          "top": "20",
+          "right": "20",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "7da6eae",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-entornos__body",
+         "flex_gap": {
+          "unit": "px",
+          "row": "20",
+          "column": "20",
+          "isLinked": true,
+          "size": 20
+         },
+         "flex_gap_mobile": {
+          "unit": "px",
+          "row": "16",
+          "column": "16",
+          "isLinked": true,
+          "size": 16
+         }
+        },
+        "elements": [
+         {
+          "id": "71f9629",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-apl-entornos__badge fs-reveal",
+           "flex_gap": {
+            "unit": "px",
+            "row": "6",
+            "column": "6",
+            "isLinked": true,
+            "size": 6
+           },
+           "flex_gap_mobile": {
+            "unit": "px",
+            "row": "14.4",
+            "column": "14.4",
+            "isLinked": true,
+            "size": 14.4
+           }
+          },
+          "elements": [
+           {
+            "id": "184f6db",
+            "elType": "widget",
+            "settings": {
+             "title": "02",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__num",
+             "_border_border": "solid",
+             "_border_color": "#57A232",
+             "_border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+             },
+             "_border_width_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+             },
+             "_border_radius": {
+              "unit": "px",
+              "top": "28",
+              "right": "28",
+              "bottom": "28",
+              "left": "28",
+              "isLinked": true
+             },
+             "_border_radius_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+             },
+             "typography_typography": "custom",
+             "typography_font_family": "Montserrat",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+             },
+             "typography_line_height": {
+              "unit": "px",
+              "size": 13,
+              "sizes": []
+             },
+             "typography_line_height_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+             },
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": 0,
+              "sizes": []
+             },
+             "typography_letter_spacing_mobile": {
+              "unit": "px",
+              "size": 1.65,
+              "sizes": []
+             },
+             "typography_font_weight": "500",
+             "title_color": "#57A232"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "c77aed3",
+            "elType": "widget",
+            "settings": {
+             "title": "Reservoirs and lakes",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__label",
+             "typography_typography": "custom",
+             "typography_font_family": "Montserrat",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+             },
+             "typography_line_height": {
+              "unit": "px",
+              "size": 17,
+              "sizes": []
+             },
+             "typography_line_height_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+             },
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": -0.42,
+              "sizes": []
+             },
+             "typography_letter_spacing_mobile": {
+              "unit": "px",
+              "size": 1.65,
+              "sizes": []
+             },
+             "typography_font_weight": "700",
+             "typography_text_transform": "uppercase",
+             "title_color": "#57A232"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "44fcb3e",
+          "elType": "widget",
+          "settings": {
+           "title": "Large level variation, waves and wind. Stable operation.",
+           "header_size": "h3",
+           "_css_classes": "fs-apl-entornos__heading fs-reveal",
+           "_padding": {
+            "unit": "px",
+            "top": "0.16",
+            "right": "0",
+            "bottom": "0.16",
+            "left": "0",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 21.84,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 22,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": -0.42,
+            "sizes": []
+           },
+           "typography_font_weight": "700",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "6116ef0",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Utilities and large power companies with hydropower plants, river basin authorities, dam and water supply operators, IPPs and large-scale developers who make the most of their resources.</p>",
+           "_css_classes": "fs-apl-entornos__text fs-reveal",
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 21,
+            "sizes": []
+           },
+           "text_color": "#706F6F"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "e4d2ab4",
+          "elType": "widget",
+          "settings": {
+           "editor": "<ul><li>Elastic mooring for significant level variations.</li><li>Perimeter breakwaters that reduce fetch-induced fatigue.</li><li>Independent island layout, easy to install in phases.</li><li>Integration with existing hydraulic infrastructure.</li></ul>",
+           "_css_classes": "fs-apl-entornos__list fs-reveal",
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 21,
+            "sizes": []
+           },
+           "text_color": "#706F6F"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "a8ab110",
+          "elType": "widget",
+          "settings": {
+           "text": "GET AN INITIAL STUDY",
+           "link": {
+            "url": "#estudio-viabilidad",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           },
+           "_css_classes": "fs-apl-entornos__actions fs-apl-entornos__cta fs-reveal",
+           "_margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "32",
+            "isLinked": false
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "custom",
+            "size": "var(--fs-btn-fs-m)",
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0.28,
+            "sizes": []
+           },
+           "typography_font_weight": "400",
+           "typography_text_transform": "uppercase",
+           "button_text_color": "#FFFFFF",
+           "background_background": "classic",
+           "background_color": "#57A232",
+           "border_border": "solid",
+           "border_color": "#FFFFFF",
+           "border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "border_radius": {
+            "unit": "px",
+            "top": "100",
+            "right": "100",
+            "bottom": "100",
+            "left": "100",
+            "isLinked": true
+           },
+           "text_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "16",
+            "bottom": "0",
+            "left": "16",
+            "isLinked": false
+           }
+          },
+          "elements": [],
+          "widgetType": "button"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "e9ad729",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-entornos__row",
+       "_element_id": "canteras-y-minas",
+       "flex_gap": {
+        "unit": "px",
+        "row": "20",
+        "column": "20",
+        "isLinked": true,
+        "size": 20
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "16",
+        "column": "16",
+        "isLinked": true,
+        "size": 16
+       }
+      },
+      "elements": [
+       {
+        "id": "1935ebc",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 148,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a4-canteras-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-entornos__img",
+         "image_border_radius": {
+          "unit": "px",
+          "top": "20",
+          "right": "20",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "4e5e2f4",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-entornos__body",
+         "flex_gap": {
+          "unit": "px",
+          "row": "20",
+          "column": "20",
+          "isLinked": true,
+          "size": 20
+         },
+         "flex_gap_mobile": {
+          "unit": "px",
+          "row": "16",
+          "column": "16",
+          "isLinked": true,
+          "size": 16
+         }
+        },
+        "elements": [
+         {
+          "id": "7abb612",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-apl-entornos__badge fs-reveal",
+           "flex_gap": {
+            "unit": "px",
+            "row": "6",
+            "column": "6",
+            "isLinked": true,
+            "size": 6
+           },
+           "flex_gap_mobile": {
+            "unit": "px",
+            "row": "14.4",
+            "column": "14.4",
+            "isLinked": true,
+            "size": 14.4
+           }
+          },
+          "elements": [
+           {
+            "id": "c312157",
+            "elType": "widget",
+            "settings": {
+             "title": "03",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__num",
+             "_border_border": "solid",
+             "_border_color": "#57A232",
+             "_border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+             },
+             "_border_width_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+             },
+             "_border_radius": {
+              "unit": "px",
+              "top": "28",
+              "right": "28",
+              "bottom": "28",
+              "left": "28",
+              "isLinked": true
+             },
+             "_border_radius_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+             },
+             "typography_typography": "custom",
+             "typography_font_family": "Montserrat",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+             },
+             "typography_line_height": {
+              "unit": "px",
+              "size": 13,
+              "sizes": []
+             },
+             "typography_line_height_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+             },
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": 0,
+              "sizes": []
+             },
+             "typography_letter_spacing_mobile": {
+              "unit": "px",
+              "size": 1.65,
+              "sizes": []
+             },
+             "typography_font_weight": "500",
+             "title_color": "#57A232"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "4aac398",
+            "elType": "widget",
+            "settings": {
+             "title": "Quarries and mines",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__label",
+             "typography_typography": "custom",
+             "typography_font_family": "Montserrat",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+             },
+             "typography_line_height": {
+              "unit": "px",
+              "size": 17,
+              "sizes": []
+             },
+             "typography_line_height_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+             },
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": -0.42,
+              "sizes": []
+             },
+             "typography_letter_spacing_mobile": {
+              "unit": "px",
+              "size": 1.65,
+              "sizes": []
+             },
+             "typography_font_weight": "700",
+             "typography_text_transform": "uppercase",
+             "title_color": "#57A232"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "1b746cc",
+          "elType": "widget",
+          "settings": {
+           "title": "Inactive quarries. A clean and stable energy source.",
+           "header_size": "h3",
+           "_css_classes": "fs-apl-entornos__heading fs-reveal",
+           "_padding": {
+            "unit": "px",
+            "top": "0.16",
+            "right": "0",
+            "bottom": "0.16",
+            "left": "0",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 21.84,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 22,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": -0.42,
+            "sizes": []
+           },
+           "typography_font_weight": "700",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "bb929af",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Aggregate, cement and mining companies; operators of active or restored quarries; heavy industry with high self-consumption; developers seeking anthropized land and water.</p>",
+           "_css_classes": "fs-apl-entornos__text fs-reveal",
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 21,
+            "sizes": []
+           },
+           "text_color": "#706F6F"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "2db9e46",
+          "elType": "widget",
+          "settings": {
+           "editor": "<ul><li>Anchoring to rocky slopes due to the irregular bottom and depth.</li><li>Mooring lines that absorb water level changes from drawdown or rise.</li><li>Bathymetry and geotechnical slope analysis for safe positioning.</li><li>Coexistence with mining activity.</li></ul>",
+           "_css_classes": "fs-apl-entornos__list fs-reveal",
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 21,
+            "sizes": []
+           },
+           "text_color": "#706F6F"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "72909e5",
+          "elType": "widget",
+          "settings": {
+           "text": "GET AN INITIAL STUDY",
+           "link": {
+            "url": "#estudio-viabilidad",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           },
+           "_css_classes": "fs-apl-entornos__actions fs-apl-entornos__cta fs-reveal",
+           "_margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "32",
+            "isLinked": false
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "custom",
+            "size": "var(--fs-btn-fs-m)",
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0.28,
+            "sizes": []
+           },
+           "typography_font_weight": "400",
+           "typography_text_transform": "uppercase",
+           "button_text_color": "#FFFFFF",
+           "background_background": "classic",
+           "background_color": "#57A232",
+           "border_border": "solid",
+           "border_color": "#FFFFFF",
+           "border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "border_radius": {
+            "unit": "px",
+            "top": "100",
+            "right": "100",
+            "bottom": "100",
+            "left": "100",
+            "isLinked": true
+           },
+           "text_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "16",
+            "bottom": "0",
+            "left": "16",
+            "isLinked": false
+           }
+          },
+          "elements": [],
+          "widgetType": "button"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "37b5f68",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-entornos__row",
+       "_element_id": "singulares",
+       "flex_gap": {
+        "unit": "px",
+        "row": "20",
+        "column": "20",
+        "isLinked": true,
+        "size": 20
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "16",
+        "column": "16",
+        "isLinked": true,
+        "size": 16
+       }
+      },
+      "elements": [
+       {
+        "id": "973adbd",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 149,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a5-singulares-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-entornos__img",
+         "image_border_radius": {
+          "unit": "px",
+          "top": "20",
+          "right": "20",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "0fff578",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-entornos__body",
+         "flex_gap": {
+          "unit": "px",
+          "row": "20",
+          "column": "20",
+          "isLinked": true,
+          "size": 20
+         },
+         "flex_gap_mobile": {
+          "unit": "px",
+          "row": "16",
+          "column": "16",
+          "isLinked": true,
+          "size": 16
+         }
+        },
+        "elements": [
+         {
+          "id": "645311f",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "css_classes": "fs-apl-entornos__badge fs-reveal",
+           "flex_gap": {
+            "unit": "px",
+            "row": "6",
+            "column": "6",
+            "isLinked": true,
+            "size": 6
+           },
+           "flex_gap_mobile": {
+            "unit": "px",
+            "row": "14.4",
+            "column": "14.4",
+            "isLinked": true,
+            "size": 14.4
+           }
+          },
+          "elements": [
+           {
+            "id": "f403928",
+            "elType": "widget",
+            "settings": {
+             "title": "04",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__num",
+             "_border_border": "solid",
+             "_border_color": "#57A232",
+             "_border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+             },
+             "_border_width_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+             },
+             "_border_radius": {
+              "unit": "px",
+              "top": "28",
+              "right": "28",
+              "bottom": "28",
+              "left": "28",
+              "isLinked": true
+             },
+             "_border_radius_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+             },
+             "typography_typography": "custom",
+             "typography_font_family": "Montserrat",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+             },
+             "typography_line_height": {
+              "unit": "px",
+              "size": 13,
+              "sizes": []
+             },
+             "typography_line_height_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+             },
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": 0,
+              "sizes": []
+             },
+             "typography_letter_spacing_mobile": {
+              "unit": "px",
+              "size": 1.65,
+              "sizes": []
+             },
+             "typography_font_weight": "500",
+             "title_color": "#57A232"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "f6ad746",
+            "elType": "widget",
+            "settings": {
+             "title": "Special sites",
+             "header_size": "p",
+             "_css_classes": "fs-apl-entornos__label",
+             "typography_typography": "custom",
+             "typography_font_family": "Montserrat",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+             },
+             "typography_line_height": {
+              "unit": "px",
+              "size": 17,
+              "sizes": []
+             },
+             "typography_line_height_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+             },
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": -0.42,
+              "sizes": []
+             },
+             "typography_letter_spacing_mobile": {
+              "unit": "px",
+              "size": 1.65,
+              "sizes": []
+             },
+             "typography_font_weight": "700",
+             "typography_text_transform": "uppercase",
+             "title_color": "#57A232"
+            },
+            "elements": [],
+            "widgetType": "heading"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "ee3c0f3",
+          "elType": "widget",
+          "settings": {
+           "title": "Specific solutions for different environments.",
+           "header_size": "h3",
+           "_css_classes": "fs-apl-entornos__heading fs-reveal",
+           "_padding": {
+            "unit": "px",
+            "top": "0.16",
+            "right": "0",
+            "bottom": "0.16",
+            "left": "0",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 21.84,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 22,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": -0.42,
+            "sizes": []
+           },
+           "typography_font_weight": "700",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "f7f084e",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Aquaculture and shrimp farms, utilities and IPPs in nearshore projects, island administrations and territories with limited land, operators of channels and industrial ponds with process water.</p>",
+           "_css_classes": "fs-apl-entornos__text fs-reveal",
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 21,
+            "sizes": []
+           },
+           "text_color": "#706F6F"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "ff925e7",
+          "elType": "widget",
+          "settings": {
+           "editor": "<ul><li>Structures and mooring lines verified against waves, currents and tides.</li><li>Shading that improves farming conditions and regulates water temperature.</li><li>Compatibility with saline or wastewater.</li><li>Linear solutions for large channels.</li></ul>",
+           "_css_classes": "fs-apl-entornos__list fs-reveal",
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 21,
+            "sizes": []
+           },
+           "text_color": "#706F6F"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "e69e3c0",
+          "elType": "widget",
+          "settings": {
+           "text": "GET AN INITIAL STUDY",
+           "link": {
+            "url": "#estudio-viabilidad",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+           },
+           "_css_classes": "fs-apl-entornos__actions fs-apl-entornos__cta fs-reveal",
+           "_margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "32",
+            "isLinked": false
+           },
+           "_margin_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "custom",
+            "size": "var(--fs-btn-fs-m)",
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0.28,
+            "sizes": []
+           },
+           "typography_font_weight": "400",
+           "typography_text_transform": "uppercase",
+           "button_text_color": "#FFFFFF",
+           "background_background": "classic",
+           "background_color": "#57A232",
+           "border_border": "solid",
+           "border_color": "#FFFFFF",
+           "border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "border_radius": {
+            "unit": "px",
+            "top": "100",
+            "right": "100",
+            "bottom": "100",
+            "left": "100",
+            "isLinked": true
+           },
+           "text_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "16",
+            "bottom": "0",
+            "left": "16",
+            "isLinked": false
+           }
+          },
+          "elements": [],
+          "widgetType": "button"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "34ec51b",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-ctl fs-apl-superficies",
+   "html_tag": "section",
+   "padding": {
+    "unit": "px",
+    "top": "98.5",
+    "right": "16",
+    "bottom": "0",
+    "left": "16",
+    "isLinked": false
+   },
+   "padding_mobile": {
+    "unit": "px",
+    "top": "0",
+    "right": "20",
+    "bottom": "40",
+    "left": "20",
+    "isLinked": false
+   }
+  },
+  "elements": [
+   {
+    "id": "1a6b8b0",
+    "elType": "widget",
+    "settings": {
+     "title": "A technology <strong>designed for water surfaces</strong>",
+     "_css_classes": "fs-apl-superficies__title",
+     "_margin": {
+      "unit": "custom",
+      "top": "0px",
+      "right": "0px",
+      "bottom": "0px",
+      "left": "max(0px, calc(50% - 265px))",
+      "isLinked": false
+     },
+     "_margin_mobile": {
+      "unit": "px",
+      "top": "0",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": true
+     },
+     "typography_typography": "custom",
+     "typography_font_family": "Montserrat",
+     "typography_font_size": {
+      "unit": "px",
+      "size": 38,
+      "sizes": []
+     },
+     "typography_font_size_mobile": {
+      "unit": "px",
+      "size": 26,
+      "sizes": []
+     },
+     "typography_line_height": {
+      "unit": "px",
+      "size": 40,
+      "sizes": []
+     },
+     "typography_line_height_mobile": {
+      "unit": "px",
+      "size": 30,
+      "sizes": []
+     },
+     "typography_font_weight": "400",
+     "title_color": "#706F6F",
+     "align": "center"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "cff64fb",
+    "elType": "widget",
+    "settings": {
+     "editor": "<p>Every water body is unique. So is Isigenere’s technical solution. Our Isifloating technology adapts with specific solutions for each one.</p>",
+     "_css_classes": "fs-apl-superficies__intro",
+     "_margin": {
+      "unit": "custom",
+      "top": "19px",
+      "right": "0px",
+      "bottom": "0px",
+      "left": "max(0px, calc(50% - 331px))",
+      "isLinked": false
+     },
+     "_margin_mobile": {
+      "unit": "px",
+      "top": "20",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": false
+     },
+     "typography_typography": "custom",
+     "typography_font_family": "Montserrat",
+     "typography_font_size": {
+      "unit": "px",
+      "size": 16,
+      "sizes": []
+     },
+     "typography_font_size_mobile": {
+      "unit": "px",
+      "size": 15,
+      "sizes": []
+     },
+     "typography_line_height": {
+      "unit": "px",
+      "size": 20,
+      "sizes": []
+     },
+     "typography_line_height_mobile": {
+      "unit": "px",
+      "size": 21,
+      "sizes": []
+     },
+     "typography_font_weight": "400",
+     "text_color": "#706F6F",
+     "align": "center"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   },
+   {
+    "id": "b21343a",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-apl-superficies__cards",
+     "margin": {
+      "unit": "px",
+      "top": "43.5",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": false
+     },
+     "margin_mobile": {
+      "unit": "px",
+      "top": "20",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": false
+     },
+     "flex_gap": {
+      "unit": "px",
+      "row": "19",
+      "column": "20",
+      "isLinked": false,
+      "size": 19
+     },
+     "flex_gap_mobile": {
+      "unit": "px",
+      "row": "20",
+      "column": "20",
+      "isLinked": true,
+      "size": 20
+     }
+    },
+    "elements": [
+     {
+      "id": "def4596",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-superficies__card",
+       "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+       },
+       "padding_mobile": {
+        "unit": "px",
+        "top": "20",
+        "right": "20",
+        "bottom": "20",
+        "left": "20",
+        "isLinked": true
+       },
+       "background_background": "classic",
+       "background_color": "#FFFFFF",
+       "border_border": "solid",
+       "border_color": "#57A232",
+       "border_width": {
+        "unit": "px",
+        "top": "1",
+        "right": "1",
+        "bottom": "1",
+        "left": "1",
+        "isLinked": true
+       },
+       "border_radius": {
+        "unit": "px",
+        "top": "20",
+        "right": "20",
+        "bottom": "20",
+        "left": "20",
+        "isLinked": true
+       },
+       "flex_gap": {
+        "unit": "px",
+        "row": "0",
+        "column": "0",
+        "isLinked": true,
+        "size": 0
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "12",
+        "column": "12",
+        "isLinked": true,
+        "size": 12
+       }
+      },
+      "elements": [
+       {
+        "id": "baf0ed5",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3313,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/Isigenere_A6_Balsa.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-superficies__img",
+         "image_border_radius": {
+          "unit": "px",
+          "top": "20",
+          "right": "20",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "d5f6e4e",
+        "elType": "widget",
+        "settings": {
+         "title": "Ponds",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-superficies__card-title",
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 21.84,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "700",
+         "title_color": "#57A232"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "0d03e20",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Man-made water bodies for agricultural or industrial use, with variable water level and no significant waves.</p>",
+         "_css_classes": "fs-apl-superficies__text",
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#706F6F"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "1ba87a2",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-superficies__tags",
+         "flex_gap": {
+          "unit": "px",
+          "row": "10",
+          "column": "5",
+          "isLinked": false,
+          "size": 10
+         },
+         "flex_gap_mobile": {
+          "unit": "px",
+          "row": "6",
+          "column": "6",
+          "isLinked": true,
+          "size": 6
+         }
+        },
+        "elements": [
+         {
+          "id": "dd12b79",
+          "elType": "widget",
+          "settings": {
+           "title": "Energy savings",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "655dbf4",
+          "elType": "widget",
+          "settings": {
+           "title": "Less evaporation",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "90159ec",
+          "elType": "widget",
+          "settings": {
+           "title": "Frees up productive land",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "b62143a",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-superficies__card",
+       "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+       },
+       "padding_mobile": {
+        "unit": "px",
+        "top": "20",
+        "right": "20",
+        "bottom": "20",
+        "left": "20",
+        "isLinked": true
+       },
+       "background_background": "classic",
+       "background_color": "#FFFFFF",
+       "border_border": "solid",
+       "border_color": "#57A232",
+       "border_width": {
+        "unit": "px",
+        "top": "1",
+        "right": "1",
+        "bottom": "1",
+        "left": "1",
+        "isLinked": true
+       },
+       "border_radius": {
+        "unit": "px",
+        "top": "20",
+        "right": "20",
+        "bottom": "20",
+        "left": "20",
+        "isLinked": true
+       },
+       "flex_gap": {
+        "unit": "px",
+        "row": "0",
+        "column": "0",
+        "isLinked": true,
+        "size": 0
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "12",
+        "column": "12",
+        "isLinked": true,
+        "size": 12
+       }
+      },
+      "elements": [
+       {
+        "id": "20cd280",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 151,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a7-embalses-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-superficies__img",
+         "image_border_radius": {
+          "unit": "px",
+          "top": "20",
+          "right": "20",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "fc430df",
+        "elType": "widget",
+        "settings": {
+         "title": "Reservoirs and lakes",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-superficies__card-title",
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 21.84,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "700",
+         "title_color": "#57A232"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "c62cc2c",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Large natural surfaces or dam-regulated reservoirs with great depth, fetch-generated waves or significant level variations.</p>",
+         "_css_classes": "fs-apl-superficies__text",
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#706F6F"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "75cfa31",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-superficies__tags",
+         "flex_gap": {
+          "unit": "px",
+          "row": "10",
+          "column": "5",
+          "isLinked": false,
+          "size": 10
+         },
+         "flex_gap_mobile": {
+          "unit": "px",
+          "row": "6",
+          "column": "6",
+          "isLinked": true,
+          "size": 6
+         }
+        },
+        "elements": [
+         {
+          "id": "a99f59b",
+          "elType": "widget",
+          "settings": {
+           "title": "Scalable",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "4251b62",
+          "elType": "widget",
+          "settings": {
+           "title": "Bankable",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "d426c73",
+          "elType": "widget",
+          "settings": {
+           "title": "Hybridization",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "5a7eef7",
+          "elType": "widget",
+          "settings": {
+           "title": "ESG goals",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "10e7dd2",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-superficies__card",
+       "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+       },
+       "padding_mobile": {
+        "unit": "px",
+        "top": "20",
+        "right": "20",
+        "bottom": "20",
+        "left": "20",
+        "isLinked": true
+       },
+       "background_background": "classic",
+       "background_color": "#FFFFFF",
+       "border_border": "solid",
+       "border_color": "#57A232",
+       "border_width": {
+        "unit": "px",
+        "top": "1",
+        "right": "1",
+        "bottom": "1",
+        "left": "1",
+        "isLinked": true
+       },
+       "border_radius": {
+        "unit": "px",
+        "top": "20",
+        "right": "20",
+        "bottom": "20",
+        "left": "20",
+        "isLinked": true
+       },
+       "flex_gap": {
+        "unit": "px",
+        "row": "0",
+        "column": "0",
+        "isLinked": true,
+        "size": 0
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "12",
+        "column": "12",
+        "isLinked": true,
+        "size": 12
+       }
+      },
+      "elements": [
+       {
+        "id": "52dba80",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 152,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a9-singulares-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-superficies__img",
+         "image_border_radius": {
+          "unit": "px",
+          "top": "20",
+          "right": "20",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "10a4bc5",
+        "elType": "widget",
+        "settings": {
+         "title": "Quarries and mines",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-superficies__card-title",
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 21.84,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "700",
+         "title_color": "#57A232"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "623dcd7",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Very deep pits with rocky slopes and irregular bottom, with level variations driven by pumping or rainfall filling.</p>",
+         "_css_classes": "fs-apl-superficies__text",
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#706F6F"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "9ba36af",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-superficies__tags",
+         "flex_gap": {
+          "unit": "px",
+          "row": "10",
+          "column": "4",
+          "isLinked": false,
+          "size": 10
+         },
+         "flex_gap_mobile": {
+          "unit": "px",
+          "row": "6",
+          "column": "6",
+          "isLinked": true,
+          "size": 6
+         }
+        },
+        "elements": [
+         {
+          "id": "97f9de8",
+          "elType": "widget",
+          "settings": {
+           "title": "Rock anchoring",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "d8fbfba",
+          "elType": "widget",
+          "settings": {
+           "title": "Optimizes assets",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "1211fdb",
+          "elType": "widget",
+          "settings": {
+           "title": "Phased growth",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "04c2a07",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-superficies__card",
+       "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+       },
+       "padding_mobile": {
+        "unit": "px",
+        "top": "20",
+        "right": "20",
+        "bottom": "20",
+        "left": "20",
+        "isLinked": true
+       },
+       "background_background": "classic",
+       "background_color": "#FFFFFF",
+       "border_border": "solid",
+       "border_color": "#57A232",
+       "border_width": {
+        "unit": "px",
+        "top": "1",
+        "right": "1",
+        "bottom": "1",
+        "left": "1",
+        "isLinked": true
+       },
+       "border_radius": {
+        "unit": "px",
+        "top": "20",
+        "right": "20",
+        "bottom": "20",
+        "left": "20",
+        "isLinked": true
+       },
+       "flex_gap": {
+        "unit": "px",
+        "row": "0",
+        "column": "0",
+        "isLinked": true,
+        "size": 0
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "12",
+        "column": "12",
+        "isLinked": true,
+        "size": 12
+       }
+      },
+      "elements": [
+       {
+        "id": "228a81c",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 153,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/11/isigenere-a8-canteras-1.webp"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-superficies__img",
+         "image_border_radius": {
+          "unit": "px",
+          "top": "20",
+          "right": "20",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "8eaf3d9",
+        "elType": "widget",
+        "settings": {
+         "title": "Special sites",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-superficies__card-title",
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 21.84,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "700",
+         "title_color": "#57A232"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "a52dbf3",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Large aquaculture channels, sheltered nearshore sites or ponds with industrial process residues.</p>",
+         "_css_classes": "fs-apl-superficies__text",
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#706F6F"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "a5731ca",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "css_classes": "fs-apl-superficies__tags",
+         "flex_gap": {
+          "unit": "px",
+          "row": "10",
+          "column": "5",
+          "isLinked": false,
+          "size": 10
+         },
+         "flex_gap_mobile": {
+          "unit": "px",
+          "row": "6",
+          "column": "6",
+          "isLinked": true,
+          "size": 6
+         }
+        },
+        "elements": [
+         {
+          "id": "4afa4d9",
+          "elType": "widget",
+          "settings": {
+           "title": "Corrosive environments",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "88ad1d6",
+          "elType": "widget",
+          "settings": {
+           "title": "Tides and waves",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "778125c",
+          "elType": "widget",
+          "settings": {
+           "title": "Improved productivity",
+           "header_size": "p",
+           "_css_classes": "fs-apl-superficies__tag",
+           "_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "10",
+            "bottom": "0",
+            "left": "10",
+            "isLinked": false
+           },
+           "_padding_mobile": {
+            "unit": "px",
+            "top": "5",
+            "right": "10",
+            "bottom": "5",
+            "left": "10",
+            "isLinked": false
+           },
+           "_background_background": "classic",
+           "_background_color": "#FFFFFF",
+           "_border_border": "solid",
+           "_border_color": "#57A232",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Montserrat",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "typography_line_height": {
+            "unit": "px",
+            "size": 10,
+            "sizes": []
+           },
+           "typography_line_height_mobile": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+           },
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+           },
+           "typography_letter_spacing_mobile": {
+            "unit": "px",
+            "size": 0.48,
+            "sizes": []
+           },
+           "typography_text_transform": "uppercase",
+           "title_color": "#57A232"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "8c6a2b5",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-ctl fs-apl-usos",
+   "html_tag": "section",
+   "padding": {
+    "unit": "px",
+    "top": "95.5",
+    "right": "16",
+    "bottom": "0",
+    "left": "16",
+    "isLinked": false
+   },
+   "padding_mobile": {
+    "unit": "px",
+    "top": "0",
+    "right": "20",
+    "bottom": "40",
+    "left": "20",
+    "isLinked": false
+   }
+  },
+  "elements": [
+   {
+    "id": "cde6101",
+    "elType": "widget",
+    "settings": {
+     "title": "<strong>What do you currently use </strong> your water body for?",
+     "_css_classes": "fs-apl-usos__title",
+     "_margin": {
+      "unit": "custom",
+      "top": "0px",
+      "right": "auto",
+      "bottom": "0px",
+      "left": "auto",
+      "isLinked": false
+     },
+     "typography_typography": "custom",
+     "typography_font_family": "Montserrat",
+     "typography_font_size": {
+      "unit": "px",
+      "size": 38,
+      "sizes": []
+     },
+     "typography_font_size_mobile": {
+      "unit": "px",
+      "size": 26,
+      "sizes": []
+     },
+     "typography_line_height": {
+      "unit": "px",
+      "size": 40,
+      "sizes": []
+     },
+     "typography_line_height_mobile": {
+      "unit": "px",
+      "size": 30,
+      "sizes": []
+     },
+     "typography_font_weight": "400",
+     "title_color": "#706F6F",
+     "align": "center"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "a112f34",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-apl-usos__grid",
+     "margin": {
+      "unit": "px",
+      "top": "38.5",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": false
+     },
+     "margin_mobile": {
+      "unit": "px",
+      "top": "20",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": false
+     },
+     "flex_gap": {
+      "unit": "px",
+      "row": "44.3",
+      "column": "77.5",
+      "isLinked": false,
+      "size": 44.3
+     },
+     "flex_gap_mobile": {
+      "unit": "px",
+      "row": "20",
+      "column": "20",
+      "isLinked": true,
+      "size": 20
+     }
+    },
+    "elements": [
+     {
+      "id": "8e61872",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-usos__item",
+       "flex_gap": {
+        "unit": "px",
+        "row": "0",
+        "column": "0",
+        "isLinked": true,
+        "size": 0
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "0",
+        "column": "16",
+        "isLinked": false,
+        "size": 0
+       }
+      },
+      "elements": [
+       {
+        "id": "9325dc1",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3673,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-riego.svg"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-usos__icon",
+         "_border_border": "solid",
+         "_border_color": "#57A232",
+         "_border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": true
+         },
+         "_border_width_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "_border_radius": {
+          "unit": "custom",
+          "top": "50%",
+          "right": "50%",
+          "bottom": "50%",
+          "left": "50%",
+          "isLinked": false
+         },
+         "_border_radius_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "ab7f6dc",
+        "elType": "widget",
+        "settings": {
+         "title": "Irrigation",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-usos__item-title",
+         "_margin": {
+          "unit": "px",
+          "top": "24.2",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 21.84,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "700",
+         "title_color": "#57A232",
+         "align": "center",
+         "align_mobile": "start"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "0dab6c2",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Ponds and channels that supply water to fields for agricultural production.</p>",
+         "_css_classes": "fs-apl-usos__text",
+         "_margin": {
+          "unit": "px",
+          "top": "4.7",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "6",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#706F6F",
+         "align": "center",
+         "align_mobile": "start"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "3451134",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-usos__item",
+       "flex_gap": {
+        "unit": "px",
+        "row": "0",
+        "column": "0",
+        "isLinked": true,
+        "size": 0
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "0",
+        "column": "16",
+        "isLinked": false,
+        "size": 0
+       }
+      },
+      "elements": [
+       {
+        "id": "85ae9f7",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3674,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-hidroelectrica.svg"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-usos__icon",
+         "_border_border": "solid",
+         "_border_color": "#57A232",
+         "_border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": true
+         },
+         "_border_width_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "_border_radius": {
+          "unit": "custom",
+          "top": "50%",
+          "right": "50%",
+          "bottom": "50%",
+          "left": "50%",
+          "isLinked": false
+         },
+         "_border_radius_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "17ca89c",
+        "elType": "widget",
+        "settings": {
+         "title": "Hydropower",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-usos__item-title",
+         "_margin": {
+          "unit": "px",
+          "top": "24.2",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 21.84,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "700",
+         "title_color": "#57A232",
+         "align": "center",
+         "align_mobile": "start"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "0d9f9f6",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Dams, reservoirs and hydropower plants that generate energy directly from water.</p>",
+         "_css_classes": "fs-apl-usos__text",
+         "_margin": {
+          "unit": "px",
+          "top": "4.7",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "6",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#706F6F",
+         "align": "center",
+         "align_mobile": "start"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "a38a3a3",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-usos__item",
+       "flex_gap": {
+        "unit": "px",
+        "row": "0",
+        "column": "0",
+        "isLinked": true,
+        "size": 0
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "0",
+        "column": "16",
+        "isLinked": false,
+        "size": 0
+       }
+      },
+      "elements": [
+       {
+        "id": "b69dfce",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3675,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-gestion-agua.svg"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-usos__icon",
+         "_border_border": "solid",
+         "_border_color": "#57A232",
+         "_border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": true
+         },
+         "_border_width_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "_border_radius": {
+          "unit": "custom",
+          "top": "50%",
+          "right": "50%",
+          "bottom": "50%",
+          "left": "50%",
+          "isLinked": false
+         },
+         "_border_radius_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "a3a0bbc",
+        "elType": "widget",
+        "settings": {
+         "title": "Water management",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-usos__item-title",
+         "_margin": {
+          "unit": "px",
+          "top": "24.2",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 21.84,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "700",
+         "title_color": "#57A232",
+         "align": "center",
+         "align_mobile": "start"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "ae72dd8",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Water retention facilities to secure supply or treatment for end use.</p>",
+         "_css_classes": "fs-apl-usos__text",
+         "_margin": {
+          "unit": "px",
+          "top": "4.7",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "6",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#706F6F",
+         "align": "center",
+         "align_mobile": "start"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "177c269",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-usos__item",
+       "flex_gap": {
+        "unit": "px",
+        "row": "0",
+        "column": "0",
+        "isLinked": true,
+        "size": 0
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "0",
+        "column": "16",
+        "isLinked": false,
+        "size": 0
+       }
+      },
+      "elements": [
+       {
+        "id": "ec5a1f5",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3676,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-acuicultura.svg"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-usos__icon",
+         "_border_border": "solid",
+         "_border_color": "#57A232",
+         "_border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": true
+         },
+         "_border_width_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "_border_radius": {
+          "unit": "custom",
+          "top": "50%",
+          "right": "50%",
+          "bottom": "50%",
+          "left": "50%",
+          "isLinked": false
+         },
+         "_border_radius_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "61e720f",
+        "elType": "widget",
+        "settings": {
+         "title": "Aquaculture",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-usos__item-title",
+         "_margin": {
+          "unit": "px",
+          "top": "10.1",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 21.84,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "700",
+         "title_color": "#57A232",
+         "align": "center",
+         "align_mobile": "start"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "2d1aee1",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Ponds, basins and tanks for farming aquatic organisms in fresh or salt water.</p>",
+         "_css_classes": "fs-apl-usos__text",
+         "_margin": {
+          "unit": "px",
+          "top": "8.6",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "6",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#706F6F",
+         "align": "center",
+         "align_mobile": "start"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "9f5c232",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-usos__item",
+       "flex_gap": {
+        "unit": "px",
+        "row": "0",
+        "column": "0",
+        "isLinked": true,
+        "size": 0
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "0",
+        "column": "16",
+        "isLinked": false,
+        "size": 0
+       }
+      },
+      "elements": [
+       {
+        "id": "17f83d7",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3677,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-proceso-industrial.svg"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-usos__icon",
+         "_border_border": "solid",
+         "_border_color": "#57A232",
+         "_border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": true
+         },
+         "_border_width_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "_border_radius": {
+          "unit": "custom",
+          "top": "50%",
+          "right": "50%",
+          "bottom": "50%",
+          "left": "50%",
+          "isLinked": false
+         },
+         "_border_radius_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "99fe146",
+        "elType": "widget",
+        "settings": {
+         "title": "Industrial process",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-usos__item-title",
+         "_margin": {
+          "unit": "px",
+          "top": "10.1",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 21.84,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "700",
+         "title_color": "#57A232",
+         "align": "center",
+         "align_mobile": "start"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "87f0fff",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Ponds, tanks, lakes, quarries, mines and reservoirs used for an industrial activity.</p>",
+         "_css_classes": "fs-apl-usos__text",
+         "_margin": {
+          "unit": "px",
+          "top": "8.6",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "6",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#706F6F",
+         "align": "center",
+         "align_mobile": "start"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "6a1e1a1",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-usos__item",
+       "flex_gap": {
+        "unit": "px",
+        "row": "0",
+        "column": "0",
+        "isLinked": true,
+        "size": 0
+       },
+       "flex_gap_mobile": {
+        "unit": "px",
+        "row": "0",
+        "column": "16",
+        "isLinked": false,
+        "size": 0
+       }
+      },
+      "elements": [
+       {
+        "id": "f7aecaf",
+        "elType": "widget",
+        "settings": {
+         "image": {
+          "id": 3678,
+          "url": "https://www.isigenere.com/wp-content/uploads/2026/12/apl-otros-usos.svg"
+         },
+         "image_size": "full",
+         "_css_classes": "fs-apl-usos__icon",
+         "_border_border": "solid",
+         "_border_color": "#57A232",
+         "_border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": true
+         },
+         "_border_width_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "_border_radius": {
+          "unit": "custom",
+          "top": "50%",
+          "right": "50%",
+          "bottom": "50%",
+          "left": "50%",
+          "isLinked": false
+         },
+         "_border_radius_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "image"
+       },
+       {
+        "id": "1707d34",
+        "elType": "widget",
+        "settings": {
+         "title": "Other uses",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-usos__item-title",
+         "_margin": {
+          "unit": "px",
+          "top": "10.1",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 21.84,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "700",
+         "title_color": "#57A232",
+         "align": "center",
+         "align_mobile": "start"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "66a262e",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>From natural water bodies for recreational use to man-made lakes in residential areas.</p>",
+         "_css_classes": "fs-apl-usos__text",
+         "_margin": {
+          "unit": "px",
+          "top": "8.6",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "6",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#706F6F",
+         "align": "center",
+         "align_mobile": "start"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "bcd8c76",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios fs-section alignfull fs-ctl fs-apl-fases",
+   "html_tag": "section",
+   "margin": {
+    "unit": "px",
+    "top": "100.5",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": false
+   },
+   "margin_mobile": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "padding": {
+    "unit": "px",
+    "top": "48.5",
+    "right": "16",
+    "bottom": "49",
+    "left": "16",
+    "isLinked": false
+   },
+   "padding_mobile": {
+    "unit": "px",
+    "top": "40",
+    "right": "20",
+    "bottom": "40",
+    "left": "20",
+    "isLinked": false
+   },
+   "background_background": "classic",
+   "background_color": "#57A232"
+  },
+  "elements": [
+   {
+    "id": "7ff33bf",
+    "elType": "widget",
+    "settings": {
+     "title": "From water body to asset, <strong><br>in three phases</strong>",
+     "_css_classes": "fs-apl-fases__title",
+     "_margin": {
+      "unit": "custom",
+      "top": "0px",
+      "right": "auto",
+      "bottom": "0px",
+      "left": "auto",
+      "isLinked": false
+     },
+     "typography_typography": "custom",
+     "typography_font_family": "Montserrat",
+     "typography_font_size": {
+      "unit": "px",
+      "size": 38,
+      "sizes": []
+     },
+     "typography_font_size_mobile": {
+      "unit": "px",
+      "size": 26,
+      "sizes": []
+     },
+     "typography_line_height": {
+      "unit": "px",
+      "size": 40,
+      "sizes": []
+     },
+     "typography_line_height_mobile": {
+      "unit": "px",
+      "size": 30,
+      "sizes": []
+     },
+     "typography_font_weight": "400",
+     "title_color": "#FFFFFF",
+     "align": "center"
+    },
+    "elements": [],
+    "widgetType": "heading"
+   },
+   {
+    "id": "b6124a6",
+    "elType": "container",
+    "settings": {
+     "content_width": "full",
+     "css_classes": "fs-apl-fases__steps",
+     "margin": {
+      "unit": "px",
+      "top": "42.5",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": false
+     },
+     "margin_mobile": {
+      "unit": "px",
+      "top": "20",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": false
+     },
+     "flex_gap": {
+      "unit": "px",
+      "row": "50",
+      "column": "50",
+      "isLinked": true,
+      "size": 50
+     },
+     "flex_gap_mobile": {
+      "unit": "px",
+      "row": "24",
+      "column": "24",
+      "isLinked": true,
+      "size": 24
+     }
+    },
+    "elements": [
+     {
+      "id": "fe74945",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-fases__step"
+      },
+      "elements": [
+       {
+        "id": "5f5a3fc",
+        "elType": "widget",
+        "settings": {
+         "title": "01",
+         "header_size": "p",
+         "_css_classes": "fs-apl-fases__num fs-reveal",
+         "_background_background": "classic",
+         "_background_color": "#FFFFFF",
+         "_border_border": "solid",
+         "_border_color": "#57A232",
+         "_border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": true
+         },
+         "_border_radius": {
+          "unit": "px",
+          "top": "24",
+          "right": "24",
+          "bottom": "24",
+          "left": "24",
+          "isLinked": true
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 23,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_font_weight": "500",
+         "title_color": "#57A232"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "2b7237a",
+        "elType": "widget",
+        "settings": {
+         "title": "Engineering and design",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-fases__step-title fs-reveal",
+         "_margin": {
+          "unit": "px",
+          "top": "14",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "12",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "600",
+         "title_color": "#FFFFFF",
+         "align": "center"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "ed90fdc",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>We study the water body, bathymetry, wind, waves, operation and regulations to design a specific floating system using Isifloating technology.</p>",
+         "_css_classes": "fs-apl-fases__text fs-reveal",
+         "_margin": {
+          "unit": "px",
+          "top": "9.5",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "12",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#FFFFFF",
+         "align": "center"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "95b7bf7",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-fases__step"
+      },
+      "elements": [
+       {
+        "id": "7555a18",
+        "elType": "widget",
+        "settings": {
+         "title": "02",
+         "header_size": "p",
+         "_css_classes": "fs-apl-fases__num fs-reveal",
+         "_background_background": "classic",
+         "_background_color": "#FFFFFF",
+         "_border_border": "solid",
+         "_border_color": "#57A232",
+         "_border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": true
+         },
+         "_border_radius": {
+          "unit": "px",
+          "top": "24",
+          "right": "24",
+          "bottom": "24",
+          "left": "24",
+          "isLinked": true
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 23,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_font_weight": "500",
+         "title_color": "#57A232"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "ec5dd62",
+        "elType": "widget",
+        "settings": {
+         "title": "Manufacturing and supply",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-fases__step-title fs-reveal",
+         "_margin": {
+          "unit": "px",
+          "top": "14",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "12",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "600",
+         "title_color": "#FFFFFF",
+         "align": "center"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "2c4ef22",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>We manufacture the floating system components and manage their shipment, together with the anchoring and mooring system, to the installation site within the agreed time frame.</p>",
+         "_css_classes": "fs-apl-fases__text fs-reveal",
+         "_margin": {
+          "unit": "px",
+          "top": "9.5",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "12",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#FFFFFF",
+         "align": "center"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "9e94869",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "css_classes": "fs-apl-fases__step"
+      },
+      "elements": [
+       {
+        "id": "c91146e",
+        "elType": "widget",
+        "settings": {
+         "title": "03",
+         "header_size": "p",
+         "_css_classes": "fs-apl-fases__num fs-reveal",
+         "_background_background": "classic",
+         "_background_color": "#FFFFFF",
+         "_border_border": "solid",
+         "_border_color": "#57A232",
+         "_border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": true
+         },
+         "_border_radius": {
+          "unit": "px",
+          "top": "24",
+          "right": "24",
+          "bottom": "24",
+          "left": "24",
+          "isLinked": true
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 23,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_font_weight": "500",
+         "title_color": "#57A232"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "4d3c801",
+        "elType": "widget",
+        "settings": {
+         "title": "Technical support and training",
+         "header_size": "h3",
+         "_css_classes": "fs-apl-fases__step-title fs-reveal",
+         "_margin": {
+          "unit": "px",
+          "top": "14",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "12",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+         },
+         "typography_letter_spacing": {
+          "unit": "px",
+          "size": -0.42,
+          "sizes": []
+         },
+         "typography_font_weight": "600",
+         "title_color": "#FFFFFF",
+         "align": "center"
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "2a67cbc",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>We support the installation and the asset’s service life with specialized technical support, installer training and O&M best-practice documentation.</p>",
+         "_css_classes": "fs-apl-fases__text fs-reveal",
+         "_margin": {
+          "unit": "px",
+          "top": "9.5",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "_margin_mobile": {
+          "unit": "px",
+          "top": "12",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Montserrat",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+         },
+         "typography_line_height": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 21,
+          "sizes": []
+         },
+         "text_color": "#FFFFFF",
+         "align": "center"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   },
+   {
+    "id": "e109f03",
+    "elType": "widget",
+    "settings": {
+     "text": "GET AN INITIAL STUDY",
+     "link": {
+      "url": "#estudio-viabilidad",
+      "is_external": "",
+      "nofollow": "",
+      "custom_attributes": ""
+     },
+     "_css_classes": "fs-apl-fases__actions fs-apl-fases__cta",
+     "_margin": {
+      "unit": "px",
+      "top": "40",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": false
+     },
+     "_margin_mobile": {
+      "unit": "px",
+      "top": "20",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": false
+     },
+     "typography_typography": "custom",
+     "typography_font_family": "Montserrat",
+     "typography_font_size": {
+      "unit": "px",
+      "size": 16,
+      "sizes": []
+     },
+     "typography_font_size_mobile": {
+      "unit": "custom",
+      "size": "var(--fs-btn-fs-m)",
+      "sizes": []
+     },
+     "typography_line_height": {
+      "unit": "px",
+      "size": 20,
+      "sizes": []
+     },
+     "typography_letter_spacing": {
+      "unit": "px",
+      "size": 0.28,
+      "sizes": []
+     },
+     "typography_font_weight": "400",
+     "typography_text_transform": "uppercase",
+     "button_text_color": "#57A232",
+     "background_background": "classic",
+     "background_color": "#FFFFFF",
+     "border_border": "solid",
+     "border_color": "#FFFFFF",
+     "border_width": {
+      "unit": "px",
+      "top": "1",
+      "right": "1",
+      "bottom": "1",
+      "left": "1",
+      "isLinked": true
+     },
+     "border_radius": {
+      "unit": "px",
+      "top": "100",
+      "right": "100",
+      "bottom": "100",
+      "left": "100",
+      "isLinked": true
+     },
+     "text_padding": {
+      "unit": "px",
+      "top": "0",
+      "right": "16",
+      "bottom": "0",
+      "left": "16",
+      "isLinked": false
+     },
+     "align": "center"
+    },
+    "elements": [],
+    "widgetType": "button"
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "5cdf4fc",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios"
+  },
+  "elements": [
+   {
+    "id": "b7ae844",
+    "elType": "widget",
+    "settings": {
+     "faq_cta": "MORE QUESTIONS ANSWERED",
+     "faq_cta_enlace": {
+      "custom_attributes": "",
+      "is_external": "",
+      "nofollow": "",
+      "url": "/en/frequently-asked-questions/"
+     },
+     "faq_title": "Most frequently asked questions",
+     "preguntas": [
+      {
+       "_id": "c530020",
+       "faq_id": "fc60006"
+      },
+      {
+       "_id": "c530021",
+       "faq_id": "fc60007"
+      },
+      {
+       "_id": "c530022",
+       "faq_id": "fc60008"
+      },
+      {
+       "_id": "c530024",
+       "faq_id": "fc60009"
+      },
+      {
+       "_id": "c530025",
+       "faq_id": "fc6000a"
+      },
+      {
+       "_id": "c530026",
+       "faq_id": "fc6000b"
+      }
+     ]
+    },
+    "elements": [],
+    "widgetType": "fs-apl-faq"
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "ca9fa4d",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "css_classes": "fs-sin-espacios"
+  },
+  "elements": [
+   {
+    "id": "0d5cd30",
+    "elType": "widget",
+    "settings": {
+     "variante": "pagina"
+    },
+    "elements": [],
+    "widgetType": "fs-form-estudio"
+   }
+  ],
+  "isInner": false
+ }
+]

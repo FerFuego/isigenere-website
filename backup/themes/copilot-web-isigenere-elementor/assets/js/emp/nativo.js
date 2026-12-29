@@ -11,7 +11,7 @@
 	const flecha = '<svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7.5 5L12.5 10L7.5 15" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 	// ---------- 1. Historia ----------
-	document.querySelectorAll( '.fs-nat .fs-emp-hcar' ).forEach( ( root ) => {
+	document.querySelectorAll( ':is( .fs-nat, .fs-ctl ) .fs-emp-hcar' ).forEach( ( root ) => {
 		const track = root.querySelector( ':scope > .fs-emp-hcar__track' );
 		if ( ! track || root.hasAttribute( 'data-fs-emp-hcar' ) ) {
 			return;
@@ -27,7 +27,7 @@
 	} );
 
 	// ---------- 2. Logos ----------
-	document.querySelectorAll( '.fs-nat .fs-emp-marquee__track' ).forEach( ( track ) => {
+	document.querySelectorAll( ':is( .fs-nat, .fs-ctl ) .fs-emp-marquee__track' ).forEach( ( track ) => {
 		const half = track.querySelector( ':scope > .fs-emp-marquee__half' );
 		if ( ! half || track.children.length > 1 ) {
 			return;
@@ -44,7 +44,7 @@
 	} );
 
 	// ---------- 3. Misión / Visión / Valores ----------
-	document.querySelectorAll( '.fs-nat .fs-emp-tabs.elementor-widget-n-tabs' ).forEach( ( root ) => {
+	document.querySelectorAll( ':is( .fs-nat, .fs-ctl ) .fs-emp-tabs.elementor-widget-n-tabs' ).forEach( ( root ) => {
 		const tabs = Array.from( root.querySelectorAll( '.e-n-tabs-heading > .e-n-tab-title' ) );
 		if ( ! tabs.length ) {
 			return;
@@ -86,7 +86,8 @@
 		// Flechas (mismo componente que los carruseles mobile: .fs-arrows de base.css, solo visibles en mobile)
 		const nav = document.createElement( 'div' );
 		nav.className = 'fs-arrows';
-		nav.innerHTML = '<button type="button" class="fs-arrow fs-arrow--prev" aria-label="Pestaña anterior"></button><button type="button" class="fs-arrow fs-arrow--next" aria-label="Pestaña siguiente"></button>';
+		const en = document.documentElement.lang.startsWith( 'en' );
+		nav.innerHTML = '<button type="button" class="fs-arrow fs-arrow--prev" aria-label="' + ( en ? 'Previous tab' : 'Pestaña anterior' ) + '"></button><button type="button" class="fs-arrow fs-arrow--next" aria-label="' + ( en ? 'Next tab' : 'Pestaña siguiente' ) + '"></button>';
 		root.appendChild( nav );
 		nav.children[ 0 ].addEventListener( 'click', () => tabs[ ( actual() - 1 + tabs.length ) % tabs.length ].click() );
 		nav.children[ 1 ].addEventListener( 'click', () => tabs[ ( actual() + 1 ) % tabs.length ].click() );

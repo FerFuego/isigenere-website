@@ -12,7 +12,7 @@
 		'<button type="button" class="' + clase + '" ' + dato + ' aria-label="' + label + '"><img decoding="async" src="' +
 		iconos + icono + '" width="40" height="38" alt=""></button>';
 
-	document.querySelectorAll( '.fs-nat .fs-tcar' ).forEach( ( root ) => {
+	document.querySelectorAll( ':is( .fs-nat, .fs-ctl ) .fs-tcar' ).forEach( ( root ) => {
 		const track = root.querySelector( ':scope > .fs-tcar__track' );
 		if ( ! track || root.hasAttribute( 'data-fs-carousel' ) ) {
 			return;
